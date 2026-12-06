@@ -1,0 +1,55 @@
+name: ClickHire fetcher
+
+# Runs the browser worker: visits the next batch of queued company careers
+# pages with real Chromium, extracts candidate job postings, and commits the
+# results + progress back to this repo. Fetching only — never applies to jobs.
+
+on:
+  workflow_dispatch: {}
+  schedule:
+    # Every 6 hours. 4 runs a day x ~25 targets keeps the whole 2,766-company
+    # list moving without ever approaching the free-minutes limits.
+    - cron: "0 */6 * * *"
+
+# Only one run at a time, so two runs can never fetch the same companies.
+concurrency:
+  group: clickhire-fetcher
+  cancel-in-progress: false
+
+permissions:
+  # Needed so the run can commit results/*.json and queue/progress.json back.
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    # 25 targets x up to ~90s each (browser budget) + setup. Normally far less.
+    timeout-minutes: 90
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Chromium
+        run: npx playwright install chromium --with-deps
+
+      - name: Run fetcher
+        run: node worker/fetch.mjs
+        env:
+          BATCH_SIZE: "25"
+
+      - name: Commit results and progress
+        run: |
+          git config user.name "clickhire-fetcher"
+          git config user.email "clickhire-fetcher@users.noreply.github.com"
+          git add results queue/progress.json
+          # Commit only when something actually changed.
+          git diff --cached --quiet || git commit -m "fetcher run ${{ github.run_id }} ($(date -u +%Y-%m-%dT%H:%M:%SZ))"
+          git push
