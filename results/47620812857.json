@@ -1,0 +1,1238 @@
+{
+  "summary": {
+    "run_id": "47620812857",
+    "run_at": "2026-12-06T07:05:56.892Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 22,
+    "needs_review": 3,
+    "failed": 0,
+    "raw_found": 186,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 0
+  },
+  "results": [
+    {
+      "company": "Nextdoor",
+      "careers_url": "https://about.nextdoor.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Log in",
+          "url": "https://about.nextdoor.com/cs/c/?cta_guid=570bc251-d38c-43c5-af59-fe2b9421c7ee&signature=AAH58kFEdXakT9wIPrYZozoWlJq8B-_Gug&portal_id=5713048&pageId=188333736474&placement_guid=d9afe76a-5c05-4256-a04a-b5ce6c31ae91&click=9deb31f8-0caf-4108-9cd5-85f46fff4945&redirect_url=APefjpEo7q9FGymCz3onQnr9yeiJKoyrnzIuw2Pq8QDWM2ShOIlSOW20TA_vqWDjGajlWa9rLQA547kggujVVRidpDNLhss1lw_cRDK5z4E-1qZ7LjFQPLU&hsutk=e0b0e0cb6a95da9c184048304f2747a9&canon=https%3A%2F%2Fabout.nextdoor.com%2Fcareers%2F&ts=1796540549307&__hstc=1713326.e0b0e0cb6a95da9c184048304f2747a9.1796540549858.1796540549858.1796540549858.1&__hssc=1713326.1.1796540549859&__hsfp=6baf45bd6a62d348e9855cddd35e2b28&contentType=standard-page",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-06T07:02:28.838Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Udemy",
+      "careers_url": "https://about.udemy.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-06T07:02:36.680Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "U.S. Postal Service",
+      "careers_url": "https://about.usps.com/careers/career-opportunities/top-jobs.htm",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 23,
+      "jobs": [
+        {
+          "title": "Career opportunities",
+          "url": "https://about.usps.com/careers/career-opportunities/",
+          "location": null
+        },
+        {
+          "title": "Students and graduates",
+          "url": "https://about.usps.com/careers/career-opportunities/students-graduates.htm",
+          "location": null
+        },
+        {
+          "title": "Military",
+          "url": "https://about.usps.com/careers/career-opportunities/transitioning-military.htm",
+          "location": null
+        },
+        {
+          "title": "Working at USPS",
+          "url": "https://about.usps.com/careers/working-usps",
+          "location": null
+        },
+        {
+          "title": "Compensation and benefits",
+          "url": "https://about.usps.com/careers/working-usps/benefits.htm",
+          "location": null
+        },
+        {
+          "title": "Career development",
+          "url": "https://about.usps.com/careers/working-usps/career-development.htm",
+          "location": null
+        },
+        {
+          "title": "How to apply",
+          "url": "https://about.usps.com/careers/how-to-apply/",
+          "location": null
+        },
+        {
+          "title": "Exams",
+          "url": "https://about.usps.com/careers/how-to-apply/exams.htm",
+          "location": null
+        },
+        {
+          "title": "Legacy website (eCareer) help",
+          "url": "https://about.usps.com/careers/how-to-apply/create-profile-and-apply.htm",
+          "location": null
+        },
+        {
+          "title": "Career opportunities",
+          "url": "https://about.usps.com/careers/career-opportunities",
+          "location": null
+        },
+        {
+          "title": "learn when to search",
+          "url": "https://about.usps.com/careers/how-to-apply/#when-job-search",
+          "location": null
+        },
+        {
+          "title": "Maintenance",
+          "url": "https://about.usps.com/careers/job-types/maintenance/",
+          "location": null
+        },
+        {
+          "title": "Electronic Technician",
+          "url": "https://about.usps.com/careers/job-types/maintenance/#et",
+          "location": null
+        },
+        {
+          "title": "Maintenance Mechanic Mail Processing Equipment (MPE)",
+          "url": "https://about.usps.com/careers/job-types/maintenance/#mpe",
+          "location": null
+        },
+        {
+          "title": "Maintenance Mechanic",
+          "url": "https://about.usps.com/careers/job-types/maintenance/#mm",
+          "location": null
+        },
+        {
+          "title": "Laborer Custodial",
+          "url": "https://about.usps.com/careers/job-types/maintenance/#lc",
+          "location": null
+        },
+        {
+          "title": "Apply now",
+          "url": "https://jobs.usps.com/applytohire/SearchJobs/City%20Carrier%20Assistant?listFilterMode=1&jobRecordsPerPage=10&",
+          "location": null
+        },
+        {
+          "title": "Apply now",
+          "url": "https://jobs.usps.com/applytohire/SearchJobs/Rural%20Carr%20Assoc?listFilterMode=1&jobRecordsPerPage=10&",
+          "location": null
+        },
+        {
+          "title": "Apply now",
+          "url": "https://jobs.usps.com/applytohire/SearchJobs/Assistant%20Rural%20Carrier?listFilterMode=1&jobRecordsPerPage=10&",
+          "location": null
+        },
+        {
+          "title": "Apply now",
+          "url": "https://jobs.usps.com/applytohire/SearchJobs/PSE%20Mail%20Processing%20Clerk?listFilterMode=1&jobRecordsPerPage=10&",
+          "location": null
+        },
+        {
+          "title": "Apply now",
+          "url": "https://jobs.usps.com/applytohire/SearchJobs/PSE%20Sales?listFilterMode=1",
+          "location": null
+        },
+        {
+          "title": "Apply now",
+          "url": "https://wp1-ext.usps.gov/sap/bc/webdynpro/sap/hrrcf_a_unreg_job_search",
+          "location": null
+        },
+        {
+          "title": "Apply now",
+          "url": "https://jobs.usps.com/applytohire/SearchJobs/Mail%20Handler?listFilterMode=1&jobRecordsPerPage=10&",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-06T07:02:41.840Z",
+      "note": "23 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Adept",
+      "careers_url": "https://adept.ai/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-06T07:02:48.975Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "AECOM",
+      "careers_url": "https://aecom.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "See how we are taking action",
+          "url": "https://aecom.com/careers/welcoming-workplace/",
+          "location": null
+        },
+        {
+          "title": "Career Paths",
+          "url": "https://aecom.com/careers/career-paths/",
+          "location": null
+        },
+        {
+          "title": "AI Engineering",
+          "url": "https://aecom.com/careers/ai-engineering/",
+          "location": null
+        },
+        {
+          "title": "Candidate FAQ",
+          "url": "https://aecom.com/careers/candidate-faq/",
+          "location": null
+        },
+        {
+          "title": "Graduates and Early Careers",
+          "url": "https://aecom.com/careers/graduates-and-early-careers/",
+          "location": null
+        },
+        {
+          "title": "Military / Veteran",
+          "url": "https://aecom.com/careers/military-path/",
+          "location": null
+        },
+        {
+          "title": "Apply now",
+          "url": "https://aecom.jobs/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-06T07:02:54.169Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Airtable",
+      "careers_url": "https://airtable.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "See open roles",
+          "url": "https://airtable.com/careers/roles",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-06T07:03:01.076Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Air Wisconsin",
+      "careers_url": "https://airwis.com/Careers/Maintenance/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 9,
+      "jobs": [
+        {
+          "title": "Pilots",
+          "url": "https://airwis.com/Careers/Pilots",
+          "location": null
+        },
+        {
+          "title": "Flight Attendants",
+          "url": "https://airwis.com/Careers/FlightAttendants",
+          "location": null
+        },
+        {
+          "title": "Maintenance",
+          "url": "https://airwis.com/Careers/Maintenance",
+          "location": null
+        },
+        {
+          "title": "Corporate/Management",
+          "url": "https://airwis.com/Careers/Salaried",
+          "location": null
+        },
+        {
+          "title": "Our Team",
+          "url": "https://airwis.com/Careers/Team",
+          "location": null
+        },
+        {
+          "title": "Veterans",
+          "url": "https://airwis.com/Careers/Veterans",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://recruiting2.ultipro.com/AIR1002AIRWI/JobBoard/74c69cd1-e0aa-4364-8c31-c93dc910998d/?q=&o=postedDateDesc",
+          "location": null
+        },
+        {
+          "title": "Maintenance Events",
+          "url": "https://airwis.com/Careers/Maintenance#recruitmentEvents",
+          "location": null
+        },
+        {
+          "title": "Applicant Policy",
+          "url": "https://airwis.com/Careers/ApplicantPolicy",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-06T07:03:22.850Z",
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Aledade",
+      "careers_url": "https://aledade.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-06T07:03:30.589Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Altair Engineering",
+      "careers_url": "https://altair.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Student & Graduate Talent Programs",
+          "url": "https://www.sw.siemens.com/en-US/careers/student-programs-and-early-careers/",
+          "location": null
+        },
+        {
+          "title": "Diversity, equity & inclusion",
+          "url": "https://jobs.sw.siemens.com/our-culture/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-06T07:03:38.547Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Amadeus",
+      "careers_url": "https://amadeus.com/en/careers/overview",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Locations",
+          "url": "https://amadeus.com/en/careers/locations",
+          "location": null
+        },
+        {
+          "title": "Teams",
+          "url": "https://amadeus.com/en/careers/teams",
+          "location": null
+        },
+        {
+          "title": "Life at Amadeus",
+          "url": "https://amadeus.com/en/careers/life-at-amadeus",
+          "location": null
+        },
+        {
+          "title": "How we hire",
+          "url": "https://amadeus.com/en/careers/how-we-hire",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-06T07:03:45.930Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "AmeriHealth Administrators",
+      "careers_url": "https://amerihealth.com/tpa/about/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-06T07:03:53.682Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Amerijet International",
+      "careers_url": "https://amerijet.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-06T07:04:01.442Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Amplitude",
+      "careers_url": "https://amplitude.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "View jobs",
+          "url": "https://jobs.ashbyhq.com/amplitude",
+          "location": null
+        },
+        {
+          "title": "View markdown",
+          "url": "https://amplitude.com/careers.md",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-06T07:04:08.390Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Anblicks",
+      "careers_url": "https://anblicks.keka.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 87,
+      "jobs": [
+        {
+          "title": "Senior/Lead - AWS Devops68 days agoHyderabad9+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/163403",
+          "location": null
+        },
+        {
+          "title": "Sr. Engineer I - Cloud Engg & AI200 days agoAhmedabad, Hyderabad7-8 Years Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/141370",
+          "location": null
+        },
+        {
+          "title": "Data Engineering Architect186 days agoHyderabad10 years Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/140918",
+          "location": null
+        },
+        {
+          "title": "Delivery Director - Data & AI (Data Platform Modernization)117 days agoDallas15+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/155902",
+          "location": null
+        },
+        {
+          "title": "Delivery Director - Enterprise Data Modernization Programs117 days agoDallas15+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/155906",
+          "location": null
+        },
+        {
+          "title": "Data Engineer - Accelerators & Frameworks117 days agoHyderabad5+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/155957",
+          "location": null
+        },
+        {
+          "title": "AI Solution Architect97 days agoDallas15 years Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/159131",
+          "location": null
+        },
+        {
+          "title": "Business Systems Analyst5 days agoDallas10 years Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/161019",
+          "location": null
+        },
+        {
+          "title": "Fullstack AI Engineer12 days agoAhmedabad, Hyderabad4 years Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/164334",
+          "location": null
+        },
+        {
+          "title": "Data Engineer51 days agoHyderabad3 -5 Years Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/166930",
+          "location": null
+        },
+        {
+          "title": "Data Scientist51 days agoHyderabad4-6 Years Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/166934",
+          "location": null
+        },
+        {
+          "title": "AI Solutions Engineer44 days agoDallas10+ years Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/167743",
+          "location": null
+        },
+        {
+          "title": "Data Scientist17 days agoHyderabad3 Years+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/170887",
+          "location": null
+        },
+        {
+          "title": "Project Manager3 days agoHyderabad15-18 Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/172596",
+          "location": null
+        },
+        {
+          "title": "Principal Engineer I - Data Engg & AI (Forward Deployed Engineers)3 days agoHyderabad8+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/172593",
+          "location": null
+        },
+        {
+          "title": "Senior / Lead MLOps Engineer (Snowflake)3 days agoAhmedabad, Hyderabad6 Years+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/171897",
+          "location": null
+        },
+        {
+          "title": "Machine Learning Architect16 days agoDallas10+ years Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/171161",
+          "location": null
+        },
+        {
+          "title": "Principal Engineer I - Data Engg & AI26 days agoHyderabad10+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/169512",
+          "location": null
+        },
+        {
+          "title": "Sr, AI - Databricks Engineer27 days agoDallas7+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/169490",
+          "location": null
+        },
+        {
+          "title": "Sr. Engineer II - Data Engg & AI10 days agoHyderabad7-10 Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/167730",
+          "location": null
+        },
+        {
+          "title": "Snowflake Administrator44 days agoDallas12-15 Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/167295",
+          "location": null
+        },
+        {
+          "title": "Senior Data Scientist51 days agoHyderabad6-9 Years Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/166935",
+          "location": null
+        },
+        {
+          "title": "Senior Data Engineer51 days agoHyderabad6-9 Years Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/166933",
+          "location": null
+        },
+        {
+          "title": "Sr. Engineer II - Tech Support46 days agoHyderabad8-12 Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/166778",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer – AI Engineering55 days agoHyderabad7 Years+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/166060",
+          "location": null
+        },
+        {
+          "title": "Software Engineer – AI Engineering55 days agoHyderabad4 Years+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/166055",
+          "location": null
+        },
+        {
+          "title": "Program Manager53 days agoHyderabad10+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/164218",
+          "location": null
+        },
+        {
+          "title": "Snowflake DBT Engineer48 days agoHyderabad6+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/163749",
+          "location": null
+        },
+        {
+          "title": "Senior Data Scientist68 days agoHyderabad8 Years+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/163479",
+          "location": null
+        },
+        {
+          "title": "Sr Agentic AI developer68 days agoHyderabad7+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/163453",
+          "location": null
+        },
+        {
+          "title": "Senior Data Engineer73 days agoHyderabad6-9 Years Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/162771",
+          "location": null
+        },
+        {
+          "title": "Sr. Data Engineer - Databricks82 days agoHyderabad6-10 Years Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/161319",
+          "location": null
+        },
+        {
+          "title": "Senior Azure Engineer12 days agoHyderabad5-8 Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/161095",
+          "location": null
+        },
+        {
+          "title": "Senior Azure Engineer31 days agoDallas8-12 Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/161094",
+          "location": null
+        },
+        {
+          "title": "Senior Platform Data Engineer (Snowflake and Oracle)90 days agoHyderabad10 Years+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/159992",
+          "location": null
+        },
+        {
+          "title": "Senior Data Scientist93 days agoHyderabad6- 10 Years Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/159773",
+          "location": null
+        },
+        {
+          "title": "Lead Support Engineer103 days agoHyderabad10-15 Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/157820",
+          "location": null
+        },
+        {
+          "title": "Senior Support Engineer103 days agoHyderabad8-12 Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/157819",
+          "location": null
+        },
+        {
+          "title": "Principal Data Engineer96 days agoHyderabad10+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/157550",
+          "location": null
+        },
+        {
+          "title": "Lead AI Engineer110 days agoDallas8-12 Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/156625",
+          "location": null
+        },
+        {
+          "title": "Technical Lead - Data Accelerators & Reusable Frameworks117 days agoHyderabad10+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/155955",
+          "location": null
+        },
+        {
+          "title": "Tech Lead - Databricks117 days agoHyderabad10+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/155913",
+          "location": null
+        },
+        {
+          "title": "Technical Lead - Snowflake (dbt)117 days agoHyderabad10+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/155911",
+          "location": null
+        },
+        {
+          "title": "Solutions Architect — Data & AI117 days agoDallas15+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/155910",
+          "location": null
+        },
+        {
+          "title": "Snowflake Architect - Data Platform Modernization117 days agoDallas12+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/155907",
+          "location": null
+        },
+        {
+          "title": "Principal Data Architect - Data Modernization (MarTech)117 days agoDallas15+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/155903",
+          "location": null
+        },
+        {
+          "title": "Sr. Data Engineer108 days agoHyderabad8-12 Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/154831",
+          "location": null
+        },
+        {
+          "title": "Forward Deployment Engineer31 days agoDallas10+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/169179",
+          "location": null
+        },
+        {
+          "title": "FullStack Developer27 days agoDallas7-8+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/169472",
+          "location": null
+        },
+        {
+          "title": "Data Engineer5 days agoHyderabad6-8 Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/170991",
+          "location": null
+        },
+        {
+          "title": "Sr. Data Engineer4 days agoAhmedabad, Hyderabad8+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/171521",
+          "location": null
+        },
+        {
+          "title": "Lead Snowflake Engineer12 days agoDallas10+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/171520",
+          "location": null
+        },
+        {
+          "title": "Sr AI Engineer11 days agoHyderabad5+ Years Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/170971",
+          "location": null
+        },
+        {
+          "title": "Sr. Software Engineer25 days agoHyderabad7-8+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/169473",
+          "location": null
+        },
+        {
+          "title": "Solution Architect97 days agoAhmedabad, Dallas10 years Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/158933",
+          "location": null
+        },
+        {
+          "title": "Sr. Engineer I - IT33 days agoHyderabad8-10 Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/155642",
+          "location": null
+        },
+        {
+          "title": "Full Stack Engineer41 days agoDallas8-10 years Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/133540",
+          "location": null
+        },
+        {
+          "title": "Engineer II - Quality Engg & AI94 days agoAhmedabad, Hyderabad5 years Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/156506",
+          "location": null
+        },
+        {
+          "title": "Engineer III - App Engg & AI95 days agoAhmedabad, Hyderabad6+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/158561",
+          "location": null
+        },
+        {
+          "title": "Engineer III - App Engg & AI95 days agoAhmedabad, Hyderabad6+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/158562",
+          "location": null
+        },
+        {
+          "title": "Engineer III - App Engg & AI95 days agoAhmedabad, Hyderabad6+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/158563",
+          "location": null
+        },
+        {
+          "title": "Fullstack Developer19 days agoDallas8-10 years Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/170674",
+          "location": null
+        },
+        {
+          "title": "Sr. Full Stack Developer12 days agoDallas8+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/171522",
+          "location": null
+        },
+        {
+          "title": "Sr. Engineer II - Data Engg & AI12 days agoAhmedabad, Hyderabad6+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/171431",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer – AI Platforms & Cloud Applications23 days agoHyderabad8 Years+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/170023",
+          "location": null
+        },
+        {
+          "title": "Principal Engineer I - App Engg & AI19 days agoAhmedabad, HyderabadFull Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/169648",
+          "location": null
+        },
+        {
+          "title": "Sr.Fullstack Engineer41 days agoDallas8+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/167746",
+          "location": null
+        },
+        {
+          "title": "QA65 days agoDallas10 years Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/163751",
+          "location": null
+        },
+        {
+          "title": "ReactJS Developer65 days agoDallas6+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/163707",
+          "location": null
+        },
+        {
+          "title": "Senior Data Engineer – Snowflake Native Applications82 days agoHyderabad5-8 Years Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/161333",
+          "location": null
+        },
+        {
+          "title": "Sr. Engineer II - App Engg & AI97 days agoAhmedabad, Hyderabad6+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/158931",
+          "location": null
+        },
+        {
+          "title": "Sr. Engineer II - App Engg & AI96 days agoAhmedabad, Hyderabad6+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/158930",
+          "location": null
+        },
+        {
+          "title": "Sr.Net Developer109 days agoDallas8-10 years Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/157022",
+          "location": null
+        },
+        {
+          "title": "ReactJs Developer109 days agoDallas8-10 years Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/157021",
+          "location": null
+        },
+        {
+          "title": "Principal Engineer I - App Engg & AI115 days agoDallas9-11 years Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/156042",
+          "location": null
+        },
+        {
+          "title": "Lead Engineer - App Engg & AI115 days agoDallas8-10 years Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/156041",
+          "location": null
+        },
+        {
+          "title": "Sr Dotnet developer117 days agoAhmedabad, Hyderabad6+ years Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/144926",
+          "location": null
+        },
+        {
+          "title": "Sr. Executive - L&D60 days ago5-6 Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/164332",
+          "location": null
+        },
+        {
+          "title": "VP of Marketing51 days agoDallas15 years Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/167029",
+          "location": null
+        },
+        {
+          "title": "Executive III - Admin5 days agoAhmedabad2-4 Year Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/171258",
+          "location": null
+        },
+        {
+          "title": "Project Manager17 days agoDallas7+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/170852",
+          "location": null
+        },
+        {
+          "title": "Lead Business Analyst55 days agoAhmedabad, Hyderabad8+ Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/164637",
+          "location": null
+        },
+        {
+          "title": "Technical Project Manager87 days agoDallas10-15 years Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/160759",
+          "location": null
+        },
+        {
+          "title": "AVP – Client Success (Comm. Real Estate)26 days agoDallas12+ years Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/169679",
+          "location": null
+        },
+        {
+          "title": "Manager/Senior Manager- Customer Success72 days agoDallas6+ years Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/163106",
+          "location": null
+        },
+        {
+          "title": "Sr. Executive - TA40 days agoHyderabad8 years Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/160583",
+          "location": null
+        },
+        {
+          "title": "Admin & Facility Executive54 days agoAhmedabad3-4 Full Time",
+          "url": "https://anblicks.keka.com/careers/jobdetails/164333",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-06T07:04:15.438Z",
+      "note": "87 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Ankura",
+      "careers_url": "https://ankura.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "STUDENTS & GRADS",
+          "url": "https://ankura.wd5.myworkdayjobs.com/Ankura?q=University",
+          "location": null
+        },
+        {
+          "title": "EXPERIENCED",
+          "url": "https://ankura.com/job-openings/",
+          "location": null
+        },
+        {
+          "title": "PodcastThe Career On-Ramp: Under Construction or Permanently Closed?",
+          "url": "https://ankura.com/insights/the-career-on-ramp-under-construction-or-permanently-closed",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-06T07:04:23.012Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "AnMed Health Rehabilitation Hospital",
+      "careers_url": "https://anmed.org/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 11,
+      "jobs": [
+        {
+          "title": "Benefits",
+          "url": "https://anmed.org/careers/benefits",
+          "location": null
+        },
+        {
+          "title": "Culture at AnMed",
+          "url": "https://anmed.org/careers/culture",
+          "location": null
+        },
+        {
+          "title": "Collaborative Care",
+          "url": "https://anmed.org/careers/collaborative-care",
+          "location": null
+        },
+        {
+          "title": "Teammate Wellness & Engagement",
+          "url": "https://anmed.org/careers/teammate-wellness-engagement",
+          "location": null
+        },
+        {
+          "title": "Professional Development",
+          "url": "https://anmed.org/careers/professional-development",
+          "location": null
+        },
+        {
+          "title": "Living & Working in Upstate South Carolina",
+          "url": "https://anmed.org/careers/living-working-upstate",
+          "location": null
+        },
+        {
+          "title": "Nursing Careers",
+          "url": "https://anmed.org/careers/nursing",
+          "location": null
+        },
+        {
+          "title": "Physician Recruitment & Credentialing",
+          "url": "https://anmed.org/careers/physician-recruitment-credentialing",
+          "location": null
+        },
+        {
+          "title": "What Career Path Is Right for You?",
+          "url": "https://anmed.org/what-career-path-right-you",
+          "location": null
+        },
+        {
+          "title": "internal agency nurses",
+          "url": "https://anmed.org/careers/nursing/internal-agency-program",
+          "location": null
+        },
+        {
+          "title": "jobs@anmed.org",
+          "url": "mailto:jobs@anmed.org",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-06T07:04:38.475Z",
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Appian Corporation",
+      "careers_url": "https://ap.pn/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-06T07:04:46.633Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Sovrano AI",
+      "careers_url": "https://app.sovrano.ai",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-06T07:04:53.553Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "FedPoint",
+      "careers_url": "https://apply.clearcompany.com/fedpoint?noheader=False&source=JB-1022",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Care Coordinator",
+          "url": "https://apply.clearcompany.com/fedpoint?noheader=False&source=JB-1022&jobId=6b2fd29b-18a6-d936-4771-396c4e10b452",
+          "location": null
+        },
+        {
+          "title": "Operations Support Specialist (TEMP)",
+          "url": "https://apply.clearcompany.com/fedpoint?noheader=False&source=JB-1022&jobId=d486f2f2-e20b-7c41-6c21-08af08137f4f",
+          "location": null
+        },
+        {
+          "title": "Associate Software Engineer",
+          "url": "https://apply.clearcompany.com/fedpoint?noheader=False&source=JB-1022&jobId=e666d49c-97e0-67d3-227c-94270b312a3e",
+          "location": null
+        },
+        {
+          "title": "Technical Support Specialist",
+          "url": "https://apply.clearcompany.com/fedpoint?noheader=False&source=JB-1022&jobId=5c401ff1-f23a-945f-7f31-8e550aa0e8bc",
+          "location": null
+        },
+        {
+          "title": "ServiceNow Administrator",
+          "url": "https://apply.clearcompany.com/fedpoint?noheader=False&source=JB-1022&jobId=63bdd657-e1d8-57de-b3c2-1b3be7a29b48",
+          "location": null
+        },
+        {
+          "title": "Manager, Software Engineering",
+          "url": "https://apply.clearcompany.com/fedpoint?noheader=False&source=JB-1022&jobId=50cd0899-0c59-a933-8766-e057f7b960a2",
+          "location": null
+        },
+        {
+          "title": "Go to our job portal.",
+          "url": "https://fedpoint.clearcompany.com/careers/portal",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-06T07:05:01.391Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Corteva",
+      "careers_url": "https://apply.corteva.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 13,
+      "jobs": [
+        {
+          "title": "Corteva Agriscience logo, link to Positions Home",
+          "url": "https://careers.corteva.com/",
+          "location": null
+        },
+        {
+          "title": "Join Talent Network",
+          "url": "https://apply.corteva.com/careers/join",
+          "location": null
+        },
+        {
+          "title": "E&I Planner e SchedulerMozzanica, Lombardy, ItalyMaintenanceCompany PriorityPosted 5 days ago",
+          "url": "https://apply.corteva.com/careers/job/893397640416",
+          "location": null
+        },
+        {
+          "title": "Payroll/Time and Attendance AnalystAvilés, Asturias, SpainPayrollPosted 3 days ago",
+          "url": "https://apply.corteva.com/careers/job/893398084416",
+          "location": null
+        },
+        {
+          "title": "Commercial Sales InternIndianapolis, Indiana, United StatesLimited Service EmployeesPosted 5 days ago",
+          "url": "https://apply.corteva.com/careers/job/893395777186",
+          "location": null
+        },
+        {
+          "title": "Maintenance SpecialistMozzanica, Lombardy, ItalyMaintenancePosted 5 days ago",
+          "url": "https://apply.corteva.com/careers/job/893397640418",
+          "location": null
+        },
+        {
+          "title": "Area Sales Manager (AR, TM, CS, HD)Bucarest, Bucarest, Romania + 3 moreSales - SIPRemotePosted a month ago",
+          "url": "https://apply.corteva.com/careers/job/893398553914",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://apply.corteva.com/careers/apply?pid=893397640416",
+          "location": null
+        },
+        {
+          "title": "Engineering & Maintenance InternElche, Alicante, SpainLimited Service EmployeesPosted 2 months ago",
+          "url": "https://apply.corteva.com/careers/job/893397823544",
+          "location": null
+        },
+        {
+          "title": "Sitemap",
+          "url": "https://careers.corteva.com/page-sitemap.xml",
+          "location": null
+        },
+        {
+          "title": "Privacy Policy |",
+          "url": "https://careers.corteva.com/applicant-privacy-notice/",
+          "location": null
+        },
+        {
+          "title": "California Notice at Collection",
+          "url": "https://careers.corteva.com/us-privacy-notice#NoticeatCollection_25",
+          "location": null
+        },
+        {
+          "title": "link",
+          "url": "https://corteva.wd5.myworkdayjobs.com/Corteva?source=AIOptOut",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-06T07:05:08.445Z",
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Halo Industries Inc",
+      "careers_url": "https://apply.workable.com/halo-industries/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Email my resume",
+          "url": "mailto:halo-industries@jobs.workablemail.com",
+          "location": null
+        },
+        {
+          "title": "HelpSVGs not supported by this browser.",
+          "url": "https://jobseekers.workable.com/hc/en",
+          "location": null
+        },
+        {
+          "title": "Workable",
+          "url": "https://jobs.workable.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-06T07:05:15.926Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Hugging Face",
+      "careers_url": "https://apply.workable.com/huggingface/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-06T07:05:30.304Z",
+      "note": "bot-guard: block wording found on page"
+    },
+    {
+      "company": "Persimmons",
+      "careers_url": "https://apply.workable.com/persimmons-ai/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "HelpSVGs not supported by this browser.",
+          "url": "https://jobseekers.workable.com/hc/en",
+          "location": null
+        },
+        {
+          "title": "Workable",
+          "url": "https://jobs.workable.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-06T07:05:35.736Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Apptronik",
+      "careers_url": "https://apptronik.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-06T07:05:42.762Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "ArcBest (ArcBest Technologies)",
+      "careers_url": "https://arcb.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 11,
+      "jobs": [
+        {
+          "title": "ArcBest",
+          "url": "https://arcb.com/careers/arcbest",
+          "location": null
+        },
+        {
+          "title": "ABF Freight",
+          "url": "https://arcb.com/careers/abf-freight",
+          "location": null
+        },
+        {
+          "title": "U-Pack",
+          "url": "https://arcb.com/careers/upack",
+          "location": null
+        },
+        {
+          "title": "Campuses",
+          "url": "https://arcb.com/careers/fort-smith-campuses",
+          "location": null
+        },
+        {
+          "title": "Fayetteville",
+          "url": "https://arcb.com/careers/fayetteville-campus",
+          "location": null
+        },
+        {
+          "title": "Chicago",
+          "url": "https://arcb.com/careers/chicago-campus",
+          "location": null
+        },
+        {
+          "title": "Medina",
+          "url": "https://arcb.com/careers/medina-campus",
+          "location": null
+        },
+        {
+          "title": "Search and Apply for Jobs",
+          "url": "https://careers.arcb.com/careersmarketplace",
+          "location": null
+        },
+        {
+          "title": "SEARCH FOR JOBS BY LOCATION",
+          "url": "https://careers.arcb.com/careersmarketplace?_gl=1*ue4b96*_gcl_au*MTE2NTM3Mjk0MS4xNzI5NjI0NTM4*_ga*MjE4MDYxMTIzLjE3Mjk2MjQ1Mzg.*_ga_WFH1C1XV88*MTcyOTg4MjIxMS4xMi4xLjE3Mjk4ODI4ODYuNTMuMC4w&_ga=2.106813131.975906886.1729624538-218061123.1729624538",
+          "location": null
+        },
+        {
+          "title": "Learn about military career opportunities",
+          "url": "https://arcb.com/careers/military/partnerships",
+          "location": null
+        },
+        {
+          "title": "View Current Openings",
+          "url": "https://careers.arcb.com/careersmarketplace/OpenPositions/?listFilterMode=1&jobRecordsPerPage=6&",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-06T07:05:49.869Z",
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}

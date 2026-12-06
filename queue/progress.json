@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 21,
-    "needs_review": 4,
+    "done": 43,
+    "needs_review": 7,
     "failed": 0
   },
-  "last_run_id": "47588315483",
-  "run_count": 1,
+  "last_run_id": "47620812857",
+  "run_count": 2,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -181,8 +181,183 @@
       "fetched_at": "2026-12-06T00:36:34.578Z",
       "jobs_found": 3,
       "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Nextdoor": {
+      "status": "done",
+      "run_id": "47620812857",
+      "fetched_at": "2026-12-06T07:02:28.838Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Udemy": {
+      "status": "needs-review",
+      "run_id": "47620812857",
+      "fetched_at": "2026-12-06T07:02:36.680Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "U.S. Postal Service": {
+      "status": "done",
+      "run_id": "47620812857",
+      "fetched_at": "2026-12-06T07:02:41.840Z",
+      "jobs_found": 23,
+      "note": "23 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Adept": {
+      "status": "needs-review",
+      "run_id": "47620812857",
+      "fetched_at": "2026-12-06T07:02:48.975Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "AECOM": {
+      "status": "done",
+      "run_id": "47620812857",
+      "fetched_at": "2026-12-06T07:02:54.169Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Airtable": {
+      "status": "done",
+      "run_id": "47620812857",
+      "fetched_at": "2026-12-06T07:03:01.076Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Air Wisconsin": {
+      "status": "done",
+      "run_id": "47620812857",
+      "fetched_at": "2026-12-06T07:03:22.850Z",
+      "jobs_found": 9,
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Aledade": {
+      "status": "done",
+      "run_id": "47620812857",
+      "fetched_at": "2026-12-06T07:03:30.589Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Altair Engineering": {
+      "status": "done",
+      "run_id": "47620812857",
+      "fetched_at": "2026-12-06T07:03:38.547Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Amadeus": {
+      "status": "done",
+      "run_id": "47620812857",
+      "fetched_at": "2026-12-06T07:03:45.930Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "AmeriHealth Administrators": {
+      "status": "done",
+      "run_id": "47620812857",
+      "fetched_at": "2026-12-06T07:03:53.682Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Amerijet International": {
+      "status": "done",
+      "run_id": "47620812857",
+      "fetched_at": "2026-12-06T07:04:01.442Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Amplitude": {
+      "status": "done",
+      "run_id": "47620812857",
+      "fetched_at": "2026-12-06T07:04:08.390Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Anblicks": {
+      "status": "done",
+      "run_id": "47620812857",
+      "fetched_at": "2026-12-06T07:04:15.438Z",
+      "jobs_found": 87,
+      "note": "87 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Ankura": {
+      "status": "done",
+      "run_id": "47620812857",
+      "fetched_at": "2026-12-06T07:04:23.012Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "AnMed Health Rehabilitation Hospital": {
+      "status": "done",
+      "run_id": "47620812857",
+      "fetched_at": "2026-12-06T07:04:38.475Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Appian Corporation": {
+      "status": "done",
+      "run_id": "47620812857",
+      "fetched_at": "2026-12-06T07:04:46.633Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Sovrano AI": {
+      "status": "done",
+      "run_id": "47620812857",
+      "fetched_at": "2026-12-06T07:04:53.553Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "FedPoint": {
+      "status": "done",
+      "run_id": "47620812857",
+      "fetched_at": "2026-12-06T07:05:01.391Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Corteva": {
+      "status": "done",
+      "run_id": "47620812857",
+      "fetched_at": "2026-12-06T07:05:08.445Z",
+      "jobs_found": 13,
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Halo Industries Inc": {
+      "status": "done",
+      "run_id": "47620812857",
+      "fetched_at": "2026-12-06T07:05:15.926Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Hugging Face": {
+      "status": "needs-review",
+      "run_id": "47620812857",
+      "fetched_at": "2026-12-06T07:05:30.304Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block wording found on page"
+    },
+    "Persimmons": {
+      "status": "done",
+      "run_id": "47620812857",
+      "fetched_at": "2026-12-06T07:05:35.736Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Apptronik": {
+      "status": "done",
+      "run_id": "47620812857",
+      "fetched_at": "2026-12-06T07:05:42.762Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "ArcBest (ArcBest Technologies)": {
+      "status": "done",
+      "run_id": "47620812857",
+      "fetched_at": "2026-12-06T07:05:49.869Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-06T00:36:41.506Z",
+  "updated_at": "2026-12-06T07:05:56.892Z",
   "version": 1
 }
