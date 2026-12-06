@@ -1,1 +1,188 @@
-{"counts":{"done":0,"failed":0,"needs_review":0},"last_run_id":null,"run_count":0,"targets":{},"updated_at":null,"version":1}
+{
+  "counts": {
+    "done": 21,
+    "needs_review": 4,
+    "failed": 0
+  },
+  "last_run_id": "47588315483",
+  "run_count": 1,
+  "targets": {
+    "Abercrombie & Fitch": {
+      "status": "done",
+      "run_id": "47588315483",
+      "fetched_at": "2026-12-06T00:33:39.094Z",
+      "jobs_found": 19,
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Calloway's Nursery": {
+      "status": "done",
+      "run_id": "47588315483",
+      "fetched_at": "2026-12-06T00:33:46.273Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Buckle": {
+      "status": "done",
+      "run_id": "47588315483",
+      "fetched_at": "2026-12-06T00:33:54.499Z",
+      "jobs_found": 13,
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Lululemon": {
+      "status": "needs-review",
+      "run_id": "47588315483",
+      "fetched_at": "2026-12-06T00:34:02.772Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Joybird": {
+      "status": "done",
+      "run_id": "47588315483",
+      "fetched_at": "2026-12-06T00:34:07.917Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "PSI Services": {
+      "status": "done",
+      "run_id": "47588315483",
+      "fetched_at": "2026-12-06T00:34:14.857Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "AlohaCare": {
+      "status": "done",
+      "run_id": "47588315483",
+      "fetched_at": "2026-12-06T00:34:22.857Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "AM General": {
+      "status": "done",
+      "run_id": "47588315483",
+      "fetched_at": "2026-12-06T00:34:30.217Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Assabet Valley Collaborative": {
+      "status": "needs-review",
+      "run_id": "47588315483",
+      "fetched_at": "2026-12-06T00:34:39.031Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "CEA": {
+      "status": "done",
+      "run_id": "47588315483",
+      "fetched_at": "2026-12-06T00:34:44.292Z",
+      "jobs_found": 8,
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Fruit of the Loom": {
+      "status": "done",
+      "run_id": "47588315483",
+      "fetched_at": "2026-12-06T00:34:54.067Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "GoJet Airlines": {
+      "status": "done",
+      "run_id": "47588315483",
+      "fetched_at": "2026-12-06T00:35:01.272Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "REI": {
+      "status": "needs-review",
+      "run_id": "47588315483",
+      "fetched_at": "2026-12-06T00:35:09.533Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "RFK Community Alliance": {
+      "status": "done",
+      "run_id": "47588315483",
+      "fetched_at": "2026-12-06T00:35:14.892Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Subaru of America": {
+      "status": "done",
+      "run_id": "47588315483",
+      "fetched_at": "2026-12-06T00:35:21.912Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Texas Tech University": {
+      "status": "done",
+      "run_id": "47588315483",
+      "fetched_at": "2026-12-06T00:35:30.128Z",
+      "jobs_found": 13,
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Yusen Logistics": {
+      "status": "done",
+      "run_id": "47588315483",
+      "fetched_at": "2026-12-06T00:35:37.682Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "10up": {
+      "status": "done",
+      "run_id": "47588315483",
+      "fetched_at": "2026-12-06T00:35:44.685Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Philadelphia Contributionship": {
+      "status": "done",
+      "run_id": "47588315483",
+      "fetched_at": "2026-12-06T00:35:52.111Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "1Password": {
+      "status": "done",
+      "run_id": "47588315483",
+      "fetched_at": "2026-12-06T00:35:59.762Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "2U / edX": {
+      "status": "done",
+      "run_id": "47588315483",
+      "fetched_at": "2026-12-06T00:36:06.820Z",
+      "jobs_found": 10,
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "6sense": {
+      "status": "needs-review",
+      "run_id": "47588315483",
+      "fetched_at": "2026-12-06T00:36:14.056Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "ABC Fine Wine & Spirits": {
+      "status": "done",
+      "run_id": "47588315483",
+      "fetched_at": "2026-12-06T00:36:19.199Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Coursera": {
+      "status": "done",
+      "run_id": "47588315483",
+      "fetched_at": "2026-12-06T00:36:26.995Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "GitLab": {
+      "status": "done",
+      "run_id": "47588315483",
+      "fetched_at": "2026-12-06T00:36:34.578Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  },
+  "updated_at": "2026-12-06T00:36:41.506Z",
+  "version": 1
+}

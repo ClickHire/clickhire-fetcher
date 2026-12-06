@@ -1,0 +1,707 @@
+{
+  "summary": {
+    "run_id": "47588315483",
+    "run_at": "2026-12-06T00:36:41.506Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 21,
+    "needs_review": 4,
+    "failed": 0,
+    "raw_found": 80,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 25
+  },
+  "results": [
+    {
+      "company": "Abercrombie & Fitch",
+      "careers_url": "http://abercrombie.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 19,
+      "jobs": [
+        {
+          "title": "Search Jobs",
+          "url": "https://abercrombie.wd108.myworkdayjobs.com/en-US/anf",
+          "location": null
+        },
+        {
+          "title": "Students",
+          "url": "https://corporate.abercrombie.com/careers/students/",
+          "location": null
+        },
+        {
+          "title": "Stores",
+          "url": "https://corporate.abercrombie.com/careers/stores/",
+          "location": null
+        },
+        {
+          "title": "Distribution Centers",
+          "url": "https://corporate.abercrombie.com/careers/distribution-centers/",
+          "location": null
+        },
+        {
+          "title": "Explore Jobs",
+          "url": "https://abercrombie.wd108.myworkdayjobs.com/en-US/anf?q=admin",
+          "location": null
+        },
+        {
+          "title": "Explore Jobs",
+          "url": "https://abercrombie.wd108.myworkdayjobs.com/en-US/anf?jobFamilyGroup=9e8b3733236310010da05ce6d5300000",
+          "location": null
+        },
+        {
+          "title": "Explore Jobs",
+          "url": "https://abercrombie.wd108.myworkdayjobs.com/en-US/anf?jobFamilyGroup=2e03aa0cc60a10010ddc1d1f46cc0000",
+          "location": null
+        },
+        {
+          "title": "Explore Jobs",
+          "url": "https://abercrombie.wd108.myworkdayjobs.com/en-US/anf?q=design&jobFamilyGroup=2e03aa0cc60a10010dda27622d9f0000",
+          "location": null
+        },
+        {
+          "title": "Explore Jobs",
+          "url": "https://abercrombie.wd108.myworkdayjobs.com/en-US/anf?jobFamilyGroup=2e03aa0cc60a10010ddb9941b7380000",
+          "location": null
+        },
+        {
+          "title": "Explore Jobs",
+          "url": "https://abercrombie.wd108.myworkdayjobs.com/en-US/anf?jobFamilyGroup=2e03aa0cc60a10010dd9e5bc2c1a0000",
+          "location": null
+        },
+        {
+          "title": "Explore Jobs",
+          "url": "https://abercrombie.wd108.myworkdayjobs.com/en-US/anf?jobFamilyGroup=2e03aa0cc60a10010dda349f6d550000",
+          "location": null
+        },
+        {
+          "title": "Explore Jobs",
+          "url": "https://abercrombie.wd108.myworkdayjobs.com/en-US/anf?q=planner&jobFamilyGroup=2e03aa0cc60a10010dda27622d9f0000",
+          "location": null
+        },
+        {
+          "title": "Explore Jobs",
+          "url": "https://abercrombie.wd108.myworkdayjobs.com/en-US/anf?jobFamilyGroup=2e03aa0cc60a10010dda094587140000",
+          "location": null
+        },
+        {
+          "title": "Explore Jobs",
+          "url": "https://abercrombie.wd108.myworkdayjobs.com/en-US/anf?q=marketing&jobFamilyGroup=2e03aa0cc60a10010dda27622d9f0000",
+          "location": null
+        },
+        {
+          "title": "Explore Jobs",
+          "url": "https://abercrombie.wd108.myworkdayjobs.com/en-US/anf?q=merch&jobFamilyGroup=2e03aa0cc60a10010dda27622d9f0000",
+          "location": null
+        },
+        {
+          "title": "Explore Jobs",
+          "url": "https://abercrombie.wd108.myworkdayjobs.com/en-US/anf?jobFamilyGroup=2e03aa0cc60a10010dda0b1456b70000",
+          "location": null
+        },
+        {
+          "title": "Explore Jobs",
+          "url": "https://abercrombie.wd108.myworkdayjobs.com/en-US/anf?q=supply%20chain",
+          "location": null
+        },
+        {
+          "title": "Explore A&F India Office Opportunities",
+          "url": "https://talent500.com/jobs/abercrombie-gcc-india/",
+          "location": null
+        },
+        {
+          "title": "Browse All Opportunities",
+          "url": "https://corporate.abercrombie.com/careers/search-jobs/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-06T00:33:39.094Z",
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Calloway's Nursery",
+      "careers_url": "http://calloways.com/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-06T00:33:46.273Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Buckle",
+      "careers_url": "http://corporate.buckle.com/careers/stores/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 13,
+      "jobs": [
+        {
+          "title": "Committee Composition",
+          "url": "https://corporate.buckle.com/investor-relations/governance/committee-composition/default.aspx",
+          "location": null
+        },
+        {
+          "title": "Stores",
+          "url": "https://corporate.buckle.com/careers/stores/default.aspx",
+          "location": null
+        },
+        {
+          "title": "Corporate",
+          "url": "https://corporate.buckle.com/careers/corporate/default.aspx",
+          "location": null
+        },
+        {
+          "title": "Warehouse",
+          "url": "https://corporate.buckle.com/careers/warehouse/default.aspx",
+          "location": null
+        },
+        {
+          "title": "Careers within the Overview section",
+          "url": "https://corporate.buckle.com/careers/default.aspx",
+          "location": null
+        },
+        {
+          "title": "Apply to Stores",
+          "url": "https://recruiting2.ultipro.com/BUC1007BUCC/JobBoard/06f65451-eb11-4a67-859a-2e707cd0429e/?q=&o=postedDateDesc&w=&wc=&we=&wpst=",
+          "location": null
+        },
+        {
+          "title": "View all jobs",
+          "url": "https://recruiting2.ultipro.com/BUC1007BUCC/JobBoard/7bae581a-2d4c-4084-95b1-d533dea8a3b1/?q=&o=postedDateDesc&w=&wc=&we=&wpst=",
+          "location": null
+        },
+        {
+          "title": "View Opportunities for Full-time",
+          "url": "https://recruiting2.ultipro.com/BUC1007BUCC/JobBoard/06f65451-eb11-4a67-859a-2e707cd0429e/?q=&o=postedDateDesc&w=&wc=&we=&wpst=&f6=1",
+          "location": null
+        },
+        {
+          "title": "View Opportunities for Part-Time",
+          "url": "https://recruiting2.ultipro.com/BUC1007BUCC/JobBoard/06f65451-eb11-4a67-859a-2e707cd0429e/?q=&o=postedDateDesc&w=&wc=&we=&wpst=&f6=0",
+          "location": null
+        },
+        {
+          "title": "View Opportunities for Internship",
+          "url": "https://recruiting2.ultipro.com/BUC1007BUCC/JobBoard/06f65451-eb11-4a67-859a-2e707cd0429e/?q=%22Sales+and+Management+Intern%22&o=relevance&w=&wc=&we=&wpst=",
+          "location": null
+        },
+        {
+          "title": "View Opportunities for Management Trainee",
+          "url": "https://recruiting2.ultipro.com/BUC1007BUCC/JobBoard/06f65451-eb11-4a67-859a-2e707cd0429e/?q=%22Management+Trainee+Program%22&o=relevance&w=&wc=&we=&wpst=",
+          "location": null
+        },
+        {
+          "title": "visit our corporate recruiting webpage",
+          "url": "https://recruiting2.ultipro.com/BUC1007BUCC/JobBoard/0ccf98e4-3f28-4ffa-91f2-17b98245363c/?q=&o=postedDateDesc&w=&wc=&we=&wpst=",
+          "location": null
+        },
+        {
+          "title": "visit our warehouse recruiting webpage",
+          "url": "https://recruiting2.ultipro.com/BUC1007BUCC/JobBoard/722a34d6-00be-481d-b161-8770cf133df0/?q=&o=postedDateDesc&w=&wc=&we=&wpst=",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-06T00:33:54.499Z",
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Lululemon",
+      "careers_url": "http://corporate.lululemon.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-06T00:34:02.772Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Joybird",
+      "careers_url": "http://la.joybird.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "See Openings",
+          "url": "https://lazboy.wd1.myworkdayjobs.com/joybirdcareers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-06T00:34:07.917Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "PSI Services",
+      "careers_url": "http://psiexams.com/en-gb/about-psi/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "View OPenings",
+          "url": "https://psionline.rec.pro.ukg.net/PSI1500PSIL/JobBoard/287b933d-50bd-4acb-b709-75def54bf55f/?q=&o=postedDateDesc&w=&wc=&we=&wpst=",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-06T00:34:14.857Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "AlohaCare",
+      "careers_url": "http://www.alohacare.org/Careers/Default.aspx",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-06T00:34:22.857Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "AM General",
+      "careers_url": "http://www.amgeneral.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Find Jobs atAM General",
+          "url": "https://www.amgeneral.com/find-jobs",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-06T00:34:30.217Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Assabet Valley Collaborative",
+      "careers_url": "http://www.avcollaborative.org/employment",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-06T00:34:39.031Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "CEA",
+      "careers_url": "http://www.emploi.cea.fr/homepage.aspx?LCID=2057",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "Selection: 0 vacancy(s)",
+          "url": "https://www.emploi.cea.fr/job/my-basket-of-jobs.aspx",
+          "location": null
+        },
+        {
+          "title": "View all vacancies",
+          "url": "https://www.emploi.cea.fr/job/list-of-all-jobs.aspx?all=1&mode=layer#ancrecontenu",
+          "location": null
+        },
+        {
+          "title": "RSS and other feeds",
+          "url": "https://www.emploi.cea.fr/job/all-rss-feeds.aspx",
+          "location": null
+        },
+        {
+          "title": "Ingénieur.e/Post-doc Biotechnologies et Biosensors H/F",
+          "url": "https://www.emploi.cea.fr/job/job-ingenieur-e-post-doc-biotechnologies-et-biosensors-h-f_41963.aspx",
+          "location": null
+        },
+        {
+          "title": "Stage - Ingénieur en modélisation, développement et études numériques H/F",
+          "url": "https://www.emploi.cea.fr/job/job-stage-ingenieur-en-modelisation-developpement-et-etudes-numeriques-h-f_42661.aspx",
+          "location": null
+        },
+        {
+          "title": "Stage - Ingénieur chercheur physico-chimie des matériaux H/F",
+          "url": "https://www.emploi.cea.fr/job/job-stage-ingenieur-chercheur-physico-chimie-des-materiaux-h-f_42522.aspx",
+          "location": null
+        },
+        {
+          "title": "STAGE - Ingénieur.e préconception thermomécanique des assemblages combustibles RNR-Na H/F",
+          "url": "https://www.emploi.cea.fr/job/job-stage-ingenieur-e-preconception-thermomecanique-des-assemblages-combustibles-rnr-na-h-f_42506.aspx",
+          "location": null
+        },
+        {
+          "title": "Stage Master 2 – Etude de la morphologie de cellules de Schwann saines et pathologique H/F",
+          "url": "https://www.emploi.cea.fr/job/job-stage-master-2-etude-de-la-morphologie-de-cellules-de-schwann-saines-et-pathologique-h-f_42478.aspx",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-06T00:34:44.292Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Fruit of the Loom",
+      "careers_url": "http://www.fotlinc.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Corporate Openings",
+          "url": "https://careers-fotlinc.icims.com/",
+          "location": null
+        },
+        {
+          "title": "US Facility Openings",
+          "url": "https://hourly-fotlinc.icims.com/jobs/search?hashed=-625947411",
+          "location": null
+        },
+        {
+          "title": "Employee Organizations",
+          "url": "https://www.fotlinc.com/careers/employee-organizations/",
+          "location": null
+        },
+        {
+          "title": "SkillBridge Program",
+          "url": "https://www.fotlinc.com/careers/military",
+          "location": null
+        },
+        {
+          "title": "Current Openings",
+          "url": "https://careers-fotlinc.icims.com/jobs/search?hashed=-625947411",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-06T00:34:54.067Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "GoJet Airlines",
+      "careers_url": "http://www.gojetairlines.com/careers/pilots/Pages/Pilot-Careers.aspx",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Pilot Careers",
+          "url": "https://gojetairlines.com/pilot-careers/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-06T00:35:01.272Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "REI",
+      "careers_url": "http://www.rei.com/jobs",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-06T00:35:09.533Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "RFK Community Alliance",
+      "careers_url": "http://www.rfkcommunity.org/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "VIEW ALL JOBS",
+          "url": "https://www.rfkcommunity.org/all-job-opportunities",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-06T00:35:14.892Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Subaru of America",
+      "careers_url": "http://www.subaru.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-06T00:35:21.912Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Texas Tech University",
+      "careers_url": "http://www.texastech.edu/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 13,
+      "jobs": [
+        {
+          "title": "TTU Faculty",
+          "url": "https://sjobs.brassring.com/TGnewUI/Search/Home/Home?partnerid=25898&siteid=5637#home%20",
+          "location": null
+        },
+        {
+          "title": "TTU Staff",
+          "url": "https://sjobs.brassring.com/TGnewUI/Search/Home/Home?partnerid=25898&siteid=5635#home",
+          "location": null
+        },
+        {
+          "title": "TTU Student",
+          "url": "https://sjobs.brassring.com/TGnewUI/Search/Home/Home?partnerid=25898&siteid=5639#home",
+          "location": null
+        },
+        {
+          "title": "TTUHSC Faculty",
+          "url": "https://jobs.brassring.com/1033/ASP/TG/cim_home.asp?partnerid=25898&siteid=5281",
+          "location": null
+        },
+        {
+          "title": "TTUHSC Staff",
+          "url": "https://jobs.brassring.com/1033/ASP/TG/cim_home.asp?partnerid=25898&siteid=5283",
+          "location": null
+        },
+        {
+          "title": "TTUHSC Student",
+          "url": "https://jobs.brassring.com/1033/ASP/TG/cim_home.asp?partnerid=25898&siteid=5284",
+          "location": null
+        },
+        {
+          "title": "El Paso Faculty",
+          "url": "https://jobs.brassring.com/1033/ASP/TG/cim_home.asp?partnerid=25898&siteid=5625",
+          "location": null
+        },
+        {
+          "title": "Legal Statement",
+          "url": "https://www.texastech.edu/careers/legal-statement.php",
+          "location": null
+        },
+        {
+          "title": "Contact Human Resources",
+          "url": "https://www.texastech.edu/careers/contact-hr.php",
+          "location": null
+        },
+        {
+          "title": "Student Employment",
+          "url": "https://www.texastech.edu/careers/student-employment/index.php",
+          "location": null
+        },
+        {
+          "title": "Hiring Managers",
+          "url": "https://www.texastech.edu/careers/hr.php",
+          "location": null
+        },
+        {
+          "title": "Faculty Positions",
+          "url": "https://sjobs.brassring.com/TGnewUI/Search/Home/Home?partnerid=25898&siteid=5637#home",
+          "location": null
+        },
+        {
+          "title": "Learn more about browser compatibility.",
+          "url": "https://www.texastech.edu/careers/browser-compatibility.php",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-06T00:35:30.128Z",
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Yusen Logistics",
+      "careers_url": "http://www.yusen-logistics.com/en/americas/united-states/careers/en",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Search for jobs(link is external)",
+          "url": "https://careers-yusen-logistics.icims.com/jobs/intro?",
+          "location": null
+        },
+        {
+          "title": "https://careers-yusen-logistics.icims.com/jobs/intro(link is external)",
+          "url": "https://careers-yusen-logistics.icims.com/jobs/intro",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-06T00:35:37.682Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "10up",
+      "careers_url": "https://10up.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-06T00:35:44.685Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Philadelphia Contributionship",
+      "careers_url": "https://1752.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-06T00:35:52.111Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "1Password",
+      "careers_url": "https://1password.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "View open positions",
+          "url": "https://jobs.ashbyhq.com/1password",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-06T00:35:59.762Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "2U / edX",
+      "careers_url": "https://2u.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "Corporate Services.",
+          "url": "https://2u.com/careers/corporate-services/",
+          "location": null
+        },
+        {
+          "title": "Marketing.",
+          "url": "https://2u.com/careers/marketing/",
+          "location": null
+        },
+        {
+          "title": "Partnerships & Business Development.",
+          "url": "https://2u.com/careers/partnerships-and-business-development/",
+          "location": null
+        },
+        {
+          "title": "Product, Strategy, & User Experience.",
+          "url": "https://2u.com/careers/product-strategy-and-user-experience/",
+          "location": null
+        },
+        {
+          "title": "Tech & Data Science.",
+          "url": "https://2u.com/careers/tech-data-science/",
+          "location": null
+        },
+        {
+          "title": "University Operations.",
+          "url": "https://2u.com/careers/university-operations/",
+          "location": null
+        },
+        {
+          "title": "ZACape Town.",
+          "url": "https://2u.com/careers/cape-town-za/",
+          "location": null
+        },
+        {
+          "title": "VACrystal City.",
+          "url": "https://2u.com/careers/hq-va/",
+          "location": null
+        },
+        {
+          "title": "UKLondon.",
+          "url": "https://2u.com/careers/London-uk/",
+          "location": null
+        },
+        {
+          "title": "USRemote: US",
+          "url": "https://2u.com/careers/remote/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-06T00:36:06.820Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "6sense",
+      "careers_url": "https://6sense.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-06T00:36:14.056Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "ABC Fine Wine & Spirits",
+      "careers_url": "https://abcfws.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "JOIN OUR TEAM",
+          "url": "https://abcfws.wd1.myworkdayjobs.com/abcfws",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-06T00:36:19.199Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Coursera",
+      "careers_url": "https://about.coursera.org/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-06T00:36:26.995Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "GitLab",
+      "careers_url": "https://about.gitlab.com/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "See open positions",
+          "url": "https://about.gitlab.com/jobs/all-jobs/",
+          "location": null
+        },
+        {
+          "title": "Learn more about our accommodations and accessibility.",
+          "url": "https://about.gitlab.com/jobs/accessibility/",
+          "location": null
+        },
+        {
+          "title": "Get your free trial",
+          "url": "https://gitlab.com/-/trial_registrations/new?glm_content=default-saas-trial&glm_source=about.gitlab.com/jobs",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-06T00:36:34.578Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}
