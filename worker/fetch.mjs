@@ -393,6 +393,7 @@ async function main() {
   const proxy = proxyOption();
   const browser = await chromium.launch({
     headless: true,
+    chromiumSandbox: true,
     ...(proxy ? { proxy } : {}),
   });
   const results = [];
