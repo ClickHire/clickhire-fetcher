@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 65,
-    "needs_review": 10,
+    "done": 73,
+    "needs_review": 27,
     "failed": 0
   },
-  "last_run_id": "47726051080",
-  "run_count": 3,
+  "last_run_id": "47772212394",
+  "run_count": 4,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -531,8 +531,183 @@
       "fetched_at": "2026-12-07T01:04:47.379Z",
       "jobs_found": 9,
       "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Kia America": {
+      "status": "done",
+      "run_id": "47772212394",
+      "fetched_at": "2026-12-07T07:30:04.686Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "United States Fire Insurance Company": {
+      "status": "needs-review",
+      "run_id": "47772212394",
+      "fetched_at": "2026-12-07T07:30:12.471Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    "EMCOR Group": {
+      "status": "needs-review",
+      "run_id": "47772212394",
+      "fetched_at": "2026-12-07T07:30:18.598Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    "Federated Mutual Insurance Company": {
+      "status": "needs-review",
+      "run_id": "47772212394",
+      "fetched_at": "2026-12-07T07:30:24.168Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    "Joint Commission": {
+      "status": "needs-review",
+      "run_id": "47772212394",
+      "fetched_at": "2026-12-07T07:30:29.635Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    "KB Home": {
+      "status": "needs-review",
+      "run_id": "47772212394",
+      "fetched_at": "2026-12-07T07:30:35.174Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    "KeHE Distributors": {
+      "status": "needs-review",
+      "run_id": "47772212394",
+      "fetched_at": "2026-12-07T07:30:41.256Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    "Alex Lee": {
+      "status": "needs-review",
+      "run_id": "47772212394",
+      "fetched_at": "2026-12-07T07:30:46.789Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    "Mercado Libre": {
+      "status": "done",
+      "run_id": "47772212394",
+      "fetched_at": "2026-12-07T07:30:52.179Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Natural Grocers": {
+      "status": "needs-review",
+      "run_id": "47772212394",
+      "fetched_at": "2026-12-07T07:30:59.595Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    "Physicians Mutual": {
+      "status": "needs-review",
+      "run_id": "47772212394",
+      "fetched_at": "2026-12-07T07:31:05.051Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    "Planned Systems International": {
+      "status": "needs-review",
+      "run_id": "47772212394",
+      "fetched_at": "2026-12-07T07:31:10.347Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    "Reliant Rehab Services LLC": {
+      "status": "needs-review",
+      "run_id": "47772212394",
+      "fetched_at": "2026-12-07T07:31:15.782Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    "Sedano's": {
+      "status": "needs-review",
+      "run_id": "47772212394",
+      "fetched_at": "2026-12-07T07:31:21.201Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    "Suffolk Construction": {
+      "status": "needs-review",
+      "run_id": "47772212394",
+      "fetched_at": "2026-12-07T07:31:26.700Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    "Uniqlo": {
+      "status": "done",
+      "run_id": "47772212394",
+      "fetched_at": "2026-12-07T07:31:32.075Z",
+      "jobs_found": 26,
+      "note": "26 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Wesley Enhanced Living": {
+      "status": "needs-review",
+      "run_id": "47772212394",
+      "fetched_at": "2026-12-07T07:31:46.363Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    "Western & Southern Financial Group": {
+      "status": "needs-review",
+      "run_id": "47772212394",
+      "fetched_at": "2026-12-07T07:31:51.886Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    "Gerber Life Insurance Company": {
+      "status": "needs-review",
+      "run_id": "47772212394",
+      "fetched_at": "2026-12-07T07:31:57.351Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    "WinCo Foods": {
+      "status": "needs-review",
+      "run_id": "47772212394",
+      "fetched_at": "2026-12-07T07:32:02.689Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    "AbbVie (Business Technology Solutions)": {
+      "status": "done",
+      "run_id": "47772212394",
+      "fetched_at": "2026-12-07T07:32:08.007Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "AAA Auto Club South (The Auto Club Group)": {
+      "status": "done",
+      "run_id": "47772212394",
+      "fetched_at": "2026-12-07T07:32:16.198Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Activision Blizzard / Xbox Studios": {
+      "status": "done",
+      "run_id": "47772212394",
+      "fetched_at": "2026-12-07T07:32:27.213Z",
+      "jobs_found": 22,
+      "note": "22 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Adobe Inc.": {
+      "status": "done",
+      "run_id": "47772212394",
+      "fetched_at": "2026-12-07T07:32:35.889Z",
+      "jobs_found": 24,
+      "note": "24 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Adventist Health": {
+      "status": "done",
+      "run_id": "47772212394",
+      "fetched_at": "2026-12-07T07:32:45.002Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-07T01:04:57.991Z",
+  "updated_at": "2026-12-07T07:32:53.729Z",
   "version": 1
 }

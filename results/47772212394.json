@@ -1,0 +1,729 @@
+{
+  "summary": {
+    "run_id": "47772212394",
+    "run_at": "2026-12-07T07:32:53.729Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 8,
+    "needs_review": 17,
+    "failed": 0,
+    "raw_found": 86,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1852
+  },
+  "results": [
+    {
+      "company": "Kia America",
+      "careers_url": "https://careers-americas.kia.com/kus/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-07T07:30:04.686Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "United States Fire Insurance Company",
+      "careers_url": "https://careers-cfins.icims.com/jobs/intro?mobile=true&needsRedirect=false",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-07T07:30:12.471Z",
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    {
+      "company": "EMCOR Group",
+      "careers_url": "https://careers-emcorgroup.icims.com/jobs/search",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-07T07:30:18.598Z",
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    {
+      "company": "Federated Mutual Insurance Company",
+      "careers_url": "https://careers-federatedinsurance.icims.com/jobs/search?ss=1&mobile=true&needsRedirect=false",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-07T07:30:24.168Z",
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    {
+      "company": "Joint Commission",
+      "careers_url": "https://careers-jointcommission.icims.com/jobs/intro",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-07T07:30:29.635Z",
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    {
+      "company": "KB Home",
+      "careers_url": "https://careers-kbhome.icims.com/jobs/search",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-07T07:30:35.174Z",
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    {
+      "company": "KeHE Distributors",
+      "careers_url": "https://careers-kehe.icims.com/jobs/search?pr=4&mobile=true&needsRedirect=false",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-07T07:30:41.256Z",
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    {
+      "company": "Alex Lee",
+      "careers_url": "https://careers-lowesfoods.icims.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-07T07:30:46.789Z",
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    {
+      "company": "Mercado Libre",
+      "careers_url": "https://careers-meli.mercadolibre.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Privacidad de candidatos",
+          "url": "https://careers-meli-staging.cdn.prismic.io/careers-meli-staging/vpTqeu8H9tTf8DZd_declaracion_de_privacidad_para_candidatos_version_7ta-10.9.2026.pdf",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T07:30:52.179Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Natural Grocers",
+      "careers_url": "https://careers-naturalgrocers.icims.com/jobs/search?mobile=true&needsRedirect=false",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-07T07:30:59.595Z",
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    {
+      "company": "Physicians Mutual",
+      "careers_url": "https://careers-physiciansmutual.icims.com/jobs/search?searchRelation=keyword_all&mobile=true&needsRedirect=false",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-07T07:31:05.051Z",
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    {
+      "company": "Planned Systems International",
+      "careers_url": "https://careers-plansys.icims.com/jobs/search",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-07T07:31:10.347Z",
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    {
+      "company": "Reliant Rehab Services LLC",
+      "careers_url": "https://careers-reliant-rehab.icims.com/jobs/search",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-07T07:31:15.782Z",
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    {
+      "company": "Sedano's",
+      "careers_url": "https://careers-sedanos.icims.com/jobs/search?ss=1&mobile=true&needsRedirect=false",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-07T07:31:21.201Z",
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    {
+      "company": "Suffolk Construction",
+      "careers_url": "https://careers-suffolkconstruction.icims.com/jobs/search",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-07T07:31:26.700Z",
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    {
+      "company": "Uniqlo",
+      "careers_url": "https://careers-us.uniqlo.com/jobs/openings",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 26,
+      "jobs": [
+        {
+          "title": "UNIQLO Careers",
+          "url": "https://careers-us.uniqlo.com/",
+          "location": null
+        },
+        {
+          "title": "Who We Are",
+          "url": "https://careers-us.uniqlo.com/who-we-are",
+          "location": null
+        },
+        {
+          "title": "In-Store",
+          "url": "https://careers-us.uniqlo.com/in-store",
+          "location": null
+        },
+        {
+          "title": "Store Support Center",
+          "url": "https://careers-us.uniqlo.com/support-center",
+          "location": null
+        },
+        {
+          "title": "Early Careers",
+          "url": "https://careers-us.uniqlo.com/early-careers",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://careers-us.uniqlo.com/benefits",
+          "location": null
+        },
+        {
+          "title": "UNIQLO Retail Sales Associate (Seasonal)",
+          "url": "https://careers-us.uniqlo.com/jobs/7a54b647-c907-4ddc-8bf5-b25d885b4681",
+          "location": null
+        },
+        {
+          "title": "Uniqlo Human Resources Coordinator - Barton Creek, Austin, TX",
+          "url": "https://careers-us.uniqlo.com/jobs/fa29700d-8cd7-4610-981a-be905e0405ca",
+          "location": null
+        },
+        {
+          "title": "UNIQLO Full-Time Visual Assistant Manager - University Town Center",
+          "url": "https://careers-us.uniqlo.com/jobs/ad6cdcda-7646-46f5-9f12-3801fdf47151",
+          "location": null
+        },
+        {
+          "title": "UNIQLO Retail Sales Associate (Part Time) - Roosevelt Field Mall",
+          "url": "https://careers-us.uniqlo.com/jobs/bf90d030-d9b2-4a25-bf15-10d632a6af30",
+          "location": null
+        },
+        {
+          "title": "UNIQLO Supervisor In Training (Full Time) - Green Acres Mall",
+          "url": "https://careers-us.uniqlo.com/jobs/7c84f27e-7fff-4e09-bb40-66db971825c2",
+          "location": null
+        },
+        {
+          "title": "UNIQLO Retail Sales Associate (Part Time) - Green Acres Mall",
+          "url": "https://careers-us.uniqlo.com/jobs/99ae0ac3-4dd4-478b-aa14-64e478ba3242",
+          "location": null
+        },
+        {
+          "title": "UNIQLO Retail Sales Associate (Full Time) - Roosevelt Field Mall",
+          "url": "https://careers-us.uniqlo.com/jobs/7d147853-0ec2-4b01-affb-4944f2dc42bc",
+          "location": null
+        },
+        {
+          "title": "UNIQLO Retail Sales Associate (Full-Time or Part-Time)",
+          "url": "https://careers-us.uniqlo.com/jobs/5533a82f-4fe4-4fc4-af19-1e6174e240cc",
+          "location": null
+        },
+        {
+          "title": "UNIQLO Retail Supervisor In Training (Full Time)",
+          "url": "https://careers-us.uniqlo.com/jobs/85e06554-256b-423c-a27f-2e072c752b2c",
+          "location": null
+        },
+        {
+          "title": "Human Resources Coordinator",
+          "url": "https://careers-us.uniqlo.com/jobs/9b70b9c4-38c4-4c4c-8e87-673107c13e71",
+          "location": null
+        },
+        {
+          "title": "Uniqlo Retail Alterations Specialist (Full-time & Part-Time) - Michigan Avenue, IL",
+          "url": "https://careers-us.uniqlo.com/jobs/9f3fb719-a8e2-4f26-babf-3fecfcb32ebf",
+          "location": null
+        },
+        {
+          "title": "UNIQLO Full-Time Supervisor In Training - The Forum Carlsbad",
+          "url": "https://careers-us.uniqlo.com/jobs/5d50910e-0151-4ad2-8924-5b073a7d137a",
+          "location": null
+        },
+        {
+          "title": "Human Resources Coordinator",
+          "url": "https://careers-us.uniqlo.com/jobs/7e7d1143-38fb-4e4d-b04b-06d6cedd5cde",
+          "location": null
+        },
+        {
+          "title": "Human Resources Coordinator",
+          "url": "https://careers-us.uniqlo.com/jobs/6336df83-682e-47c5-9e25-b7528d11d826",
+          "location": null
+        },
+        {
+          "title": "Uniqlo Retail Sales Associate - Arden Fair",
+          "url": "https://careers-us.uniqlo.com/jobs/8ddeaf5b-dbdb-47e5-a18d-c76b317360f3",
+          "location": null
+        },
+        {
+          "title": "UNIQLO Retail Sales Associate (Full Time and Part Tim",
+          "url": "https://careers-us.uniqlo.com/jobs/73b2ea40-bdeb-44ca-9665-484a6f247407",
+          "location": null
+        },
+        {
+          "title": "UNIQLO Retail Sales Associate (Seasonal) - Market Street",
+          "url": "https://careers-us.uniqlo.com/jobs/6c083ae5-bdc9-41cc-9650-040e23d5e397",
+          "location": null
+        },
+        {
+          "title": "UNIQLO Loss Prevention Supervisor (Full-Time) - Ontario Mills",
+          "url": "https://careers-us.uniqlo.com/jobs/9b3dcfe2-d44a-41d0-bad3-b61ae2e296a6",
+          "location": null
+        },
+        {
+          "title": "UNIQLO Retail Sales Associate (Part Time) - Ridge Hill",
+          "url": "https://careers-us.uniqlo.com/jobs/7c6e764e-de9a-487a-855b-b0112dbb09d0",
+          "location": null
+        },
+        {
+          "title": "UNIQLO Retail Sales Associate (Part Time) - The Mall at Bay Plaza",
+          "url": "https://careers-us.uniqlo.com/jobs/cfb383cc-6d08-490a-af32-6e5abe3be678",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T07:31:32.075Z",
+      "note": "26 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Wesley Enhanced Living",
+      "careers_url": "https://careers-wel.icims.com/jobs/search?pr=1",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-07T07:31:46.363Z",
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    {
+      "company": "Western & Southern Financial Group",
+      "careers_url": "https://careers-westernsouthern.icims.com/jobs/search?hashed=-625978161&mobile=true&width=440&height=752&bga=true&needsRedirect=false&jan1offset=-300&jun1offset=-240",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-07T07:31:51.886Z",
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    {
+      "company": "Gerber Life Insurance Company",
+      "careers_url": "https://careers-westernsouthern.icims.com/jobs/search?searchRelation=keyword_all&pr=3&mobile=true&needsRedirect=false",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-07T07:31:57.351Z",
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    {
+      "company": "WinCo Foods",
+      "careers_url": "https://careers-winco.icims.com/jobs/search",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-07T07:32:02.689Z",
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    {
+      "company": "AbbVie (Business Technology Solutions)",
+      "careers_url": "https://careers.abbvie.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Therapeutic Specialist – Gynecology & Gastroenterology (BC & SK)",
+          "url": "https://careers.abbvie.com/en/job/therapeutic-specialist-gynecology-and-gastroenterology-bc-and-sk-in-vancouver-bc-jid-34028",
+          "location": null
+        },
+        {
+          "title": "Sales Planning & Business Analytics Senior Manager",
+          "url": "https://careers.abbvie.com/en/job/sales-planning-and-business-analytics-senior-manager-in-shanghai-shanghai-jid-36713",
+          "location": null
+        },
+        {
+          "title": "Finance Lead, TPM",
+          "url": "https://careers.abbvie.com/en/job/finance-lead-tpm-in-barceloneta-barceloneta-jid-36712",
+          "location": null
+        },
+        {
+          "title": "Finance Lead, TPM",
+          "url": "https://careers.abbvie.com/en/job/finance-lead-tpm-in-barceloneta-barceloneta-jid-35923",
+          "location": null
+        },
+        {
+          "title": "Sitemap",
+          "url": "https://careers.abbvie.com/en/sitemap",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T07:32:08.007Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "AAA Auto Club South (The Auto Club Group)",
+      "careers_url": "https://careers.acg.aaa.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "See All Full-Time Benefits",
+          "url": "https://www.acg.aaa.com/content/dam/oneacg/pdfs/about-us/careers/Summary-of-Benefits-FT.pdf",
+          "location": null
+        },
+        {
+          "title": "See All Part-Time Benefits",
+          "url": "https://www.acg.aaa.com/content/dam/oneacg/pdfs/about-us/careers/Summary-of-Benefits-PT.pdf",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T07:32:16.198Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Activision Blizzard / Xbox Studios",
+      "careers_url": "https://careers.activisionblizzard.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 22,
+      "jobs": [
+        {
+          "title": "Company Logo",
+          "url": "https://careers.activisionblizzard.com/home",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://careers.activisionblizzard.com/search-results",
+          "location": null
+        },
+        {
+          "title": "Our Programs",
+          "url": "https://careers.activisionblizzard.com/early-careers",
+          "location": null
+        },
+        {
+          "title": "inclusion in Games Scholarship",
+          "url": "https://careers.activisionblizzard.com/abkinclusioningames",
+          "location": null
+        },
+        {
+          "title": "Level Up U",
+          "url": "https://careers.activisionblizzard.com/levelupu",
+          "location": null
+        },
+        {
+          "title": "Meet Our People",
+          "url": "https://careers.activisionblizzard.com/meet-our-people",
+          "location": null
+        },
+        {
+          "title": "Interviewing With Activision Blizzard",
+          "url": "https://careers.activisionblizzard.com/Interviewing-with-ABK",
+          "location": null
+        },
+        {
+          "title": "Veterans",
+          "url": "https://careers.activisionblizzard.com/veterans",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.activisionblizzard.com/jobcart",
+          "location": null
+        },
+        {
+          "title": "Explore",
+          "url": "https://careers.activision.com/",
+          "location": null
+        },
+        {
+          "title": "Explore",
+          "url": "https://careers.blizzard.com/global/en",
+          "location": null
+        },
+        {
+          "title": "Explore",
+          "url": "https://careers.king.com/",
+          "location": null
+        },
+        {
+          "title": "Corporate Administration 1 job",
+          "url": "https://careers.activisionblizzard.com/c/corporate-administration-jobs",
+          "location": null
+        },
+        {
+          "title": "Engineering 1 job",
+          "url": "https://careers.activisionblizzard.com/search-results?category=Engineering",
+          "location": null
+        },
+        {
+          "title": "Finance and Accounting 3 jobs",
+          "url": "https://careers.activisionblizzard.com/c/finance-and-accounting-jobs",
+          "location": null
+        },
+        {
+          "title": "Human Resources 2 jobs",
+          "url": "https://careers.activisionblizzard.com/c/human-resources-jobs",
+          "location": null
+        },
+        {
+          "title": "Legal 1 job",
+          "url": "https://careers.activisionblizzard.com/c/legal-jobs",
+          "location": null
+        },
+        {
+          "title": "Marketing and Communications 1 job",
+          "url": "https://careers.activisionblizzard.com/c/marketing-and-communications-jobs",
+          "location": null
+        },
+        {
+          "title": "Other 20 jobs",
+          "url": "https://careers.activisionblizzard.com/c/other-jobs",
+          "location": null
+        },
+        {
+          "title": "Programming/Software Engineering 3 jobs",
+          "url": "https://careers.activisionblizzard.com/c/programmingsoftware-engineering-jobs",
+          "location": null
+        },
+        {
+          "title": "Sales 1 job",
+          "url": "https://careers.activisionblizzard.com/search-results?category=Sales",
+          "location": null
+        },
+        {
+          "title": "Career Site Cookie Settings",
+          "url": "https://cdn.phenompeople.com/CareerConnectResources/ACCOUS/documents/EEOPolicy-2026-signed-1774638903459.pdf",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T07:32:27.213Z",
+      "note": "22 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Adobe Inc.",
+      "careers_url": "https://careers.adobe.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 24,
+      "jobs": [
+        {
+          "title": "Company Logo",
+          "url": "https://careers.adobe.com/us/en/",
+          "location": null
+        },
+        {
+          "title": "Explore All Careers",
+          "url": "https://careers.adobe.com/us/en/home",
+          "location": null
+        },
+        {
+          "title": "How We Hire",
+          "url": "https://careers.adobe.com/us/en/hiring-process",
+          "location": null
+        },
+        {
+          "title": "AI & Hiring Experience",
+          "url": "https://careers.adobe.com/us/en/ai-and-your-hiring-experience",
+          "location": null
+        },
+        {
+          "title": "Avoid Recruiting Scams",
+          "url": "https://careers.adobe.com/us/en/recruiting-scams",
+          "location": null
+        },
+        {
+          "title": "US Military & Veterans",
+          "url": "https://careers.adobe.com/us/en/military-and-veterans",
+          "location": null
+        },
+        {
+          "title": "Explore All Teams",
+          "url": "https://careers.adobe.com/us/en/teams",
+          "location": null
+        },
+        {
+          "title": "Customer Experience",
+          "url": "https://careers.adobe.com/us/en/c/customer-experience-jobs",
+          "location": null
+        },
+        {
+          "title": "Design",
+          "url": "https://careers.adobe.com/us/en/c/design-jobs",
+          "location": null
+        },
+        {
+          "title": "Employee Experience",
+          "url": "https://careers.adobe.com/us/en/c/employee-experience-jobs",
+          "location": null
+        },
+        {
+          "title": "Engineering and Product",
+          "url": "https://careers.adobe.com/us/en/c/engineering-and-product-jobs",
+          "location": null
+        },
+        {
+          "title": "Finance and Operations",
+          "url": "https://careers.adobe.com/us/en/c/finance-and-operations-jobs",
+          "location": null
+        },
+        {
+          "title": "Information Technology",
+          "url": "https://careers.adobe.com/us/en/c/information-technology-jobs",
+          "location": null
+        },
+        {
+          "title": "Legal and Government Relations",
+          "url": "https://careers.adobe.com/us/en/c/legal-and-government-relations-jobs",
+          "location": null
+        },
+        {
+          "title": "Global Marketing",
+          "url": "https://careers.adobe.com/us/en/c/marketing-and-strategy-jobs",
+          "location": null
+        },
+        {
+          "title": "Research",
+          "url": "https://careers.adobe.com/us/en/c/research-jobs",
+          "location": null
+        },
+        {
+          "title": "Sales",
+          "url": "https://careers.adobe.com/us/en/c/sales-jobs",
+          "location": null
+        },
+        {
+          "title": "University",
+          "url": "https://careers.adobe.com/us/en/university",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.adobe.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Cookie Settings",
+          "url": "https://careers.adobe.com/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Search jobs",
+          "url": "https://careers.semrush.com/",
+          "location": null
+        },
+        {
+          "title": "Transcript",
+          "url": "https://assets.phenompeople.com/CareerConnectResources/prod/PMCNUS/documents/W3C_INTRO_SFHI1-1688724067716.pdf",
+          "location": null
+        },
+        {
+          "title": "Join our talent community",
+          "url": "https://careers.adobe.com/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://careers.adobe.com/us/en/personal-information",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T07:32:35.889Z",
+      "note": "24 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Adventist Health",
+      "careers_url": "https://careers.adventisthealth.org",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Events",
+          "url": "https://www.adventisthealth.org/careers/stay-in-touch/",
+          "location": null
+        },
+        {
+          "title": "FAQs",
+          "url": "https://www.adventisthealth.org/careers/recruitment-faqs/",
+          "location": null
+        },
+        {
+          "title": "Provider Careers",
+          "url": "https://www.adventisthealth.org/provider-careers/",
+          "location": null
+        },
+        {
+          "title": "Partner Careers",
+          "url": "https://www.adventisthealth.org/careers/partner-organizations/",
+          "location": null
+        },
+        {
+          "title": "I am an Employee",
+          "url": "https://ecvz.fa.us2.oraclecloud.com/fndSetup/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_SEARCH_RESP",
+          "location": null
+        },
+        {
+          "title": "I am an employee",
+          "url": "https://ecvz.fa.us2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_SEARCH_RESP",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T07:32:45.002Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}
