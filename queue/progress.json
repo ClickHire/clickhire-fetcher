@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 73,
+    "done": 98,
     "needs_review": 27,
     "failed": 0
   },
-  "last_run_id": "47772212394",
-  "run_count": 4,
+  "last_run_id": "47827370213",
+  "run_count": 5,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -706,8 +706,183 @@
       "fetched_at": "2026-12-07T07:32:45.002Z",
       "jobs_found": 6,
       "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Adyen (US)": {
+      "status": "done",
+      "run_id": "47827370213",
+      "fetched_at": "2026-12-07T13:09:27.374Z",
+      "jobs_found": 10,
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Aflac (Technology)": {
+      "status": "done",
+      "run_id": "47827370213",
+      "fetched_at": "2026-12-07T13:09:34.454Z",
+      "jobs_found": 17,
+      "note": "17 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Airbnb (Engineering & Data Science)": {
+      "status": "done",
+      "run_id": "47827370213",
+      "fetched_at": "2026-12-07T13:09:45.134Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Aldi": {
+      "status": "done",
+      "run_id": "47827370213",
+      "fetched_at": "2026-12-07T13:09:52.913Z",
+      "jobs_found": 9,
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "AMD (Advanced Micro Devices)": {
+      "status": "done",
+      "run_id": "47827370213",
+      "fetched_at": "2026-12-07T13:10:10.692Z",
+      "jobs_found": 16,
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "American Integrity Insurance": {
+      "status": "done",
+      "run_id": "47827370213",
+      "fetched_at": "2026-12-07T13:10:18.846Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Amtrak": {
+      "status": "done",
+      "run_id": "47827370213",
+      "fetched_at": "2026-12-07T13:10:26.405Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Apache Oil": {
+      "status": "done",
+      "run_id": "47827370213",
+      "fetched_at": "2026-12-07T13:10:33.617Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Applied Materials": {
+      "status": "done",
+      "run_id": "47827370213",
+      "fetched_at": "2026-12-07T13:10:40.585Z",
+      "jobs_found": 22,
+      "note": "22 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Arrow Electronics (Digital & IT)": {
+      "status": "done",
+      "run_id": "47827370213",
+      "fetched_at": "2026-12-07T13:10:48.251Z",
+      "jobs_found": 38,
+      "note": "38 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Arthrex": {
+      "status": "done",
+      "run_id": "47827370213",
+      "fetched_at": "2026-12-07T13:11:01.166Z",
+      "jobs_found": 10,
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Associa": {
+      "status": "done",
+      "run_id": "47827370213",
+      "fetched_at": "2026-12-07T13:11:09.209Z",
+      "jobs_found": 20,
+      "note": "20 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "AutoZone (IT)": {
+      "status": "done",
+      "run_id": "47827370213",
+      "fetched_at": "2026-12-07T13:11:16.612Z",
+      "jobs_found": 18,
+      "note": "18 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Avaya": {
+      "status": "done",
+      "run_id": "47827370213",
+      "fetched_at": "2026-12-07T13:11:25.032Z",
+      "jobs_found": 8,
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Baker Hughes (Digital Solutions)": {
+      "status": "done",
+      "run_id": "47827370213",
+      "fetched_at": "2026-12-07T13:11:37.050Z",
+      "jobs_found": 19,
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "BJC Health System": {
+      "status": "done",
+      "run_id": "47827370213",
+      "fetched_at": "2026-12-07T13:11:45.195Z",
+      "jobs_found": 43,
+      "note": "43 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "BJ's Wholesale Club": {
+      "status": "done",
+      "run_id": "47827370213",
+      "fetched_at": "2026-12-07T13:11:52.814Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Blackbaud": {
+      "status": "done",
+      "run_id": "47827370213",
+      "fetched_at": "2026-12-07T13:12:03.459Z",
+      "jobs_found": 26,
+      "note": "26 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "BlackRock (Technology & Aladdin)": {
+      "status": "done",
+      "run_id": "47827370213",
+      "fetched_at": "2026-12-07T13:12:20.994Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Blue Shield of California Life and Health Insurance Company": {
+      "status": "done",
+      "run_id": "47827370213",
+      "fetched_at": "2026-12-07T13:12:28.165Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Blue Yonder": {
+      "status": "done",
+      "run_id": "47827370213",
+      "fetched_at": "2026-12-07T13:12:35.400Z",
+      "jobs_found": 9,
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Bon Secours Mercy Health": {
+      "status": "done",
+      "run_id": "47827370213",
+      "fetched_at": "2026-12-07T13:12:44.793Z",
+      "jobs_found": 24,
+      "note": "24 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Bose": {
+      "status": "done",
+      "run_id": "47827370213",
+      "fetched_at": "2026-12-07T13:12:54.358Z",
+      "jobs_found": 20,
+      "note": "20 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Brightspeed": {
+      "status": "done",
+      "run_id": "47827370213",
+      "fetched_at": "2026-12-07T13:13:06.132Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "British Council": {
+      "status": "done",
+      "run_id": "47827370213",
+      "fetched_at": "2026-12-07T13:13:13.996Z",
+      "jobs_found": 15,
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-07T07:32:53.729Z",
+  "updated_at": "2026-12-07T13:13:21.917Z",
   "version": 1
 }

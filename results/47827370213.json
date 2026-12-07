@@ -1,0 +1,2177 @@
+{
+  "summary": {
+    "run_id": "47827370213",
+    "run_at": "2026-12-07T13:13:21.917Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 25,
+    "needs_review": 0,
+    "failed": 0,
+    "raw_found": 372,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1935
+  },
+  "results": [
+    {
+      "company": "Adyen (US)",
+      "careers_url": "https://careers.adyen.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "Learn more here.",
+          "url": "https://careers.adyen.com/formula",
+          "location": null
+        },
+        {
+          "title": "More info on tech careers",
+          "url": "https://careers.adyen.com/career-types/tech",
+          "location": null
+        },
+        {
+          "title": "More info commercial careers",
+          "url": "https://careers.adyen.com/career-types/commercial",
+          "location": null
+        },
+        {
+          "title": "More info on product careers",
+          "url": "https://careers.adyen.com/career-types/product",
+          "location": null
+        },
+        {
+          "title": "More info on operational careers",
+          "url": "https://careers.adyen.com/career-types/operational",
+          "location": null
+        },
+        {
+          "title": "Team Lead, Service Cloud",
+          "url": "https://careers.adyen.com/vacancies/8065770-team-lead-service-cloud?locale=en",
+          "location": null
+        },
+        {
+          "title": "Manager, Support Tooling and Infrastructure",
+          "url": "https://careers.adyen.com/vacancies/8273488-manager-support-tooling-and-infrastructure?locale=en",
+          "location": null
+        },
+        {
+          "title": "Manager, Service Cloud",
+          "url": "https://careers.adyen.com/vacancies/8267439-manager-service-cloud?locale=en",
+          "location": null
+        },
+        {
+          "title": "Manager, Salesforce Integration",
+          "url": "https://careers.adyen.com/vacancies/8273487-manager-salesforce-integration?locale=en",
+          "location": null
+        },
+        {
+          "title": "Manager, Customer Support Technology",
+          "url": "https://careers.adyen.com/vacancies/8267441-manager-customer-support-technology?locale=en",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T13:09:27.374Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Aflac (Technology)",
+      "careers_url": "https://careers.aflac.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 17,
+      "jobs": [
+        {
+          "title": "View All Jobs",
+          "url": "https://careers.aflac.com/go/View-All-Jobs/8697400/",
+          "location": null
+        },
+        {
+          "title": "Accounting and Finance",
+          "url": "https://careers.aflac.com/go/Accounting-Finance-Jobs/8698000/",
+          "location": null
+        },
+        {
+          "title": "Actuarial and Risk",
+          "url": "https://careers.aflac.com/go/Actuarial-Risk-Jobs/8698100/",
+          "location": null
+        },
+        {
+          "title": "Customer Experience",
+          "url": "https://careers.aflac.com/go/Customer-Experience-Jobs/8696900/",
+          "location": null
+        },
+        {
+          "title": "Data and Analytics",
+          "url": "https://careers.aflac.com/go/Data-Analytics-Jobs/8698300/",
+          "location": null
+        },
+        {
+          "title": "HR and Legal",
+          "url": "https://careers.aflac.com/go/HR-Legal-Jobs/8698200/",
+          "location": null
+        },
+        {
+          "title": "Investments",
+          "url": "https://careers.aflac.com/go/Investments-Jobs/8697800/",
+          "location": null
+        },
+        {
+          "title": "Operational Support",
+          "url": "https://careers.aflac.com/go/Operational-Support-Jobs/8697000/",
+          "location": null
+        },
+        {
+          "title": "Sales and Marketing",
+          "url": "https://careers.aflac.com/go/Sales-Marketing-Jobs/8697900/",
+          "location": null
+        },
+        {
+          "title": "Technology",
+          "url": "https://careers.aflac.com/go/Technology-Jobs/8697100/",
+          "location": null
+        },
+        {
+          "title": "Aflac Global Investments",
+          "url": "https://careers.aflac.com/go/Global-Investments-Jobs/8697200/",
+          "location": null
+        },
+        {
+          "title": "Aflac Ventures",
+          "url": "https://careers.aflac.com/go/Aflac-Ventures-Jobs/8697700/",
+          "location": null
+        },
+        {
+          "title": "Communicorp",
+          "url": "https://careers.aflac.com/go/Communicorp-Jobs/8697600/",
+          "location": null
+        },
+        {
+          "title": "Aflac Benefits Solutions",
+          "url": "https://careers.aflac.com/go/Aflac-Dental-and-Vision-Jobs/8876500/",
+          "location": null
+        },
+        {
+          "title": "Careers Privacy Agreement",
+          "url": "https://careers.aflac.com/content/Careers-Privacy-Agreement/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "View All Jobs",
+          "url": "https://careers.aflac.com/viewalljobs/",
+          "location": null
+        },
+        {
+          "title": "Top Jobs",
+          "url": "https://careers.aflac.com/topjobs/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T13:09:34.454Z",
+      "note": "17 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Airbnb (Engineering & Data Science)",
+      "careers_url": "https://careers.airbnb.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Life at Airbnb",
+          "url": "https://careers.airbnb.com/life-at-airbnb/",
+          "location": null
+        },
+        {
+          "title": "Connect Engineering Apprenticeship",
+          "url": "https://careers.airbnb.com/connect-engineering-apprenticeship/",
+          "location": null
+        },
+        {
+          "title": "Internship Programs",
+          "url": "https://careers.airbnb.com/internship-programs/",
+          "location": null
+        },
+        {
+          "title": "Airbnb Customer-Supporting Roles",
+          "url": "https://careers.airbnb.com/customer-supporting-roles/",
+          "location": null
+        },
+        {
+          "title": "FAQ",
+          "url": "https://careers.airbnb.com/faq/",
+          "location": null
+        },
+        {
+          "title": "Candidate Privacy",
+          "url": "https://careers.airbnb.com/candidate-privacy/",
+          "location": null
+        },
+        {
+          "title": "Français",
+          "url": "https://careers.airbnb.com/fr/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T13:09:45.134Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Aldi",
+      "careers_url": "https://careers.aldi.us",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 9,
+      "jobs": [
+        {
+          "title": "Saved Jobs",
+          "url": "https://careers.aldi.us/saved-jobs",
+          "location": null
+        },
+        {
+          "title": "Search Jobs by Map",
+          "url": "https://careers.aldi.us/career-arch-map",
+          "location": null
+        },
+        {
+          "title": "Apply for a store staff or management role today! >",
+          "url": "https://careers.aldi.us/search-jobs/store/61/1?fl=6252001&glat=39.7375984191895&glon=-104.985000610352",
+          "location": null
+        },
+        {
+          "title": "Photo by ALDI USA Careers on October 29 2026. May be an image of office and text. (opens in new window)",
+          "url": "https://www.instagram.com/aldiusacareers/p/DfFkCxKDUFa/",
+          "location": null
+        },
+        {
+          "title": "Photo by ALDI USA Careers on December 03 2026. May be an image of card box poster and text. (opens in new window)",
+          "url": "https://www.instagram.com/aldiusacareers/p/Dgfna1FmNZH/",
+          "location": null
+        },
+        {
+          "title": "Photo by ALDI USA Careers on December 01 2026. May be an image of calculator and text. (opens in new window)",
+          "url": "https://www.instagram.com/aldiusacareers/p/Dga8voOoMFs/",
+          "location": null
+        },
+        {
+          "title": "Follow us on instagram @aldiusacareers",
+          "url": "https://www.instagram.com/aldiusacareers/",
+          "location": null
+        },
+        {
+          "title": "Follow us on facebook",
+          "url": "https://www.facebook.com/ALDIUSACareers/",
+          "location": null
+        },
+        {
+          "title": "Instagram",
+          "url": "https://www.instagram.com/aldiusacareers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T13:09:52.913Z",
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "AMD (Advanced Micro Devices)",
+      "careers_url": "https://careers.amd.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 16,
+      "jobs": [
+        {
+          "title": "Careers Home",
+          "url": "https://www.amd.com/en/corporate/careers.html",
+          "location": null
+        },
+        {
+          "title": "Student Programs",
+          "url": "https://www.amd.com/en/corporate/careers/student-programs.html",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.amd.com/en/corporate/careers/benefits.html",
+          "location": null
+        },
+        {
+          "title": "Staff Researcher - AI Agents & Models",
+          "url": "https://careers.amd.com/careers-home/jobs/104343?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Staff - ABL Firmware Customer Applications Engineer",
+          "url": "https://careers.amd.com/careers-home/jobs/102332?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Board design customer application Engineer",
+          "url": "https://careers.amd.com/careers-home/jobs/102297?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Sr. Program Manager (SOC Validation)",
+          "url": "https://careers.amd.com/careers-home/jobs/102330?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "SOC Verification Engineer: GDP DV",
+          "url": "https://careers.amd.com/careers-home/jobs/104772?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Physical AI Research Intern",
+          "url": "https://careers.amd.com/careers-home/jobs/104838?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Business Analytics, Planning & Reporting (BAPR) – Senior Finance Analyst",
+          "url": "https://careers.amd.com/careers-home/jobs/105069?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "AI Engineer Intern (Life Sciences)",
+          "url": "https://careers.amd.com/careers-home/jobs/105267?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Regional Marketing, Analytics Manager",
+          "url": "https://careers.amd.com/careers-home/jobs/101973?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Public Relations Manager, AI Software",
+          "url": "https://careers.amd.com/careers-home/jobs/101968?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Categories",
+          "url": "https://careers.amd.com/careers-home/categories",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://careers.amd.com/careers-home/locations",
+          "location": null
+        },
+        {
+          "title": "Join Our Talent Community",
+          "url": "https://careers.amd.com/talent-network/talentcommunity",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T13:10:10.692Z",
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "American Integrity Insurance",
+      "careers_url": "https://careers.americanintegrityinsurance.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Home",
+          "url": "https://careers.americanintegrityinsurance.com/careers-home",
+          "location": null
+        },
+        {
+          "title": "Categories",
+          "url": "https://careers.americanintegrityinsurance.com/careers-home/categories",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://careers.americanintegrityinsurance.com/careers-home/locations",
+          "location": null
+        },
+        {
+          "title": "Privacy Policy",
+          "url": "https://assets.jibecdn.com/prod/aiicfl/0.0.24/assets/Privacy%20Policy%20for%20American%20Integrity%20Insurance%20Career%20Website.docx",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T13:10:18.846Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Amtrak",
+      "careers_url": "https://careers.amtrak.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Twitter",
+          "url": "https://twitter.com/amtrakcareers",
+          "location": null
+        },
+        {
+          "title": "Youtube",
+          "url": "https://www.youtube.com/user/AmtrakCareers",
+          "location": null
+        },
+        {
+          "title": "Facebook",
+          "url": "https://www.facebook.com/AmtrakCareers",
+          "location": null
+        },
+        {
+          "title": "Instagram",
+          "url": "https://www.instagram.com/amtrakcareers/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T13:10:26.405Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Apache Oil",
+      "careers_url": "https://careers.apachecorp.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Awards & Recognition",
+          "url": "https://www.apachecorp.com/careers/corporate-awards/",
+          "location": null
+        },
+        {
+          "title": "All Jobs",
+          "url": "https://careers.apachecorp.com/go/All-Jobs/8061900/",
+          "location": null
+        },
+        {
+          "title": "Awards & Recognition",
+          "url": "https://apacorp.com/careers/corporate-awards/",
+          "location": null
+        },
+        {
+          "title": "US Careers",
+          "url": "https://careers.apachecorp.com/go/US-Careers/8031800/",
+          "location": null
+        },
+        {
+          "title": "UK Careers",
+          "url": "https://careers.apachecorp.com/go/UK-Careers/8031700/",
+          "location": null
+        },
+        {
+          "title": "Egypt Careers",
+          "url": "https://careers.apachecorp.com/go/Egypt-Careers/8031500/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T13:10:33.617Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Applied Materials",
+      "careers_url": "https://careers.appliedmaterials.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 22,
+      "jobs": [
+        {
+          "title": "Dashboard",
+          "url": "https://careers.appliedmaterials.com/careers/dashboard",
+          "location": null
+        },
+        {
+          "title": "Profile",
+          "url": "https://careers.appliedmaterials.com/careers/profile",
+          "location": null
+        },
+        {
+          "title": "Join Talent Network",
+          "url": "https://careers.appliedmaterials.com/careers/join",
+          "location": null
+        },
+        {
+          "title": "Manage",
+          "url": "https://careers.appliedmaterials.com/careers/settings",
+          "location": null
+        },
+        {
+          "title": "Shift Supervisor (M2) - Boise, IDBoise,IDCustomer Service & SupportCompany PriorityPosted 5 days ago",
+          "url": "https://careers.appliedmaterials.com/careers/job/790312945109",
+          "location": null
+        },
+        {
+          "title": "Manager, Data ScientistAustin,TXMarketing & Business DevelopmentCompany PriorityPosted 5 days ago",
+          "url": "https://careers.appliedmaterials.com/careers/job/790317004117",
+          "location": null
+        },
+        {
+          "title": "Customer Engineer (iTeam) 全球裝機工程師Hsinchu,TWN + 3 moreCustomer Service & SupportCompany PriorityPosted 2 months ago",
+          "url": "https://careers.appliedmaterials.com/careers/job/790298249168",
+          "location": null
+        },
+        {
+          "title": "Customer Engineer 客戶技術支援工程師Hsinchu,TWN + 6 moreCustomer Service & SupportCompany PriorityPosted 2 months ago",
+          "url": "https://careers.appliedmaterials.com/careers/job/790303582131",
+          "location": null
+        },
+        {
+          "title": "Customer Support Technician 客戶支援助理工程師Hsinchu,TWNCustomer Service & SupportCompany PriorityPosted 8 months ago",
+          "url": "https://careers.appliedmaterials.com/careers/job/790298881094",
+          "location": null
+        },
+        {
+          "title": "Customer Quality Engineer IV - (E4)Taichung,TWNQualityPosted 13 hours ago",
+          "url": "https://careers.appliedmaterials.com/careers/job/790319024555",
+          "location": null
+        },
+        {
+          "title": "BuyerXi'an,CHNMaterialsPosted 13 hours ago",
+          "url": "https://careers.appliedmaterials.com/careers/job/790319550613",
+          "location": null
+        },
+        {
+          "title": "Supplier Account Management IVTokyo,JPNSourcingPosted 13 hours ago",
+          "url": "https://careers.appliedmaterials.com/careers/job/790319597984",
+          "location": null
+        },
+        {
+          "title": "Senior Talent Acquisition Advisor (Recruiter)Hsinchu,TWNHuman ResourcesPosted 13 hours ago",
+          "url": "https://careers.appliedmaterials.com/careers/job/790319814346",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://careers.appliedmaterials.com/careers/apply?pid=790312945109",
+          "location": null
+        },
+        {
+          "title": "careers site",
+          "url": "https://www.appliedmaterials.com/us/en/careers.html",
+          "location": null
+        },
+        {
+          "title": "Manager III, Field Service/Customer EngineerAustin,TXCustomer Service & SupportPosted 6 days ago",
+          "url": "https://careers.appliedmaterials.com/careers/job/790319854359",
+          "location": null
+        },
+        {
+          "title": "Manager III, Field Service /Customer Engineer - EtchPhoenix,AZCustomer Service & SupportPosted 2 months ago",
+          "url": "https://careers.appliedmaterials.com/careers/job/790318652580",
+          "location": null
+        },
+        {
+          "title": "Manager, Customer EngineerSingapore,SGPCustomer Service & SupportPosted 3 months ago",
+          "url": "https://careers.appliedmaterials.com/careers/job/790317831809",
+          "location": null
+        },
+        {
+          "title": "Manager, Customer EngineerHefei,CHNCustomer Service & SupportPosted 2 months ago",
+          "url": "https://careers.appliedmaterials.com/careers/job/790318817270",
+          "location": null
+        },
+        {
+          "title": "Manager Customer EngineerVillach,AUTCustomer Service & SupportPosted 2 months ago",
+          "url": "https://careers.appliedmaterials.com/careers/job/790318623504",
+          "location": null
+        },
+        {
+          "title": "Manager IV, Field Service Engineer (M4)Austin,TXCustomer Service & SupportPosted 5 days ago",
+          "url": "https://careers.appliedmaterials.com/careers/job/790312311983",
+          "location": null
+        },
+        {
+          "title": "Manager I, Operations Management - (M1) 2nd ShiftAustin,TXManufacturingPosted 3 months ago",
+          "url": "https://careers.appliedmaterials.com/careers/job/790318511624",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T13:10:40.585Z",
+      "note": "22 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Arrow Electronics (Digital & IT)",
+      "careers_url": "https://careers.arrow.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 38,
+      "jobs": [
+        {
+          "title": "Company",
+          "url": "https://www.arrow.com/company",
+          "location": null
+        },
+        {
+          "title": "Español",
+          "url": "https://careers.arrow.com/es/es",
+          "location": null
+        },
+        {
+          "title": "简体中文",
+          "url": "https://careers.arrow.com/cn/zh",
+          "location": null
+        },
+        {
+          "title": "Português",
+          "url": "https://careers.arrow.com/br/pt",
+          "location": null
+        },
+        {
+          "title": "Italiano",
+          "url": "https://careers.arrow.com/it/it",
+          "location": null
+        },
+        {
+          "title": "繁體中文",
+          "url": "https://careers.arrow.com/tw/tc",
+          "location": null
+        },
+        {
+          "title": "Deutsch",
+          "url": "https://careers.arrow.com/de/de",
+          "location": null
+        },
+        {
+          "title": "Japanese(Japan)",
+          "url": "https://careers.arrow.com/jp/ja",
+          "location": null
+        },
+        {
+          "title": "Français",
+          "url": "https://careers.arrow.com/fr/fr",
+          "location": null
+        },
+        {
+          "title": "0 Job Cart",
+          "url": "https://careers.arrow.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Events",
+          "url": "https://careers.arrow.com/us/en/events",
+          "location": null
+        },
+        {
+          "title": "Job Search",
+          "url": "https://careers.arrow.com/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "Purpose",
+          "url": "https://careers.arrow.com/us/en/what-we-do",
+          "location": null
+        },
+        {
+          "title": "People",
+          "url": "https://careers.arrow.com/us/en/who-we-are",
+          "location": null
+        },
+        {
+          "title": "Work",
+          "url": "https://careers.arrow.com/us/en/Global-Community",
+          "location": null
+        },
+        {
+          "title": "Rewards",
+          "url": "https://careers.arrow.com/us/en/rewards",
+          "location": null
+        },
+        {
+          "title": "Business Professional",
+          "url": "https://careers.arrow.com/us/en/professional",
+          "location": null
+        },
+        {
+          "title": "Technical",
+          "url": "https://careers.arrow.com/us/en/technical",
+          "location": null
+        },
+        {
+          "title": "Supply Chain & Logistics",
+          "url": "https://careers.arrow.com/us/en/fulfillment-manufacturing",
+          "location": null
+        },
+        {
+          "title": "Careers Blog",
+          "url": "https://careers.arrow.com/us/en/blog",
+          "location": null
+        },
+        {
+          "title": "Early Talent",
+          "url": "https://careers.arrow.com/us/en/early-talent",
+          "location": null
+        },
+        {
+          "title": "Americas",
+          "url": "https://careers.arrow.com/us/en/americas",
+          "location": null
+        },
+        {
+          "title": "EMEA",
+          "url": "https://careers.arrow.com/us/en/emea",
+          "location": null
+        },
+        {
+          "title": "APAC",
+          "url": "https://careers.arrow.com/us/en/apac",
+          "location": null
+        },
+        {
+          "title": "Cookie Settings",
+          "url": "https://careers.arrow.com/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://careers.arrow.com/us/en/emailpersonalinfo",
+          "location": null
+        },
+        {
+          "title": "Business Development Manager",
+          "url": "https://careers.arrow.com/us/en/job/R246003/Business-Development-Manager",
+          "location": null
+        },
+        {
+          "title": "Apply Now Business Development Manager",
+          "url": "https://careers.arrow.com/us/en/apply?jobSeqNo=ARELUSR246003ENUS",
+          "location": null
+        },
+        {
+          "title": "Account Manager",
+          "url": "https://careers.arrow.com/us/en/job/R247527/Account-Manager",
+          "location": null
+        },
+        {
+          "title": "Apply Now Account Manager",
+          "url": "https://careers.arrow.com/us/en/apply?jobSeqNo=ARELUSR247527ENUS",
+          "location": null
+        },
+        {
+          "title": "Senior / Internal Control Analyst",
+          "url": "https://careers.arrow.com/us/en/job/R249488/Senior-Internal-Control-Analyst",
+          "location": null
+        },
+        {
+          "title": "Apply Now Senior / Internal Control Analyst",
+          "url": "https://careers.arrow.com/us/en/apply?jobSeqNo=ARELUSR249488ENUS",
+          "location": null
+        },
+        {
+          "title": "IBM Presales Consultant (m/w/d)",
+          "url": "https://careers.arrow.com/us/en/job/R246536/IBM-Presales-Consultant-m-w-d",
+          "location": null
+        },
+        {
+          "title": "Apply Now IBM Presales Consultant (m/w/d)",
+          "url": "https://careers.arrow.com/us/en/apply?jobSeqNo=ARELUSR246536ENUS",
+          "location": null
+        },
+        {
+          "title": "IBM Focus Sales (m/w/d)",
+          "url": "https://careers.arrow.com/us/en/job/R246535/IBM-Focus-Sales-m-w-d",
+          "location": null
+        },
+        {
+          "title": "Apply Now IBM Focus Sales (m/w/d)",
+          "url": "https://careers.arrow.com/us/en/apply?jobSeqNo=ARELUSR246535ENUS",
+          "location": null
+        },
+        {
+          "title": "Stay Connected Join our Talent Community",
+          "url": "https://careers.arrow.com/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "Still Have Questions?",
+          "url": "https://careers.arrow.com/us/en/faq",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T13:10:48.251Z",
+      "note": "38 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Arthrex",
+      "careers_url": "https://careers.arthrex.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "Deutsch (Deutschland)",
+          "url": "https://careers.arthrex.com/?locale=de_DE",
+          "location": null
+        },
+        {
+          "title": "English (United Kingdom)",
+          "url": "https://careers.arthrex.com/?locale=en_GB",
+          "location": null
+        },
+        {
+          "title": "English (United States)",
+          "url": "https://careers.arthrex.com/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Español (México)",
+          "url": "https://careers.arthrex.com/?locale=es_MX",
+          "location": null
+        },
+        {
+          "title": "Français (France)",
+          "url": "https://careers.arthrex.com/?locale=fr_FR",
+          "location": null
+        },
+        {
+          "title": "日本語 (日本)",
+          "url": "https://careers.arthrex.com/?locale=ja_JP",
+          "location": null
+        },
+        {
+          "title": "Português (Brasil)",
+          "url": "https://careers.arthrex.com/?locale=pt_BR",
+          "location": null
+        },
+        {
+          "title": "All Jobs",
+          "url": "https://careers.arthrex.com/go/View-All-Jobs/8415700/",
+          "location": null
+        },
+        {
+          "title": "View all career opportunities",
+          "url": "https://careers.arthrex.com/NorthAmerica/go/All-Jobs_NA/11387250/",
+          "location": null
+        },
+        {
+          "title": "Click here for more information",
+          "url": "https://careers.arthrex.com/content/Culture/#whatitslike",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T13:11:01.166Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Associa",
+      "careers_url": "https://careers.associaonline.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 20,
+      "jobs": [
+        {
+          "title": "Company Logo",
+          "url": "https://careers.associaonline.com/us/en/home",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://careers.associaonline.com/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "Benefits and Perks",
+          "url": "https://careers.associaonline.com/us/en/benefits",
+          "location": null
+        },
+        {
+          "title": "Our Culture",
+          "url": "https://careers.associaonline.com/us/en/culture",
+          "location": null
+        },
+        {
+          "title": "About Us",
+          "url": "https://careers.associaonline.com/us/en/about-us",
+          "location": null
+        },
+        {
+          "title": "Diversity & Inclusion",
+          "url": "https://careers.associaonline.com/us/en/diversityandinclusion",
+          "location": null
+        },
+        {
+          "title": "Join Talent Community",
+          "url": "https://careers.associaonline.com/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "Blog",
+          "url": "http://careers.associaonline.com/us/en/blog",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.associaonline.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Cookie Settings",
+          "url": "https://careers.associaonline.com/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Accounting / Finance",
+          "url": "https://careers.associaonline.com/us/en/c/accounting-finance-jobs",
+          "location": null
+        },
+        {
+          "title": "Administrative / Customer Service",
+          "url": "https://careers.associaonline.com/us/en/c/administrative-customer-service-jobs",
+          "location": null
+        },
+        {
+          "title": "Business Support",
+          "url": "https://careers.associaonline.com/us/en/c/business-support-jobs",
+          "location": null
+        },
+        {
+          "title": "Community Management / Property Management",
+          "url": "https://careers.associaonline.com/us/en/c/community-management-property-management-jobs",
+          "location": null
+        },
+        {
+          "title": "Hospitality / Recreation",
+          "url": "https://careers.associaonline.com/us/en/c/hospitality-recreation-jobs",
+          "location": null
+        },
+        {
+          "title": "Human Resources",
+          "url": "https://careers.associaonline.com/us/en/c/human-resources-jobs",
+          "location": null
+        },
+        {
+          "title": "Information Technology",
+          "url": "https://careers.associaonline.com/us/en/c/information-technology-jobs",
+          "location": null
+        },
+        {
+          "title": "Maintenance",
+          "url": "https://careers.associaonline.com/us/en/c/maintenance-jobs",
+          "location": null
+        },
+        {
+          "title": "Marketing / Sales",
+          "url": "https://careers.associaonline.com/us/en/c/marketing-sales-jobs",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://careers.associaonline.com/us/en/emailpersonalinfo",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T13:11:09.209Z",
+      "note": "20 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "AutoZone (IT)",
+      "careers_url": "https://careers.autozone.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 18,
+      "jobs": [
+        {
+          "title": "Go to Home Page",
+          "url": "https://careers.autozone.com/hcmUI/CandidateExperience/en/sites/CX_1/",
+          "location": null
+        },
+        {
+          "title": "Stores",
+          "url": "https://careers.autozone.com/hcmUI/CandidateExperience/en/sites/CX_1/pages/5001",
+          "location": null
+        },
+        {
+          "title": "Distribution Centers",
+          "url": "https://careers.autozone.com/hcmUI/CandidateExperience/en/sites/CX_1/pages/5002",
+          "location": null
+        },
+        {
+          "title": "Field Management",
+          "url": "https://careers.autozone.com/hcmUI/CandidateExperience/en/sites/CX_1/pages/7001",
+          "location": null
+        },
+        {
+          "title": "Store Support Center",
+          "url": "https://careers.autozone.com/hcmUI/CandidateExperience/en/sites/CX_1/pages/6001",
+          "location": null
+        },
+        {
+          "title": "ALLDATA",
+          "url": "https://careers.autozone.com/hcmUI/CandidateExperience/en/sites/CX_1/pages/11029",
+          "location": null
+        },
+        {
+          "title": "Mexico",
+          "url": "https://careers.autozone.com/hcmUI/CandidateExperience/en/sites/CX_1/pages/9009",
+          "location": null
+        },
+        {
+          "title": "Brazil",
+          "url": "https://careers.autozone.com/hcmUI/CandidateExperience/en/sites/CX_1/pages/9010",
+          "location": null
+        },
+        {
+          "title": "India",
+          "url": "https://careers.autozone.com/hcmUI/CandidateExperience/en/sites/CX_1/pages/9011",
+          "location": null
+        },
+        {
+          "title": "About Us",
+          "url": "https://careers.autozone.com/hcmUI/CandidateExperience/en/sites/CX_1/pages/11034",
+          "location": null
+        },
+        {
+          "title": "Our Culture & Values",
+          "url": "https://careers.autozone.com/hcmUI/CandidateExperience/en/sites/CX_1/pages/6002",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://careers.autozone.com/hcmUI/CandidateExperience/en/sites/CX_1/pages/9003",
+          "location": null
+        },
+        {
+          "title": "Students",
+          "url": "https://careers.autozone.com/hcmUI/CandidateExperience/en/sites/CX_1/pages/11027",
+          "location": null
+        },
+        {
+          "title": "Talent Community",
+          "url": "https://careers.autozone.com/hcmUI/CandidateExperience/en/sites/CX_1/pages/56001",
+          "location": null
+        },
+        {
+          "title": "I am an AutoZoner",
+          "url": "https://egud.fa.us2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_SEARCH_RESP",
+          "location": null
+        },
+        {
+          "title": "About Us",
+          "url": "https://careers.autozone.com/hcmUI/CandidateExperience/en/sites/CX_1/pages/11034/",
+          "location": null
+        },
+        {
+          "title": "Help",
+          "url": "https://careers.autozone.com/hcmUI/CandidateExperience/en/sites/CX_1/pages/29002",
+          "location": null
+        },
+        {
+          "title": "PRIVACY POLICY",
+          "url": "https://www.autozone.com/cdn/docs/careers/Applicant-and-AutoZoner-Privacy-Policy-English.pdf",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T13:11:16.612Z",
+      "note": "18 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Avaya",
+      "careers_url": "https://careers.avaya.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "Deutsch (Deutschland)",
+          "url": "https://careers.avaya.com/?locale=de_DE",
+          "location": null
+        },
+        {
+          "title": "English (United States)",
+          "url": "https://careers.avaya.com/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Español (España)",
+          "url": "https://careers.avaya.com/?locale=es_ES",
+          "location": null
+        },
+        {
+          "title": "Sales",
+          "url": "https://careers.avaya.com/go/Sales-Jobs/1038401/",
+          "location": null
+        },
+        {
+          "title": "Engineering",
+          "url": "https://careers.avaya.com/go/Engineering-Jobs/1038101/",
+          "location": null
+        },
+        {
+          "title": "IT Operations",
+          "url": "https://careers.avaya.com/go/IT-Operations-Jobs/4073401/",
+          "location": null
+        },
+        {
+          "title": "Corporate Functions",
+          "url": "https://careers.avaya.com/go/Corporate-Functions-Jobs/4073501/",
+          "location": null
+        },
+        {
+          "title": "Services",
+          "url": "https://careers.avaya.com/go/Services-Jobs/4073301/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T13:11:25.032Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Baker Hughes (Digital Solutions)",
+      "careers_url": "https://careers.bakerhughes.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 19,
+      "jobs": [
+        {
+          "title": "Company Logo",
+          "url": "https://careers.bakerhughes.com/global/en/home",
+          "location": null
+        },
+        {
+          "title": "Who we are",
+          "url": "https://careers.bakerhughes.com/global/en/who-we-are",
+          "location": null
+        },
+        {
+          "title": "How We Operate",
+          "url": "https://careers.bakerhughes.com/global/en/how-we-operate",
+          "location": null
+        },
+        {
+          "title": "Diversity, Equity, and Inclusion",
+          "url": "https://careers.bakerhughes.com/global/en/diversity-inclusion-and-belonging",
+          "location": null
+        },
+        {
+          "title": "Early Careers",
+          "url": "https://careers.bakerhughes.com/global/en/Early-Careers-BakerHughes",
+          "location": null
+        },
+        {
+          "title": "Experienced Careers",
+          "url": "https://careers.bakerhughes.com/global/en/Experienced-Careers-Baker-Hughes",
+          "location": null
+        },
+        {
+          "title": "search-results",
+          "url": "https://careers.bakerhughes.com/global/en/search-results",
+          "location": null
+        },
+        {
+          "title": "Rewards and Benefits",
+          "url": "https://careers.bakerhughes.com/global/en/rewards-and-benefits",
+          "location": null
+        },
+        {
+          "title": "Check Application Status",
+          "url": "https://careers.bakerhughes.com/global/en/check-application-status",
+          "location": null
+        },
+        {
+          "title": "Events",
+          "url": "https://careers.bakerhughes.com/global/en/events",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.bakerhughes.com/global/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Click here to change your Cookie Settings",
+          "url": "https://careers.bakerhughes.com/global/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Chart Jobs",
+          "url": "https://www.chartindustries.com/careers/career-opportunities",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://careers.bakerhughes.com/global/en/emailpersonalinfo",
+          "location": null
+        },
+        {
+          "title": "Accessibility",
+          "url": "https://careers.bakerhughes.com/global/en/accessibility",
+          "location": null
+        },
+        {
+          "title": "Candidate Privacy Notice",
+          "url": "https://careers.bakerhughes.com/global/en/candidate-privacy-notice",
+          "location": null
+        },
+        {
+          "title": "Recruitment Fraud Alert",
+          "url": "https://careers.bakerhughes.com/global/en/recruitment-fraud-alert",
+          "location": null
+        },
+        {
+          "title": "Workday Candidate Home",
+          "url": "http://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/userHome/",
+          "location": null
+        },
+        {
+          "title": "Recruitment/ Staffing Agencies",
+          "url": "https://careers.bakerhughes.com/global/en/notice-to-recruitment-agencies",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T13:11:37.050Z",
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "BJC Health System",
+      "careers_url": "https://careers.bjc.org",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 43,
+      "jobs": [
+        {
+          "title": "About BJC Health System",
+          "url": "https://bjccareers.org/bjc-health-system",
+          "location": null
+        },
+        {
+          "title": "Physician & APPs",
+          "url": "https://jobs.bjc.org/physician-careers",
+          "location": null
+        },
+        {
+          "title": "Student Nursing",
+          "url": "https://jobs.bjc.org/student-nursing-careers",
+          "location": null
+        },
+        {
+          "title": "Saint Luke's Careers",
+          "url": "https://saintlukes.wd1.myworkdayjobs.com/en-US/saintlukeshealthcareers",
+          "location": null
+        },
+        {
+          "title": "About Saint Luke's",
+          "url": "https://bjccareers.org/saint-lukes-careers",
+          "location": null
+        },
+        {
+          "title": "Allen County Regional Hospital",
+          "url": "https://saintlukes.wd1.myworkdayjobs.com/en-US/saintlukeshealthcareers?q=Allen%20County%20Regional%20Hospital",
+          "location": null
+        },
+        {
+          "title": "Anderson County Hospital",
+          "url": "https://saintlukes.wd1.myworkdayjobs.com/en-US/saintlukeshealthcareers?q=Anderson%20County%20Hospital",
+          "location": null
+        },
+        {
+          "title": "Bishop Spencer Place",
+          "url": "https://saintlukes.wd1.myworkdayjobs.com/en-US/saintlukeshealthcareers?q=Bishop%20Spencer%20Place",
+          "location": null
+        },
+        {
+          "title": "Clinics",
+          "url": "https://saintlukes.wd1.myworkdayjobs.com/en-US/saintlukeshealthcareers?locations=15cff44d571e01570a2145f8fd766105&locations=15cff44d571e01a3b3c140f8fd765c05",
+          "location": null
+        },
+        {
+          "title": "Community Hospitals",
+          "url": "https://saintlukes.wd1.myworkdayjobs.com/en-US/saintlukeshealthcareers?locations=a59769a7082c0134e07647148025333a&locations=a59769a7082c01d9b038f55d8025033c&locations=a59769a7082c01a2aee00e8c8025c93f",
+          "location": null
+        },
+        {
+          "title": "Crittenton Children’s Center",
+          "url": "https://saintlukes.wd1.myworkdayjobs.com/en-US/saintlukeshealthcareers?locations=da44718298a810de39eb38ad93b414da",
+          "location": null
+        },
+        {
+          "title": "Hendrick Medical Center",
+          "url": "https://saintlukes.wd1.myworkdayjobs.com/en-US/saintlukeshealthcareers?locations=da44718298a810de39eb45ce7bba14e9",
+          "location": null
+        },
+        {
+          "title": "Home Care and Hospice",
+          "url": "https://saintlukes.wd1.myworkdayjobs.com/en-US/saintlukeshealthcareers?q=Home%20Care",
+          "location": null
+        },
+        {
+          "title": "Saint Luke’s Clinics",
+          "url": "https://saintlukes.wd1.myworkdayjobs.com/en-US/saintlukeshealthcareers?locations=6cabd06b006a01709b17fc36a48f6057&locations=15cff44d571e01e6230309f8fd762505&locations=da44718298a810de39eb760df8011520&locations=f4d04506784501ea349498582ca735c4&locations=365bdb36fbfc01ca674ec23904022799",
+          "location": null
+        },
+        {
+          "title": "Saint Luke’s East Hospital",
+          "url": "https://saintlukes.wd1.myworkdayjobs.com/en-US/saintlukeshealthcareers?locations=da44718298a810de39eb874017221534",
+          "location": null
+        },
+        {
+          "title": "Saint Luke’s Hospital of Kansas City",
+          "url": "https://saintlukes.wd1.myworkdayjobs.com/en-US/saintlukeshealthcareers?locations=da44718298a810de39eb8bacf0a81539",
+          "location": null
+        },
+        {
+          "title": "Saint Luke’s Multispecialty Clinic",
+          "url": "https://saintlukes.wd1.myworkdayjobs.com/en-US/saintlukeshealthcareers?locations=6cabd06b006a01709b17fc36a48f6057",
+          "location": null
+        },
+        {
+          "title": "Saint Luke’s North Hospital-Barry Road",
+          "url": "https://saintlukes.wd1.myworkdayjobs.com/en-US/saintlukeshealthcareers?locations=da44718298a810de39eb941061d81543",
+          "location": null
+        },
+        {
+          "title": "Saint Luke’s North Hospital-Smithville",
+          "url": "https://saintlukes.wd1.myworkdayjobs.com/en-US/saintlukeshealthcareers?locations=da44718298a810de39eb9821e0371548",
+          "location": null
+        },
+        {
+          "title": "Saint Luke’s South Hospital",
+          "url": "https://saintlukes.wd1.myworkdayjobs.com/en-US/saintlukeshealthcareers?locations=da44718298a810de39eb8fc30e90153e",
+          "location": null
+        },
+        {
+          "title": "Wright Memorial Hospital",
+          "url": "https://saintlukes.wd1.myworkdayjobs.com/en-US/saintlukeshealthcareers?locations=da44718298a810de39ebad7bb85a1561",
+          "location": null
+        },
+        {
+          "title": "Vascular Sonographer (Part-Time)",
+          "url": "https://jobs.bjc.org/jobs/121957?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Refer : Vascular Sonographer (Part-Time)",
+          "url": "https://careers-bjc.icims.com/jobs/121957/referral",
+          "location": null
+        },
+        {
+          "title": "Student Radiology Technologist - PRN",
+          "url": "https://jobs.bjc.org/jobs/122187?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Refer : Student Radiology Technologist - PRN",
+          "url": "https://careers-bjc.icims.com/jobs/122187/referral",
+          "location": null
+        },
+        {
+          "title": "RN Case Manager - Barnes-Jewish Hospital",
+          "url": "https://jobs.bjc.org/jobs/122287?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Refer : RN Case Manager - Barnes-Jewish Hospital",
+          "url": "https://careers-bjc.icims.com/jobs/122287/referral",
+          "location": null
+        },
+        {
+          "title": "PACU Patient Care Technician - Full Time",
+          "url": "https://jobs.bjc.org/jobs/122358?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Refer : PACU Patient Care Technician - Full Time",
+          "url": "https://careers-bjc.icims.com/jobs/122358/referral",
+          "location": null
+        },
+        {
+          "title": "BJC Medical Group Family Medicine at South County - Established Clinic is Expanding",
+          "url": "https://jobs.bjc.org/jobs/119119?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Refer : BJC Medical Group Family Medicine at South County - Established Clinic is Expanding",
+          "url": "https://careers-bjc.icims.com/jobs/119119/referral",
+          "location": null
+        },
+        {
+          "title": "Interventional Radiologic Technologist (IR) - Barnes - Rad Interventional",
+          "url": "https://jobs.bjc.org/jobs/118165?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Refer : Interventional Radiologic Technologist (IR) - Barnes - Rad Interventional",
+          "url": "https://careers-bjc.icims.com/jobs/118165/referral",
+          "location": null
+        },
+        {
+          "title": "Patient Access Rep I",
+          "url": "https://jobs.bjc.org/jobs/121118?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Refer : Patient Access Rep I",
+          "url": "https://careers-bjc.icims.com/jobs/121118/referral",
+          "location": null
+        },
+        {
+          "title": "REP, PATIENT ACCESS I",
+          "url": "https://jobs.bjc.org/jobs/120674?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Refer : REP, PATIENT ACCESS I",
+          "url": "https://careers-bjc.icims.com/jobs/120674/referral",
+          "location": null
+        },
+        {
+          "title": "Patient Access Rep I",
+          "url": "https://jobs.bjc.org/jobs/118101?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Refer : Patient Access Rep I",
+          "url": "https://careers-bjc.icims.com/jobs/118101/referral",
+          "location": null
+        },
+        {
+          "title": "Patient Access Rep I",
+          "url": "https://jobs.bjc.org/jobs/121574?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Refer : Patient Access Rep I",
+          "url": "https://careers-bjc.icims.com/jobs/121574/referral",
+          "location": null
+        },
+        {
+          "title": "bjc tiktok link",
+          "url": "https://www.tiktok.com/@bjc_careers",
+          "location": null
+        },
+        {
+          "title": "bjc instagram link",
+          "url": "https://www.instagram.com/bjc_careers/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T13:11:45.195Z",
+      "note": "43 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "BJ's Wholesale Club",
+      "careers_url": "https://careers.bjs.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 11,
+      "jobs": [
+        {
+          "title": "Apply Now",
+          "url": "https://bjswholesaleclub.wd1.myworkdayjobs.com/BJsCareers",
+          "location": null
+        },
+        {
+          "title": "Our Purpose",
+          "url": "https://careers.bjs.com/purpose/",
+          "location": null
+        },
+        {
+          "title": "Perks",
+          "url": "https://careers.bjs.com/perks/",
+          "location": null
+        },
+        {
+          "title": "New Clubs",
+          "url": "https://careers.bjs.com/new-clubs/",
+          "location": null
+        },
+        {
+          "title": "See Hiring Events",
+          "url": "https://bjswholesaleclub.wd1.myworkdayjobs.com/BJsCareers?q=hiring%20event",
+          "location": null
+        },
+        {
+          "title": "Club Operations",
+          "url": "https://bjswholesaleclub.wd1.myworkdayjobs.com/BJsCareers?jobFamilyGroup=734f809a3afe01f1c1f4c2470f030b59",
+          "location": null
+        },
+        {
+          "title": "Distribution Center",
+          "url": "https://bjswholesaleclub.wd1.myworkdayjobs.com/BJsCareers?jobFamilyGroup=734f809a3afe011c22e4e1470f032359",
+          "location": null
+        },
+        {
+          "title": "Corporate",
+          "url": "https://bjswholesaleclub.wd1.myworkdayjobs.com/BJsCareers?jobFamilyGroup=734f809a3afe011c22e4e1470f032359&jobFamilyGroup=734f809a3afe018247b1dc470f032159&jobFamilyGroup=734f809a3afe0166b3e6c6470f030d59&jobFamilyGroup=734f809a3afe01340dc6ac470f03fb58&jobFamilyGroup=734f809a3afe01f9d379b5470f030359&jobFamilyGroup=734f809a3afe01239ef8b1470f03ff58&jobFamilyGroup=734f809a3afe01666051ca470f031159&jobFamilyGroup=734f809a3afe014d4b22ce470f031759&jobFamilyGroup=734f809a3afe015b37e2d6470f031f59&jobFamilyGroup=734f809a3afe0123667dc7470f030f59&jobFamilyGroup=734f809a3afe01ba002bd1470f031b59&jobFamilyGroup=734f809a3afe01ad5939cf470f031959&jobFamilyGroup=734f809a3afe0169d5a7ae470f03fd58",
+          "location": null
+        },
+        {
+          "title": "BJ's Optical",
+          "url": "https://bjswholesaleclub.wd1.myworkdayjobs.com/BJsCareers?jobFamilyGroup=734f809a3afe019d9f72d2470f031d59",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://bjswholesaleclub.wd1.myworkdayjobs.com/BJsCareers?q=intern",
+          "location": null
+        },
+        {
+          "title": "Our Purpose",
+          "url": "http://careers.bjs.com/purpose",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T13:11:52.814Z",
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Blackbaud",
+      "careers_url": "https://careers.blackbaud.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 26,
+      "jobs": [
+        {
+          "title": "Company Logo",
+          "url": "https://careers.blackbaud.com/us/en/",
+          "location": null
+        },
+        {
+          "title": "home",
+          "url": "https://careers.blackbaud.com/us/en/home",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://careers.blackbaud.com/us/en/benefits",
+          "location": null
+        },
+        {
+          "title": "Blackbaud Life",
+          "url": "https://careers.blackbaud.com/us/en/blackbaud-life",
+          "location": null
+        },
+        {
+          "title": "diversity",
+          "url": "https://careers.blackbaud.com/us/en/inclusion",
+          "location": null
+        },
+        {
+          "title": "hiring-process",
+          "url": "https://careers.blackbaud.com/us/en/hiring-process",
+          "location": null
+        },
+        {
+          "title": "Teams",
+          "url": "https://careers.blackbaud.com/us/en/teams",
+          "location": null
+        },
+        {
+          "title": "Early Career",
+          "url": "https://careers.blackbaud.com/us/en/early-career",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.blackbaud.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Click here to change your Cookie Settings",
+          "url": "https://careers.blackbaud.com/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Transcript",
+          "url": "https://assets.phenompeople.com/CareerConnectResources/prod/PMCNUS/documents/W3C_INTRO_SFHI1-1688724067716.pdf",
+          "location": null
+        },
+        {
+          "title": "Consulting and Services 13 Jobs",
+          "url": "https://careers.blackbaud.com/us/en/c/consulting-and-services-jobs",
+          "location": null
+        },
+        {
+          "title": "Customer Success and Support 17 Jobs",
+          "url": "https://careers.blackbaud.com/us/en/c/customer-success-and-support-jobs",
+          "location": null
+        },
+        {
+          "title": "Design, Engineering, and Product 19 Jobs",
+          "url": "https://careers.blackbaud.com/us/en/c/design-engineering-and-product-jobs",
+          "location": null
+        },
+        {
+          "title": "Executive 1 Job",
+          "url": "https://careers.blackbaud.com/us/en/c/executive-jobs",
+          "location": null
+        },
+        {
+          "title": "Finance and Operations 11 Jobs",
+          "url": "https://careers.blackbaud.com/us/en/c/finance-and-operations-jobs",
+          "location": null
+        },
+        {
+          "title": "IT, Infrastructure, and Security 26 Jobs",
+          "url": "https://careers.blackbaud.com/us/en/c/it-infrastructure-and-security-jobs",
+          "location": null
+        },
+        {
+          "title": "Marketing 12 Jobs",
+          "url": "https://careers.blackbaud.com/us/en/c/marketing-jobs",
+          "location": null
+        },
+        {
+          "title": "Other 1 Job",
+          "url": "https://careers.blackbaud.com/us/en/c/other-jobs",
+          "location": null
+        },
+        {
+          "title": "People and Culture 3 Jobs",
+          "url": "https://careers.blackbaud.com/us/en/c/people-and-culture-jobs",
+          "location": null
+        },
+        {
+          "title": "Sales and Sales Support 8 Jobs",
+          "url": "https://careers.blackbaud.com/us/en/c/sales-and-sales-support-jobs",
+          "location": null
+        },
+        {
+          "title": "SEARCH JOBS",
+          "url": "https://careers.blackbaud.com/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "Join today",
+          "url": "https://careers.blackbaud.com/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "here",
+          "url": "https://cdn.phenompeople.com/CareerConnectResources/prod/BLBBUS/documents/PrivacyNotice-1672933158652.pdf",
+          "location": null
+        },
+        {
+          "title": "here",
+          "url": "https://cdn.phenompeople.com/CareerConnectResources/prod/BLBBUS/documents/BBEApplicantPPUpdatedforDPFJan2025-1740668373750.pdf",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://careers.blackbaud.com/us/en/emailpersonalinfo",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T13:12:03.459Z",
+      "note": "26 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "BlackRock (Technology & Aladdin)",
+      "careers_url": "https://careers.blackrock.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Career development",
+          "url": "https://careers.blackrock.com/career-development",
+          "location": null
+        },
+        {
+          "title": "Saved Jobs (0)",
+          "url": "https://careers.blackrock.com/saved-jobs",
+          "location": null
+        },
+        {
+          "title": "Explore our Student & Graduate opportunities",
+          "url": "https://careers.blackrock.com/category/students-and-graduates-jobs/45831/9022304/1",
+          "location": null
+        },
+        {
+          "title": "Explore our experienced professional opportunities",
+          "url": "https://careers.blackrock.com/search-jobs",
+          "location": null
+        },
+        {
+          "title": "Vice President, Alternatives Fund Accounting (NE)/2973 Location: Bengaluru, Karnataka Category: Fund Accounting",
+          "url": "https://careers.blackrock.com/job/bengaluru/vice-president-alternatives-fund-accounting-ne-2973/45831/104296275376",
+          "location": null
+        },
+        {
+          "title": "Associate, Reconciliations Location: Mumbai, Maharashtra Category: Reconciliations",
+          "url": "https://careers.blackrock.com/job/mumbai/associate-reconciliations/45831/102805040032",
+          "location": null
+        },
+        {
+          "title": "Join our Talent Community for students & graduates",
+          "url": "https://flows.beamery.com/blackrock/earlycareers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T13:12:20.994Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Blue Shield of California Life and Health Insurance Company",
+      "careers_url": "https://careers.blueshieldca.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Search open positions",
+          "url": "https://ecge.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/",
+          "location": null
+        },
+        {
+          "title": "Pay Transparency",
+          "url": "https://www.blueshieldca.com/content/dam/bsca/en/Careers/documents/BSCA-Pay-Transparency.pdf",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T13:12:28.165Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Blue Yonder",
+      "careers_url": "https://careers.blueyonder.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 9,
+      "jobs": [
+        {
+          "title": "Cookie Settings",
+          "url": "https://careers.blueyonder.com/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Company Logo",
+          "url": "https://careers.blueyonder.com/us/en/home",
+          "location": null
+        },
+        {
+          "title": "Events",
+          "url": "https://careers.blueyonder.com/us/en/events",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.blueyonder.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Transcript",
+          "url": "https://assets.phenompeople.com/CareerConnectResources/prod/PMCNUS/documents/W3C_INTRO_SFHI1-1688724067716.pdf",
+          "location": null
+        },
+        {
+          "title": "Learn more Benefits and Perks",
+          "url": "https://careers.blueyonder.com/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "Join us Join our talent community",
+          "url": "https://careers.blueyonder.com/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "click here",
+          "url": "https://consumer.ftc.gov/articles/job-scams",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://careers.blueyonder.com/us/en/emailpersonalinfo",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T13:12:35.400Z",
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Bon Secours Mercy Health",
+      "careers_url": "https://careers.bonsecours.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 24,
+      "jobs": [
+        {
+          "title": "Company Logo",
+          "url": "https://careers.bonsecours.com/us/en/home",
+          "location": null
+        },
+        {
+          "title": "Browse Jobs",
+          "url": "https://careers.bonsecours.com/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "Events",
+          "url": "https://careers.bonsecours.com/us/en/events",
+          "location": null
+        },
+        {
+          "title": "Join Our Talent Community",
+          "url": "https://careers.bonsecours.com/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "Our Colleges",
+          "url": "https://careers.bonsecours.com/bonsecoursmemorialcollegeofnursing/us/en/home",
+          "location": null
+        },
+        {
+          "title": "About Us",
+          "url": "https://careers.bonsecours.com/us/en/about-us",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://careers.bonsecours.com/us/en/life-at-bon-secours",
+          "location": null
+        },
+        {
+          "title": "Dignity & Unity",
+          "url": "https://careers.bonsecours.com/us/en/dignity-unity",
+          "location": null
+        },
+        {
+          "title": "Military and Veterans",
+          "url": "https://careers.bonsecours.com/us/en/military-and-veterans",
+          "location": null
+        },
+        {
+          "title": "Our Hiring Process",
+          "url": "https://careers.bonsecours.com/us/en/hiringprocess",
+          "location": null
+        },
+        {
+          "title": "Students",
+          "url": "https://careers.bonsecours.com/us/en/students",
+          "location": null
+        },
+        {
+          "title": "Browse Nursing Jobs by Location",
+          "url": "https://careers.bonsecours.com/us/en/nursing-jobs",
+          "location": null
+        },
+        {
+          "title": "Our Locations",
+          "url": "https://careers.bonsecours.com/us/en/locations",
+          "location": null
+        },
+        {
+          "title": "Career Pathways at Bon Secours",
+          "url": "https://careers.bonsecours.com/us/en/career-pathways",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.bonsecours.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Bon Secours Mercy Health",
+          "url": "https://careers.bsmhealth.org/",
+          "location": null
+        },
+        {
+          "title": "Mercy Health",
+          "url": "https://careers.mercy.com/",
+          "location": null
+        },
+        {
+          "title": "Mercy Health College of Ohio",
+          "url": "https://careers.mercy.com/mercycollegeofohio",
+          "location": null
+        },
+        {
+          "title": "All employment policies",
+          "url": "https://careers.bonsecours.com/us/en/employment-policies",
+          "location": null
+        },
+        {
+          "title": "Fraud Alert",
+          "url": "https://careers.bonsecours.com/us/en/fraud-alert",
+          "location": null
+        },
+        {
+          "title": "AI Guidelines",
+          "url": "https://careers.bonsecours.com/us/en/ai-guidelines",
+          "location": null
+        },
+        {
+          "title": "facebook",
+          "url": "https://www.facebook.com/BonSecoursCareers",
+          "location": null
+        },
+        {
+          "title": "instagram",
+          "url": "https://www.instagram.com/bon_secours_careers/",
+          "location": null
+        },
+        {
+          "title": "Cookie Settings",
+          "url": "https://careers.bonsecours.com/us/en/cookiesettings",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T13:12:44.793Z",
+      "note": "24 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Bose",
+      "careers_url": "https://careers.bose.com/us/en",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 20,
+      "jobs": [
+        {
+          "title": "Cookie Settings",
+          "url": "https://careers.bose.com/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Who We Are",
+          "url": "https://careers.bose.com/us/en/who-we-are",
+          "location": null
+        },
+        {
+          "title": "Culture",
+          "url": "https://careers.bose.com/us/en/culture",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://careers.bose.com/us/en/benefits",
+          "location": null
+        },
+        {
+          "title": "Brands",
+          "url": "https://careers.bose.com/us/en/brands",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://careers.bose.com/us/en/locations",
+          "location": null
+        },
+        {
+          "title": "See All Openings",
+          "url": "https://careers.bose.com/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.bose.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Equal Employment Opportunity",
+          "url": "https://www.bose.com/about/careers/equal-opportunity-employer",
+          "location": null
+        },
+        {
+          "title": "China Experience Audio and Signal Processing Engineer",
+          "url": "https://careers.bose.com/us/en/job/R29013/China-Experience-Audio-and-Signal-Processing-Engineer",
+          "location": null
+        },
+        {
+          "title": "Apply Now China Experience Audio and Signal Processing Engineer",
+          "url": "https://careers.bose.com/us/en/apply?jobSeqNo=BCRBCSUSR29013EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Business Development Manager",
+          "url": "https://careers.bose.com/us/en/job/R29125/Business-Development-Manager",
+          "location": null
+        },
+        {
+          "title": "Apply Now Business Development Manager",
+          "url": "https://careers.bose.com/us/en/apply?jobSeqNo=BCRBCSUSR29125EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Network Architect",
+          "url": "https://careers.bose.com/us/en/job/R29257/Network-Architect",
+          "location": null
+        },
+        {
+          "title": "Apply Now Network Architect",
+          "url": "https://careers.bose.com/us/en/apply?jobSeqNo=BCRBCSUSR29257EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Associate Director, APAC Human Resources",
+          "url": "https://careers.bose.com/us/en/job/R29247/Associate-Director-APAC-Human-Resources",
+          "location": null
+        },
+        {
+          "title": "Apply Now Associate Director, APAC Human Resources",
+          "url": "https://careers.bose.com/us/en/apply?jobSeqNo=BCRBCSUSR29247EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Senior Global Process Owner – Design to Launch",
+          "url": "https://careers.bose.com/us/en/job/R29161/Senior-Global-Process-Owner-Design-to-Launch",
+          "location": null
+        },
+        {
+          "title": "Apply Now Senior Global Process Owner – Design to Launch",
+          "url": "https://careers.bose.com/us/en/apply?jobSeqNo=BCRBCSUSR29161EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Join Talent Community",
+          "url": "https://careers.bose.com/us/en/jointalentcommunity",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T13:12:54.358Z",
+      "note": "20 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Brightspeed",
+      "careers_url": "https://careers.brightspeed.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Explore careers",
+          "url": "https://careers.brightspeed.com/explore-careers-at-brightspeed",
+          "location": null
+        },
+        {
+          "title": "Manager, Fixed Assets Accounting",
+          "url": "https://careers.brightspeed.com/job/manager-fixed-assets-accounting-in-charlotte-nc-united-states-jid-752",
+          "location": null
+        },
+        {
+          "title": "Manager, Engineering & Construction",
+          "url": "https://careers.brightspeed.com/job/manager-engineering-and-construction-in-charlotte-nc-united-states-jid-759",
+          "location": null
+        },
+        {
+          "title": "Small Enterprise Account Executive",
+          "url": "https://careers.brightspeed.com/job/small-enterprise-account-executive-in-charlotte-nc-united-states-jid-758",
+          "location": null
+        },
+        {
+          "title": "Vice President, Business Operations",
+          "url": "https://careers.brightspeed.com/job/vice-president-business-operations-in-charlotte-nc-united-states-jid-757",
+          "location": null
+        },
+        {
+          "title": "Associate General Counsel",
+          "url": "https://careers.brightspeed.com/job/associate-general-counsel-in-charlotte-nc-united-states-jid-754",
+          "location": null
+        },
+        {
+          "title": "Senior Operations Engineer",
+          "url": "https://careers.brightspeed.com/job/senior-operations-engineer-in-charlotte-nc-united-states-jid-756",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T13:13:06.132Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "British Council",
+      "careers_url": "https://careers.britishcouncil.org/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 15,
+      "jobs": [
+        {
+          "title": "Dashboard",
+          "url": "https://careers.britishcouncil.org/careers/dashboard",
+          "location": null
+        },
+        {
+          "title": "Profile",
+          "url": "https://careers.britishcouncil.org/careers/profile",
+          "location": null
+        },
+        {
+          "title": "Join Talent Network",
+          "url": "https://careers.britishcouncil.org/careers/join",
+          "location": null
+        },
+        {
+          "title": "Manage",
+          "url": "https://careers.britishcouncil.org/careers/settings",
+          "location": null
+        },
+        {
+          "title": "Finance ManagerCairo,EgyptFinanceHybridPosted 19 mins ago",
+          "url": "https://careers.britishcouncil.org/careers/job/563705893215956",
+          "location": null
+        },
+        {
+          "title": "Customer Service RepresentativeWarsaw,PolandCustomer ServicesPosted 3 hours ago",
+          "url": "https://careers.britishcouncil.org/careers/job/563705892754473",
+          "location": null
+        },
+        {
+          "title": "B2O Service Delivery Coordinator (Exams)Malaysia + 2 moreExamsPosted 6 hours ago",
+          "url": "https://careers.britishcouncil.org/careers/job/563705893067269",
+          "location": null
+        },
+        {
+          "title": "Administrative CoordinatorBarranquilla,Colombia + 1 moreProjects and ProgrammesHybridPosted 7 hours ago",
+          "url": "https://careers.britishcouncil.org/careers/job/563705893119673",
+          "location": null
+        },
+        {
+          "title": "Sales RepresentativeKorea (the Republic of)ExamsPosted 8 hours ago",
+          "url": "https://careers.britishcouncil.org/careers/job/563705893123413",
+          "location": null
+        },
+        {
+          "title": "Exams finance officer - CairoEgyptExamsHybridPosted 14 hours ago",
+          "url": "https://careers.britishcouncil.org/careers/job/563705893179361",
+          "location": null
+        },
+        {
+          "title": "Delivery Network Assistant (Exams) SP, PORBarcelona,Spain + 1 moreExamsPosted 3 days ago",
+          "url": "https://careers.britishcouncil.org/careers/job/563705893191108",
+          "location": null
+        },
+        {
+          "title": "Account Support OfficerNairobi,KenyaBusiness Development and PartnershipsFlexible LocationPosted 3 days ago",
+          "url": "https://careers.britishcouncil.org/careers/job/563705893241835",
+          "location": null
+        },
+        {
+          "title": "Team Leader Operations - English & ExamsIndia + 1 moreExamsPosted 3 days ago",
+          "url": "https://careers.britishcouncil.org/careers/job/563705892541840",
+          "location": null
+        },
+        {
+          "title": "Data Privacy Policy",
+          "url": "https://www.britishcouncil.org/work/jobs/privacy",
+          "location": null
+        },
+        {
+          "title": "Cross-border Transfer of Personal Information Consent Letter",
+          "url": "https://www.britishcouncil.org/work/jobs/application-process/cross-border-transfer-information",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T13:13:13.996Z",
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}
