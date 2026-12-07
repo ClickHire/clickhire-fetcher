@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 43,
-    "needs_review": 7,
+    "done": 65,
+    "needs_review": 10,
     "failed": 0
   },
-  "last_run_id": "47620812857",
-  "run_count": 2,
+  "last_run_id": "47726051080",
+  "run_count": 3,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -356,8 +356,183 @@
       "fetched_at": "2026-12-06T07:05:49.869Z",
       "jobs_found": 11,
       "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Arctic Wolf Networks": {
+      "status": "done",
+      "run_id": "47726051080",
+      "fetched_at": "2026-12-07T01:00:14.260Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "San Jacinto College": {
+      "status": "done",
+      "run_id": "47726051080",
+      "fetched_at": "2026-12-07T01:00:37.966Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Astreya": {
+      "status": "done",
+      "run_id": "47726051080",
+      "fetched_at": "2026-12-07T01:00:46.119Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Atoms": {
+      "status": "done",
+      "run_id": "47726051080",
+      "fetched_at": "2026-12-07T01:01:01.262Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Atos Syntel": {
+      "status": "done",
+      "run_id": "47726051080",
+      "fetched_at": "2026-12-07T01:01:08.100Z",
+      "jobs_found": 13,
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Ohio National Financial Services Company": {
+      "status": "done",
+      "run_id": "47726051080",
+      "fetched_at": "2026-12-07T01:01:16.121Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Aurora Innovation": {
+      "status": "done",
+      "run_id": "47726051080",
+      "fetched_at": "2026-12-07T01:01:23.468Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Automattic Inc.": {
+      "status": "done",
+      "run_id": "47726051080",
+      "fetched_at": "2026-12-07T01:01:56.101Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Robert W. Baird": {
+      "status": "done",
+      "run_id": "47726051080",
+      "fetched_at": "2026-12-07T01:02:02.945Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Belk": {
+      "status": "needs-review",
+      "run_id": "47726051080",
+      "fetched_at": "2026-12-07T01:02:11.169Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Bending Spoons": {
+      "status": "done",
+      "run_id": "47726051080",
+      "fetched_at": "2026-12-07T01:02:16.374Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Big Lots Stores": {
+      "status": "done",
+      "run_id": "47726051080",
+      "fetched_at": "2026-12-07T01:02:23.235Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "BlueHalo": {
+      "status": "done",
+      "run_id": "47726051080",
+      "fetched_at": "2026-12-07T01:02:30.359Z",
+      "jobs_found": 21,
+      "note": "21 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "BNYM": {
+      "status": "done",
+      "run_id": "47726051080",
+      "fetched_at": "2026-12-07T01:02:44.868Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Brookshire Brothers": {
+      "status": "done",
+      "run_id": "47726051080",
+      "fetched_at": "2026-12-07T01:02:52.504Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Cadden Community Management": {
+      "status": "done",
+      "run_id": "47726051080",
+      "fetched_at": "2026-12-07T01:02:59.648Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Calendly": {
+      "status": "done",
+      "run_id": "47726051080",
+      "fetched_at": "2026-12-07T01:03:09.211Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "GAC (Gulf Agency Company)": {
+      "status": "done",
+      "run_id": "47726051080",
+      "fetched_at": "2026-12-07T01:03:16.328Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Globant (US)": {
+      "status": "done",
+      "run_id": "47726051080",
+      "fetched_at": "2026-12-07T01:03:38.070Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "H&M": {
+      "status": "needs-review",
+      "run_id": "47726051080",
+      "fetched_at": "2026-12-07T01:04:03.754Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Miele Manufacturing": {
+      "status": "done",
+      "run_id": "47726051080",
+      "fetched_at": "2026-12-07T01:04:08.966Z",
+      "jobs_found": 12,
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "SKF": {
+      "status": "done",
+      "run_id": "47726051080",
+      "fetched_at": "2026-12-07T01:04:24.870Z",
+      "jobs_found": 12,
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Gillig": {
+      "status": "done",
+      "run_id": "47726051080",
+      "fetched_at": "2026-12-07T01:04:33.829Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "American Foods Group": {
+      "status": "needs-review",
+      "run_id": "47726051080",
+      "fetched_at": "2026-12-07T01:04:41.952Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    "Hyundai Motor America": {
+      "status": "done",
+      "run_id": "47726051080",
+      "fetched_at": "2026-12-07T01:04:47.379Z",
+      "jobs_found": 9,
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-06T07:05:56.892Z",
+  "updated_at": "2026-12-07T01:04:57.991Z",
   "version": 1
 }

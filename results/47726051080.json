@@ -1,0 +1,791 @@
+{
+  "summary": {
+    "run_id": "47726051080",
+    "run_at": "2026-12-07T01:04:57.991Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 22,
+    "needs_review": 3,
+    "failed": 0,
+    "raw_found": 96,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1877
+  },
+  "results": [
+    {
+      "company": "Arctic Wolf Networks",
+      "careers_url": "https://arcticwolf.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "IE (Ireland)",
+          "url": "https://arcticwolf.com/company/careers-ireland",
+          "location": null
+        },
+        {
+          "title": "Open Jobs",
+          "url": "https://arcticwolf.wd1.myworkdayjobs.com/External",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T01:00:14.260Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "San Jacinto College",
+      "careers_url": "https://arts.sanjac.edu/information-for/faculty-staff-future-employees/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Career Support",
+          "url": "https://arts.sanjac.edu/support/career-support/",
+          "location": null
+        },
+        {
+          "title": "External Applicants",
+          "url": "https://sanjac.csod.com/ux/ats/careersite/3/home?c=sanjac",
+          "location": null
+        },
+        {
+          "title": "Students and Alumni",
+          "url": "https://arts.sanjac.edu/support/career-support/jobs-internships/index.php",
+          "location": null
+        },
+        {
+          "title": "dl-hrpositionmanagement@sjcd.edu",
+          "url": "mailto:dl-hrpositionmanagement@sjcd.edu",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T01:00:37.966Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Astreya",
+      "careers_url": "https://astreya.com/about-us/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "See open roles",
+          "url": "https://astreya.wd5.myworkdayjobs.com/en-US/life-at-astreya-opportunities",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T01:00:46.119Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Atoms",
+      "careers_url": "https://atoms.co/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-07T01:01:01.262Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Atos Syntel",
+      "careers_url": "https://atos.net/en/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 13,
+      "jobs": [
+        {
+          "title": "Experienced professionals",
+          "url": "https://www.atos.ai/en/careers/experienced-professionals",
+          "location": null
+        },
+        {
+          "title": "Young professionals and graduates",
+          "url": "https://www.atos.ai/en/careers/early-careers-and-graduates",
+          "location": null
+        },
+        {
+          "title": "Interns and apprentices",
+          "url": "https://www.atos.ai/en/careers/interns-and-apprentices",
+          "location": null
+        },
+        {
+          "title": "Explore our application process",
+          "url": "https://www.atos.ai/en/careers/how-join-us",
+          "location": null
+        },
+        {
+          "title": "Upload my CV (opens in a new tab)",
+          "url": "https://jobs.atos.net/",
+          "location": null
+        },
+        {
+          "title": "Nailing the first impression: what to wear on your first day?",
+          "url": "https://www.atos.ai/en/careers/nailing-first-impression-what-wear-your-first-day",
+          "location": null
+        },
+        {
+          "title": "Mastering LinkedIn: Showcase your skills and experience like never before",
+          "url": "https://www.atos.ai/en/careers/mastering-linkedin-showcase-your-skills-and-experience-never",
+          "location": null
+        },
+        {
+          "title": "Unlock the Secrets to a Winning CV!",
+          "url": "https://www.atos.ai/en/careers/unlock-secrets-winning-resumecv",
+          "location": null
+        },
+        {
+          "title": "Tips and tricks",
+          "url": "https://www.atos.ai/en/careers/how-join-us#tips-tricks",
+          "location": null
+        },
+        {
+          "title": "Experience life at Atos",
+          "url": "https://www.atos.ai/en/careers/life-atos",
+          "location": null
+        },
+        {
+          "title": "Explore our benefits",
+          "url": "https://www.atos.ai/en/careers/explore-our-benefits",
+          "location": null
+        },
+        {
+          "title": "Find your place",
+          "url": "https://www.atos.ai/en/careers/become-essential",
+          "location": null
+        },
+        {
+          "title": "Shape your career",
+          "url": "https://www.atos.ai/en/careers/shape-your-career",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T01:01:08.100Z",
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Ohio National Financial Services Company",
+      "careers_url": "https://augustarfinancial.com/professionals/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Open positions",
+          "url": "https://recruiting.adp.com/srccar/public/RTI.home?c=1168051&d=ExternalCareerSite",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T01:01:16.121Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Aurora Innovation",
+      "careers_url": "https://aurora.tech/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-07T01:01:23.468Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Automattic Inc.",
+      "careers_url": "https://automattic.com/work-with-us",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "The WordPress VIP Application Process",
+          "url": "https://wpvip.com/2018/02/09/wordpress-vip-jobs/",
+          "location": null
+        },
+        {
+          "title": "Job Applicant & Candidate Privacy Notice",
+          "url": "https://automattic.com/automattic-job-applicant-candidate-privacy-notice/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T01:01:56.101Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Robert W. Baird",
+      "careers_url": "https://bairdcareers.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "My Saved Jobs 0 My Saved Jobs",
+          "url": "https://www.bairdcareers.com/jobs/my-saved-jobs/",
+          "location": null
+        },
+        {
+          "title": "Learn More (Opens In new window)",
+          "url": "https://bairdcareers.com/recruitment-and-hiring-scam-alert/",
+          "location": null
+        },
+        {
+          "title": "Client Specialist",
+          "url": "https://www.bairdcareers.com/jobs/r20261374/client-specialist/",
+          "location": null
+        },
+        {
+          "title": "Internship - Investment Banking Analyst, Defense, Space & Government ( Tysons Corner, VA Summer 2028)",
+          "url": "https://www.bairdcareers.com/jobs/r20261369/internship-investment-banking-analyst-defense-space-government-tysons-corner-va-summer-2028/",
+          "location": null
+        },
+        {
+          "title": "Finance & Lease Administration Specialist",
+          "url": "https://www.bairdcareers.com/jobs/r20261367/finance-lease-administration-specialist/",
+          "location": null
+        },
+        {
+          "title": "Client Specialist",
+          "url": "https://www.bairdcareers.com/jobs/r20261357/client-specialist/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T01:02:02.945Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Belk",
+      "careers_url": "https://belk.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-07T01:02:11.169Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Bending Spoons",
+      "careers_url": "https://bendingspoons.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "See jobs & apply",
+          "url": "https://jobs.bendingspoons.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T01:02:16.374Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Big Lots Stores",
+      "careers_url": "https://biglots.com/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "search careers",
+          "url": "https://myhrcenter.rec.pro.ukg.net/VAR1003VARW/JobBoard/130290fb-239c-4d7f-a808-643cd4aaf114/?q=&o=postedDateDesc&w=&wc=&we=&wpst=",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T01:02:23.235Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "BlueHalo",
+      "careers_url": "https://bluehalo.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 21,
+      "jobs": [
+        {
+          "title": "Software Development Engineer",
+          "url": "https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/13900-Lincoln-Park-Dr-Herndon-VA/Software-Development-Engineer_7351",
+          "location": null
+        },
+        {
+          "title": "Business Development Director, Republic of Korea",
+          "url": "https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Business-Development-Director--Republic-of-Korea_9507",
+          "location": null
+        },
+        {
+          "title": "Business Development Director, Japan",
+          "url": "https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Tokyo-Japan/Business-Development-Director--Japan_9506",
+          "location": null
+        },
+        {
+          "title": "Business Development Director, Germany",
+          "url": "https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Ostfildern/Business-Development-Director--Germany_9503",
+          "location": null
+        },
+        {
+          "title": "Supplier Quality Engineer, Sr.",
+          "url": "https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Petaluma-CA/Supplier-Quality-Engineer--Sr_9409",
+          "location": null
+        },
+        {
+          "title": "Designer/Drafter III",
+          "url": "https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Petaluma-CA/Designer-Drafter-III_9378",
+          "location": null
+        },
+        {
+          "title": "Electrical Engineer II",
+          "url": "https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Simi-Valley-CA/Electrical-Engineer-II_8772",
+          "location": null
+        },
+        {
+          "title": "Senior Program Manager",
+          "url": "https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Annapolis-Junction-MD/Senior-Program-Manager_9498",
+          "location": null
+        },
+        {
+          "title": "Engineering Development Technician III",
+          "url": "https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Lawrence-KS/Engineering-Development-Technician-III_9496",
+          "location": null
+        },
+        {
+          "title": "FPGA Engineer",
+          "url": "https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Albuquerque-NM/FPGA-Engineer_9356",
+          "location": null
+        },
+        {
+          "title": "Sr. Hardware Repair Technician",
+          "url": "https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/San-Diego-CA/Senior-Technician---Hardware-Development_9494",
+          "location": null
+        },
+        {
+          "title": "Financial Systems Analyst",
+          "url": "https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Simi-Valley-CA/Financial-Systems-Analyst_9369",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer",
+          "url": "https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Moorpark-CA/Senior-Software-Engineer_9050",
+          "location": null
+        },
+        {
+          "title": "Quality Technician II",
+          "url": "https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Huntsville-AL/Quality-Technician-II_8995",
+          "location": null
+        },
+        {
+          "title": "Director of Strategic Programs",
+          "url": "https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Albuquerque-NM/Director-of-Strategic-Programs_9490",
+          "location": null
+        },
+        {
+          "title": "Directed Energy Technician II",
+          "url": "https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Albuquerque-NM/Directed-Energy-Technician-II_9480",
+          "location": null
+        },
+        {
+          "title": "Manufacturing Test Engineering Multiple Levels",
+          "url": "https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Albuquerque-NM/Manufacturing-Test-Engineering-Multiple-Levels_9492",
+          "location": null
+        },
+        {
+          "title": "Directed Energy Technician III",
+          "url": "https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Albuquerque-NM/Directed-Energy-Technician-III_9487",
+          "location": null
+        },
+        {
+          "title": "Senior Manager - Segment Communications, Change Management & Brand Engagement",
+          "url": "https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Albuquerque-NM/Senior-Manager---Segment-Communications--Change-Management---Brand-Engagement_9476",
+          "location": null
+        },
+        {
+          "title": "Junior Telemetry Engineer",
+          "url": "https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Huntsville-AL/Junior-Telemetry-Engineer_9484",
+          "location": null
+        },
+        {
+          "title": "Careers at AeroVironment",
+          "url": "https://www.avinc.com/careers/our-team",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T01:02:30.359Z",
+      "note": "21 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "BNYM",
+      "careers_url": "https://bnymellon.wd1.myworkdayjobs.com/en-US/BNYMellonCareers",
+      "ats_hint": "workday",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-07T01:02:44.868Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Brookshire Brothers",
+      "careers_url": "https://brookshirebrothers.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Benefits",
+          "url": "https://www.brookshirebrothers.com/careers/benefits",
+          "location": null
+        },
+        {
+          "title": "Open Positions",
+          "url": "https://brookshirebrothers.my.site.com/s/job-positions-and-applications",
+          "location": null
+        },
+        {
+          "title": "Careers FAQ",
+          "url": "https://www.brookshirebrothers.com/careers/faq",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T01:02:52.504Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Cadden Community Management",
+      "careers_url": "https://cadden.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Employment Application",
+          "url": "https://recruiting.paylocity.com/recruiting/jobs/All/367277ad-40fb-40cc-80d5-373ade0ee210/Cadden-Community-Management",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T01:02:59.648Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Calendly",
+      "careers_url": "https://calendly.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Director, Customer Support",
+          "url": "https://boards.greenhouse.io/calendly/jobs/8646568002",
+          "location": null
+        },
+        {
+          "title": "Staff Product Manager, AI Assistant",
+          "url": "https://boards.greenhouse.io/calendly/jobs/8728555002",
+          "location": null
+        },
+        {
+          "title": "Staff Product Manager, Meetings",
+          "url": "https://boards.greenhouse.io/calendly/jobs/8860525002",
+          "location": null
+        },
+        {
+          "title": "Senior Manager, Product Security",
+          "url": "https://boards.greenhouse.io/calendly/jobs/8790919002",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T01:03:09.211Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "GAC (Gulf Agency Company)",
+      "careers_url": "https://career.gac.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Submit your resume here",
+          "url": "https://career.gac.com/o/open-applications-3",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T01:03:16.328Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Globant (US)",
+      "careers_url": "https://career.globant.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Recent jobRecent job searches",
+          "url": "https://career.globant.com/recent-job-searches",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T01:03:38.070Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "H&M",
+      "careers_url": "https://career.hm.com/blog/job-family/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-07T01:04:03.754Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Miele Manufacturing",
+      "careers_url": "https://career.miele.com/americas/USA",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 12,
+      "jobs": [
+        {
+          "title": "logo",
+          "url": "https://career.miele.com/americas/",
+          "location": null
+        },
+        {
+          "title": "Life @Miele",
+          "url": "https://career.miele.com/americas/life-at-miele",
+          "location": null
+        },
+        {
+          "title": "International Page",
+          "url": "https://career.miele.com/",
+          "location": null
+        },
+        {
+          "title": "Americas",
+          "url": "https://career.miele.com/americas",
+          "location": null
+        },
+        {
+          "title": "Asia",
+          "url": "https://career.miele.com/asia",
+          "location": null
+        },
+        {
+          "title": "Australia & New Zealand",
+          "url": "https://career.miele.com/anz",
+          "location": null
+        },
+        {
+          "title": "Eastern Europe",
+          "url": "https://career.miele.com/eastern-europe",
+          "location": null
+        },
+        {
+          "title": "Nordics",
+          "url": "https://career.miele.com/nordics",
+          "location": null
+        },
+        {
+          "title": "Western Europe",
+          "url": "https://career.miele.com/western-europe",
+          "location": null
+        },
+        {
+          "title": "Southern Europe",
+          "url": "https://career.miele.com/southern-europe",
+          "location": null
+        },
+        {
+          "title": "South Africa",
+          "url": "https://career.miele.com/south-africa",
+          "location": null
+        },
+        {
+          "title": "All Jobs",
+          "url": "https://career.miele.com/americas/search",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T01:04:08.966Z",
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "SKF",
+      "careers_url": "https://career.skf.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 12,
+      "jobs": [
+        {
+          "title": "Why work at SKF",
+          "url": "https://www.skf.com/group/career/why-work-at-skf",
+          "location": null
+        },
+        {
+          "title": "Български език (България)",
+          "url": "https://career.skf.com/?locale=bg_BG",
+          "location": null
+        },
+        {
+          "title": "Deutsch (Deutschland)",
+          "url": "https://career.skf.com/?locale=de_DE",
+          "location": null
+        },
+        {
+          "title": "English (Global)",
+          "url": "https://career.skf.com/?locale=en_GB",
+          "location": null
+        },
+        {
+          "title": "Español (España)",
+          "url": "https://career.skf.com/?locale=es_ES",
+          "location": null
+        },
+        {
+          "title": "Français (France)",
+          "url": "https://career.skf.com/?locale=fr_FR",
+          "location": null
+        },
+        {
+          "title": "Italiano (Italia)",
+          "url": "https://career.skf.com/?locale=it_IT",
+          "location": null
+        },
+        {
+          "title": "Português (Portugal)",
+          "url": "https://career.skf.com/?locale=pt_PT",
+          "location": null
+        },
+        {
+          "title": "简体中文 (中国大陆)",
+          "url": "https://career.skf.com/?locale=zh_CN",
+          "location": null
+        },
+        {
+          "title": "SKF Automotive Business",
+          "url": "https://career5.successfactors.eu/career?company=SKFVertevo",
+          "location": null
+        },
+        {
+          "title": "Asia, Europe, Australia and Americas",
+          "url": "https://career.skf.com/search/?createNewAlert=false&amp;amp;q=&amp;amp;optionsFacetsDD_location=&amp;amp;optionsFacetsDD_country=&amp;amp;optionsFacetsDD_customfield2=&amp;amp;optionsFacetsDD_department=",
+          "location": null
+        },
+        {
+          "title": "Asia, Europe, Australia and Americas",
+          "url": "https://career.skf.com/search/?createNewAlert=false&amp;amp;amp;q=&amp;amp;amp;optionsFacetsDD_location=&amp;amp;amp;optionsFacetsDD_country=&amp;amp;amp;optionsFacetsDD_customfield2=&amp;amp;amp;optionsFacetsDD_department=",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T01:04:24.870Z",
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Gillig",
+      "careers_url": "https://career8.successfactors.com/sfcareer/jobreqcareer?company=gilligllc",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "here",
+          "url": "https://career8.successfactors.com/portalcareer?company=gilligllc&navBarLevel=JOB%5fSEARCH&_s.crb=OEixwg%2bJHUDQBoQxHmsOjMBgU2VGDDy2I1zKCkX1WZ4%3d",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T01:04:33.829Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "American Foods Group",
+      "careers_url": "https://careers-americanfoodsgroup.icims.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-07T01:04:41.952Z",
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    {
+      "company": "Hyundai Motor America",
+      "careers_url": "https://careers-americas.hyundai.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 9,
+      "jobs": [
+        {
+          "title": "https://careers-americas.hyundai.com/hma/",
+          "url": "https://careers-americas.hyundai.com/hma/",
+          "location": null
+        },
+        {
+          "title": "https://careers-americas.hyundai.com/Genesis/",
+          "url": "https://careers-americas.hyundai.com/Genesis/",
+          "location": null
+        },
+        {
+          "title": "https://careers-americas.hyundai.com/hmma/",
+          "url": "https://careers-americas.hyundai.com/hmma/",
+          "location": null
+        },
+        {
+          "title": "https://careers-americas.hyundai.com/hacc/",
+          "url": "https://careers-americas.hyundai.com/hacc/",
+          "location": null
+        },
+        {
+          "title": "https://careers-americas.hyundai.com/hatci/",
+          "url": "https://careers-americas.hyundai.com/hatci/",
+          "location": null
+        },
+        {
+          "title": "https://careers-americas.hyundai.com/hmgma/",
+          "url": "https://careers-americas.hyundai.com/hmgma/",
+          "location": null
+        },
+        {
+          "title": "https://careers-americas.hyundai.com/hmm/",
+          "url": "https://careers-americas.hyundai.com/hmm/",
+          "location": null
+        },
+        {
+          "title": "https://careers-americas.hyundai.com/hmcsa/",
+          "url": "https://careers-americas.hyundai.com/hmcsa/",
+          "location": null
+        },
+        {
+          "title": "https://careers-americas.hyundai.com/hmm/",
+          "url": "https://hmc1z.valhalla.stage.jobs2web.com/hmm/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-07T01:04:47.379Z",
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}
