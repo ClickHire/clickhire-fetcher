@@ -118,7 +118,18 @@ function classifyTarget(target) {
   }
   const host = (u.hostname || '').toLowerCase();
   const segments = u.pathname.split('/').filter(Boolean);
-  const first = segments[0] || null;
+  // pathname stays percent-encoded, but the fetchers encodeURIComponent()
+  // the slug again — decode once here so a slug with a space (e.g. Ashby
+  // "Dominion Dynamics", stored as Dominion%20Dynamics) is encoded exactly
+  // once. Without this the % itself gets encoded to %25 and the board 404s.
+  let first = segments[0] || null;
+  if (first) {
+    try {
+      first = decodeURIComponent(first);
+    } catch {
+      // Not valid percent-encoding — keep the raw segment.
+    }
+  }
 
   if (host.endsWith('greenhouse.io')) {
     // EU-fronted boards (job-boards.eu.greenhouse.io) use the same API host
