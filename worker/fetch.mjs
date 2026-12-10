@@ -393,7 +393,12 @@ async function main() {
   const proxy = proxyOption();
   const browser = await chromium.launch({
     headless: true,
-    chromiumSandbox: true,
+    // GitHub-hosted Ubuntu runners disable unprivileged user namespaces
+    // (AppArmor), so Chromium has no usable sandbox there and launch crashes
+    // with "No usable sandbox!" — every scheduled run failed Dec 8-10 with
+    // sandbox on. Playwright's guidance for CI is sandbox off; the runner
+    // is ephemeral and only visits public career pages.
+    chromiumSandbox: false,
     ...(proxy ? { proxy } : {}),
   });
   const results = [];
