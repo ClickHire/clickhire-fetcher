@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 98,
+    "done": 209,
     "needs_review": 27,
-    "failed": 0
+    "failed": 1
   },
-  "last_run_id": "47827370213",
-  "run_count": 5,
+  "last_run_id": "48667304905",
+  "run_count": 7,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -881,8 +881,792 @@
       "fetched_at": "2026-12-07T13:13:13.996Z",
       "jobs_found": 15,
       "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Trace3": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:55:47.873Z",
+      "jobs_found": 96,
+      "note": "96 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Daylight Security": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:55:48.474Z",
+      "jobs_found": 36,
+      "note": "36 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Charta Health": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:55:48.825Z",
+      "jobs_found": 18,
+      "note": "18 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Beacon Holdings": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:55:49.174Z",
+      "jobs_found": 53,
+      "note": "53 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Humble Robotics": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:55:49.509Z",
+      "jobs_found": 23,
+      "note": "23 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Pliant": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:55:49.951Z",
+      "jobs_found": 28,
+      "note": "28 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Tutor": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:55:50.280Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Fragment": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:55:51.260Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Foundry Robotics": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:55:51.606Z",
+      "jobs_found": 28,
+      "note": "28 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Hex": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:55:51.935Z",
+      "jobs_found": 45,
+      "note": "45 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Nevis": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:55:52.267Z",
+      "jobs_found": 23,
+      "note": "23 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Reliable Robotics Corporation": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:55:52.589Z",
+      "jobs_found": 72,
+      "note": "72 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Abby Care": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:55:53.075Z",
+      "jobs_found": 32,
+      "note": "32 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Stand": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:55:53.443Z",
+      "jobs_found": 18,
+      "note": "18 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Harmonic Security": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:55:53.771Z",
+      "jobs_found": 14,
+      "note": "14 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Reach Security": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:55:54.091Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Scarlet": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:55:54.410Z",
+      "jobs_found": 19,
+      "note": "19 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Databento": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:55:54.732Z",
+      "jobs_found": 16,
+      "note": "16 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Gallatin AI, Inc.": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:55:55.180Z",
+      "jobs_found": 27,
+      "note": "27 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Mecka": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:55:55.506Z",
+      "jobs_found": 41,
+      "note": "41 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Kalepa": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:55:55.836Z",
+      "jobs_found": 15,
+      "note": "15 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Komodo Health": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:55:56.185Z",
+      "jobs_found": 18,
+      "note": "18 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Rox": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:55:56.540Z",
+      "jobs_found": 41,
+      "note": "41 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "TAR": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:55:56.872Z",
+      "jobs_found": 39,
+      "note": "39 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Korza": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:55:57.269Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Taste Labs": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:55:57.655Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Broccoli AI": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:55:58.049Z",
+      "jobs_found": 19,
+      "note": "19 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Arca": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:55:58.373Z",
+      "jobs_found": 14,
+      "note": "14 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Human Archive": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:55:58.697Z",
+      "jobs_found": 25,
+      "note": "25 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Aaru": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:55:59.089Z",
+      "jobs_found": 38,
+      "note": "38 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Clark": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:55:59.497Z",
+      "jobs_found": 10,
+      "note": "10 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Dominion Dynamics": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:55:59.885Z",
+      "jobs_found": 23,
+      "note": "23 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Probook": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:00.274Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Simile": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:00.592Z",
+      "jobs_found": 18,
+      "note": "18 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Runlayer": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:00.915Z",
+      "jobs_found": 19,
+      "note": "19 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Endra": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:01.236Z",
+      "jobs_found": 20,
+      "note": "20 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Act": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:07.210Z",
+      "jobs_found": 200,
+      "note": "200 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Orion Sleep": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:02.014Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Conversion": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:02.403Z",
+      "jobs_found": 13,
+      "note": "13 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Telepatia": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:02.722Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Prosper AI": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:03.042Z",
+      "jobs_found": 16,
+      "note": "16 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Tessera Labs": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:03.364Z",
+      "jobs_found": 35,
+      "note": "35 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Heaviside Industries": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:03.695Z",
+      "jobs_found": 20,
+      "note": "20 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Applied Compute": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:04.132Z",
+      "jobs_found": 23,
+      "note": "23 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Norm Law": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:04.456Z",
+      "jobs_found": 12,
+      "note": "12 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Arena": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:04.849Z",
+      "jobs_found": 22,
+      "note": "22 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Fluidstack": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:05.174Z",
+      "jobs_found": 200,
+      "note": "200 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Skild AI": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:05.551Z",
+      "jobs_found": 55,
+      "note": "55 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Chaos Industries": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:05.978Z",
+      "jobs_found": 181,
+      "note": "181 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Paytm": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:06.401Z",
+      "jobs_found": 189,
+      "note": "189 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Ebury": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:07.644Z",
+      "jobs_found": 180,
+      "note": "180 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Aleph": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:08.075Z",
+      "jobs_found": 21,
+      "note": "21 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "CFO Insights": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:08.396Z",
+      "jobs_found": 200,
+      "note": "200 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Castrol": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:08.852Z",
+      "jobs_found": 143,
+      "note": "143 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Enpal": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:09.250Z",
+      "jobs_found": 196,
+      "note": "196 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Pennylane": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:09.679Z",
+      "jobs_found": 200,
+      "note": "200 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Bybit": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:10.070Z",
+      "jobs_found": 158,
+      "note": "158 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Private Equity Insights": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:10.483Z",
+      "jobs_found": 200,
+      "note": "200 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "SiTime": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:11.077Z",
+      "jobs_found": 200,
+      "note": "200 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Clera": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:11.500Z",
+      "jobs_found": 200,
+      "note": "200 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Appinio": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:11.919Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "CivicActions": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:12.264Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Heetch": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:12.610Z",
+      "jobs_found": 30,
+      "note": "30 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "InfluxData": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:16.316Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Kaggle": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:16.648Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Lifen": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:17.073Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Medium": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:17.463Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Muck Rack": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:17.810Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "SmugMug": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:18.225Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Stack Exchange": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:18.646Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Stencil": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:18.985Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Teravision Technologies": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:19.405Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "XP Inc": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:19.752Z",
+      "jobs_found": 106,
+      "note": "106 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "ARK": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:20.154Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Comet": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:20.563Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "AlphaSights": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:20.951Z",
+      "jobs_found": 68,
+      "note": "68 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "FLIP": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:21.311Z",
+      "jobs_found": 15,
+      "note": "15 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Intercom": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:21.668Z",
+      "jobs_found": 136,
+      "note": "136 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Rack Space": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:22.064Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Sticker Mule": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:23.108Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Udacity": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:23.585Z",
+      "jobs_found": 13,
+      "note": "13 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Andela": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:23.937Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Censys": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:24.255Z",
+      "jobs_found": 18,
+      "note": "18 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "SOCI": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:24.609Z",
+      "jobs_found": 15,
+      "note": "15 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Karbon": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:24.957Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Ashby": {
+      "status": "failed",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:25.303Z",
+      "jobs_found": 0,
+      "note": "board not found via public API (HTTP 404 — board not found at api.ashbyhq.com) — check the careers URL"
+    },
+    "Boulevard": {
+      "status": "done",
+      "run_id": "api-48667304905",
+      "fetched_at": "2026-12-10T22:56:25.708Z",
+      "jobs_found": 12,
+      "note": "12 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Butterball": {
+      "status": "done",
+      "run_id": "48667304905",
+      "fetched_at": "2026-12-10T22:56:53.232Z",
+      "jobs_found": 35,
+      "note": "35 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "CACI International": {
+      "status": "done",
+      "run_id": "48667304905",
+      "fetched_at": "2026-12-10T22:57:06.226Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Cargill": {
+      "status": "done",
+      "run_id": "48667304905",
+      "fetched_at": "2026-12-10T22:57:13.994Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Cartier": {
+      "status": "done",
+      "run_id": "48667304905",
+      "fetched_at": "2026-12-10T22:57:21.798Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "CBRE Group (Digital & Technology)": {
+      "status": "done",
+      "run_id": "48667304905",
+      "fetched_at": "2026-12-10T22:57:28.922Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Cencora (AmerisourceBergen IT)": {
+      "status": "done",
+      "run_id": "48667304905",
+      "fetched_at": "2026-12-10T22:57:37.743Z",
+      "jobs_found": 39,
+      "note": "39 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "CenterPoint Energy": {
+      "status": "done",
+      "run_id": "48667304905",
+      "fetched_at": "2026-12-10T22:57:48.773Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Chevron (Information Technology)": {
+      "status": "done",
+      "run_id": "48667304905",
+      "fetched_at": "2026-12-10T22:57:57.130Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Chewy (Technology)": {
+      "status": "done",
+      "run_id": "48667304905",
+      "fetched_at": "2026-12-10T22:58:05.633Z",
+      "jobs_found": 88,
+      "note": "88 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Chobani": {
+      "status": "done",
+      "run_id": "48667304905",
+      "fetched_at": "2026-12-10T22:58:14.523Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Chubb (Technology)": {
+      "status": "done",
+      "run_id": "48667304905",
+      "fetched_at": "2026-12-10T22:58:23.082Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Cintas": {
+      "status": "done",
+      "run_id": "48667304905",
+      "fetched_at": "2026-12-10T22:58:32.050Z",
+      "jobs_found": 23,
+      "note": "23 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Clarivate": {
+      "status": "done",
+      "run_id": "48667304905",
+      "fetched_at": "2026-12-10T22:58:42.934Z",
+      "jobs_found": 17,
+      "note": "17 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Canadian National (CN)": {
+      "status": "done",
+      "run_id": "48667304905",
+      "fetched_at": "2026-12-10T22:58:50.456Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "CNO Financial Group": {
+      "status": "done",
+      "run_id": "48667304905",
+      "fetched_at": "2026-12-10T22:58:58.383Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "College Board": {
+      "status": "done",
+      "run_id": "48667304905",
+      "fetched_at": "2026-12-10T22:59:05.779Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Coloplast": {
+      "status": "done",
+      "run_id": "48667304905",
+      "fetched_at": "2026-12-10T22:59:13.373Z",
+      "jobs_found": 22,
+      "note": "22 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Conduent": {
+      "status": "done",
+      "run_id": "48667304905",
+      "fetched_at": "2026-12-10T22:59:26.642Z",
+      "jobs_found": 27,
+      "note": "27 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Confluent": {
+      "status": "done",
+      "run_id": "48667304905",
+      "fetched_at": "2026-12-10T22:59:36.035Z",
+      "jobs_found": 22,
+      "note": "22 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "ConocoPhillips (Information Technology)": {
+      "status": "done",
+      "run_id": "48667304905",
+      "fetched_at": "2026-12-10T22:59:51.893Z",
+      "jobs_found": 29,
+      "note": "29 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Core-Mark Holding Company": {
+      "status": "done",
+      "run_id": "48667304905",
+      "fetched_at": "2026-12-10T23:00:00.334Z",
+      "jobs_found": 8,
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Corewell Health": {
+      "status": "done",
+      "run_id": "48667304905",
+      "fetched_at": "2026-12-10T23:00:14.832Z",
+      "jobs_found": 28,
+      "note": "28 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Coty": {
+      "status": "done",
+      "run_id": "48667304905",
+      "fetched_at": "2026-12-10T23:00:23.191Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Crowe": {
+      "status": "done",
+      "run_id": "48667304905",
+      "fetched_at": "2026-12-10T23:00:32.701Z",
+      "jobs_found": 31,
+      "note": "31 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "CSAA Insurance Group": {
+      "status": "done",
+      "run_id": "48667304905",
+      "fetched_at": "2026-12-10T23:00:40.933Z",
+      "jobs_found": 15,
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-07T13:13:21.917Z",
+  "updated_at": "2026-12-10T23:00:53.221Z",
   "version": 1
 }
