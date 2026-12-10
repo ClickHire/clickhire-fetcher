@@ -1,14 +1,21 @@
 name: ClickHire fetcher
 
-# Runs the browser worker: visits the next batch of queued company careers
-# pages with real Chromium, extracts candidate job postings, and commits the
-# results + progress back to this repo. Fetching only — never applies to jobs.
+# Runs the fetcher in two steps:
+#   1. API fast lane (worker/fetch-api.mjs): every queued company on a
+#      Greenhouse / Ashby / Lever board is read from that board's public
+#      job-board API — sub-second per company, no browser. It marks those
+#      targets in queue/progress.json, so step 2 never double-fetches them.
+#   2. Browser worker (worker/fetch.mjs): the next batch of remaining
+#      queued targets, visited with real Chromium.
+# Both steps write results/*.json and update queue/progress.json; the run
+# commits both back to this repo. Fetching only — never applies to jobs.
 
 on:
   workflow_dispatch: {}
   schedule:
-    # Every 6 hours. 4 runs a day x ~25 targets keeps the whole 2,766-company
-    # list moving without ever approaching the free-minutes limits.
+    # Every 6 hours. 4 runs a day x ~25 browser targets (plus the API fast
+    # lane, which covers every Greenhouse/Ashby/Lever target each run) keeps
+    # the whole queue moving without ever approaching the free-minutes limits.
     - cron: "0 */6 * * *"
 
 # Only one run at a time, so two runs can never fetch the same companies.
@@ -36,6 +43,13 @@ jobs:
 
       - name: Install dependencies
         run: npm ci
+
+      - name: Run API fast lane (Greenhouse / Ashby / Lever)
+        # Reads every queued Greenhouse/Ashby/Lever board from its public
+        # job-board API (no browser, no key). Marks those targets in
+        # queue/progress.json first, so the browser step below skips them.
+        # If this step crashes, the browser step still runs and covers them.
+        run: node worker/fetch-api.mjs
 
       - name: Install Chromium
         run: npx playwright install chromium --with-deps
