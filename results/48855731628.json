@@ -1,0 +1,1985 @@
+{
+  "summary": {
+    "run_id": "48855731628",
+    "run_at": "2026-12-11T19:17:22.144Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 23,
+    "needs_review": 2,
+    "failed": 0,
+    "raw_found": 334,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 2338
+  },
+  "results": [
+    {
+      "company": "Jefferson Health",
+      "careers_url": "https://careers.jefferson.edu",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 19,
+      "jobs": [
+        {
+          "title": "Patient Care Tech Brain Injury Unit PT Day ELKINS PARK",
+          "url": "https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/Einstein-60-Township-Line-Road/Patient-Care-Tech-Brain-Injury-Unit-PT-Night-ELKINS-PARK_REQ-0040799-1",
+          "location": null
+        },
+        {
+          "title": "Cybersecurity Intern",
+          "url": "https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/Montgomery-County-PA/Cybersecurity-Intern_REQ-0041970-1",
+          "location": null
+        },
+        {
+          "title": "Patient Services Associate II - Jefferson Center City - Full-Time Days",
+          "url": "https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/Philadelphia-PA/Patient-Services-Associate-II---Jefferson-Center-City---Full-Time-Days_REQ-0041794",
+          "location": null
+        },
+        {
+          "title": "Occupational Therapist II (FT) JMMR Magee",
+          "url": "https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/South-Philadelphia-PA/Occupational-Therapist-II--FT--JMMR-Magee_REQ-0041763-1",
+          "location": null
+        },
+        {
+          "title": "Patient Service Associate I - Part-Time Days (24 hours/week) - Northeast Philadelphia",
+          "url": "https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/Northeast-Philadelphia-PA/Patient-Service-Associate-I---Part-Time-Days--24-hours-week----Northeast-Philadelphia_REQ-0041907",
+          "location": null
+        },
+        {
+          "title": "Security Officer - Full Time Nights Shift - Jefferson Frankford",
+          "url": "https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/Northeast-Philadelphia-PA/Security-Officer---Full-Time-Nights-Shift---Jefferson-Frankford_REQ-0041592-1",
+          "location": null
+        },
+        {
+          "title": "Medical Assistant - Family Medicine Residency Program - Norristown PA",
+          "url": "https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/Montgomery-County-PA/Medical-Assistant---Family-Medicine-Residency-Program---Norristown-PA_REQ-0038190-2",
+          "location": null
+        },
+        {
+          "title": "Throughout LPN Med Surg (Part Time, Evenings) Washington Township, NJ",
+          "url": "https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/Gloucester-County-NJ/Throughout-LPN-Med-Surg--Part-Time--Days--Washington-Township--NJ_REQ-0034775-2",
+          "location": null
+        },
+        {
+          "title": "Medical Assistant - Pain Management - Plymouth Meeting & North Wales, PA",
+          "url": "https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/Philadelphia-PA/Medical-Assistant---Pain-Management---Plymouth-Meeting---North-Wales--PA_REQ-0040679-2",
+          "location": null
+        },
+        {
+          "title": "Patient Services Associate I - Department of Surgery - Full-Time Days",
+          "url": "https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/Philadelphia-PA/Patient-Services-Associate-I---Department-of-Surgery---Full-Time-Days_REQ-0040704",
+          "location": null
+        },
+        {
+          "title": "Patient Services Associate I - Neurosurgery - Abington, PA",
+          "url": "https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/Montgomery-County-PA/Patient-Services-Associate-I---Neurosurgery---Abington--PA_REQ-0041765",
+          "location": null
+        },
+        {
+          "title": "Patient Services Associate II - Kidney Transplant - Full-Time Days",
+          "url": "https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/Philadelphia-PA/Patient-Services-Associate-II---Kidney-Transplant---Full-Time-Days_REQ-0040280",
+          "location": null
+        },
+        {
+          "title": "Patient Services Associate II - Neurology - Meadowbrook - Full-Time Days",
+          "url": "https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/Montgomery-County-PA/Patient-Services-Associate-II---Neurology---Meadowbrook---Full-Time-Days_REQ-0041201",
+          "location": null
+        },
+        {
+          "title": "Radiation Therapist, Per Diem (Day Shift) - EMCP",
+          "url": "https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/Philadelphia-PA/Per-Diem---Radiation-Therapist_REQ-0024078-1",
+          "location": null
+        },
+        {
+          "title": "Radiation Therapist, Per Diem (Day Shift) - EMCP",
+          "url": "https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/Philadelphia-PA/Per-Diem---Radiation-Therapist_REQ-0022064-1",
+          "location": null
+        },
+        {
+          "title": "Surgical Scheduler - Plastic Surgery - Center City Full-Time Days",
+          "url": "https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/Philadelphia-PA/Surgical-Scheduler---Plastic-Surgery---Center-City-Full-Time-Days_REQ-0040932",
+          "location": null
+        },
+        {
+          "title": "Patient Services Associate I - Endocrine Specialists - Horsham, PA",
+          "url": "https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/Montgomery-County-PA/Patient-Services-Associate-I---Endocrine-Specialists---Horsham--PA_REQ-0040544",
+          "location": null
+        },
+        {
+          "title": "Patient Care Technician, Per Diem, Nights, 6p - 6:30a, Med/Surg, Washington Township",
+          "url": "https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/Gloucester-County-NJ/Patient-Care-Technician--Per-Diem--Nights--6p---6-30a--Med-Surg--Washington-Township_REQ-0041001-1",
+          "location": null
+        },
+        {
+          "title": "Physical Therapist (PRN) Jefferson Moss-Magee Rehab, Magee",
+          "url": "https://jeffersonhealth.wd5.myworkdayjobs.com/en-US/ThomasJeffersonExternal/job/Philadelphia-PA/Therapist--Per-Diem_REQ-0040051-1",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T19:13:11.861Z",
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "JetBlue",
+      "careers_url": "https://careers.jetblue.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "View All Jobs",
+          "url": "https://careers.jetblue.com/viewalljobs/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T19:13:26.575Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Johnsonville",
+      "careers_url": "https://careers.johnsonville.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 9,
+      "jobs": [
+        {
+          "title": "Alaark",
+          "url": "https://careers.johnsonville.com/Alaark",
+          "location": null
+        },
+        {
+          "title": "J&F Foods",
+          "url": "https://careers.johnsonville.com/JFFoods",
+          "location": null
+        },
+        {
+          "title": "Johnsonville",
+          "url": "https://careers.johnsonville.com/Johnsonville",
+          "location": null
+        },
+        {
+          "title": "PrimaBaguz",
+          "url": "https://careers.johnsonville.com/PrimaBaguz",
+          "location": null
+        },
+        {
+          "title": "QB Food",
+          "url": "https://careers.johnsonville.com/QBFood",
+          "location": null
+        },
+        {
+          "title": "Salm Partners",
+          "url": "https://careers.johnsonville.com/SalmPartners",
+          "location": null
+        },
+        {
+          "title": "Join Talent Community",
+          "url": "https://careers.johnsonville.com/lp/Default%20Join%20Talent%20Community/580f23dcfbe0830a/",
+          "location": null
+        },
+        {
+          "title": "View All Positions",
+          "url": "https://careers.johnsonville.com/go/View-All-Careers/9498400/",
+          "location": null
+        },
+        {
+          "title": "Join Talent Community",
+          "url": "https://careers.johnsonville.com/lp/Default%20Join%20Talent%20Community/580f23dcfbe0830a",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T19:13:34.470Z",
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Keurig Dr Pepper (IT)",
+      "careers_url": "https://careers.keurigdrpepper.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 15,
+      "jobs": [
+        {
+          "title": "JDE Peet’s",
+          "url": "https://www.jdepeets.com/careers/exploreopportunities/",
+          "location": null
+        },
+        {
+          "title": "All Jobs",
+          "url": "https://careers.keurigdrpepper.com/search-jobs",
+          "location": null
+        },
+        {
+          "title": "Saved Jobs (0)",
+          "url": "https://careers.keurigdrpepper.com/en/saved-jobs",
+          "location": null
+        },
+        {
+          "title": "(opens in new tab)",
+          "url": "https://apply.keurigdrpepper.com/careers/join?hl",
+          "location": null
+        },
+        {
+          "title": "(opens in new tab)",
+          "url": "https://kdrp.eightfold.ai/careerhub",
+          "location": null
+        },
+        {
+          "title": "View 184 Jobs",
+          "url": "https://careers.keurigdrpepper.com/en/merchandising-jobs",
+          "location": null
+        },
+        {
+          "title": "View 72 Jobs",
+          "url": "https://careers.keurigdrpepper.com/warehouse-jobs",
+          "location": null
+        },
+        {
+          "title": "View 133 Jobs",
+          "url": "https://careers.keurigdrpepper.com/supply-chain-jobs",
+          "location": null
+        },
+        {
+          "title": "View 55 Jobs",
+          "url": "https://careers.keurigdrpepper.com/driver-jobs",
+          "location": null
+        },
+        {
+          "title": "View 104 Jobs",
+          "url": "https://careers.keurigdrpepper.com/sales-jobs",
+          "location": null
+        },
+        {
+          "title": "View 26 Jobs",
+          "url": "https://careers.keurigdrpepper.com/technology-jobs",
+          "location": null
+        },
+        {
+          "title": "View 181 Jobs",
+          "url": "https://careers.keurigdrpepper.com/en/corporate-jobs",
+          "location": null
+        },
+        {
+          "title": "Sign up",
+          "url": "https://kdrp.eightfold.ai/careers/join?domain=kdrp.com",
+          "location": null
+        },
+        {
+          "title": "my link text (opens in new window)",
+          "url": "https://tbcdn.talentbrew.com/company/42849/gst_v1_0/pdf/Career_Portal_Privacy_Notice_Dec_2026.pdf",
+          "location": null
+        },
+        {
+          "title": "Sign up",
+          "url": "https://app.eightfold.ai/careers/join?domain=kdrp-sandbox.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T19:13:42.473Z",
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Kinder Morgan",
+      "careers_url": "https://careers.kindermorgan.com/careers-home",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Log back in!",
+          "url": "https://fieldcareers-kindermorgan.icims.com/",
+          "location": null
+        },
+        {
+          "title": "Sign up now",
+          "url": "https://careers.kindermorgan.com/join/talentcommunity/form",
+          "location": null
+        },
+        {
+          "title": "here.",
+          "url": "https://www.kindermorgan.com/Careers/EEO",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T19:13:59.243Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Kraft Heinz (Digital & IT)",
+      "careers_url": "https://careers.kraftheinz.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Early Careers",
+          "url": "https://careers.kraftheinzcompany.com/early-careers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T19:14:07.629Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "L3Harris Technologies",
+      "careers_url": "https://careers.l3harris.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "L3Harris Recruitment Fraud Awareness Message",
+          "url": "https://careers.l3harris.com/en/recruitment-fraud-awareness",
+          "location": null
+        },
+        {
+          "title": "All Jobs",
+          "url": "https://careers.l3harris.com/search-jobs",
+          "location": null
+        },
+        {
+          "title": "Career Development",
+          "url": "https://careers.l3harris.com/culture#career-development",
+          "location": null
+        },
+        {
+          "title": "Remote",
+          "url": "https://careers.l3harris.com/search-jobs/remote",
+          "location": null
+        },
+        {
+          "title": "Search All Jobs In USA",
+          "url": "https://careers.l3harris.com/search-jobs?alp=6252001&alt=2",
+          "location": null
+        },
+        {
+          "title": "View All Jobs",
+          "url": "https://careers.l3harris.com/en/search-jobs",
+          "location": null
+        },
+        {
+          "title": "Specialist, Systems Engineer (L3) 1 1",
+          "url": "https://careers.l3harris.com/en/job/salt-lake-city/specialist-systems-engineer-l3-1-1/4832/104479943984",
+          "location": null
+        },
+        {
+          "title": "Supervisor, Operations Management",
+          "url": "https://careers.l3harris.com/en/job/salt-lake-city/supervisor-operations-management/4832/104352424000",
+          "location": null
+        },
+        {
+          "title": "NDT Level II RT/DR/UT/PT, Quality Engineering",
+          "url": "https://careers.l3harris.com/en/job/canoga-park/ndt-level-ii-rt-dr-ut-pt-quality-engineering/4832/103710688352",
+          "location": null
+        },
+        {
+          "title": "Aircraft Maintenance Engineer (AME) - Structures",
+          "url": "https://careers.l3harris.com/en/job/canadian-forces-base-trenton/aircraft-maintenance-engineer-ame-structures/4832/104475270624",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T19:14:14.935Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Lam Research",
+      "careers_url": "https://careers.lamresearch.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 26,
+      "jobs": [
+        {
+          "title": "DASHBOARD",
+          "url": "https://careers.lamresearch.com/careers/dashboard",
+          "location": null
+        },
+        {
+          "title": "PROFILE",
+          "url": "https://careers.lamresearch.com/careers/profile",
+          "location": null
+        },
+        {
+          "title": "JOIN TALENT NETWORK",
+          "url": "https://careers.lamresearch.com/careers/join?domain=lamresearch.com",
+          "location": null
+        },
+        {
+          "title": "Manage",
+          "url": "https://careers.lamresearch.com/careers/settings",
+          "location": null
+        },
+        {
+          "title": "Sr. Mgr, Supply ChainUS-CA-Livermore (1028)Posted an hour ago",
+          "url": "https://careers.lamresearch.com/careers/job/1099557461180",
+          "location": null
+        },
+        {
+          "title": "Mechanical Engineer 3US-CA-Fremont (1003)Posted an hour ago",
+          "url": "https://careers.lamresearch.com/careers/job/1099557067733",
+          "location": null
+        },
+        {
+          "title": "Mechanical Engineer 4US-CA-Fremont (1003)Posted an hour ago",
+          "url": "https://careers.lamresearch.com/careers/job/1099556358581",
+          "location": null
+        },
+        {
+          "title": "Mechanical Engineer 5US-CA-Fremont (1003)Posted an hour ago",
+          "url": "https://careers.lamresearch.com/careers/job/1099557060757",
+          "location": null
+        },
+        {
+          "title": "Process Engineer 3US-OR-Tualatin (1034)Posted 2 hours ago",
+          "url": "https://careers.lamresearch.com/careers/job/1099556609190",
+          "location": null
+        },
+        {
+          "title": "Program/Project Manager 4MY-Batu Kawan [2700] (2703)Posted 8 hours ago",
+          "url": "https://careers.lamresearch.com/careers/job/1099556364144",
+          "location": null
+        },
+        {
+          "title": "Mechanical Engineer 3IN-Bangalore (3811)Posted 8 hours ago",
+          "url": "https://careers.lamresearch.com/careers/job/1099556028239",
+          "location": null
+        },
+        {
+          "title": "Product Support Engineer 3CN-Dalian-03 (3469)Posted 10 hours ago",
+          "url": "https://careers.lamresearch.com/careers/job/1099557535919",
+          "location": null
+        },
+        {
+          "title": "[화성] 물류/자재관리 사원 (신입, 지게차 우대)KR-Hwaseong-04 (3816)Posted 10 hours ago",
+          "url": "https://careers.lamresearch.com/careers/job/1099557663310",
+          "location": null
+        },
+        {
+          "title": "Shift Technical Instructor 1MY-LMM KM [3620] (3832)Posted 11 hours ago",
+          "url": "https://careers.lamresearch.com/careers/job/1099554812860",
+          "location": null
+        },
+        {
+          "title": "Apply now",
+          "url": "https://careers.lamresearch.com/careers/apply?pid=1099557461180",
+          "location": null
+        },
+        {
+          "title": "Mgr, Supply ChainKR-Osan-04 (3815)Posted 12 days ago",
+          "url": "https://careers.lamresearch.com/careers/job/1099556945734",
+          "location": null
+        },
+        {
+          "title": "Mgr, Supply ChainMY-Batu Kawan [2700] (2703)Company PriorityPosted 6 months ago",
+          "url": "https://careers.lamresearch.com/careers/job/1099553938544",
+          "location": null
+        },
+        {
+          "title": "Supply Chain Business Mgr 4MY-Batu Kawan [2700] (2703)Company PriorityPosted 5 months ago",
+          "url": "https://careers.lamresearch.com/careers/job/1099553928948",
+          "location": null
+        },
+        {
+          "title": "Supply Chain Business Mgr 4KR-Osan-04 (3815)Posted a month ago",
+          "url": "https://careers.lamresearch.com/careers/job/1099556748139",
+          "location": null
+        },
+        {
+          "title": "Supply Chain Business Mgr 3KR-Osan-04 (3815)Posted 25 days ago",
+          "url": "https://careers.lamresearch.com/careers/job/1099557056986",
+          "location": null
+        },
+        {
+          "title": "Supply Chain Business Mgr, LeadIN-Bangalore (3811)Posted 4 months ago",
+          "url": "https://careers.lamresearch.com/careers/job/1099542550445",
+          "location": null
+        },
+        {
+          "title": "Supply Chain Business Mgr 4IN-Bangalore (3811)Posted 8 days ago",
+          "url": "https://careers.lamresearch.com/careers/job/1099557254295",
+          "location": null
+        },
+        {
+          "title": "Supply Chain Business Mgr 5US-OR-Tualatin (1034)Posted 2 months ago",
+          "url": "https://careers.lamresearch.com/careers/job/1099556068288",
+          "location": null
+        },
+        {
+          "title": "Supply Chain Business Mgr 5MY-Batu Kawan [2700] (2703)Posted 4 months ago",
+          "url": "https://careers.lamresearch.com/careers/job/1099554929112",
+          "location": null
+        },
+        {
+          "title": "Supply Chain Business Mgr 5KR-Osan-04 (3815)Posted a month ago",
+          "url": "https://careers.lamresearch.com/careers/job/1099556960287",
+          "location": null
+        },
+        {
+          "title": "Tracker Details",
+          "url": "https://tdp.trustarc.com/?cmId=lw9wao&seedUrl=https%3A%2F%2Fcareers.lamresearch.com%2F&locale=en",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T19:14:22.593Z",
+      "note": "26 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Leprino Foods",
+      "careers_url": "https://careers.leprino.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "OUR CULTURE",
+          "url": "https://www.leprino.com/careers/culture",
+          "location": null
+        },
+        {
+          "title": "DIVERSITY AND INCLUSION",
+          "url": "https://www.leprino.com/careers/diversity-and-inclusion",
+          "location": null
+        },
+        {
+          "title": "ENGAGE & DEVELOP",
+          "url": "https://www.leprino.com/careers/engage-and-develop",
+          "location": null
+        },
+        {
+          "title": "MANUFACTURING CAREERS",
+          "url": "https://www.leprino.com/manufacturing-careers",
+          "location": null
+        },
+        {
+          "title": "CORPORATE CAREERS",
+          "url": "https://www.leprino.com/corporate-careers",
+          "location": null
+        },
+        {
+          "title": "TRAINEE CAREERS",
+          "url": "https://www.leprino.com/trainee-careers",
+          "location": null
+        },
+        {
+          "title": "English (United States)",
+          "url": "https://careers.leprino.com/?locale=en_US",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T19:14:30.040Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Lidl",
+      "careers_url": "https://careers.lidl.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Job Search",
+          "url": "https://careers.lidl.com/job-search",
+          "location": null
+        },
+        {
+          "title": "Login",
+          "url": "https://career5.successfactors.eu/career?company=lidlstiftuP2&lang=en_US&requestParams=&navBarLevel=MY_PROFILE&rcm_site_locale=en_US&brandUrl=US",
+          "location": null
+        },
+        {
+          "title": "International Careers",
+          "url": "https://careers.lidl/",
+          "location": null
+        },
+        {
+          "title": "International Locations",
+          "url": "https://www.careers.lidl/index-en.html",
+          "location": null
+        },
+        {
+          "title": "Facebook",
+          "url": "https://www.facebook.com/lidluscareers",
+          "location": null
+        },
+        {
+          "title": "privacy policy",
+          "url": "https://careers.lidl.com/footer/privacy-policy",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T19:14:41.680Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "LinkedIn (Microsoft)",
+      "careers_url": "https://careers.linkedin.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 34,
+      "jobs": [
+        {
+          "title": "Why LinkedIn",
+          "url": "https://careers.linkedin.com/WhyLinkedIn",
+          "location": null
+        },
+        {
+          "title": "Culture and Valuesopens in a new tab",
+          "url": "https://careers.linkedin.com/culture-and-values",
+          "location": null
+        },
+        {
+          "title": "Benefitsopens in a new tab",
+          "url": "https://careers.linkedin.com/benefits",
+          "location": null
+        },
+        {
+          "title": "Belonging at LinkedInopens in a new tab",
+          "url": "https://careers.linkedin.com/belonging",
+          "location": null
+        },
+        {
+          "title": "How We Hire",
+          "url": "https://careers.linkedin.com/Howwehire",
+          "location": null
+        },
+        {
+          "title": "Teams",
+          "url": "https://careers.linkedin.com/Teams",
+          "location": null
+        },
+        {
+          "title": "Locationsopens in a new tab",
+          "url": "https://careers.linkedin.com/Locations",
+          "location": null
+        },
+        {
+          "title": "Resourcesopens in a new tab",
+          "url": "https://careers.linkedin.com/ResourceLibrary",
+          "location": null
+        },
+        {
+          "title": "Pathways & Programs",
+          "url": "https://careers.linkedin.com/pathways-programs",
+          "location": null
+        },
+        {
+          "title": "Internship Opportunitiesopens in a new tab",
+          "url": "https://careers.linkedin.com/pathways-programs/internships",
+          "location": null
+        },
+        {
+          "title": "Learn more opens in a new tab",
+          "url": "https://www.linkedin.com/blog/engineering/ai/building-the-next-generation-of-job-search-at-linkedin?src=direct%2Fnone&veh=direct%2Fnone",
+          "location": null
+        },
+        {
+          "title": "Learn more opens in a new tab",
+          "url": "https://www.linkedin.com/posts/linkedinlife_design-with-a-purpose-linkedin-life-activity-7354163849429671936-Hdhu?rcm=ACoAAAQjS4sBzi8qy6bX-qQUM_SJOBlgPCgcKj8&src=direct%2Fnone&veh=direct%2Fnone",
+          "location": null
+        },
+        {
+          "title": "Learn more opens in a new tab",
+          "url": "https://www.linkedin.com/posts/linkedinlife_person-behind-the-product-deepak-kumar-activity-7333870462562689026-Q0PP/?rcm=ACoAAAQjS4sBzi8qy6bX-qQUM_SJOBlgPCgcKj8&src=direct%2Fnone&veh=direct%2Fnone",
+          "location": null
+        },
+        {
+          "title": "Meet the LinkedIn ERGs",
+          "url": "https://careers.linkedin.com/belonging/employee-resource-groups",
+          "location": null
+        },
+        {
+          "title": "Marketing & Strategy",
+          "url": "https://careers.linkedin.com/Teams/marketing",
+          "location": null
+        },
+        {
+          "title": "Customer Support",
+          "url": "https://careers.linkedin.com/Teams/CustomerSupport",
+          "location": null
+        },
+        {
+          "title": "Engineering",
+          "url": "https://careers.linkedin.com/Teams/Engineering",
+          "location": null
+        },
+        {
+          "title": "Product",
+          "url": "https://careers.linkedin.com/Teams/ProductandDesign",
+          "location": null
+        },
+        {
+          "title": "Sales",
+          "url": "https://careers.linkedin.com/Teams/Sales",
+          "location": null
+        },
+        {
+          "title": "Global Talent",
+          "url": "https://careers.linkedin.com/Teams/HRRecruiting",
+          "location": null
+        },
+        {
+          "title": "Legal & Public Policy",
+          "url": "https://careers.linkedin.com/Teams/legal",
+          "location": null
+        },
+        {
+          "title": "Finance",
+          "url": "https://careers.linkedin.com/Teams/finance-ops",
+          "location": null
+        },
+        {
+          "title": "Other Roles",
+          "url": "https://careers.linkedin.com/Teams/BusinessOperations",
+          "location": null
+        },
+        {
+          "title": "Americas",
+          "url": "https://careers.linkedin.com/Locations#0",
+          "location": null
+        },
+        {
+          "title": "Europe & Middle East",
+          "url": "https://careers.linkedin.com/Locations#1",
+          "location": null
+        },
+        {
+          "title": "Asia Pacific",
+          "url": "https://careers.linkedin.com/Locations#2",
+          "location": null
+        },
+        {
+          "title": "Sunnyvale",
+          "url": "https://careers.linkedin.com/Locations/SunnyvaleHQ",
+          "location": null
+        },
+        {
+          "title": "Open rolesopens in a new tab",
+          "url": "https://www.linkedin.com/jobs/search/?f_C=1337%2C9202023%2C2561065%2C2587638%2C290903%2C39939&geoId=104119503&location=Sunnyvale%2C+California%2C+United+States&sortBy=R&src=direct%2Fnone&veh=direct%2Fnone",
+          "location": null
+        },
+        {
+          "title": "Dublin",
+          "url": "https://careers.linkedin.com/Locations/Dublin",
+          "location": null
+        },
+        {
+          "title": "Open rolesopens in a new tab",
+          "url": "https://www.linkedin.com/jobs/search/?f_C=1337%2C9202023%2C2561065%2C2587638%2C290903%2C39939&geoId=105178154&location=Dublin%2C+County+Dublin%2C+Ireland&sortBy=R&src=direct%2Fnone&veh=direct%2Fnone",
+          "location": null
+        },
+        {
+          "title": "Chicago",
+          "url": "https://careers.linkedin.com/Locations/Chicago",
+          "location": null
+        },
+        {
+          "title": "Open rolesopens in a new tab",
+          "url": "https://www.linkedin.com/jobs/search/?f_C=1337%2C9202023%2C2561065%2C2587638%2C290903%2C39939&geoId=90000014&location=Greater+Chicago+Area&sortBy=R&src=direct%2Fnone&veh=direct%2Fnone",
+          "location": null
+        },
+        {
+          "title": "Bangalore",
+          "url": "https://careers.linkedin.com/Locations/Bangalore",
+          "location": null
+        },
+        {
+          "title": "Open rolesopens in a new tab",
+          "url": "https://www.linkedin.com/jobs/search/?f_C=1337%2C9202023%2C2561065%2C2587638%2C290903%2C39939&geoId=90009633&location=Greater+Bengaluru+Area&sortBy=R&src=direct%2Fnone&veh=direct%2Fnone",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T19:14:49.342Z",
+      "note": "34 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "L'Oréal USA",
+      "careers_url": "https://careers.loreal.com/en/location/united-states-jobs/3456/6252001/2/4",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 32,
+      "jobs": [
+        {
+          "title": "Commerce",
+          "url": "https://careers.loreal.com/en/commercial-careers",
+          "location": null
+        },
+        {
+          "title": "Corporate Affairs & Engagement",
+          "url": "https://careers.loreal.com/en/corporate-and-engagement-careers",
+          "location": null
+        },
+        {
+          "title": "Medical & Aesthetics",
+          "url": "https://careers.loreal.com/en/medical-career",
+          "location": null
+        },
+        {
+          "title": "Digital Marketing",
+          "url": "https://careers.loreal.com/en/digital-ecommerce-career",
+          "location": null
+        },
+        {
+          "title": "Research & Innovation",
+          "url": "https://careers.loreal.com/en/research-innovation-careers",
+          "location": null
+        },
+        {
+          "title": "Tech & Data",
+          "url": "https://careers.loreal.com/en/tech-careers",
+          "location": null
+        },
+        {
+          "title": "Finance & Legal",
+          "url": "https://careers.loreal.com/en/finance-and-legal-careers",
+          "location": null
+        },
+        {
+          "title": "Human Relations",
+          "url": "https://careers.loreal.com/en/human-relations-careers",
+          "location": null
+        },
+        {
+          "title": "Français Français",
+          "url": "https://careers.loreal.com/fr/lieu/united-states-jobs/3456/6252001/2/4",
+          "location": null
+        },
+        {
+          "title": "Deutsch Deutsch",
+          "url": "https://careers.loreal.com/de/l%C3%A4nderauswahl/united-states-jobs/3456/6252001/2/4",
+          "location": null
+        },
+        {
+          "title": "Español Español",
+          "url": "https://careers.loreal.com/es/ubicaci%C3%B3n/united-states-jobs/3456/6252001/2/4",
+          "location": null
+        },
+        {
+          "title": "Português Português",
+          "url": "https://careers.loreal.com/pt-pt/localiza%C3%A7%C3%A3o/united-states-jobs/3456/6252001/2/4",
+          "location": null
+        },
+        {
+          "title": "Saved jobs 0",
+          "url": "https://careers.loreal.com/en/saved-jobs",
+          "location": null
+        },
+        {
+          "title": "Reset search",
+          "url": "https://careers.loreal.com/en/search-jobs",
+          "location": null
+        },
+        {
+          "title": "Manager, Facial Skincare & Acne, LDB Category Development New York, NY, United States",
+          "url": "https://careers.loreal.com/en/job/new-york/manager-facial-skincare-and-acne-ldb-category-development/3456/47604170176",
+          "location": null
+        },
+        {
+          "title": "Salon Business Partner - South DFW Dallas, TX, United States",
+          "url": "https://careers.loreal.com/en/job/dallas/salon-business-partner-south-dfw/3456/44367906496",
+          "location": null
+        },
+        {
+          "title": "Director - Regional Sales Street R5 Nashville, TN, United States",
+          "url": "https://careers.loreal.com/en/job/nashville/director-regional-sales-street-r5/3456/39132285824",
+          "location": null
+        },
+        {
+          "title": "Salon Bus Partner - Maryland Baltimore, MD, United States",
+          "url": "https://careers.loreal.com/en/job/baltimore/salon-bus-partner-maryland/3456/42699995776",
+          "location": null
+        },
+        {
+          "title": "RGM Pricing Manager New York, NY, United States",
+          "url": "https://careers.loreal.com/en/job/new-york/rgm-pricing-manager/3456/47581107008",
+          "location": null
+        },
+        {
+          "title": "eRetail Manager – Luxe Division New York, NY, United States",
+          "url": "https://careers.loreal.com/en/job/new-york/eretail-manager-luxe-division/3456/46889483136",
+          "location": null
+        },
+        {
+          "title": "Retail Key Holder PT IN Plainfield 2401 Plainfield, IN, United States",
+          "url": "https://careers.loreal.com/en/job/plainfield/retail-key-holder-pt-in-plainfield-2401/3456/47575763200",
+          "location": null
+        },
+        {
+          "title": "Manager, Project Engineering, Sustainability, L'Oreal Operations Somerset, NJ, United States",
+          "url": "https://careers.loreal.com/en/job/somerset/manager-project-engineering-sustainability-l-oreal-operations/3456/47575761664",
+          "location": null
+        },
+        {
+          "title": "Retail Consultant | Aesop Fillmore | Part Time San Francisco, CA, United States",
+          "url": "https://careers.loreal.com/en/job/san-francisco/retail-consultant-aesop-fillmore-part-time/3456/47575761472",
+          "location": null
+        },
+        {
+          "title": "Manager, Package Design - Kiehl's US New York, NY, United States",
+          "url": "https://careers.loreal.com/en/job/new-york/manager-package-design-kiehl-s-us/3456/47575760320",
+          "location": null
+        },
+        {
+          "title": "Retail Key Holder PT Plano, TX, United States",
+          "url": "https://careers.loreal.com/en/job/plano/retail-key-holder-pt/3456/47575758272",
+          "location": null
+        },
+        {
+          "title": "Senior Industrial Engineer, Physical Flows, L'Oreal Operations Streetsboro, OH, United States",
+          "url": "https://careers.loreal.com/en/job/streetsboro/senior-industrial-engineer-physical-flows-l-oreal-operations/3456/46624240128",
+          "location": null
+        },
+        {
+          "title": "Retail Key Holder PT Groton, CT, United States",
+          "url": "https://careers.loreal.com/en/job/groton/retail-key-holder-pt/3456/42699996288",
+          "location": null
+        },
+        {
+          "title": "Maintenance Mechanic - Packaging (All shifts) Florence, KY, United States",
+          "url": "https://careers.loreal.com/en/job/florence/maintenance-mechanic-packaging-all-shifts/3456/42699966656",
+          "location": null
+        },
+        {
+          "title": "Previous",
+          "url": "https://careers.loreal.com/en/location/united-states-jobs/3456/6252001/2/5",
+          "location": null
+        },
+        {
+          "title": "Next",
+          "url": "https://careers.loreal.com/en/location/united-states-jobs/3456/6252001/2/7",
+          "location": null
+        },
+        {
+          "title": ", opens in a new tab",
+          "url": "https://careers.loreal.com/en_US/content/PrivacyPolicy#",
+          "location": null
+        },
+        {
+          "title": "More information about your privacy, opens in a new tab",
+          "url": "https://careers.loreal.com/fr_FR/content/PrivacyPolicy",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T19:14:57.192Z",
+      "note": "32 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Manulife",
+      "careers_url": "https://careers.manulife.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 21,
+      "jobs": [
+        {
+          "title": "Cookie Settings",
+          "url": "https://careers.manulife.com/global/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.manulife.com/global/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Culture",
+          "url": "https://careers.manulife.com/global/en/culture",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://careers.manulife.com/global/en/benefits",
+          "location": null
+        },
+        {
+          "title": "Inclusion",
+          "url": "https://careers.manulife.com/global/en/inclusion",
+          "location": null
+        },
+        {
+          "title": "About us",
+          "url": "https://careers.manulife.com/global/en/about-us",
+          "location": null
+        },
+        {
+          "title": "North America",
+          "url": "https://careers.manulife.com/global/en/north-america",
+          "location": null
+        },
+        {
+          "title": "Asia",
+          "url": "https://careers.manulife.com/global/en/asia",
+          "location": null
+        },
+        {
+          "title": "Europe & beyond",
+          "url": "https://careers.manulife.com/global/en/europe-beyond",
+          "location": null
+        },
+        {
+          "title": "Our Teams",
+          "url": "https://careers.manulife.com/global/en/our-teams",
+          "location": null
+        },
+        {
+          "title": "Students",
+          "url": "https://careers.manulife.com/global/en/students",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://careers.manulife.com/global/en/search-results",
+          "location": null
+        },
+        {
+          "title": "(Assistant) Manager, Client Liaison Team",
+          "url": "https://careers.manulife.com/global/en/job/JR26040754/-Assistant-Manager-Client-Liaison-Team",
+          "location": null
+        },
+        {
+          "title": "Apply Now (Assistant) Manager, Client Liaison Team",
+          "url": "https://careers.manulife.com/global/en/apply?jobSeqNo=MFZMFIUSJR26040754EXTERNALENGLOBAL",
+          "location": null
+        },
+        {
+          "title": "Business Intelligence Developer",
+          "url": "https://careers.manulife.com/global/en/job/JR26040097/Business-Intelligence-Developer",
+          "location": null
+        },
+        {
+          "title": "Apply Now Business Intelligence Developer",
+          "url": "https://careers.manulife.com/global/en/apply?jobSeqNo=MFZMFIUSJR26040097EXTERNALENGLOBAL",
+          "location": null
+        },
+        {
+          "title": "Security Engineer",
+          "url": "https://careers.manulife.com/global/en/job/JR26051686/Security-Engineer",
+          "location": null
+        },
+        {
+          "title": "Apply Now Security Engineer",
+          "url": "https://careers.manulife.com/global/en/apply?jobSeqNo=MFZMFIUSJR26051686EXTERNALENGLOBAL",
+          "location": null
+        },
+        {
+          "title": "Transcript",
+          "url": "https://assets.phenompeople.com/CareerConnectResources/prod/PMCNUS/documents/W3C_INTRO_SFHI1-1688724067716.pdf",
+          "location": null
+        },
+        {
+          "title": "Sign up Want to stay in touch? Join our Talent Community to hear about our latest opportunities.",
+          "url": "https://careers.manulife.com/global/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "Personal Information Collection Statement",
+          "url": "https://careers.manulife.com/global/en/emailpersonalinfo",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T19:15:13.476Z",
+      "note": "21 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Marriott International (Global Technology)",
+      "careers_url": "https://careers.marriott.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "Career Journeys",
+          "url": "https://careers.marriott.com/career-journeys/",
+          "location": null
+        },
+        {
+          "title": "Hotel Jobs",
+          "url": "https://careers.marriott.com/career-journeys/hotel/",
+          "location": null
+        },
+        {
+          "title": "Corporate Jobs",
+          "url": "https://careers.marriott.com/career-journeys/corporate/",
+          "location": null
+        },
+        {
+          "title": "Flex Talent Solutions",
+          "url": "https://careers.marriott.com/career-journeys/flex-talent-solutions/",
+          "location": null
+        },
+        {
+          "title": "Early Careers",
+          "url": "https://careers.marriott.com/career-journeys/early-careers/",
+          "location": null
+        },
+        {
+          "title": "(opens in new window)",
+          "url": "https://careers.lefayresorts.com/en/",
+          "location": null
+        },
+        {
+          "title": "Visa Programs information",
+          "url": "https://careers.marriott.com/career-journeys/visa/",
+          "location": null
+        },
+        {
+          "title": "Marriott Jobs and Careers on Facebook",
+          "url": "https://www.facebook.com/marriottjobsandcareers",
+          "location": null
+        },
+        {
+          "title": "Marriott Careers on Instagram",
+          "url": "https://www.instagram.com/marriottcareers/",
+          "location": null
+        },
+        {
+          "title": "Marriott Jobs on YouTube",
+          "url": "https://www.youtube.com/user/MarriottJobs",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T19:15:21.521Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Mars Inc.",
+      "careers_url": "https://careers.mars.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 25,
+      "jobs": [
+        {
+          "title": "Company Logo",
+          "url": "https://careers.mars.com/us/en/",
+          "location": null
+        },
+        {
+          "title": "Experienced Professionals",
+          "url": "https://careers.mars.com/us/en/experienced-professionals",
+          "location": null
+        },
+        {
+          "title": "Students & Graduates",
+          "url": "https://careers.mars.com/us/en/students-graduates",
+          "location": null
+        },
+        {
+          "title": "Careers in Tech",
+          "url": "https://careers.mars.com/us/en/technology",
+          "location": null
+        },
+        {
+          "title": "Careers in Supply",
+          "url": "https://careers.mars.com/us/en/supply",
+          "location": null
+        },
+        {
+          "title": "Events",
+          "url": "https://careers.mars.com/us/en/events",
+          "location": null
+        },
+        {
+          "title": "Blog",
+          "url": "https://careers.mars.com/us/en/blog",
+          "location": null
+        },
+        {
+          "title": "Mars Petcare",
+          "url": "https://careers.mars.com/us/en/mars-petcare",
+          "location": null
+        },
+        {
+          "title": "Mars Snacking",
+          "url": "https://careers.mars.com/us/en/mars-snacking",
+          "location": null
+        },
+        {
+          "title": "Mars Food and Nutrition",
+          "url": "https://careers.mars.com/us/en/mars-food-and-nutrition",
+          "location": null
+        },
+        {
+          "title": "Mars Global Services",
+          "url": "https://careers.mars.com/us/en/mars-global-services",
+          "location": null
+        },
+        {
+          "title": "Why Join Mars",
+          "url": "https://careers.mars.com/us/en/why-join-mars",
+          "location": null
+        },
+        {
+          "title": "Interviewing At Mars",
+          "url": "https://careers.mars.com/us/en/interviewing-at-mars",
+          "location": null
+        },
+        {
+          "title": "Learning & Growth",
+          "url": "https://careers.mars.com/us/en/learning-development",
+          "location": null
+        },
+        {
+          "title": "Wellness & Benefits",
+          "url": "https://careers.mars.com/us/en/wellness-benefits",
+          "location": null
+        },
+        {
+          "title": "Making A Difference",
+          "url": "https://careers.mars.com/us/en/making-a-difference",
+          "location": null
+        },
+        {
+          "title": "Inclusion and diversity at Mars",
+          "url": "https://careers.mars.com/us/en/inclusion-and-diversity",
+          "location": null
+        },
+        {
+          "title": "Our Awards",
+          "url": "https://careers.mars.com/us/en/ourawards",
+          "location": null
+        },
+        {
+          "title": "About Us",
+          "url": "https://careers.mars.com/us/en/about-us",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://careers.mars.com/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.mars.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "View jobs for legacy Kellanova brands here.",
+          "url": "https://jobs.kellanova.com/go/View-All-Jobs/9476800/",
+          "location": null
+        },
+        {
+          "title": "Transcript",
+          "url": "https://assets.phenompeople.com/CareerConnectResources/prod/PMCNUS/documents/W3C_INTRO_SFHI1-1688724067716.pdf",
+          "location": null
+        },
+        {
+          "title": "joint talent community",
+          "url": "https://careers.mars.com/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "Site Map",
+          "url": "https://careers.mars.com/us/en/sitemap.xml",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T19:15:30.136Z",
+      "note": "25 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Marsh McLennan (Technology)",
+      "careers_url": "https://careers.marshmclennan.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 19,
+      "jobs": [
+        {
+          "title": "Company Logo",
+          "url": "https://careers.marsh.com/global/en/home",
+          "location": null
+        },
+        {
+          "title": "Risk and insurance",
+          "url": "https://careers.marsh.com/global/en/risk-and-insurance",
+          "location": null
+        },
+        {
+          "title": "Reinsurance and capital",
+          "url": "https://careers.marsh.com/global/en/reinsurance-and-capital",
+          "location": null
+        },
+        {
+          "title": "People and investments",
+          "url": "https://careers.marsh.com/global/en/people-and-investments",
+          "location": null
+        },
+        {
+          "title": "Oliver Wyman",
+          "url": "https://careers.marsh.com/global/en/oliver-wyman",
+          "location": null
+        },
+        {
+          "title": "Marsh Agency",
+          "url": "https://careers.marsh.com/global/en/marsh-agency",
+          "location": null
+        },
+        {
+          "title": "Students/Graduates",
+          "url": "https://careers.marsh.com/global/en/student-opportunities",
+          "location": null
+        },
+        {
+          "title": "Culture",
+          "url": "https://careers.marsh.com/global/en/our-culture",
+          "location": null
+        },
+        {
+          "title": "Blog",
+          "url": "https://careers.marsh.com/global/en/blog",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://careers.marsh.com/global/en/search-results",
+          "location": null
+        },
+        {
+          "title": "FAQs",
+          "url": "https://careers.marsh.com/global/en/faqs",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.marsh.com/global/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Oliver Wyman - Actuarial Services - Manager/Senior Manager - Amsterdam",
+          "url": "https://careers.marsh.com/global/en/job/R_202991/Oliver-Wyman-Actuarial-Services-Manager-Senior-Manager-Amsterdam",
+          "location": null
+        },
+        {
+          "title": "Oliver Wyman - Engagement Manager - Mumbai/Gurugram",
+          "url": "https://careers.marsh.com/global/en/job/R_138204/Oliver-Wyman-Engagement-Manager-Mumbai-Gurugram",
+          "location": null
+        },
+        {
+          "title": "Oliver Wyman - Principal - Mumbai/Gurugram",
+          "url": "https://careers.marsh.com/global/en/job/R_153609/Oliver-Wyman-Principal-Mumbai-Gurugram",
+          "location": null
+        },
+        {
+          "title": "Transcript",
+          "url": "https://assets.phenompeople.com/CareerConnectResources/prod/PMCNUS/documents/W3C_INTRO_SFHI1-1688724067716.pdf",
+          "location": null
+        },
+        {
+          "title": "Sign up now",
+          "url": "https://careers.marshmclennan.com/global/en/jointalentcommunity?applyType=JTC",
+          "location": null
+        },
+        {
+          "title": "Privacy notice",
+          "url": "https://careers.marsh.com/global/en/candidate-privacy",
+          "location": null
+        },
+        {
+          "title": "California privacy",
+          "url": "https://careers.marsh.com/global/en/california-privacy-notice",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T19:15:45.994Z",
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "MassMutual (Enterprise Technology)",
+      "careers_url": "https://careers.massmutual.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 16,
+      "jobs": [
+        {
+          "title": "Actuarial",
+          "url": "https://careers.massmutual.com/actuarial-jobs",
+          "location": null
+        },
+        {
+          "title": "Customer Service",
+          "url": "https://careers.massmutual.com/customer-service-jobs",
+          "location": null
+        },
+        {
+          "title": "Corporate Functions",
+          "url": "https://careers.massmutual.com/corporate-function-jobs",
+          "location": null
+        },
+        {
+          "title": "Finance",
+          "url": "https://careers.massmutual.com/finance-jobs",
+          "location": null
+        },
+        {
+          "title": "Investment",
+          "url": "https://careers.massmutual.com/investment-jobs",
+          "location": null
+        },
+        {
+          "title": "Sales",
+          "url": "https://careers.massmutual.com/sales-jobs",
+          "location": null
+        },
+        {
+          "title": "Technology",
+          "url": "https://careers.massmutual.com/technology-jobs",
+          "location": null
+        },
+        {
+          "title": "Underwriting",
+          "url": "https://careers.massmutual.com/underwriting-jobs",
+          "location": null
+        },
+        {
+          "title": "India",
+          "url": "https://careers.massmutualindia.com/",
+          "location": null
+        },
+        {
+          "title": "Romania",
+          "url": "https://careers.massmutualromania.com/",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://careers.massmutual.com/search-jobs",
+          "location": null
+        },
+        {
+          "title": "0 Saved Jobs",
+          "url": "https://careers.massmutual.com/saved-jobs",
+          "location": null
+        },
+        {
+          "title": "Career Growth (PDF) about career growth",
+          "url": "https://tbcdn.talentbrew.com/company/724/gst-v1_0/docs/career-growth.pdf",
+          "location": null
+        },
+        {
+          "title": "Security Operations Center (SOC) analyst Springfield, MA",
+          "url": "https://careers.massmutual.com/job/springfield/security-operations-center-soc-analyst/724/100008892960",
+          "location": null
+        },
+        {
+          "title": "Security Operations Center (SOC) analyst Springfield, MA",
+          "url": "https://careers.massmutual.com/job/springfield/security-operations-center-soc-analyst/724/95294114640",
+          "location": null
+        },
+        {
+          "title": "Investment Accountant - Alternative Investments Boston, MA",
+          "url": "https://careers.massmutual.com/job/boston/investment-accountant-alternative-investments/724/102466652288",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T19:15:54.760Z",
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Maurices",
+      "careers_url": "https://careers.maurices.com/us/en",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 16,
+      "jobs": [
+        {
+          "title": "Company Logo",
+          "url": "https://careers.maurices.com/us/en/",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://careers.maurices.com/us/en/benefits",
+          "location": null
+        },
+        {
+          "title": "Our Heart and Soul",
+          "url": "https://careers.maurices.com/us/en/life-maurices",
+          "location": null
+        },
+        {
+          "title": "Culture In Action",
+          "url": "https://careers.maurices.com/us/en/culture-in-action",
+          "location": null
+        },
+        {
+          "title": "Jointalentcommunity",
+          "url": "https://careers.maurices.com/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.maurices.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Cookie Settings",
+          "url": "https://careers.maurices.com/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Manager in Training",
+          "url": "https://careers.maurices.com/us/en/job/R-151865/Manager-in-Training",
+          "location": null
+        },
+        {
+          "title": "Manager in Training",
+          "url": "https://careers.maurices.com/us/en/job/R-152267/Manager-in-Training",
+          "location": null
+        },
+        {
+          "title": "Manager in Training",
+          "url": "https://careers.maurices.com/us/en/job/R-152611/Manager-in-Training",
+          "location": null
+        },
+        {
+          "title": "Store Positions",
+          "url": "https://careers.maurices.com/us/en/c/stores-jobs",
+          "location": null
+        },
+        {
+          "title": "Corporate Positions",
+          "url": "https://careers.maurices.com/us/en/corporate-jobs",
+          "location": null
+        },
+        {
+          "title": "Technology 3 Jobs",
+          "url": "https://careers.maurices.com/us/en/c/technology-jobs",
+          "location": null
+        },
+        {
+          "title": "Design, Technical Design & Visual 2 Jobs",
+          "url": "https://careers.maurices.com/us/en/c/design-technical-design-visual-jobs",
+          "location": null
+        },
+        {
+          "title": "Finance, Legal & Real Estate 2 Jobs",
+          "url": "https://careers.maurices.com/us/en/c/finance-legal-real-estate-jobs",
+          "location": null
+        },
+        {
+          "title": "Merchandising 1 Job",
+          "url": "https://careers.maurices.com/us/en/c/merchandising-jobs",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T19:16:12.377Z",
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "McDonald's (Global Technology)",
+      "careers_url": "https://careers.mcdonalds.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-11T19:16:20.838Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "McKesson Corporation (Technology)",
+      "careers_url": "https://careers.mckesson.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 11,
+      "jobs": [
+        {
+          "title": "Customer Service & Relations",
+          "url": "https://careers.mckesson.com/client-and-customer-services-jobs",
+          "location": null
+        },
+        {
+          "title": "Business & Strategy",
+          "url": "https://careers.mckesson.com/corporate-jobs",
+          "location": null
+        },
+        {
+          "title": "Medical & Medical Research",
+          "url": "https://careers.mckesson.com/medical-and-medical-research-jobs",
+          "location": null
+        },
+        {
+          "title": "Marketing & Sales",
+          "url": "https://careers.mckesson.com/sales-and-sales-operations-jobs",
+          "location": null
+        },
+        {
+          "title": "Information Technology",
+          "url": "https://careers.mckesson.com/technology-jobs",
+          "location": null
+        },
+        {
+          "title": "Internships & Early Careers",
+          "url": "https://careers.mckesson.com/en/early-talent",
+          "location": null
+        },
+        {
+          "title": "Saved Jobs",
+          "url": "https://careers.mckesson.com/saved-jobs",
+          "location": null
+        },
+        {
+          "title": "See all 196 Distribution Operations jobs",
+          "url": "https://careers.mckesson.com/distribution-jobs",
+          "location": null
+        },
+        {
+          "title": "careers.mckesson.com",
+          "url": "http://careers.mckesson.com/",
+          "location": null
+        },
+        {
+          "title": "Privacy Notice McKesson Applicants",
+          "url": "https://careers.mckesson.com/en/privacy-policy",
+          "location": null
+        },
+        {
+          "title": "Equal Employment Opportunity at McKesson",
+          "url": "https://www.mckesson.com/Careers/EEO-at-McKesson/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T19:16:25.994Z",
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Veeva / Medpace (Clinical IT)",
+      "careers_url": "https://careers.medpace.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 20,
+      "jobs": [
+        {
+          "title": "Locations",
+          "url": "https://www.medpace.com/careers/locations/",
+          "location": null
+        },
+        {
+          "title": "Blog",
+          "url": "https://www.medpace.com/careers/blog/",
+          "location": null
+        },
+        {
+          "title": "About Medpace",
+          "url": "https://www.medpace.com/careers/about-medpace/",
+          "location": null
+        },
+        {
+          "title": "Explore Careers",
+          "url": "https://www.medpace.com/careers/explore-careers/",
+          "location": null
+        },
+        {
+          "title": "Life at Medpace",
+          "url": "https://www.medpace.com/careers/life-at-medpace/",
+          "location": null
+        },
+        {
+          "title": "Medical Director - Nephrology",
+          "url": "https://careers.medpace.com/jobs/12516?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Regulatory Affairs Technical Advisor",
+          "url": "https://careers.medpace.com/jobs/14349?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Associate Director, Regulatory Submissions (Based in Shanghai)",
+          "url": "https://careers.medpace.com/jobs/14348?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Associate Director, Regulatory Submissions (Based in Beijing)",
+          "url": "https://careers.medpace.com/jobs/14347?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Associate Director, Site Contracts (Based in Beijing)",
+          "url": "https://careers.medpace.com/jobs/14346?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Clinical Project Coordinator - Entry",
+          "url": "https://careers.medpace.com/jobs/14345?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Associate Director, Site Contracts (Based in Shanghai)",
+          "url": "https://careers.medpace.com/jobs/14312?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Experienced Clinical Research Associate",
+          "url": "https://careers.medpace.com/jobs/12674?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Junior Data Governance Analyst",
+          "url": "https://careers.medpace.com/jobs/13127?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Patient Recruitment Manager",
+          "url": "https://careers.medpace.com/jobs/14247?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Privacy Policy",
+          "url": "https://www.medpace.com/careers/privacy-policy/",
+          "location": null
+        },
+        {
+          "title": "Accessibility Statement",
+          "url": "https://www.medpace.com/careers/accessibility-statement/",
+          "location": null
+        },
+        {
+          "title": "UK Modern Slavery Act",
+          "url": "https://www.medpace.com/careers/uk-modern-slavery-act/",
+          "location": null
+        },
+        {
+          "title": "Terms of Use",
+          "url": "https://www.medpace.com/careers/terms-of-use/",
+          "location": null
+        },
+        {
+          "title": "Sitemap",
+          "url": "https://www.medpace.com/careers/sitemap/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T19:16:44.285Z",
+      "note": "20 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "MedStar Health",
+      "careers_url": "https://careers.medstarhealth.org",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "Returning Applicants",
+          "url": "https://careers-medstarhealth.icims.com/",
+          "location": null
+        },
+        {
+          "title": "Nursing Career Paths",
+          "url": "https://careers.medstarhealth.org/nursing-student-career-paths",
+          "location": null
+        },
+        {
+          "title": "Culture",
+          "url": "https://careers.medstarhealth.org/our-culture",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://careers.medstarhealth.org/associate-benefits",
+          "location": null
+        },
+        {
+          "title": "Connect with us",
+          "url": "https://careers.medstarhealth.org/join/talentcommunity/form",
+          "location": null
+        },
+        {
+          "title": "Read our full equal opportunity and non-discrimination policies here.",
+          "url": "https://careers.medstarhealth.org/disclosures",
+          "location": null
+        },
+        {
+          "title": "personal information",
+          "url": "https://medstarhealth.jibeapply.com/careers-home/candidate-portal/dashboard/profile/settings",
+          "location": null
+        },
+        {
+          "title": "facebook",
+          "url": "https://www.facebook.com/MedStarHealthCareers",
+          "location": null
+        },
+        {
+          "title": "instagram",
+          "url": "https://www.instagram.com/MedStarHealthCareers",
+          "location": null
+        },
+        {
+          "title": "See details.",
+          "url": "https://careers.medstarhealth.org/job-offer-scams",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T19:16:51.993Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Mercari",
+      "careers_url": "https://careers.mercari.com/en/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Engineering",
+          "url": "https://careers.mercari.com/en/jobs/engineering/",
+          "location": null
+        },
+        {
+          "title": "Product &Business",
+          "url": "https://careers.mercari.com/en/jobs/business/",
+          "location": null
+        },
+        {
+          "title": "Corporate",
+          "url": "https://careers.mercari.com/en/jobs/corporate/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T19:17:00.591Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Michaels",
+      "careers_url": "https://careers.michaels.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 20,
+      "jobs": [
+        {
+          "title": "Cookie Settings",
+          "url": "https://careers.michaels.com/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Company Logo",
+          "url": "https://careers.michaels.com/us/en/home",
+          "location": null
+        },
+        {
+          "title": "Corporate",
+          "url": "https://careers.michaels.com/us/en/corporate",
+          "location": null
+        },
+        {
+          "title": "Distribution and Manufacturing",
+          "url": "https://careers.michaels.com/us/en/distribution-and-manufacturing",
+          "location": null
+        },
+        {
+          "title": "Internships",
+          "url": "https://careers.michaels.com/us/en/internships",
+          "location": null
+        },
+        {
+          "title": "Retail Stores",
+          "url": "https://careers.michaels.com/us/en/retail-stores",
+          "location": null
+        },
+        {
+          "title": "Temp",
+          "url": "https://careers.michaels.com/us/en/Temp-Jobs",
+          "location": null
+        },
+        {
+          "title": "Working at Michaels",
+          "url": "https://careers.michaels.com/us/en/working-at-michaels",
+          "location": null
+        },
+        {
+          "title": "Culture",
+          "url": "https://careers.michaels.com/us/en/culture",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://careers.michaels.com/us/en/benefits",
+          "location": null
+        },
+        {
+          "title": "Events",
+          "url": "https://careers.michaels.com/us/en/events",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.michaels.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Stores",
+          "url": "https://careers.michaels.com/us/en/c/stores-jobs",
+          "location": null
+        },
+        {
+          "title": "Corporate",
+          "url": "https://careers.michaels.com/us/en/c/corporate-jobs",
+          "location": null
+        },
+        {
+          "title": "Distribution & Manufacturing",
+          "url": "https://careers.michaels.com/us/en/c/distribution-manufacturing-jobs",
+          "location": null
+        },
+        {
+          "title": "International Operations",
+          "url": "https://careers.michaels.com/us/en/c/international-operations-jobs",
+          "location": null
+        },
+        {
+          "title": "join community Join our talent community",
+          "url": "https://careers.michaels.com/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://careers.michaels.com/us/en/emailpersonalinfo",
+          "location": null
+        },
+        {
+          "title": "Know Your Rights",
+          "url": "https://cdn.phenompeople.com/CareerConnectResources/MSXMSIUS/documents/22-088_EEOC_KnowYourRights6.12ScreenRdr-1731529960147.pdf",
+          "location": null
+        },
+        {
+          "title": "Washington State Fair Chance Act Notice",
+          "url": "https://cdn.phenompeople.com/CareerConnectResources/MSXMSIUS/documents/FCA-Flyer_June2026_English_Update-1788550474056.pdf",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T19:17:08.926Z",
+      "note": "20 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Microchip Technology",
+      "careers_url": "https://careers.microchip.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-11T19:17:16.862Z",
+      "note": "bot-guard: HTTP 403"
+    }
+  ]
+}

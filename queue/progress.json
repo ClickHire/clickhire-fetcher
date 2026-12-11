@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 277,
-    "needs_review": 33,
+    "done": 300,
+    "needs_review": 35,
     "failed": 2
   },
-  "last_run_id": "48792057910",
-  "run_count": 10,
+  "last_run_id": "48855731628",
+  "run_count": 11,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -2190,8 +2190,183 @@
       "fetched_at": "2026-12-11T13:30:48.450Z",
       "jobs_found": 6,
       "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Jefferson Health": {
+      "status": "done",
+      "run_id": "48855731628",
+      "fetched_at": "2026-12-11T19:13:11.861Z",
+      "jobs_found": 19,
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "JetBlue": {
+      "status": "done",
+      "run_id": "48855731628",
+      "fetched_at": "2026-12-11T19:13:26.575Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Johnsonville": {
+      "status": "done",
+      "run_id": "48855731628",
+      "fetched_at": "2026-12-11T19:13:34.470Z",
+      "jobs_found": 9,
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Keurig Dr Pepper (IT)": {
+      "status": "done",
+      "run_id": "48855731628",
+      "fetched_at": "2026-12-11T19:13:42.473Z",
+      "jobs_found": 15,
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Kinder Morgan": {
+      "status": "done",
+      "run_id": "48855731628",
+      "fetched_at": "2026-12-11T19:13:59.243Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Kraft Heinz (Digital & IT)": {
+      "status": "done",
+      "run_id": "48855731628",
+      "fetched_at": "2026-12-11T19:14:07.629Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "L3Harris Technologies": {
+      "status": "done",
+      "run_id": "48855731628",
+      "fetched_at": "2026-12-11T19:14:14.935Z",
+      "jobs_found": 10,
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Lam Research": {
+      "status": "done",
+      "run_id": "48855731628",
+      "fetched_at": "2026-12-11T19:14:22.593Z",
+      "jobs_found": 26,
+      "note": "26 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Leprino Foods": {
+      "status": "done",
+      "run_id": "48855731628",
+      "fetched_at": "2026-12-11T19:14:30.040Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Lidl": {
+      "status": "done",
+      "run_id": "48855731628",
+      "fetched_at": "2026-12-11T19:14:41.680Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "LinkedIn (Microsoft)": {
+      "status": "done",
+      "run_id": "48855731628",
+      "fetched_at": "2026-12-11T19:14:49.342Z",
+      "jobs_found": 34,
+      "note": "34 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "L'Oréal USA": {
+      "status": "done",
+      "run_id": "48855731628",
+      "fetched_at": "2026-12-11T19:14:57.192Z",
+      "jobs_found": 32,
+      "note": "32 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Manulife": {
+      "status": "done",
+      "run_id": "48855731628",
+      "fetched_at": "2026-12-11T19:15:13.476Z",
+      "jobs_found": 21,
+      "note": "21 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Marriott International (Global Technology)": {
+      "status": "done",
+      "run_id": "48855731628",
+      "fetched_at": "2026-12-11T19:15:21.521Z",
+      "jobs_found": 10,
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Mars Inc.": {
+      "status": "done",
+      "run_id": "48855731628",
+      "fetched_at": "2026-12-11T19:15:30.136Z",
+      "jobs_found": 25,
+      "note": "25 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Marsh McLennan (Technology)": {
+      "status": "done",
+      "run_id": "48855731628",
+      "fetched_at": "2026-12-11T19:15:45.994Z",
+      "jobs_found": 19,
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "MassMutual (Enterprise Technology)": {
+      "status": "done",
+      "run_id": "48855731628",
+      "fetched_at": "2026-12-11T19:15:54.760Z",
+      "jobs_found": 16,
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Maurices": {
+      "status": "done",
+      "run_id": "48855731628",
+      "fetched_at": "2026-12-11T19:16:12.377Z",
+      "jobs_found": 16,
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "McDonald's (Global Technology)": {
+      "status": "needs-review",
+      "run_id": "48855731628",
+      "fetched_at": "2026-12-11T19:16:20.838Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "McKesson Corporation (Technology)": {
+      "status": "done",
+      "run_id": "48855731628",
+      "fetched_at": "2026-12-11T19:16:25.994Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Veeva / Medpace (Clinical IT)": {
+      "status": "done",
+      "run_id": "48855731628",
+      "fetched_at": "2026-12-11T19:16:44.285Z",
+      "jobs_found": 20,
+      "note": "20 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "MedStar Health": {
+      "status": "done",
+      "run_id": "48855731628",
+      "fetched_at": "2026-12-11T19:16:51.993Z",
+      "jobs_found": 10,
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Mercari": {
+      "status": "done",
+      "run_id": "48855731628",
+      "fetched_at": "2026-12-11T19:17:00.591Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Michaels": {
+      "status": "done",
+      "run_id": "48855731628",
+      "fetched_at": "2026-12-11T19:17:08.926Z",
+      "jobs_found": 20,
+      "note": "20 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Microchip Technology": {
+      "status": "needs-review",
+      "run_id": "48855731628",
+      "fetched_at": "2026-12-11T19:17:16.862Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
     }
   },
-  "updated_at": "2026-12-11T13:30:58.570Z",
+  "updated_at": "2026-12-11T19:17:22.144Z",
   "version": 1
 }
