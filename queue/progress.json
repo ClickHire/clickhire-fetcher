@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 209,
-    "needs_review": 27,
-    "failed": 1
+    "done": 232,
+    "needs_review": 28,
+    "failed": 2
   },
-  "last_run_id": "48667304905",
-  "run_count": 7,
+  "last_run_id": "48689861323",
+  "run_count": 8,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -1665,8 +1665,183 @@
       "fetched_at": "2026-12-10T23:00:40.933Z",
       "jobs_found": 15,
       "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Cedars-Sinai": {
+      "status": "done",
+      "run_id": "48689861323",
+      "fetched_at": "2026-12-11T01:24:50.210Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "C&S Wholesale Grocers": {
+      "status": "done",
+      "run_id": "48689861323",
+      "fetched_at": "2026-12-11T01:24:59.774Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Daiichi Sankyo (US)": {
+      "status": "done",
+      "run_id": "48689861323",
+      "fetched_at": "2026-12-11T01:25:07.681Z",
+      "jobs_found": 9,
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Danone North America": {
+      "status": "done",
+      "run_id": "48689861323",
+      "fetched_at": "2026-12-11T01:25:15.112Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Datadog": {
+      "status": "done",
+      "run_id": "48689861323",
+      "fetched_at": "2026-12-11T01:25:22.101Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Deere & Company (John Deere Tech)": {
+      "status": "done",
+      "run_id": "48689861323",
+      "fetched_at": "2026-12-11T01:25:36.260Z",
+      "jobs_found": 22,
+      "note": "22 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Delaware North": {
+      "status": "done",
+      "run_id": "48689861323",
+      "fetched_at": "2026-12-11T01:25:43.909Z",
+      "jobs_found": 45,
+      "note": "45 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Dentsply Sirona": {
+      "status": "done",
+      "run_id": "48689861323",
+      "fetched_at": "2026-12-11T01:25:51.995Z",
+      "jobs_found": 21,
+      "note": "21 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Dexcom": {
+      "status": "done",
+      "run_id": "48689861323",
+      "fetched_at": "2026-12-11T01:26:19.235Z",
+      "jobs_found": 18,
+      "note": "18 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "DHL Supply Chain": {
+      "status": "done",
+      "run_id": "48689861323",
+      "fetched_at": "2026-12-11T01:26:26.871Z",
+      "jobs_found": 33,
+      "note": "33 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Dish Network / EchoStar (Tech)": {
+      "status": "done",
+      "run_id": "48689861323",
+      "fetched_at": "2026-12-11T01:26:48.879Z",
+      "jobs_found": 12,
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "DocuSign": {
+      "status": "done",
+      "run_id": "48689861323",
+      "fetched_at": "2026-12-11T01:27:05.921Z",
+      "jobs_found": 9,
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Dollar General (IT)": {
+      "status": "done",
+      "run_id": "48689861323",
+      "fetched_at": "2026-12-11T01:27:21.432Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Dollar Tree": {
+      "status": "done",
+      "run_id": "48689861323",
+      "fetched_at": "2026-12-11T01:27:29.274Z",
+      "jobs_found": 16,
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Dominion Energy (IT)": {
+      "status": "done",
+      "run_id": "48689861323",
+      "fetched_at": "2026-12-11T01:27:36.905Z",
+      "jobs_found": 20,
+      "note": "20 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Dot Foods": {
+      "status": "done",
+      "run_id": "48689861323",
+      "fetched_at": "2026-12-11T01:27:47.652Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "DPR Construction": {
+      "status": "done",
+      "run_id": "48689861323",
+      "fetched_at": "2026-12-11T01:28:02.212Z",
+      "jobs_found": 26,
+      "note": "26 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "DraftKings": {
+      "status": "done",
+      "run_id": "48689861323",
+      "fetched_at": "2026-12-11T01:28:09.892Z",
+      "jobs_found": 13,
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "DTCC (Depository Trust & Clearing)": {
+      "status": "done",
+      "run_id": "48689861323",
+      "fetched_at": "2026-12-11T01:28:17.612Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "DTE Energy": {
+      "status": "done",
+      "run_id": "48689861323",
+      "fetched_at": "2026-12-11T01:28:24.936Z",
+      "jobs_found": 17,
+      "note": "17 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Duke University": {
+      "status": "done",
+      "run_id": "48689861323",
+      "fetched_at": "2026-12-11T01:28:32.742Z",
+      "jobs_found": 12,
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Cafua Management Company": {
+      "status": "done",
+      "run_id": "48689861323",
+      "fetched_at": "2026-12-11T01:28:58.465Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Duolingo": {
+      "status": "done",
+      "run_id": "48689861323",
+      "fetched_at": "2026-12-11T01:29:05.766Z",
+      "jobs_found": 10,
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "DXC Technology": {
+      "status": "needs-review",
+      "run_id": "48689861323",
+      "fetched_at": "2026-12-11T01:29:19.877Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block wording found on page"
+    },
+    "Edward Jones": {
+      "status": "failed",
+      "run_id": "48689861323",
+      "fetched_at": "2026-12-11T01:29:25.408Z",
+      "jobs_found": 0,
+      "note": "hard error: page.evaluate: TypeError: Cannot read properties of null (reading 'scrollHeight')"
     }
   },
-  "updated_at": "2026-12-10T23:00:53.221Z",
+  "updated_at": "2026-12-11T01:29:35.476Z",
   "version": 1
 }
