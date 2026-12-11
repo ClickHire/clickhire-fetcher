@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 256,
-    "needs_review": 29,
+    "done": 277,
+    "needs_review": 33,
     "failed": 2
   },
-  "last_run_id": "48738316370",
-  "run_count": 9,
+  "last_run_id": "48792057910",
+  "run_count": 10,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -2015,8 +2015,183 @@
       "fetched_at": "2026-12-11T07:45:35.694Z",
       "jobs_found": 24,
       "note": "24 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Grubhub": {
+      "status": "done",
+      "run_id": "48792057910",
+      "fetched_at": "2026-12-11T13:27:14.784Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Guidewire Software": {
+      "status": "needs-review",
+      "run_id": "48792057910",
+      "fetched_at": "2026-12-11T13:27:22.059Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 429"
+    },
+    "Guitar Center": {
+      "status": "needs-review",
+      "run_id": "48792057910",
+      "fetched_at": "2026-12-11T13:27:27.262Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Gulfstream": {
+      "status": "done",
+      "run_id": "48792057910",
+      "fetched_at": "2026-12-11T13:27:32.425Z",
+      "jobs_found": 15,
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "HCA Healthcare (ITG)": {
+      "status": "needs-review",
+      "run_id": "48792057910",
+      "fetched_at": "2026-12-11T13:27:39.490Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "HealthMarkets": {
+      "status": "done",
+      "run_id": "48792057910",
+      "fetched_at": "2026-12-11T13:27:44.650Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Hearst": {
+      "status": "done",
+      "run_id": "48792057910",
+      "fetched_at": "2026-12-11T13:27:56.002Z",
+      "jobs_found": 23,
+      "note": "23 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "H-E-B": {
+      "status": "done",
+      "run_id": "48792057910",
+      "fetched_at": "2026-12-11T13:28:03.061Z",
+      "jobs_found": 12,
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Hellmann Worldwide Logistics": {
+      "status": "done",
+      "run_id": "48792057910",
+      "fetched_at": "2026-12-11T13:28:11.912Z",
+      "jobs_found": 9,
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Hilti North America": {
+      "status": "done",
+      "run_id": "48792057910",
+      "fetched_at": "2026-12-11T13:28:22.677Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Senior Helpers": {
+      "status": "done",
+      "run_id": "48792057910",
+      "fetched_at": "2026-12-11T13:28:48.786Z",
+      "jobs_found": 10,
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Hobby Lobby": {
+      "status": "done",
+      "run_id": "48792057910",
+      "fetched_at": "2026-12-11T13:28:55.808Z",
+      "jobs_found": 16,
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Hologic": {
+      "status": "done",
+      "run_id": "48792057910",
+      "fetched_at": "2026-12-11T13:29:10.275Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "The Home Depot (Technology)": {
+      "status": "done",
+      "run_id": "48792057910",
+      "fetched_at": "2026-12-11T13:29:17.654Z",
+      "jobs_found": 25,
+      "note": "25 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "American Honda Motor": {
+      "status": "done",
+      "run_id": "48792057910",
+      "fetched_at": "2026-12-11T13:29:24.776Z",
+      "jobs_found": 18,
+      "note": "18 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Honeywell (Connected Enterprise)": {
+      "status": "needs-review",
+      "run_id": "48792057910",
+      "fetched_at": "2026-12-11T13:29:31.940Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://careers.honeywell.com/)"
+    },
+    "Humana (Digital Health & Tech)": {
+      "status": "done",
+      "run_id": "48792057910",
+      "fetched_at": "2026-12-11T13:29:33.024Z",
+      "jobs_found": 35,
+      "note": "35 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "iCIMS": {
+      "status": "done",
+      "run_id": "48792057910",
+      "fetched_at": "2026-12-11T13:29:40.276Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "IMC": {
+      "status": "done",
+      "run_id": "48792057910",
+      "fetched_at": "2026-12-11T13:29:48.969Z",
+      "jobs_found": 14,
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Infor": {
+      "status": "done",
+      "run_id": "48792057910",
+      "fetched_at": "2026-12-11T13:29:57.295Z",
+      "jobs_found": 14,
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Intact Financial Corporation": {
+      "status": "done",
+      "run_id": "48792057910",
+      "fetched_at": "2026-12-11T13:30:05.384Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Intuitive Surgical": {
+      "status": "done",
+      "run_id": "48792057910",
+      "fetched_at": "2026-12-11T13:30:12.913Z",
+      "jobs_found": 29,
+      "note": "29 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "iRobot": {
+      "status": "done",
+      "run_id": "48792057910",
+      "fetched_at": "2026-12-11T13:30:20.270Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Jabil Inc. (Digital & IT)": {
+      "status": "done",
+      "run_id": "48792057910",
+      "fetched_at": "2026-12-11T13:30:36.557Z",
+      "jobs_found": 8,
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Jack Henry & Associates": {
+      "status": "done",
+      "run_id": "48792057910",
+      "fetched_at": "2026-12-11T13:30:48.450Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-11T07:45:42.607Z",
+  "updated_at": "2026-12-11T13:30:58.570Z",
   "version": 1
 }

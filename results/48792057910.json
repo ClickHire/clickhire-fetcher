@@ -1,0 +1,1576 @@
+{
+  "summary": {
+    "run_id": "48792057910",
+    "run_at": "2026-12-11T13:30:58.570Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 21,
+    "needs_review": 4,
+    "failed": 0,
+    "raw_found": 253,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 2363
+  },
+  "results": [
+    {
+      "company": "Grubhub",
+      "careers_url": "https://careers.grubhub.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "View openings",
+          "url": "https://wonder.wd1.myworkdayjobs.com/en-US/Grubhub_Careers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T13:27:14.784Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Guidewire Software",
+      "careers_url": "https://careers.guidewire.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-11T13:27:22.059Z",
+      "note": "bot-guard: HTTP 429"
+    },
+    {
+      "company": "Guitar Center",
+      "careers_url": "https://careers.guitarcenter.com/search/company/guitar-center/jobs/in",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-11T13:27:27.262Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Gulfstream",
+      "careers_url": "https://careers.gulfstream.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 15,
+      "jobs": [
+        {
+          "title": "Saved Jobs",
+          "url": "https://careers.gulfstream.com/en/jobs/saved-jobs/",
+          "location": null
+        },
+        {
+          "title": "Career Paths",
+          "url": "https://careers.gulfstream.com/en/career-paths/",
+          "location": null
+        },
+        {
+          "title": "Early Careers",
+          "url": "https://careers.gulfstream.com/en/early-careers/",
+          "location": null
+        },
+        {
+          "title": "Corporate Functions",
+          "url": "https://careers.gulfstream.com/en/career-paths/corporate-functions/",
+          "location": null
+        },
+        {
+          "title": "Engineering",
+          "url": "https://careers.gulfstream.com/en/career-paths/engineering/",
+          "location": null
+        },
+        {
+          "title": "Manufacturing and Operations",
+          "url": "https://careers.gulfstream.com/en/career-paths/manufacturing-and-operations/",
+          "location": null
+        },
+        {
+          "title": "Quality",
+          "url": "https://careers.gulfstream.com/en/career-paths/quality/",
+          "location": null
+        },
+        {
+          "title": "Service and Support",
+          "url": "https://careers.gulfstream.com/en/career-paths/service-and-support/",
+          "location": null
+        },
+        {
+          "title": "Event Marketing Specialist 2",
+          "url": "https://careers.gulfstream.com/en/jobs/238550/event-marketing-specialist-2/",
+          "location": null
+        },
+        {
+          "title": "IT Apps Developer II",
+          "url": "https://careers.gulfstream.com/en/jobs/238560/it-apps-developer-ii/",
+          "location": null
+        },
+        {
+          "title": "Worldwide Sales Contracts Specialist",
+          "url": "https://careers.gulfstream.com/en/jobs/238634/worldwide-sales-contracts-specialist/",
+          "location": null
+        },
+        {
+          "title": "Structural Mechanic III",
+          "url": "https://careers.gulfstream.com/en/jobs/236512/structural-mechanic-iii/",
+          "location": null
+        },
+        {
+          "title": "IT Apps Developer",
+          "url": "https://careers.gulfstream.com/en/jobs/238558/it-apps-developer/",
+          "location": null
+        },
+        {
+          "title": "eeo@gulfstream.com",
+          "url": "https://careers.gulfstream.com/content/EEO/eeo@gulfstream.com",
+          "location": null
+        },
+        {
+          "title": "Happydance",
+          "url": "https://happydance.love/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T13:27:32.425Z",
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "HCA Healthcare (ITG)",
+      "careers_url": "https://careers.hcahealthcare.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-11T13:27:39.490Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "HealthMarkets",
+      "careers_url": "https://careers.healthmarkets.com/en/location/michigan-jobs/35899/6252001-5001836/3",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Español",
+          "url": "https://careers.healthmarkets.com/es/ubicaci%C3%B3n/michigan-jobs/35899/6252001-5001836/3",
+          "location": null
+        },
+        {
+          "title": "Insurance Representative Grand Haven, MI 11/05/2026",
+          "url": "https://careers.healthmarkets.com/en/job/grand-haven/insurance-representative/35899/46672135568",
+          "location": null
+        },
+        {
+          "title": "Insurance Representative Detroit, MI 11/05/2026",
+          "url": "https://careers.healthmarkets.com/en/job/detroit/insurance-representative/35899/46672135520",
+          "location": null
+        },
+        {
+          "title": "Insurance Representative Detroit, MI 11/05/2026",
+          "url": "https://careers.healthmarkets.com/en/job/detroit/insurance-representative/35899/46672135504",
+          "location": null
+        },
+        {
+          "title": "Previous",
+          "url": "https://careers.healthmarkets.com/en/location/michigan-jobs/35899/6252001-5001836/3/1",
+          "location": null
+        },
+        {
+          "title": "Next",
+          "url": "https://careers.healthmarkets.com/en/location/michigan-jobs/35899/6252001-5001836/3/2",
+          "location": null
+        },
+        {
+          "title": "Facebook",
+          "url": "https://www.facebook.com/healthmarketscareers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T13:27:44.650Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Hearst",
+      "careers_url": "https://careers.hearst.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 23,
+      "jobs": [
+        {
+          "title": "television stations",
+          "url": "https://joinhearsttelevision.com/?gh_src=9hdv60459us",
+          "location": null
+        },
+        {
+          "title": "Ventures",
+          "url": "https://www.hearst.com/ventures?gh_src=9hdv60459us",
+          "location": null
+        },
+        {
+          "title": "HearstLab",
+          "url": "http://www.hearstlab.com/?gh_src=9hdv60459us",
+          "location": null
+        },
+        {
+          "title": "Level Up Ventures",
+          "url": "https://www.levelupventures.com/?gh_src=9hdv60459us",
+          "location": null
+        },
+        {
+          "title": "Hearst360",
+          "url": "https://www.hearst360.com/?gh_src=9hdv60459us",
+          "location": null
+        },
+        {
+          "title": "Fitch Group",
+          "url": "https://careers.fitch.group/?gh_src=9hdv60459us",
+          "location": null
+        },
+        {
+          "title": "Text link",
+          "url": "https://university.webflow.com/lesson/add-and-nest-text-links-in-webflow?gh_src=9hdv60459us",
+          "location": null
+        },
+        {
+          "title": "Corporate Equality Index",
+          "url": "https://www.hrc.org/resources/corporations/hearst-corp.-the?gh_src=9hdv60459us",
+          "location": null
+        },
+        {
+          "title": "Seramount Top 100 Best Companies",
+          "url": "https://www.hearst.com/-/hearst-named-to-2024-100-best-companies-list-by-seramount?gh_src=9hdv60459us",
+          "location": null
+        },
+        {
+          "title": "Brandon Hall Group HCM Excellence Award",
+          "url": "https://excellenceawards.brandonhall.com/winners-2/?gh_src=9hdv60459us",
+          "location": null
+        },
+        {
+          "title": "Where You Work Matters",
+          "url": "https://www.whereyouworkmatters.org/company/Hearst/?gh_src=9hdv60459us",
+          "location": null
+        },
+        {
+          "title": "Read more: Tom Schroeder at QGenda",
+          "url": "https://careers.hearst.com/blog/behind-the-characters-growing-a-career-at-king-features",
+          "location": null
+        },
+        {
+          "title": "Read more: Nancy Alvarez of Hearst Television",
+          "url": "https://careers.hearst.com/blog/a-career-built-on-experience-and-trust-nancy-alvarez-of-hearst-television",
+          "location": null
+        },
+        {
+          "title": "Know Your Rights",
+          "url": "https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12ScreenRdr.pdf?gh_src=9hdv60459us",
+          "location": null
+        },
+        {
+          "title": "Hearst on LinkedIn (opens in new tab)",
+          "url": "https://www.linkedin.com/company/hearst/?gh_src=9hdv60459us",
+          "location": null
+        },
+        {
+          "title": "Hearst on Instagram (opens in new tab)",
+          "url": "https://www.instagram.com/hearst/?gh_src=9hdv60459us",
+          "location": null
+        },
+        {
+          "title": "Hearst on Facebook (opens in new tab)",
+          "url": "https://www.facebook.com/HearstCorp/?gh_src=9hdv60459us",
+          "location": null
+        },
+        {
+          "title": "Hearst on X (opens in new tab)",
+          "url": "https://x.com/Hearst?gh_src=9hdv60459us",
+          "location": null
+        },
+        {
+          "title": "Hearst.com",
+          "url": "https://www.hearst.com/home?gh_src=9hdv60459us",
+          "location": null
+        },
+        {
+          "title": "Recruitment Fraud Notice",
+          "url": "https://www.hearst.com/-/job-recruitment-scams-warning?gh_src=9hdv60459us#xd_co_f=ODJiYjdiYjgtMGI2OC00MWJjLWI3ODItNjJlY2JhZjJlY2I1~",
+          "location": null
+        },
+        {
+          "title": "Applicant Privacy",
+          "url": "https://www.hearst.com/-/careers-privacy-notice?gh_src=9hdv60459us",
+          "location": null
+        },
+        {
+          "title": "UK Applicant Privacy",
+          "url": "https://www.hearst.com/-/careers-privacy-notice-uk?gh_src=9hdv60459us",
+          "location": null
+        },
+        {
+          "title": "Transparent Coverage",
+          "url": "https://www.hearst.com/-/transparency-in-coverage-machine-readable-file?gh_src=9hdv60459us",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T13:27:56.002Z",
+      "note": "23 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "H-E-B",
+      "careers_url": "https://careers.heb.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 12,
+      "jobs": [
+        {
+          "title": "Grow Your Career",
+          "url": "https://careers.heb.com/grow-your-career",
+          "location": null
+        },
+        {
+          "title": "Our Careers",
+          "url": "https://careers.heb.com/our-careers",
+          "location": null
+        },
+        {
+          "title": "English",
+          "url": "https://careers.heb.com/careers-home?lang=en-US",
+          "location": null
+        },
+        {
+          "title": "Español",
+          "url": "https://careers.heb.com/careers-home?lang=es-MX",
+          "location": null
+        },
+        {
+          "title": "AI Guidelines",
+          "url": "https://cms.jibecdn.com/prod/heb-careers-home/assets/LP-SKU-D1-1-CTA-en-us-1796324311985.jpg",
+          "location": null
+        },
+        {
+          "title": "Categories",
+          "url": "https://careers.heb.com/careers-home/categories",
+          "location": null
+        },
+        {
+          "title": "Brands",
+          "url": "https://careers.heb.com/careers-home/brands",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://careers.heb.com/careers-home/locations",
+          "location": null
+        },
+        {
+          "title": "Events & Career Fairs",
+          "url": "https://www.facebook.com/HEBCareers/events",
+          "location": null
+        },
+        {
+          "title": "facebook",
+          "url": "https://www.facebook.com/HEBCareers/",
+          "location": null
+        },
+        {
+          "title": "instagram",
+          "url": "https://www.instagram.com/hebcareers/",
+          "location": null
+        },
+        {
+          "title": "SMS",
+          "url": "https://careers.heb.com/sms-terms-conditions/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T13:28:03.061Z",
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Hellmann Worldwide Logistics",
+      "careers_url": "https://careers.hellmann.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 9,
+      "jobs": [
+        {
+          "title": "Find Your New Job",
+          "url": "https://hellmann.wd103.myworkdayjobs.com/en-US/hellmannexternaljobs",
+          "location": null
+        },
+        {
+          "title": "Facts & Insights",
+          "url": "https://careers.hellmann.com/en/your-new-employer/facts-insights-get-know-us",
+          "location": null
+        },
+        {
+          "title": "Working areas",
+          "url": "https://careers.hellmann.com/en/your-new-employer/working-areas-glance-explore-us",
+          "location": null
+        },
+        {
+          "title": "Hellmann as an Employer",
+          "url": "https://careers.hellmann.com/en/germany/why-hellmann",
+          "location": null
+        },
+        {
+          "title": "Working areas",
+          "url": "https://careers.hellmann.com/en/germany/working-areas",
+          "location": null
+        },
+        {
+          "title": "Our Culture",
+          "url": "https://careers.hellmann.com/en/culture-page",
+          "location": null
+        },
+        {
+          "title": "Apprenticeship & Dual Study Program",
+          "url": "https://careers.hellmann.com/en/germany/pupils",
+          "location": null
+        },
+        {
+          "title": "Internship & Working Students",
+          "url": "https://careers.hellmann.com/en/germany/students",
+          "location": null
+        },
+        {
+          "title": "Find Your Job",
+          "url": "https://careers.hellmann.com/en/job-search",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T13:28:11.912Z",
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Hilti North America",
+      "careers_url": "https://careers.hilti.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Saved Jobs 0",
+          "url": "https://careers.hilti.group/en/jobs/saved-jobs/",
+          "location": null
+        },
+        {
+          "title": "Early Careers",
+          "url": "https://careers.hilti.group/en/what-we-do/early-careers/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T13:28:22.677Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Senior Helpers",
+      "careers_url": "https://careers.hireology.com/seniorhelpers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "Caregiver",
+          "url": "https://careers.hireology.com/seniorhelpers-rocklandsouthorangecounties/2893619/description?ref=career_site&ref_m=application",
+          "location": null
+        },
+        {
+          "title": "Caregiver- Live in",
+          "url": "https://careers.hireology.com/seniorhelpers-westchestercounty/2730957/description?ref=career_site&ref_m=application",
+          "location": null
+        },
+        {
+          "title": "Caregiver- Live in",
+          "url": "https://careers.hireology.com/seniorhelpers-rocklandsouthorangecounties/2730952/description?ref=career_site&ref_m=application",
+          "location": null
+        },
+        {
+          "title": "Caregiver",
+          "url": "https://careers.hireology.com/seniorhelpers-rocklandsouthorangecounties/2664577/description?ref=career_site&ref_m=application",
+          "location": null
+        },
+        {
+          "title": "Caregiver",
+          "url": "https://careers.hireology.com/seniorhelpers/2664470/description?ref=career_site&ref_m=application",
+          "location": null
+        },
+        {
+          "title": "Caregiver- Live in",
+          "url": "https://careers.hireology.com/seniorhelpers-westchestercounty/2632970/description?ref=career_site&ref_m=application",
+          "location": null
+        },
+        {
+          "title": "Caregiver",
+          "url": "https://careers.hireology.com/seniorhelpers-rocklandsouthorangecounties/2602193/description?ref=career_site&ref_m=application",
+          "location": null
+        },
+        {
+          "title": "Caregiver",
+          "url": "https://careers.hireology.com/seniorhelpers-rocklandsouthorangecounties/2557077/description?ref=career_site&ref_m=application",
+          "location": null
+        },
+        {
+          "title": "Caregiver",
+          "url": "https://careers.hireology.com/seniorhelpers-westchestercounty/2556454/description?ref=career_site&ref_m=application",
+          "location": null
+        },
+        {
+          "title": "Caregiver",
+          "url": "https://careers.hireology.com/seniorhelpers-westchestercounty/2556453/description?ref=career_site&ref_m=application",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T13:28:48.786Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Hobby Lobby",
+      "careers_url": "https://careers.hobbylobby.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 16,
+      "jobs": [
+        {
+          "title": "Retail Hourly",
+          "url": "https://careers.hobbylobby.com/current-openings/retail-hourly",
+          "location": null
+        },
+        {
+          "title": "Corporate",
+          "url": "https://careers.hobbylobby.com/current-openings/corporate",
+          "location": null
+        },
+        {
+          "title": "Store Management",
+          "url": "https://careers.hobbylobby.com/current-openings/store-management",
+          "location": null
+        },
+        {
+          "title": "Art/Creative",
+          "url": "https://careers.hobbylobby.com/current-openings/art-creative",
+          "location": null
+        },
+        {
+          "title": "Technology",
+          "url": "https://careers.hobbylobby.com/current-openings/technology",
+          "location": null
+        },
+        {
+          "title": "Distribution",
+          "url": "https://careers.hobbylobby.com/current-openings/distribution",
+          "location": null
+        },
+        {
+          "title": "Human Resources",
+          "url": "https://careers.hobbylobby.com/current-openings/hr-benefits",
+          "location": null
+        },
+        {
+          "title": "Manufacturing",
+          "url": "https://careers.hobbylobby.com/current-openings/manufacturing",
+          "location": null
+        },
+        {
+          "title": "Ecommerce",
+          "url": "https://careers.hobbylobby.com/current-openings/ecommerce",
+          "location": null
+        },
+        {
+          "title": "Career Map",
+          "url": "https://careers.hobbylobby.com/career-map",
+          "location": null
+        },
+        {
+          "title": "Careers Login",
+          "url": "https://sjobs.brassring.com/TGnewUI/Search/Home/Home?partnerid=25879&siteid=5295&code=HLC#home",
+          "location": null
+        },
+        {
+          "title": "Custom Framer",
+          "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&partnerid=25879&siteid=5295&jobid=865955&Codes=HLC",
+          "location": null
+        },
+        {
+          "title": "Co-Manager",
+          "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&partnerid=25879&siteid=5295&jobid=869787&Codes=HLC",
+          "location": null
+        },
+        {
+          "title": "Co-Manager",
+          "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&partnerid=25879&siteid=5295&jobid=869788&Codes=HLC",
+          "location": null
+        },
+        {
+          "title": "Cashier",
+          "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&partnerid=25879&siteid=5295&jobid=869797&Codes=HLC",
+          "location": null
+        },
+        {
+          "title": "Retail Associates",
+          "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?PageType=JobDetails&partnerid=25879&siteid=5295&jobid=869811&Codes=HLC",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T13:28:55.808Z",
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Hologic",
+      "careers_url": "https://careers.hologic.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-11T13:29:10.275Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "The Home Depot (Technology)",
+      "careers_url": "https://careers.homedepot.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 25,
+      "jobs": [
+        {
+          "title": "ABOUT US",
+          "url": "https://careers.homedepot.com/about-us/",
+          "location": null
+        },
+        {
+          "title": "MILITARY COMMITMENT",
+          "url": "https://careers.homedepot.com/career-areas/military/",
+          "location": null
+        },
+        {
+          "title": "Career Growth Stories Hub",
+          "url": "https://careers.homedepot.com/career-growth-stories/",
+          "location": null
+        },
+        {
+          "title": "Shop Jobs",
+          "url": "https://careers.homedepot.com/shop-jobs/",
+          "location": null
+        },
+        {
+          "title": "Current Associates",
+          "url": "https://careerdepot.homedepot.com/",
+          "location": null
+        },
+        {
+          "title": "Current Associates",
+          "url": "http://careerdepot.homedepot.com/",
+          "location": null
+        },
+        {
+          "title": "BENEFITS",
+          "url": "https://careers.homedepot.com/our-benefits/",
+          "location": null
+        },
+        {
+          "title": "Sign up for Job Alerts",
+          "url": "https://careers.homedepot.com/profile/join/",
+          "location": null
+        },
+        {
+          "title": "Explore All Jobs",
+          "url": "https://careers.homedepot.com/job-search-results/",
+          "location": null
+        },
+        {
+          "title": "Sales Specialist",
+          "url": "https://careers.homedepot.com/job-search-results/?keyword=%22Sales%20Specialist%22",
+          "location": null
+        },
+        {
+          "title": "Store Support",
+          "url": "https://careers.homedepot.com/job-search-results/?category=Support",
+          "location": null
+        },
+        {
+          "title": "Pro Customer Service/Sales",
+          "url": "https://careers.homedepot.com/job-search-results/?parent_category=In-store%20and%20Distribution%20Center%20Hourly&category%5B%5D=In-store%20Pro",
+          "location": null
+        },
+        {
+          "title": "Tool Technician",
+          "url": "https://careers.homedepot.com/job-search-results/?category%5B%5D=Repair%20and%20Tool%20Technician&category%5B%5D=Technicians",
+          "location": null
+        },
+        {
+          "title": "Warehouse Associates",
+          "url": "https://careers.homedepot.com/job-search-results/?category%5B%5D=Warehouse%20Associate",
+          "location": null
+        },
+        {
+          "title": "Home DepotPro Sales Assistant ManagerTustin, CACorporateManagement",
+          "url": "https://careers.homedepot.com/job/24308492/pro-sales-assistant-manager-onsite/",
+          "location": null
+        },
+        {
+          "title": "Home DepotPro Assistant Sales ManagerLake Forest, CACorporateManagement",
+          "url": "https://careers.homedepot.com/job/24308491/pro-assistant-sales-manager-onsite/",
+          "location": null
+        },
+        {
+          "title": "Construction ResourcesScheduler, ApplianceLagrange, GACorporateAdministrative",
+          "url": "https://careers.homedepot.com/job/24297856/scheduler-appliance-onsite/",
+          "location": null
+        },
+        {
+          "title": "Home DepotLeadership Training ManagerEdison, NJCorporateHuman Resources",
+          "url": "https://careers.homedepot.com/job/24307863/leadership-training-manager/",
+          "location": null
+        },
+        {
+          "title": "Home DepotPRO EXPERIENCE MANAGERMonticello, MNCorporateManagement",
+          "url": "https://careers.homedepot.com/job/24307422/pro-experience-manager-onsite/",
+          "location": null
+        },
+        {
+          "title": "Home DepotSr Data Scientist - Supply Chain AnalyticsAtlanta, GACorporateSupply Chain",
+          "url": "https://careers.homedepot.com/job/24307421/sr-data-scientist-supply-chain-analytics-onsite/",
+          "location": null
+        },
+        {
+          "title": "Oportunidades Puerto Rico",
+          "url": "https://careers.homedepot.com/puerto-rico-opportunities",
+          "location": null
+        },
+        {
+          "title": "Facebook opens in new tab",
+          "url": "http://www.facebook.com/homedepotcareers",
+          "location": null
+        },
+        {
+          "title": "Twitter opens in new tab",
+          "url": "https://twitter.com/HomeDepotCareer",
+          "location": null
+        },
+        {
+          "title": "Instagram opens in new tab",
+          "url": "http://instagram.com/homedepotcareers",
+          "location": null
+        },
+        {
+          "title": "CHECK APPLICATION STATUS",
+          "url": "https://sjobs.brassring.com/TGnewUI/Search/Home/Home?partnerid=25526&siteid=5032",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T13:29:17.654Z",
+      "note": "25 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "American Honda Motor",
+      "careers_url": "https://careers.honda.com/us/en",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 18,
+      "jobs": [
+        {
+          "title": "Why Honda",
+          "url": "https://careers.honda.com/us/en/why-honda",
+          "location": null
+        },
+        {
+          "title": "ALL JOBS",
+          "url": "https://careers.honda.com/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "Student & Recent Grads",
+          "url": "https://careers.honda.com/us/en/Students",
+          "location": null
+        },
+        {
+          "title": "Events",
+          "url": "https://careers.honda.com/us/en/events",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.honda.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "View Open Jobs",
+          "url": "https://careers.honda.com/us/en/c/coop-internship-program-jobs",
+          "location": null
+        },
+        {
+          "title": "View Open Jobs",
+          "url": "https://careers.honda.com/us/en/c/entrylevel-rotational-programs-jobs",
+          "location": null
+        },
+        {
+          "title": "View Open Jobs",
+          "url": "https://careers.honda.com/us/en/c/production-warehousing-jobs",
+          "location": null
+        },
+        {
+          "title": "View Open Jobs",
+          "url": "https://careers.honda.com/us/en/c/design-engineering-jobs",
+          "location": null
+        },
+        {
+          "title": "View Open Jobs",
+          "url": "https://careers.honda.com/us/en/c/supply-chain-jobs",
+          "location": null
+        },
+        {
+          "title": "View Open Jobs",
+          "url": "https://careers.honda.com/us/en/c/manufacturing-engineering-jobs",
+          "location": null
+        },
+        {
+          "title": "View Open Jobs",
+          "url": "https://careers.honda.com/us/en/c/sales-marketing-jobs",
+          "location": null
+        },
+        {
+          "title": "View Open Jobs",
+          "url": "https://careers.honda.com/us/en/c/information-technology-jobs",
+          "location": null
+        },
+        {
+          "title": "View Open Jobs",
+          "url": "https://careers.honda.com/us/en/c/corporate-operations-jobs",
+          "location": null
+        },
+        {
+          "title": "View Associate Benefits",
+          "url": "https://careers.honda.com/us/en/honda-benefits",
+          "location": null
+        },
+        {
+          "title": "Join Our Talent Community",
+          "url": "https://careers.honda.com/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "Prop 65 Info",
+          "url": "https://www.honda.com/-/media/Honda-Homepage/PDF/Proposition-65-Consumer-Website-Statement-072518",
+          "location": null
+        },
+        {
+          "title": "privacy policy Opens in new tab",
+          "url": "https://careers.honda.com/us/en/candidate-privacy-notice-2026",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T13:29:24.776Z",
+      "note": "18 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Honeywell (Connected Enterprise)",
+      "careers_url": "https://careers.honeywell.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-11T13:29:31.940Z",
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://careers.honeywell.com/)"
+    },
+    {
+      "company": "Humana (Digital Health & Tech)",
+      "careers_url": "https://careers.humana.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 35,
+      "jobs": [
+        {
+          "title": "About Us",
+          "url": "https://careers.humana.com/us/en/about-us",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://careers.humana.com/us/en/benefits",
+          "location": null
+        },
+        {
+          "title": "Inclusion & Engagement",
+          "url": "https://careers.humana.com/us/en/inclusion-engagement",
+          "location": null
+        },
+        {
+          "title": "Jobs after Retirement",
+          "url": "https://careers.humana.com/us/en/jobs-after-retirement",
+          "location": null
+        },
+        {
+          "title": "Military & Veterans",
+          "url": "https://careers.humana.com/us/en/military-veterans",
+          "location": null
+        },
+        {
+          "title": "Administrative & Support Services",
+          "url": "https://careers.humana.com/us/en/administrative-and-support",
+          "location": null
+        },
+        {
+          "title": "Clinical",
+          "url": "https://careers.humana.com/us/en/clinical",
+          "location": null
+        },
+        {
+          "title": "Corporate",
+          "url": "https://careers.humana.com/us/en/corporate-careers",
+          "location": null
+        },
+        {
+          "title": "Human Resources",
+          "url": "https://careers.humana.com/us/en/c/human-resources-jobs",
+          "location": null
+        },
+        {
+          "title": "Sales",
+          "url": "https://careers.humana.com/us/en/sales-careers",
+          "location": null
+        },
+        {
+          "title": "Students",
+          "url": "https://careers.humana.com/us/en/students-professional-programs",
+          "location": null
+        },
+        {
+          "title": "Technology & Digital Analytics",
+          "url": "https://careers.humana.com/us/en/tech-digital-analytics-careers-at-humana",
+          "location": null
+        },
+        {
+          "title": "How We Hire",
+          "url": "https://careers.humana.com/us/en/how-we-hire",
+          "location": null
+        },
+        {
+          "title": "Join our Talent community",
+          "url": "https://careers.humana.com/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "AI & Your Job Search",
+          "url": "https://careers.humana.com/us/en/ai-and-your-job-search",
+          "location": null
+        },
+        {
+          "title": "Employment Fraud Prevention",
+          "url": "https://careers.humana.com/us/en/employment-fraud-prevention",
+          "location": null
+        },
+        {
+          "title": "events",
+          "url": "https://careers.humana.com/us/en/events",
+          "location": null
+        },
+        {
+          "title": "Transcript",
+          "url": "https://assets.phenompeople.com/CareerConnectResources/prod/PMCNUS/documents/W3C_INTRO_SFHI1-1688724067716.pdf",
+          "location": null
+        },
+        {
+          "title": "Home Health Physical Therapist",
+          "url": "https://careers.humana.com/us/en/job/R-407743/Home-Health-Physical-Therapist",
+          "location": null
+        },
+        {
+          "title": "Apply now Home Health Physical Therapist",
+          "url": "https://careers.humana.com/us/en/apply?jobSeqNo=HUMHUMUSR407743EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Explore our different career areas ➜ Careers with purpose",
+          "url": "https://careers.humana.com/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "Administrative and Support Services",
+          "url": "https://careers.humana.com/us/en/c/administrative-and-support-services-jobs",
+          "location": null
+        },
+        {
+          "title": "Advanced Practice Provider",
+          "url": "https://careers.humana.com/us/en/c/advanced-practice-provider-jobs",
+          "location": null
+        },
+        {
+          "title": "Clinical Support",
+          "url": "https://careers.humana.com/us/en/c/clinical-support-jobs",
+          "location": null
+        },
+        {
+          "title": "Corporate",
+          "url": "https://careers.humana.com/us/en/c/corporate-jobs",
+          "location": null
+        },
+        {
+          "title": "Internship",
+          "url": "https://careers.humana.com/us/en/c/internship-jobs",
+          "location": null
+        },
+        {
+          "title": "Medical Assistant",
+          "url": "https://careers.humana.com/us/en/c/medical-assistant-jobs",
+          "location": null
+        },
+        {
+          "title": "Nurse Aide",
+          "url": "https://careers.humana.com/us/en/c/nurse-aide-jobs",
+          "location": null
+        },
+        {
+          "title": "Nursing",
+          "url": "https://careers.humana.com/us/en/c/nursing-jobs",
+          "location": null
+        },
+        {
+          "title": "Federal Contractor Labor Notices",
+          "url": "https://cdn.phenompeople.com/CareerConnectResources/HUMHUMUS/documents/FederalContractorLaborNoticesV04.2026-1775507478727.pdf",
+          "location": null
+        },
+        {
+          "title": "Federal Labor Notices",
+          "url": "https://cdn.phenompeople.com/CareerConnectResources/HUMHUMUS/documents/FederalLaborNoticesV04.2026-1775507479538.pdf",
+          "location": null
+        },
+        {
+          "title": "Additional Labor and Privacy Notices",
+          "url": "https://careers.humana.com/us/en/federal-and-state-notices",
+          "location": null
+        },
+        {
+          "title": "CenterWell careers",
+          "url": "http://centerwellcareers.com/",
+          "location": null
+        },
+        {
+          "title": "SMS Terms of Service",
+          "url": "https://careers.humana.com/us/en/sms-terms-of-service",
+          "location": null
+        },
+        {
+          "title": "Site Map",
+          "url": "https://careers.humana.com/us/en/site-map",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T13:29:33.024Z",
+      "note": "35 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "iCIMS",
+      "careers_url": "https://careers.icims.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Connect with us",
+          "url": "https://careers.icims.com/talent-community/talentcommunity/form",
+          "location": null
+        },
+        {
+          "title": "Categories",
+          "url": "https://careers.icims.com/careers-home/categories",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://careers.icims.com/careers-home/locations",
+          "location": null
+        },
+        {
+          "title": "careers@icims.com",
+          "url": "mailto:careers@icims.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T13:29:40.276Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "IMC",
+      "careers_url": "https://careers.imc.com/us/en/student-opportunities",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 14,
+      "jobs": [
+        {
+          "title": "Search Careers",
+          "url": "https://www.imc.com/us/search-careers",
+          "location": null
+        },
+        {
+          "title": "See All Favorites",
+          "url": "https://www.imc.com/us/favorite-jobs",
+          "location": null
+        },
+        {
+          "title": "Graduate Quantitative Researcher (BS/MS)GraduateTradingChicago",
+          "url": "https://www.imc.com/us/careers/jobs/4907368101",
+          "location": null
+        },
+        {
+          "title": "Quant Performance EngineerGraduateTechnologyChicago",
+          "url": "https://www.imc.com/us/careers/jobs/4823836101",
+          "location": null
+        },
+        {
+          "title": "Quantitative Research Intern (PhD) - Summer 2027InternTradingChicago",
+          "url": "https://www.imc.com/us/careers/jobs/4907400101",
+          "location": null
+        },
+        {
+          "title": "Research Analyst Intern - Summer 2027InternTradingChicago",
+          "url": "https://www.imc.com/us/careers/jobs/4823946101",
+          "location": null
+        },
+        {
+          "title": "Graduate Hardware EngineerGraduateTechnologyChicago",
+          "url": "https://www.imc.com/us/careers/jobs/4823805101",
+          "location": null
+        },
+        {
+          "title": "Graduate Quantitative Researcher (PhD)GraduateTradingChicago",
+          "url": "https://www.imc.com/us/careers/jobs/4912325101",
+          "location": null
+        },
+        {
+          "title": "Quantitative Research Intern (BS/MS) - Summer 2027InternTradingChicago",
+          "url": "https://www.imc.com/us/careers/jobs/4907399101",
+          "location": null
+        },
+        {
+          "title": "Check out our benefits",
+          "url": "https://www.imc.com/us/careers/benefits",
+          "location": null
+        },
+        {
+          "title": "What to expect",
+          "url": "https://www.imc.com/us/careers/recruitment-process",
+          "location": null
+        },
+        {
+          "title": "Sign up",
+          "url": "https://www.imc.com/us/careers/talent-community",
+          "location": null
+        },
+        {
+          "title": "Experienced roles",
+          "url": "https://www.imc.com/us/careers/experienced-roles",
+          "location": null
+        },
+        {
+          "title": "Code of Conduct",
+          "url": "https://www.imc.com/us/careers/code-of-conduct",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T13:29:48.969Z",
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Infor",
+      "careers_url": "https://careers.infor.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 14,
+      "jobs": [
+        {
+          "title": "View Jobs",
+          "url": "https://careers.infor.com/?scroll_to=js-careers-jobs-block",
+          "location": null
+        },
+        {
+          "title": "Learn about life at Infor - opens in a new tab",
+          "url": "https://www.infor.com/en-gb/about/careers/life-at-infor",
+          "location": null
+        },
+        {
+          "title": "- opens in a new tab",
+          "url": "https://www.infor.com/en-gb/about/careers/how-we-hire",
+          "location": null
+        },
+        {
+          "title": "Solution Consultant – IT Finance Solutions",
+          "url": "https://careers.infor.com/en/postings/0f17d4e9-bea2-4b5b-a50c-09f4b4611bc4",
+          "location": null
+        },
+        {
+          "title": ".Net Software Engineer, Senior",
+          "url": "https://careers.infor.com/en/postings/2f326c8e-6306-4fe2-9c31-95ba6968df5f",
+          "location": null
+        },
+        {
+          "title": "(Sr.) Solution Consultant (Pre-Sales) ERP - Automotive Industry m/f/d",
+          "url": "https://careers.infor.com/en/postings/b90a73e2-0fd1-428a-8293-3729c71a8dbd",
+          "location": null
+        },
+        {
+          "title": "Account Director",
+          "url": "https://careers.infor.com/en/postings/0ce707a5-9c25-48d8-82a5-72de62b4f367",
+          "location": null
+        },
+        {
+          "title": "Account Executive, ERP Install Base",
+          "url": "https://careers.infor.com/en/postings/b343bf93-2b20-45da-a26c-98cb2ee42343",
+          "location": null
+        },
+        {
+          "title": "Account Manager, Senior",
+          "url": "https://careers.infor.com/en/postings/162bc5c0-2124-44c8-9767-152c369ee27a",
+          "location": null
+        },
+        {
+          "title": "Account Manager, Senior",
+          "url": "https://careers.infor.com/en/postings/0adf6d61-ac04-415e-a6fb-05238e9519fe",
+          "location": null
+        },
+        {
+          "title": "Account Manager, Senior - MES",
+          "url": "https://careers.infor.com/en/postings/f503298c-5788-4916-a512-9bf99656eb90",
+          "location": null
+        },
+        {
+          "title": "Account Manager, Senior (CPQ)",
+          "url": "https://careers.infor.com/en/postings/3db241ce-39f3-4fd8-bc75-a204b3c8538d",
+          "location": null
+        },
+        {
+          "title": "Account Manager, Senior (Distribution)",
+          "url": "https://careers.infor.com/en/postings/f5bdd2b7-6e8e-4cdd-9cb9-9f5c2d930a9a",
+          "location": null
+        },
+        {
+          "title": "Terms & Conditions",
+          "url": "https://careers.infor.com/terms-conditions",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T13:29:57.295Z",
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Intact Financial Corporation",
+      "careers_url": "https://careers.intactfc.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-11T13:30:05.384Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Intuitive Surgical",
+      "careers_url": "https://careers.intuitive.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 29,
+      "jobs": [
+        {
+          "title": "Career Opportunities",
+          "url": "https://careers.intuitive.com/en/career-opportunities/",
+          "location": null
+        },
+        {
+          "title": "Administration",
+          "url": "https://careers.intuitive.com/en/career-opportunities/administration/",
+          "location": null
+        },
+        {
+          "title": "Clinical Affairs",
+          "url": "https://careers.intuitive.com/en/career-opportunities/clinical-affairs/",
+          "location": null
+        },
+        {
+          "title": "Clinical Development Engineering",
+          "url": "https://careers.intuitive.com/en/career-opportunities/clinical-development-engineering/",
+          "location": null
+        },
+        {
+          "title": "Customer Experience and Services",
+          "url": "https://careers.intuitive.com/en/career-opportunities/customer-experience-and-services/",
+          "location": null
+        },
+        {
+          "title": "Engineering",
+          "url": "https://careers.intuitive.com/en/career-opportunities/engineering/",
+          "location": null
+        },
+        {
+          "title": "Ion Software Engineering",
+          "url": "https://careers.intuitive.com/en/career-opportunities/engineering/ion-software-engineering/",
+          "location": null
+        },
+        {
+          "title": "Multiport Engineering",
+          "url": "https://careers.intuitive.com/en/career-opportunities/engineering/multiport-engineering/",
+          "location": null
+        },
+        {
+          "title": "Executive",
+          "url": "https://careers.intuitive.com/en/career-opportunities/executive/",
+          "location": null
+        },
+        {
+          "title": "Finance and Accounting",
+          "url": "https://careers.intuitive.com/en/career-opportunities/finance-and-accounting/",
+          "location": null
+        },
+        {
+          "title": "Global Business Services",
+          "url": "https://careers.intuitive.com/en/career-opportunities/global-business-services/",
+          "location": null
+        },
+        {
+          "title": "Human Factors",
+          "url": "https://careers.intuitive.com/en/career-opportunities/human-factors/",
+          "location": null
+        },
+        {
+          "title": "Human Resources",
+          "url": "https://careers.intuitive.com/en/career-opportunities/human-resources/",
+          "location": null
+        },
+        {
+          "title": "Information Technology and Systems",
+          "url": "https://careers.intuitive.com/en/career-opportunities/information-technology-and-systems/",
+          "location": null
+        },
+        {
+          "title": "Legal",
+          "url": "https://careers.intuitive.com/en/career-opportunities/legal/",
+          "location": null
+        },
+        {
+          "title": "Manufacturing and Operations",
+          "url": "https://careers.intuitive.com/en/career-opportunities/manufacturing-and-operations/",
+          "location": null
+        },
+        {
+          "title": "Marketing",
+          "url": "https://careers.intuitive.com/en/career-opportunities/marketing/",
+          "location": null
+        },
+        {
+          "title": "Quality and Regulatory Affairs",
+          "url": "https://careers.intuitive.com/en/career-opportunities/quality-and-regulatory-affairs/",
+          "location": null
+        },
+        {
+          "title": "Sales",
+          "url": "https://careers.intuitive.com/en/career-opportunities/sales/",
+          "location": null
+        },
+        {
+          "title": "Strategy and Growth (Future Forward)",
+          "url": "https://careers.intuitive.com/en/career-opportunities/strategy-and-growth-future-forward/",
+          "location": null
+        },
+        {
+          "title": "Fluorescence Imaging",
+          "url": "https://careers.intuitive.com/en/career-opportunities/strategy-and-growth-future-forward/fluorescence-imaging/",
+          "location": null
+        },
+        {
+          "title": "Students and University",
+          "url": "https://careers.intuitive.com/en/career-opportunities/students-and-university/",
+          "location": null
+        },
+        {
+          "title": "0 Saved Jobs",
+          "url": "https://careers.intuitive.com/en/jobs/saved-jobs/",
+          "location": null
+        },
+        {
+          "title": "Sr. Indirect Procurement Operations Analyst",
+          "url": "https://careers.intuitive.com/en/jobs/744000166626799/JOB223137/sr-indirect-procurement-operations-analyst/",
+          "location": null
+        },
+        {
+          "title": "Ion Endoluminal Territory Associate",
+          "url": "https://careers.intuitive.com/en/jobs/744000166625829/JOB223187/ion-endoluminal-territory-associate/",
+          "location": null
+        },
+        {
+          "title": "Student Design Engineering",
+          "url": "https://careers.intuitive.com/en/jobs/744000166625309/JOB222926/student-design-engineering/",
+          "location": null
+        },
+        {
+          "title": "Car Fleet Analyst",
+          "url": "https://careers.intuitive.com/en/jobs/744000166623818/JOB223396/car-fleet-analyst/",
+          "location": null
+        },
+        {
+          "title": "Clinical Marketing Manager - Cardiac",
+          "url": "https://careers.intuitive.com/en/jobs/744000166590893/JOB223188/clinical-marketing-manager-cardiac/",
+          "location": null
+        },
+        {
+          "title": "Integrated Marketing Communications Manager",
+          "url": "https://careers.intuitive.com/en/jobs/744000166590539/JOB223206/integrated-marketing-communications-manager/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T13:30:12.913Z",
+      "note": "29 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "iRobot",
+      "careers_url": "https://careers.irobot.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "View All Jobs",
+          "url": "https://careers.irobot.com/search-jobs",
+          "location": null
+        },
+        {
+          "title": "Saved Jobs",
+          "url": "https://careers.irobot.com/saved-jobs",
+          "location": null
+        },
+        {
+          "title": "Sr. Logistics Specialist",
+          "url": "https://careers.irobot.com/job/tokyo/sr-logistics-specialist/42682/104365083376",
+          "location": null
+        },
+        {
+          "title": "Mgr. Software Engineering, IoT Connectivity",
+          "url": "https://careers.irobot.com/job/bedford/mgr-software-engineering-iot-connectivity/42682/103749454928",
+          "location": null
+        },
+        {
+          "title": "Sr. Electrical Systems Engineer - Innovation",
+          "url": "https://careers.irobot.com/job/bedford/sr-electrical-systems-engineer-innovation/42682/103698165040",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T13:30:20.270Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Jabil Inc. (Digital & IT)",
+      "careers_url": "https://careers.jabil.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "Career Network",
+          "url": "https://jabil.wd5.myworkdayjobs.com/en-US/Jabil_Careers/introduceYourself",
+          "location": null
+        },
+        {
+          "title": "global careers",
+          "url": "https://careers.jabil.com/global-careers.html",
+          "location": null
+        },
+        {
+          "title": "search jobs",
+          "url": "https://careers.jabil.com/jobs.html",
+          "location": null
+        },
+        {
+          "title": "Project Management ▸",
+          "url": "https://careers.jabil.com/jobs.html?team=Project%20Management%20Group",
+          "location": null
+        },
+        {
+          "title": "Facilities Management ▸",
+          "url": "https://careers.jabil.com/jobs.html?team=Facilities%20Management",
+          "location": null
+        },
+        {
+          "title": "Finance and Risk & Assurance ▸",
+          "url": "https://careers.jabil.com/jobs.html?team=Finance&team=Risk+%26+Assurance",
+          "location": null
+        },
+        {
+          "title": "Information Technology ▸",
+          "url": "https://careers.jabil.com/jobs.html?team=Information+Technology&team=Technology+Services",
+          "location": null
+        },
+        {
+          "title": "Core Functions ▸",
+          "url": "https://careers.jabil.com/jobs.html?team=Facilities+Management&team=Administrative+Services&team=Information+Technology&team=Technology+Services&team=Human+Resources&team=Social+%26+Environmental+Responsibility&team=Legal",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T13:30:36.557Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Jack Henry & Associates",
+      "careers_url": "https://careers.jackhenry.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Saved Jobs",
+          "url": "https://careers.jackhenry.com/saved-jobs",
+          "location": null
+        },
+        {
+          "title": "Start Your Career",
+          "url": "https://careers.jackhenry.com/startyourcareer/",
+          "location": null
+        },
+        {
+          "title": "Engineering",
+          "url": "https://careers.jackhenry.com/category/engineering-jobs/42859/8677136/1",
+          "location": null
+        },
+        {
+          "title": "Corporate Functions",
+          "url": "https://careers.jackhenry.com/category/finance-and-accounting-jobs/42859/8676880/1",
+          "location": null
+        },
+        {
+          "title": "Technology and Product",
+          "url": "https://careers.jackhenry.com/category/technology-and-product-jobs/42859/8696768/1",
+          "location": null
+        },
+        {
+          "title": "View All Jobs",
+          "url": "https://careers.jackhenry.com/search-jobs",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-11T13:30:48.450Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}
