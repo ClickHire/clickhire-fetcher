@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 323,
-    "needs_review": 37,
+    "done": 346,
+    "needs_review": 39,
     "failed": 2
   },
-  "last_run_id": "48912363787",
-  "run_count": 12,
+  "last_run_id": "48946745971",
+  "run_count": 13,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -2540,8 +2540,183 @@
       "fetched_at": "2026-12-12T01:26:37.201Z",
       "jobs_found": 1,
       "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "CBS News": {
+      "status": "done",
+      "run_id": "48946745971",
+      "fetched_at": "2026-12-12T07:24:49.098Z",
+      "jobs_found": 9,
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Paychex": {
+      "status": "done",
+      "run_id": "48946745971",
+      "fetched_at": "2026-12-12T07:24:59.362Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "PCL Construction": {
+      "status": "done",
+      "run_id": "48946745971",
+      "fetched_at": "2026-12-12T07:25:15.203Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Phillips 66 Corp.": {
+      "status": "done",
+      "run_id": "48946745971",
+      "fetched_at": "2026-12-12T07:25:40.823Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "PNC Financial Services (Technology)": {
+      "status": "done",
+      "run_id": "48946745971",
+      "fetched_at": "2026-12-12T07:25:52.044Z",
+      "jobs_found": 30,
+      "note": "30 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Polymarket": {
+      "status": "done",
+      "run_id": "48946745971",
+      "fetched_at": "2026-12-12T07:26:00.207Z",
+      "jobs_found": 28,
+      "note": "28 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Portland Public Schools": {
+      "status": "done",
+      "run_id": "48946745971",
+      "fetched_at": "2026-12-12T07:26:07.141Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Provident Financial Services": {
+      "status": "done",
+      "run_id": "48946745971",
+      "fetched_at": "2026-12-12T07:26:14.009Z",
+      "jobs_found": 18,
+      "note": "18 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Publicis Sapient": {
+      "status": "done",
+      "run_id": "48946745971",
+      "fetched_at": "2026-12-12T07:26:39.572Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Purdue University": {
+      "status": "done",
+      "run_id": "48946745971",
+      "fetched_at": "2026-12-12T07:26:46.779Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "PayPal": {
+      "status": "done",
+      "run_id": "48946745971",
+      "fetched_at": "2026-12-12T07:26:54.250Z",
+      "jobs_found": 28,
+      "note": "28 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Qorvo": {
+      "status": "done",
+      "run_id": "48946745971",
+      "fetched_at": "2026-12-12T07:27:03.143Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Qualcomm Incorporated": {
+      "status": "done",
+      "run_id": "48946745971",
+      "fetched_at": "2026-12-12T07:27:14.238Z",
+      "jobs_found": 12,
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Quora": {
+      "status": "needs-review",
+      "run_id": "48946745971",
+      "fetched_at": "2026-12-12T07:27:21.988Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Ralph Lauren Corporation": {
+      "status": "done",
+      "run_id": "48946745971",
+      "fetched_at": "2026-12-12T07:27:27.188Z",
+      "jobs_found": 22,
+      "note": "22 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Rapid7": {
+      "status": "done",
+      "run_id": "48946745971",
+      "fetched_at": "2026-12-12T07:27:34.332Z",
+      "jobs_found": 9,
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Reckitt (US)": {
+      "status": "done",
+      "run_id": "48946745971",
+      "fetched_at": "2026-12-12T07:27:41.589Z",
+      "jobs_found": 41,
+      "note": "41 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Regeneron Pharmaceuticals (IT)": {
+      "status": "done",
+      "run_id": "48946745971",
+      "fetched_at": "2026-12-12T07:28:08.723Z",
+      "jobs_found": 8,
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Rich Products Corporation": {
+      "status": "done",
+      "run_id": "48946745971",
+      "fetched_at": "2026-12-12T07:28:15.769Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Richemont": {
+      "status": "done",
+      "run_id": "48946745971",
+      "fetched_at": "2026-12-12T07:28:26.984Z",
+      "jobs_found": 35,
+      "note": "35 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Rivian (Software & IT)": {
+      "status": "done",
+      "run_id": "48946745971",
+      "fetched_at": "2026-12-12T07:28:34.035Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Robinhood Markets": {
+      "status": "done",
+      "run_id": "48946745971",
+      "fetched_at": "2026-12-12T07:28:49.750Z",
+      "jobs_found": 196,
+      "note": "196 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Roblox Corporation": {
+      "status": "needs-review",
+      "run_id": "48946745971",
+      "fetched_at": "2026-12-12T07:28:56.727Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://careers.roblox.com/)"
+    },
+    "Roche": {
+      "status": "done",
+      "run_id": "48946745971",
+      "fetched_at": "2026-12-12T07:28:57.978Z",
+      "jobs_found": 30,
+      "note": "30 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Rooms To Go": {
+      "status": "done",
+      "run_id": "48946745971",
+      "fetched_at": "2026-12-12T07:29:13.709Z",
+      "jobs_found": 15,
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-12T01:26:44.945Z",
+  "updated_at": "2026-12-12T07:29:20.961Z",
   "version": 1
 }

@@ -1,0 +1,2940 @@
+{
+  "summary": {
+    "run_id": "48946745971",
+    "run_at": "2026-12-12T07:29:20.961Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 23,
+    "needs_review": 2,
+    "failed": 0,
+    "raw_found": 525,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 2288
+  },
+  "results": [
+    {
+      "company": "CBS News",
+      "careers_url": "https://careers.paramount.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 9,
+      "jobs": [
+        {
+          "title": "UK Jobs",
+          "url": "https://careers.paramount.com/go/UK-Jobs/8711800/",
+          "location": null
+        },
+        {
+          "title": "Benefits & Perks",
+          "url": "https://www.paramount.com/careers/benefits",
+          "location": null
+        },
+        {
+          "title": "Internships",
+          "url": "https://www.paramount.com/careers/internships",
+          "location": null
+        },
+        {
+          "title": "English (United States)",
+          "url": "https://careers.paramount.com/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Benefits & Perks",
+          "url": "https://www.skydance.com/careers/benefits",
+          "location": null
+        },
+        {
+          "title": "Internships",
+          "url": "https://www.skydance.com/careers/internships",
+          "location": null
+        },
+        {
+          "title": "View All Jobs",
+          "url": "https://careers.paramount.com/viewalljobs/",
+          "location": null
+        },
+        {
+          "title": "Visit our Facebook page",
+          "url": "https://www.facebook.com/ParamountcoCareers/",
+          "location": null
+        },
+        {
+          "title": "Follow us on X",
+          "url": "https://twitter.com/ParamountcoJobs",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T07:24:49.098Z",
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Paychex",
+      "careers_url": "https://careers.paychex.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "India Careers",
+          "url": "https://www.paychexcareers.in/",
+          "location": null
+        },
+        {
+          "title": "Early Careers",
+          "url": "https://careers.paychex.com/early-careers",
+          "location": null
+        },
+        {
+          "title": "contact our social media team",
+          "url": "mailto:social_media_careers@paychex.com",
+          "location": null
+        },
+        {
+          "title": "View Security Notice",
+          "url": "https://www.paychex.com/alert/security-notice-fake-job-postings",
+          "location": null
+        },
+        {
+          "title": "Categories",
+          "url": "https://careers.paychex.com/careers/categories",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://careers.paychex.com/careers/locations",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T07:24:59.362Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "PCL Construction",
+      "careers_url": "https://careers.pcl.com/search/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "English (United States)",
+          "url": "https://careers.pcl.com/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=390&locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Français (Canada)",
+          "url": "https://careers.pcl.com/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=390&locale=fr_CA",
+          "location": null
+        },
+        {
+          "title": "Join Talent Community",
+          "url": "https://careers.pcl.com/lp/Join%20Talent%20Community/c57ff3222198d912/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Production Student",
+          "url": "https://careers.pcl.com/Nassal/job/Orlando-Production-Student-FL-32801/1428171900/",
+          "location": null
+        },
+        {
+          "title": "District HRPD Coordinator",
+          "url": "https://careers.pcl.com/job/Chandler-District-HRPD-Coordinator-AZ-85224/1421240500/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T07:25:15.203Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Phillips 66 Corp.",
+      "careers_url": "https://careers.phillips66.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Engineering",
+          "url": "https://careers.phillips66.com/go/Engineering-Jobs/9493300/",
+          "location": null
+        },
+        {
+          "title": "Operations and Maintenance",
+          "url": "https://careers.phillips66.com/go/Operations-and-Maintenance-Jobs/9493200/",
+          "location": null
+        },
+        {
+          "title": "Emerging Energy, R&D",
+          "url": "https://careers.phillips66.com/go/Emerging-Energy-R&D-Jobs/9493400/",
+          "location": null
+        },
+        {
+          "title": "Business Professionals",
+          "url": "https://careers.phillips66.com/go/Business-Professionals-Jobs/9493500/",
+          "location": null
+        },
+        {
+          "title": "Health, Safety and Environment",
+          "url": "https://careers.phillips66.com/go/Health%2C-Safety-and-Environment-Jobs/9493600/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T07:25:40.823Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "PNC Financial Services (Technology)",
+      "careers_url": "https://careers.pnc.com/global/en",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 30,
+      "jobs": [
+        {
+          "title": "Click here for PNC Job Postings",
+          "url": "https://pnc.wd5.myworkdayjobs.com/External",
+          "location": null
+        },
+        {
+          "title": "Company Logo",
+          "url": "https://careers.pnc.com/global/en/home",
+          "location": null
+        },
+        {
+          "title": "Click here to learn more about PNC's Culture",
+          "url": "https://careers.pnc.com/global/en/culture",
+          "location": null
+        },
+        {
+          "title": "Click here to learn more about PNC's Talent Outreach",
+          "url": "https://careers.pnc.com/global/en/talent-outreach",
+          "location": null
+        },
+        {
+          "title": "Click here to learn more about PNC's Employee Benefits & Programs",
+          "url": "https://careers.pnc.com/global/en/employee-benefits",
+          "location": null
+        },
+        {
+          "title": "Click here to explore PNC jobs by location",
+          "url": "https://careers.pnc.com/global/en/locations",
+          "location": null
+        },
+        {
+          "title": "Browse All Jobs",
+          "url": "https://careers.pnc.com/global/en/search-results",
+          "location": null
+        },
+        {
+          "title": "Click to view jobs in Asset & Liability Management & Capital Markets",
+          "url": "https://careers.pnc.com/global/en/c/asset-liability-management-capital-markets-jobs",
+          "location": null
+        },
+        {
+          "title": "Click to view jobs in Asset Management & Private Banking",
+          "url": "https://careers.pnc.com/global/en/c/asset-management-private-banking-jobs",
+          "location": null
+        },
+        {
+          "title": "Click to view jobs in Branch Banking",
+          "url": "https://careers.pnc.com/global/en/c/branch-banking-jobs",
+          "location": null
+        },
+        {
+          "title": "Click to view jobs in Corporate Functions",
+          "url": "https://careers.pnc.com/global/en/c/corporate-functions-jobs",
+          "location": null
+        },
+        {
+          "title": "Click to view jobs in Credit Policy",
+          "url": "https://careers.pnc.com/global/en/c/credit-policy-jobs",
+          "location": null
+        },
+        {
+          "title": "Click to view jobs in Customer Care Center",
+          "url": "https://careers.pnc.com/global/en/c/customer-care-center-jobs",
+          "location": null
+        },
+        {
+          "title": "Click to view jobs in Operations & Servicing",
+          "url": "https://careers.pnc.com/global/en/c/operations-servicing-jobs",
+          "location": null
+        },
+        {
+          "title": "PNC Wealth Management",
+          "url": "https://careers.pnc.com/global/en/c/pnc-wealth-management-jobs",
+          "location": null
+        },
+        {
+          "title": "Click to view jobs in Product Management & Digital",
+          "url": "https://careers.pnc.com/global/en/c/product-management-digital-jobs",
+          "location": null
+        },
+        {
+          "title": "Click to view jobs in Quantitative Analytics",
+          "url": "https://careers.pnc.com/global/en/c/quantitative-analytics-jobs",
+          "location": null
+        },
+        {
+          "title": "Click to view jobs in Sales",
+          "url": "https://careers.pnc.com/global/en/c/sales-jobs",
+          "location": null
+        },
+        {
+          "title": "Click to view jobs for Students & Graduates",
+          "url": "https://careers.pnc.com/global/en/c/students-graduates-jobs",
+          "location": null
+        },
+        {
+          "title": "Click to view jobs in Technology",
+          "url": "https://careers.pnc.com/global/en/c/technology-jobs",
+          "location": null
+        },
+        {
+          "title": "Click to learn more about PNC's Early Career Programs",
+          "url": "https://careers.pnc.com/global/en/students",
+          "location": null
+        },
+        {
+          "title": "Learn more about PNC's Internship Programs",
+          "url": "https://careers.pnc.com/global/en/pnc-internships",
+          "location": null
+        },
+        {
+          "title": "Learn more about PNC's Development Programs",
+          "url": "https://careers.pnc.com/global/en/pnc-development-programs",
+          "location": null
+        },
+        {
+          "title": "Click to view our Hiring Process",
+          "url": "https://careers.pnc.com/global/en/our-hiring-process",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.pnc.com/global/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Click here to change your Cookie Settings",
+          "url": "https://careers.pnc.com/global/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Relationship Manager I - Business Banking",
+          "url": "https://careers.pnc.com/global/en/job/R208178/Relationship-Manager-I-Business-Banking",
+          "location": null
+        },
+        {
+          "title": "Financial Advisor - PNC Wealth Management",
+          "url": "https://careers.pnc.com/global/en/job/R207110/Financial-Advisor-PNC-Wealth-Management",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://careers.pnc.com/global/en/emailpersonalinfo",
+          "location": null
+        },
+        {
+          "title": "Learn more about PNC's Recruitment Scams Warning",
+          "url": "https://careers.pnc.com/global/en/recruitment-scams",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T07:25:52.044Z",
+      "note": "30 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Polymarket",
+      "careers_url": "https://careers.polymarket.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 28,
+      "jobs": [
+        {
+          "title": "Incubation Management LeadFull time, remote in New York",
+          "url": "https://jobs.ashbyhq.com/polymarket/163582cd-927f-437d-a1e1-0b58d8982c42",
+          "location": null
+        },
+        {
+          "title": "Customer Experience SpecialistFull time, remote in New York",
+          "url": "https://jobs.ashbyhq.com/polymarket/802f1884-f16c-4b04-b387-af3462788e37",
+          "location": null
+        },
+        {
+          "title": "Director, Data AnalyticsFull time, on-site in New York",
+          "url": "https://jobs.ashbyhq.com/polymarket/23eeab02-5a3f-4392-adb0-6826609d4a39",
+          "location": null
+        },
+        {
+          "title": "Senior Web EngineerFull time, on-site in New York",
+          "url": "https://jobs.ashbyhq.com/polymarket/80a2f94a-2c20-492a-8878-608671bd6c35",
+          "location": null
+        },
+        {
+          "title": "Staff Backend EngineerFull time, on-site in New York",
+          "url": "https://jobs.ashbyhq.com/polymarket/2d76aae2-f388-45cc-8c7b-70da9118c5f6",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Mission ControlFull time, on-site in New York",
+          "url": "https://jobs.ashbyhq.com/polymarket/ddac31c2-f750-4f0e-b1b5-e9bb9cfd1f38",
+          "location": null
+        },
+        {
+          "title": "Senior Engineering Manager, Trust & Safety, Surveillance & ComplianceFull time, on-site in New York",
+          "url": "https://jobs.ashbyhq.com/polymarket/888cc86a-755a-4f0c-9578-4a432e007d5c",
+          "location": null
+        },
+        {
+          "title": "Director of Engineering, Clearing, Payments & RiskFull time, on-site in New York",
+          "url": "https://jobs.ashbyhq.com/polymarket/3f60e757-3ae3-4b1a-b075-4e2e458103c9",
+          "location": null
+        },
+        {
+          "title": "Staff Security Engineer, Application SecurityFull time, remote in Remote",
+          "url": "https://jobs.ashbyhq.com/polymarket/4c39c946-27cd-474b-bbc3-a6b21571a1f4",
+          "location": null
+        },
+        {
+          "title": "Head of FraudFull time, on-site in New York",
+          "url": "https://jobs.ashbyhq.com/polymarket/b7c17b49-aef7-4d30-a441-ddd143a88f35",
+          "location": null
+        },
+        {
+          "title": "Senior AML InvestigatorFull time, on-site in New York",
+          "url": "https://jobs.ashbyhq.com/polymarket/c6c2f6d4-0d22-454a-89e1-df4b399bc4fd",
+          "location": null
+        },
+        {
+          "title": "Quant Risk Analyst, Derivatives & ClearingFull time, on-site in New York",
+          "url": "https://jobs.ashbyhq.com/polymarket/0f752c3b-418d-43e8-91d3-658d08b5b2c6",
+          "location": null
+        },
+        {
+          "title": "US Filings LeadFull time, on-site in New York",
+          "url": "https://jobs.ashbyhq.com/polymarket/c9da2203-3d56-40a5-9d88-ec020846058b",
+          "location": null
+        },
+        {
+          "title": "Senior Accounting ManagerFull time, remote in Remote",
+          "url": "https://jobs.ashbyhq.com/polymarket/53a422c3-4d89-4ca2-94a1-02f6488adb2f",
+          "location": null
+        },
+        {
+          "title": "Senior AccountantFull time, on-site in New York",
+          "url": "https://jobs.ashbyhq.com/polymarket/55708b87-29eb-4a2a-b9c1-e26291e4c59f",
+          "location": null
+        },
+        {
+          "title": "Senior Media Planner, Strategy & InsightsFull time, on-site in New York",
+          "url": "https://jobs.ashbyhq.com/polymarket/414e5888-aeee-408f-9436-9ea18d22cf91",
+          "location": null
+        },
+        {
+          "title": "Regulatory AttorneyFull time, on-site in New York",
+          "url": "https://jobs.ashbyhq.com/polymarket/67be8a23-e5f3-4701-9e1e-581300ad987b",
+          "location": null
+        },
+        {
+          "title": "Head of Product LegalFull time, on-site in New York",
+          "url": "https://jobs.ashbyhq.com/polymarket/0f6a65a5-8aec-46b4-9771-3f156d218f7e",
+          "location": null
+        },
+        {
+          "title": "Lead, FCM LegalFull time, on-site in New York",
+          "url": "https://jobs.ashbyhq.com/polymarket/dc317d21-62f7-442a-b117-09f2a6fa5aa7",
+          "location": null
+        },
+        {
+          "title": "Trust and Safety Program ManagerFull time, on-site in New York",
+          "url": "https://jobs.ashbyhq.com/polymarket/218587df-4c7d-437f-bcbc-ab7755629207",
+          "location": null
+        },
+        {
+          "title": "Head of Product MarketingFull time, on-site in New York",
+          "url": "https://jobs.ashbyhq.com/polymarket/f9107517-12c6-4c43-892d-7438db8a6b25",
+          "location": null
+        },
+        {
+          "title": "Senior Creative StrategistFull time, on-site in New York",
+          "url": "https://jobs.ashbyhq.com/polymarket/c757c730-b7c4-419b-8467-511d2134bd5f",
+          "location": null
+        },
+        {
+          "title": "Head of User AcquisitionFull time, on-site in New York",
+          "url": "https://jobs.ashbyhq.com/polymarket/b22c4407-cf20-46a4-a3e7-dc370023f7e9",
+          "location": null
+        },
+        {
+          "title": "Head of Stunt MarketingFull time, on-site in New York",
+          "url": "https://jobs.ashbyhq.com/polymarket/c602783a-7fad-4319-af71-e7cb05c9fd1c",
+          "location": null
+        },
+        {
+          "title": "Workplace LeadFull time, on-site in New York",
+          "url": "https://jobs.ashbyhq.com/polymarket/aab1a878-ae4c-46df-8735-58b27b67051b",
+          "location": null
+        },
+        {
+          "title": "Senior Director Business OperationsFull time, on-site in New York",
+          "url": "https://jobs.ashbyhq.com/polymarket/5b7ef50c-da9f-4bce-9a48-644b4670e90f",
+          "location": null
+        },
+        {
+          "title": "Staff Product Manager, CryptoFull time, on-site in New York",
+          "url": "https://jobs.ashbyhq.com/polymarket/15446487-1397-4d4a-90da-5143a48a7d42",
+          "location": null
+        },
+        {
+          "title": "Recruiting CoordinatorFull time, on-site in New York",
+          "url": "https://jobs.ashbyhq.com/polymarket/b6924b15-9208-4dc2-b48d-569bd90e15af",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T07:26:00.207Z",
+      "note": "28 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Portland Public Schools",
+      "careers_url": "https://careers.pps.net",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Home",
+          "url": "javascript:DoHome('https://careers.pps.net/psc/career/SELFSRV/HRMS/s/WEBLIB_PTBR.ISCRIPT1.FieldFormula.IScript_StartPage')",
+          "location": null
+        },
+        {
+          "title": "Search",
+          "url": "javascript:loadSuggestionSearch('https://careers.pps.net/psc/career_newwin/SELFSRV/HRMS/c/PTSF_SEARCH_ADMIN.PTS_INTSRCH_COMP.GBL?ICDoModelessIframe=1&PageName=&CategoryName=&CompSrchURL=');",
+          "location": null
+        },
+        {
+          "title": "Sign Out",
+          "url": "javascript:DoLogout('https://careers.pps.net/psp/career/SELFSRV/HRMS/?cmd=logout')",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T07:26:07.141Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Provident Financial Services",
+      "careers_url": "https://careers.provident.bank/search",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 18,
+      "jobs": [
+        {
+          "title": "View All Jobs",
+          "url": "https://careers.provident.bank/viewalljobs/",
+          "location": null
+        },
+        {
+          "title": "SVP, Business Banking Director",
+          "url": "https://careers.provident.bank/job/Iselin-SVP%2C-Business-Banking-Director-NJ-08830/1450945500/",
+          "location": null
+        },
+        {
+          "title": "VP, Business Banking Officer, Sussex County",
+          "url": "https://careers.provident.bank/job/Sparta-VP%2C-Business-Banking-Officer%2C-Sussex-County-NJ/1450937300/",
+          "location": null
+        },
+        {
+          "title": "VP, Business Banking Officer, Middlesex County",
+          "url": "https://careers.provident.bank/job/Iselin-VP%2C-Business-Banking-Officer%2C-Middlesex-County-NJ-08830/1450945000/",
+          "location": null
+        },
+        {
+          "title": "VP, Business Banking Officer, Ocean County",
+          "url": "https://careers.provident.bank/job/Jackson-VP%2C-Business-Banking-Officer%2C-Ocean-County-NJ/1450945100/",
+          "location": null
+        },
+        {
+          "title": "VP, Business Banking Officer, Somerset County",
+          "url": "https://careers.provident.bank/job/Bernardsville-VP%2C-Business-Banking-Officer%2C-Somerset-County-NJ/1450943500/",
+          "location": null
+        },
+        {
+          "title": "VP, Business Banking Officer, Hudson County",
+          "url": "https://careers.provident.bank/job/Kearny-VP%2C-Business-Banking-Officer%2C-Hudson-County-NJ/1450944600/",
+          "location": null
+        },
+        {
+          "title": "Senior Personal Banker - Ampere - Bloomfield (Full-time)",
+          "url": "https://careers.provident.bank/job/Bloomfield-Senior-Personal-Banker-Ampere-Bloomfield-%28Full-time%29-NJ/1450983200/",
+          "location": null
+        },
+        {
+          "title": "VP, Business Banking Officer, NY Metro/Long Island",
+          "url": "https://careers.provident.bank/job/Roslyn-VP%2C-Business-Banking-Officer%2C-NY-MetroLong-Island-NY/1450937000/",
+          "location": null
+        },
+        {
+          "title": "Personal Banker - Montville (Full-time)",
+          "url": "https://careers.provident.bank/job/Montville-Personal-Banker-Montville-%28Full-time%29-NJ/1450983500/",
+          "location": null
+        },
+        {
+          "title": "Relationship Manager III - Middle Market Lending/ PA Markets",
+          "url": "https://careers.provident.bank/job/Plymouth-Meeting-Relationship-Manager-III-Middle-Market-Lending-PA-Markets-PA-19462/1402476000/",
+          "location": null
+        },
+        {
+          "title": "AVP, Assistant Branch Manager - Jersey City - Heights (Full-time)",
+          "url": "https://careers.provident.bank/job/Heights-AVP%2C-Assistant-Branch-Manager-Jersey-City-Heights-%28Full-time%29-NJ/1421515500/",
+          "location": null
+        },
+        {
+          "title": "Personal Banker (Float) - Coastal Region / Wall Township (Full-Time)",
+          "url": "https://careers.provident.bank/job/Wall-Township-Personal-Banker-%28Float%29-Coastal-Region-Wall-Township-%28Full-Time%29-NJ/1431696200/",
+          "location": null
+        },
+        {
+          "title": "Personal Banker (Float) - Northwest Region / Sparta (Full-time)",
+          "url": "https://careers.provident.bank/job/Sparta-Personal-Banker-%28Float%29-Northwest-Region-Sparta-%28Full-time%29-NJ/1431697500/",
+          "location": null
+        },
+        {
+          "title": "Portfolio Manager II - CRE",
+          "url": "https://careers.provident.bank/job/Jackson-Portfolio-Manager-II-CRE-NJ/1430701200/",
+          "location": null
+        },
+        {
+          "title": "Senior Personal Banker (Float) - East Jersey Region / Milltown (Full-time)",
+          "url": "https://careers.provident.bank/job/Milltown-Senior-Personal-Banker-%28Float%29-East-Jersey-Region-Milltown-%28Full-time%29-NJ-08850/1430602200/",
+          "location": null
+        },
+        {
+          "title": "Senior Personal Banker (Float) - Metro/NY Region / Astoria (Full-time)",
+          "url": "https://careers.provident.bank/job/Astoria-Senior-Personal-Banker-%28Float%29-MetroNY-Region-Astoria-%28Full-time%29-NY-11101/1450742400/",
+          "location": null
+        },
+        {
+          "title": "Treasury Management Sales Officer II - Westchester, NY/Northern, NJ",
+          "url": "https://careers.provident.bank/job/Westchester-Treasury-Management-Sales-Officer-II-Westchester%2C-NYNorthern%2C-NJ-NY-10461/1450746600/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T07:26:14.009Z",
+      "note": "18 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Publicis Sapient",
+      "careers_url": "https://careers.publicissapient.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Life at PS",
+          "url": "https://careers.publicissapient.com/about",
+          "location": null
+        },
+        {
+          "title": "Early Careers",
+          "url": "https://careers.publicissapient.com/early-career",
+          "location": null
+        },
+        {
+          "title": "Search",
+          "url": "https://careers.publicissapient.com/job-search",
+          "location": null
+        },
+        {
+          "title": "Join our engineering talent community",
+          "url": "https://careers.publicisgroupe.com/PS-Americas-MDS/talentcommunity/form?lang=en-US",
+          "location": null
+        },
+        {
+          "title": "Labor Condition Application Notices",
+          "url": "https://careers.publicissapient.com/lca",
+          "location": null
+        },
+        {
+          "title": "Recruitment Privacy Notice",
+          "url": "https://careers.publicissapient.com/about/recruitment-privacy-notice",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T07:26:39.572Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Purdue University",
+      "careers_url": "https://careers.purdue.edu/viewalljobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Purdue University Careers",
+          "url": "https://careers.purdue.edu/",
+          "location": null
+        },
+        {
+          "title": "English (United States)",
+          "url": "https://careers.purdue.edu/viewalljobs/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "PGU Student Positions",
+          "url": "https://careers.purdue.edu/PGU/go/PGU-Student-Positions/8924100/",
+          "location": null
+        },
+        {
+          "title": "Visit our Facebook page",
+          "url": "https://www.facebook.com/PurdueCareers/",
+          "location": null
+        },
+        {
+          "title": "Follow us on X",
+          "url": "https://twitter.com/purduecareers?lang=en",
+          "location": null
+        },
+        {
+          "title": "Follow us on Instagram",
+          "url": "https://instagram.com/purduecareers",
+          "location": null
+        },
+        {
+          "title": "Follow us on Pinterest",
+          "url": "https://pinterest.com/purduecareers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T07:26:46.779Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "PayPal",
+      "careers_url": "https://careers.pypl.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 28,
+      "jobs": [
+        {
+          "title": "How We Recruit",
+          "url": "https://careers.pypl.com/how-we-recruit/default.aspx",
+          "location": null
+        },
+        {
+          "title": "Careers in Fintech",
+          "url": "https://careers.pypl.com/career-in-fintech/default.aspx",
+          "location": null
+        },
+        {
+          "title": "University Hiring",
+          "url": "https://careers.pypl.com/university-hiring/university-overview/default.aspx",
+          "location": null
+        },
+        {
+          "title": "Job Category",
+          "url": "https://careers.pypl.com/categories/default.aspx",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://careers.pypl.com/locations/default.aspx",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://careers.pypl.com/benefits/default.aspx",
+          "location": null
+        },
+        {
+          "title": "Careers Blog",
+          "url": "https://careers.pypl.com/blog/default.aspx",
+          "location": null
+        },
+        {
+          "title": "Applying within the How We Recruit section",
+          "url": "https://careers.pypl.com/how-we-recruit/applying/default.aspx",
+          "location": null
+        },
+        {
+          "title": "Interviewing within the How We Recruit section",
+          "url": "https://careers.pypl.com/how-we-recruit/Interviewing/default.aspx",
+          "location": null
+        },
+        {
+          "title": "New hire experience within the How We Recruit section",
+          "url": "https://careers.pypl.com/how-we-recruit/new-hire-experience/default.aspx",
+          "location": null
+        },
+        {
+          "title": "North America and Latin America within the University Hiring section",
+          "url": "https://careers.pypl.com/university-hiring/north-america-latin-america/default.aspx",
+          "location": null
+        },
+        {
+          "title": "Asia-Pacific within the University Hiring section",
+          "url": "https://careers.pypl.com/university-hiring/asia-pacific/default.aspx",
+          "location": null
+        },
+        {
+          "title": "Europe, Middle East, & Africa within the University Hiring section",
+          "url": "https://careers.pypl.com/university-hiring/europe-middle-east--africa/default.aspx",
+          "location": null
+        },
+        {
+          "title": "Intern Hub within the University Hiring section",
+          "url": "https://careers.pypl.com/university-hiring/intern-hub/default.aspx",
+          "location": null
+        },
+        {
+          "title": "Jobs within the University Hiring section",
+          "url": "https://careers.pypl.com/university-hiring/University-Overview/default.aspx#university-job-tiles-container-interns",
+          "location": null
+        },
+        {
+          "title": "Luxembourg within the Locations section",
+          "url": "https://careers.pypl.com/locations/luxembourg/default.aspx",
+          "location": null
+        },
+        {
+          "title": "Ireland within the Locations section",
+          "url": "https://careers.pypl.com/locations/ireland/default.aspx",
+          "location": null
+        },
+        {
+          "title": "Germany within the Locations section",
+          "url": "https://careers.pypl.com/locations/germany/default.aspx",
+          "location": null
+        },
+        {
+          "title": "China within the Locations section",
+          "url": "https://careers.pypl.com/locations/china/default.aspx",
+          "location": null
+        },
+        {
+          "title": "India within the Locations section",
+          "url": "https://careers.pypl.com/locations/india/default.aspx",
+          "location": null
+        },
+        {
+          "title": "Mexico within the Locations section",
+          "url": "https://careers.pypl.com/locations/paypal-mexico-overview/default.aspx",
+          "location": null
+        },
+        {
+          "title": "US Overview within the Locations section",
+          "url": "https://careers.pypl.com/locations/us-overview/default.aspx",
+          "location": null
+        },
+        {
+          "title": "Blog Details within the Careers Blog section",
+          "url": "https://careers.pypl.com/blog/blog-details/default.aspx",
+          "location": null
+        },
+        {
+          "title": "Join Talent Community",
+          "url": "https://paypal.eightfold.ai/careers/join?domain=paypal.com",
+          "location": null
+        },
+        {
+          "title": "Find new ways to grow your career",
+          "url": "https://paypal.eightfold.ai/careerhub",
+          "location": null
+        },
+        {
+          "title": "Facebook",
+          "url": "https://www.facebook.com/paypalcareers/",
+          "location": null
+        },
+        {
+          "title": "Twitter",
+          "url": "http://www.x.com/paypalcareers",
+          "location": null
+        },
+        {
+          "title": "Instagram",
+          "url": "https://www.instagram.com/paypal_careers/?hl=en",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T07:26:54.250Z",
+      "note": "28 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Qorvo",
+      "careers_url": "https://careers.qorvo.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "English (United States)",
+          "url": "https://careers.qorvo.com/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Español (México)",
+          "url": "https://careers.qorvo.com/?locale=es_MX",
+          "location": null
+        },
+        {
+          "title": "Engineering Careers",
+          "url": "https://careers.qorvo.com/go/Engineering-Careers/8587200/",
+          "location": null
+        },
+        {
+          "title": "email us",
+          "url": "mailto:careers@qorvo.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T07:27:03.143Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Qualcomm Incorporated",
+      "careers_url": "https://careers.qualcomm.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 12,
+      "jobs": [
+        {
+          "title": "Join Talent Network",
+          "url": "https://careers.qualcomm.com/careers/join",
+          "location": null
+        },
+        {
+          "title": "FAQs",
+          "url": "https://www.qualcomm.com/company/careers/faqs",
+          "location": null
+        },
+        {
+          "title": "Manage",
+          "url": "https://careers.qualcomm.com/careers/settings",
+          "location": null
+        },
+        {
+          "title": "ML EngineerSan Diego, California, United States of AmericaMachine Learning EngineeringPosted a day ago",
+          "url": "https://careers.qualcomm.com/careers/job/446718541124",
+          "location": null
+        },
+        {
+          "title": "WLAN Networking - Principal EngineerBangalore, IndiaSoftware EngineeringPosted a day ago",
+          "url": "https://careers.qualcomm.com/careers/job/446721996779",
+          "location": null
+        },
+        {
+          "title": "Staff Software EngineerBangalore, IndiaSoftware EngineeringPosted a day ago",
+          "url": "https://careers.qualcomm.com/careers/job/446722641697",
+          "location": null
+        },
+        {
+          "title": "NPI Staff Program AnalystSan Diego, California, United States of AmericaProgram AnalystPosted a day ago",
+          "url": "https://careers.qualcomm.com/careers/job/446722627619",
+          "location": null
+        },
+        {
+          "title": "FPGA Prototyping & Emulation Methodologies Engineer, StaffNoida, Uttar Pradesh, IndiaCAD EngineeringPosted a day ago",
+          "url": "https://careers.qualcomm.com/careers/job/446722619781",
+          "location": null
+        },
+        {
+          "title": "NPI Program Analyst, SpecialistSan Diego, California, United States of AmericaProgram AnalystPosted a day ago",
+          "url": "https://careers.qualcomm.com/careers/job/446722627620",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://careers.qualcomm.com/careers/apply?pid=446718541124",
+          "location": null
+        },
+        {
+          "title": "link",
+          "url": "https://secure-web.cisco.com/12dSRK2Rv2BLs82tpwDIWbiIUl-i98Bz7rRRVxcN6qa7Qli-INbv0fpz4yUu06mlX9VYFd3vscb7TeX0JNz7BC9w3OvnlmHfXdZB1J3-01baO99qUjTOsGBxu8o3he-yBMtaQlF1TE3-vQtrpW4lUPMnSnTI246LZTZgsyCyDT_MuHsrvlJSxx4yBCcjnDdYuCy0PCUABDhfhvOlhdubErcCDUMp9O-RUoHl4WQ6OhAasmuuZITZorC1Yt0GpYLmfly0bXb2hLBZberjmiT6wDkWT5wyqSuH7yHBaM-0ARNTNLLV4AZ_qZE4k9rl24d3Y9CZC14RRiu198VTP-Lx9zee2pfRx15exBSTRhJwEe1JlVXen9jW79DAXHJLu9oP9fEpGEPzBufcasieRAMMZ_hxF_CO-zysnXuBr2iS4-zfIETonK9Jcx2BA_ZqHMiJtCp-QK30kJlGrRvs_ycYXsAmFOFITxRDnUbukzMsxK8UaN2D4ufDUgSsx161_2XhxK4pRsmjZrH1HEO4RpJSdXA/https%3A%2F%2Fwww.qualcomm.com%2Fcompany%2Fcareers%2Fbenefits",
+          "location": null
+        },
+        {
+          "title": "Job Application Privacy Notice",
+          "url": "https://www.qualcomm.com/site/job-application-privacy-notice",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T07:27:14.238Z",
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Quora",
+      "careers_url": "https://careers.quora.com/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-12T07:27:21.988Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Ralph Lauren Corporation",
+      "careers_url": "https://careers.ralphlauren.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 22,
+      "jobs": [
+        {
+          "title": "Click Here.",
+          "url": "https://corporate.ralphlauren.com/on/demandware.static/-/Sites-RalphLauren_Corporate-Library/default/dw1f71c0df/documents/Careers/RLCareers-PrivacyNotice.pdf",
+          "location": null
+        },
+        {
+          "title": "WELCOME",
+          "url": "https://careers.ralphlauren.com/en_US/CareersCorporate/Home",
+          "location": null
+        },
+        {
+          "title": "YOUR CAREER",
+          "url": "https://careers.ralphlauren.com/en_US/CareersCorporate/YourCareer",
+          "location": null
+        },
+        {
+          "title": "BENEFITS",
+          "url": "https://careers.ralphlauren.com/en_US/CareersCorporate/Benefits",
+          "location": null
+        },
+        {
+          "title": "CORPORATE",
+          "url": "https://careers.ralphlauren.com/en_US/CareersCorporate/SearchJobsCorporate",
+          "location": null
+        },
+        {
+          "title": "RETAIL",
+          "url": "https://careers.ralphlauren.com/en_US/CareersCorporate/SearchJobsRetail",
+          "location": null
+        },
+        {
+          "title": "NORTH CAROLINA CAMPUS",
+          "url": "https://careers.ralphlauren.com/en_US/CareersCorporate/SearchJobsNorthCarolinaCampus",
+          "location": null
+        },
+        {
+          "title": "CURRENT EMPLOYEES",
+          "url": "https://careers.ralphlauren.com/InternalCareers",
+          "location": null
+        },
+        {
+          "title": "JOIN TALENT COMMUNITY",
+          "url": "https://careers.ralphlauren.com/en_US/CareersCorporate/TalentCommunity",
+          "location": null
+        },
+        {
+          "title": "Deutsch",
+          "url": "https://careers.ralphlauren.com/de_DE/CareersCorporate",
+          "location": null
+        },
+        {
+          "title": "Español",
+          "url": "https://careers.ralphlauren.com/es_ES/CareersCorporate",
+          "location": null
+        },
+        {
+          "title": "Français",
+          "url": "https://careers.ralphlauren.com/fr_FR/CareersCorporate",
+          "location": null
+        },
+        {
+          "title": "Italiano",
+          "url": "https://careers.ralphlauren.com/it_IT/CareersCorporate",
+          "location": null
+        },
+        {
+          "title": "Nederlands",
+          "url": "https://careers.ralphlauren.com/nl_NL/CareersCorporate",
+          "location": null
+        },
+        {
+          "title": "Polski",
+          "url": "https://careers.ralphlauren.com/pl_PL/CareersCorporate",
+          "location": null
+        },
+        {
+          "title": "Portuguese",
+          "url": "https://careers.ralphlauren.com/pt_PT/CareersCorporate",
+          "location": null
+        },
+        {
+          "title": "Türkçe",
+          "url": "https://careers.ralphlauren.com/tr_TR/CareersCorporate",
+          "location": null
+        },
+        {
+          "title": "Čeština",
+          "url": "https://careers.ralphlauren.com/cs_CZ/CareersCorporate",
+          "location": null
+        },
+        {
+          "title": "日本語",
+          "url": "https://careers.ralphlauren.com/ja_JP/CareersCorporate",
+          "location": null
+        },
+        {
+          "title": "简体中文",
+          "url": "https://careers.ralphlauren.com/zh_CN/CareersCorporate",
+          "location": null
+        },
+        {
+          "title": "繁體中文",
+          "url": "https://careers.ralphlauren.com/zh_TW/CareersCorporate",
+          "location": null
+        },
+        {
+          "title": "한국어",
+          "url": "https://careers.ralphlauren.com/ko_KR/CareersCorporate",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T07:27:27.188Z",
+      "note": "22 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Rapid7",
+      "careers_url": "https://careers.rapid7.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 9,
+      "jobs": [
+        {
+          "title": "Culture",
+          "url": "https://careers.rapid7.com/culture",
+          "location": null
+        },
+        {
+          "title": "Search All Roles",
+          "url": "https://careers.rapid7.com/jobs/search",
+          "location": null
+        },
+        {
+          "title": "Home",
+          "url": "https://careers.rapid7.com/careers-home",
+          "location": null
+        },
+        {
+          "title": "Hiring at Rapid7",
+          "url": "https://careers.rapid7.com/hiring-at-rapid7",
+          "location": null
+        },
+        {
+          "title": "Emerging Talent & Interns",
+          "url": "https://careers.rapid7.com/emerging-talent",
+          "location": null
+        },
+        {
+          "title": "Business Support",
+          "url": "https://careers.rapid7.com/business-support",
+          "location": null
+        },
+        {
+          "title": "Go to Customer",
+          "url": "https://careers.rapid7.com/go-to-customer",
+          "location": null
+        },
+        {
+          "title": "Sales",
+          "url": "https://careers.rapid7.com/sales",
+          "location": null
+        },
+        {
+          "title": "Technology",
+          "url": "https://careers.rapid7.com/technology",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T07:27:34.332Z",
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Reckitt (US)",
+      "careers_url": "https://careers.reckitt.com/search/?locationsearch=United+States",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 41,
+      "jobs": [
+        {
+          "title": "Reckitt Logo",
+          "url": "https://careers.reckitt.com/",
+          "location": null
+        },
+        {
+          "title": "English",
+          "url": "https://careers.reckitt.com/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Deutsch (German)",
+          "url": "https://careers.reckitt.com/?locale=de_DE",
+          "location": null
+        },
+        {
+          "title": "Русский (Russian)",
+          "url": "https://careers.reckitt.com/?locale=ru_RU",
+          "location": null
+        },
+        {
+          "title": "Français (French)",
+          "url": "https://careers.reckitt.com/?locale=fr_FR",
+          "location": null
+        },
+        {
+          "title": "中文 (Chinese)",
+          "url": "https://careers.reckitt.com/?locale=zh_CN",
+          "location": null
+        },
+        {
+          "title": "Español (Spanish)",
+          "url": "https://careers.reckitt.com/?locale=es_ES",
+          "location": null
+        },
+        {
+          "title": "Português do Brasil (Brazilian Portuguese)",
+          "url": "https://careers.reckitt.com/?locale=pt_BR",
+          "location": null
+        },
+        {
+          "title": "Português (Portuguese)",
+          "url": "https://careers.reckitt.com/?locale=pt_PT",
+          "location": null
+        },
+        {
+          "title": "Italiano (Italian)",
+          "url": "https://careers.reckitt.com/?locale=it_IT",
+          "location": null
+        },
+        {
+          "title": "Polski (Polish)",
+          "url": "https://careers.reckitt.com/?locale=pl_PL",
+          "location": null
+        },
+        {
+          "title": "Magyar (Hungarian)",
+          "url": "https://careers.reckitt.com/?locale=hu_HU",
+          "location": null
+        },
+        {
+          "title": "Türkçe (Turkish)",
+          "url": "https://careers.reckitt.com/?locale=tr_TR",
+          "location": null
+        },
+        {
+          "title": "ไทย (Thai)",
+          "url": "https://careers.reckitt.com/?locale=th_TH",
+          "location": null
+        },
+        {
+          "title": "Việt Nam (Vietnamese)",
+          "url": "https://careers.reckitt.com/?locale=vi_VN",
+          "location": null
+        },
+        {
+          "title": "Ελληνικά (Greek)",
+          "url": "https://careers.reckitt.com/?locale=el_GR",
+          "location": null
+        },
+        {
+          "title": "Română (Romanian)",
+          "url": "https://careers.reckitt.com/?locale=ro_RO",
+          "location": null
+        },
+        {
+          "title": "Bahasa Indonesia",
+          "url": "https://careers.reckitt.com/?locale=bs_ID",
+          "location": null
+        },
+        {
+          "title": "Sign In",
+          "url": "https://career2.successfactors.eu/career?company=reckittb01&site=&lang=en_US&requestParams=OWtqs7HunPfib9lrNhP%2f%2bCD%2f2UF42m1RS0oDQRAt8zGTD6II4kbwBCETsjC40PiJDiQYDBHERezp%0alEnHtnvsrnxE8ER6CPEEuvQC4sI72NGFidpQDUW9evVe1f0HJK2BpT4bsvyAhMwfMtursyiZen18%0aWjl%2fjkOsChmpWafKOGkTQJp6Bm1Py8442tqGyVsdee5fd5EjyCo23GGmhkOUAwPLZ7UvcslUN98k%0aI1R38%2bHl5O197fYgBjCOXNccQaZ%2b2m4cH1WD2j6Bx6VARUFncA13EP9GeH0d2uIIQ4IFYQNFaBST%0aLYtmGpW8YNIiQZozg2jayk5X03YQWm5E6BCe1F2hfgE8g11hHTVBwgrC6Ro4b1ZzwWQliuTNf1Oz%0aTmNDRCiFmmmd3xMGOTnlXBuDkpHQqj3rL%2bf7paJfLhXKGwWfIMX1VcTUz5iYW5IjuRRE4QQwkyQm%0a651RhKrdahIsukuNKtIZ2jXICDt%2fZY8%2fAcvZkeU%3d&career_ns=subscribe&jobPipeline=Direct&clientId=jobs2web&navBarLevel=MY%5fPROFILE&_s.crb=SNePVyKodbXviRGGa0gFjqnhgYvG%2bp9POzeOaHx43KE%3d",
+          "location": null
+        },
+        {
+          "title": "Bahasa Indonesian (Indonesia)",
+          "url": "https://careers.reckitt.com/search/?q=&locationsearch=United+States&startrow=125&locale=bs_ID",
+          "location": null
+        },
+        {
+          "title": "Deutsch (Deutschland)",
+          "url": "https://careers.reckitt.com/search/?q=&locationsearch=United+States&startrow=125&locale=de_DE",
+          "location": null
+        },
+        {
+          "title": "Ελληνικά (Ελλάδα)",
+          "url": "https://careers.reckitt.com/search/?q=&locationsearch=United+States&startrow=125&locale=el_GR",
+          "location": null
+        },
+        {
+          "title": "English (United Kingdom)",
+          "url": "https://careers.reckitt.com/search/?q=&locationsearch=United+States&startrow=125&locale=en_GB",
+          "location": null
+        },
+        {
+          "title": "English (United States)",
+          "url": "https://careers.reckitt.com/search/?q=&locationsearch=United+States&startrow=125&locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Español (España)",
+          "url": "https://careers.reckitt.com/search/?q=&locationsearch=United+States&startrow=125&locale=es_ES",
+          "location": null
+        },
+        {
+          "title": "Français (France)",
+          "url": "https://careers.reckitt.com/search/?q=&locationsearch=United+States&startrow=125&locale=fr_FR",
+          "location": null
+        },
+        {
+          "title": "Magyar (Magyarország)",
+          "url": "https://careers.reckitt.com/search/?q=&locationsearch=United+States&startrow=125&locale=hu_HU",
+          "location": null
+        },
+        {
+          "title": "Italiano (Italia)",
+          "url": "https://careers.reckitt.com/search/?q=&locationsearch=United+States&startrow=125&locale=it_IT",
+          "location": null
+        },
+        {
+          "title": "Polski",
+          "url": "https://careers.reckitt.com/search/?q=&locationsearch=United+States&startrow=125&locale=pl_PL",
+          "location": null
+        },
+        {
+          "title": "Português (Brasil)",
+          "url": "https://careers.reckitt.com/search/?q=&locationsearch=United+States&startrow=125&locale=pt_BR",
+          "location": null
+        },
+        {
+          "title": "Português (Portugal)",
+          "url": "https://careers.reckitt.com/search/?q=&locationsearch=United+States&startrow=125&locale=pt_PT",
+          "location": null
+        },
+        {
+          "title": "Limba Română (România)",
+          "url": "https://careers.reckitt.com/search/?q=&locationsearch=United+States&startrow=125&locale=ro_RO",
+          "location": null
+        },
+        {
+          "title": "Русский язык (Россия)",
+          "url": "https://careers.reckitt.com/search/?q=&locationsearch=United+States&startrow=125&locale=ru_RU",
+          "location": null
+        },
+        {
+          "title": "ภาษาไทย (ประเทศไทย)",
+          "url": "https://careers.reckitt.com/search/?q=&locationsearch=United+States&startrow=125&locale=th_TH",
+          "location": null
+        },
+        {
+          "title": "Türkçe (Türkiye)",
+          "url": "https://careers.reckitt.com/search/?q=&locationsearch=United+States&startrow=125&locale=tr_TR",
+          "location": null
+        },
+        {
+          "title": "Tiếng Việt (Việt Nam)",
+          "url": "https://careers.reckitt.com/search/?q=&locationsearch=United+States&startrow=125&locale=vi_VN",
+          "location": null
+        },
+        {
+          "title": "简体中文 (中国大陆)",
+          "url": "https://careers.reckitt.com/search/?q=&locationsearch=United+States&startrow=125&locale=zh_CN",
+          "location": null
+        },
+        {
+          "title": "Formulation Associate",
+          "url": "https://careers.reckitt.com/job/Kingston-upon-Hull-Formulation-Associate-East-HU1-1AA/1448065233/",
+          "location": null
+        },
+        {
+          "title": "R&D Assistant Veet",
+          "url": "https://careers.reckitt.com/job/Kingston-upon-Hull-R&D-Assistant-Veet-East-HU1-1AA/1457186833/",
+          "location": null
+        },
+        {
+          "title": "Senior Buyer Logistics, MENARP (Fixed Term Contract)",
+          "url": "https://careers.reckitt.com/job/Dubai-Senior-Buyer-Logistics%2C-MENARP-%28Fixed-Term-Contract%29-Duba-P_O-Box-61/1461011733/",
+          "location": null
+        },
+        {
+          "title": "Fraud Notice",
+          "url": "https://careers.reckitt.com/lp/Candidate%20Fraud%20Notice/9be89c49531db099/?locale=en_GB",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T07:27:41.589Z",
+      "note": "41 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Regeneron Pharmaceuticals (IT)",
+      "careers_url": "https://careers.regeneron.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "Saved Jobs",
+          "url": "https://careers.regeneron.com/en/jobs/saved-jobs/",
+          "location": null
+        },
+        {
+          "title": "Payroll Analyst",
+          "url": "https://careers.regeneron.com/en/jobs/r53601/payroll-analyst/",
+          "location": null
+        },
+        {
+          "title": "Manager, Talent Experience",
+          "url": "https://careers.regeneron.com/en/jobs/r53410/manager-talent-experience/",
+          "location": null
+        },
+        {
+          "title": "Quality Control Scientist",
+          "url": "https://careers.regeneron.com/en/jobs/r51629/quality-control-scientist/",
+          "location": null
+        },
+        {
+          "title": "QA Specialist (24/7)",
+          "url": "https://careers.regeneron.com/en/jobs/r52757/qa-specialist-247/",
+          "location": null
+        },
+        {
+          "title": "Associate Scientist, Biomolecular InterAction Core",
+          "url": "https://careers.regeneron.com/en/jobs/r53212/associate-scientist-biomolecular-interaction-core/",
+          "location": null
+        },
+        {
+          "title": "Associate Scientist- Therapeutic Antibodies",
+          "url": "https://careers.regeneron.com/en/jobs/r52888/associate-scientist-therapeutic-antibodies/",
+          "location": null
+        },
+        {
+          "title": "State And Local Application Disclosures",
+          "url": "https://regeneron-careers-cdn.happydance.website/media/y23ixkt4/required-state-and-local-application-disclosures.pdf",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T07:28:08.723Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Rich Products Corporation",
+      "careers_url": "https://careers.rich.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Career Areas",
+          "url": "https://careers.rich.com/content/Career-Areas/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "English (United Kingdom)",
+          "url": "https://careers.rich.com/?locale=en_GB",
+          "location": null
+        },
+        {
+          "title": "English (United States)",
+          "url": "https://careers.rich.com/?locale=en_US",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T07:28:15.769Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Richemont",
+      "careers_url": "https://careers.richemont.com/en/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 35,
+      "jobs": [
+        {
+          "title": "(Opens In new window)",
+          "url": "https://www.richemont.com/",
+          "location": null
+        },
+        {
+          "title": "0 Saved Jobs",
+          "url": "https://careers.richemont.com/en/jobs/saved-jobs/",
+          "location": null
+        },
+        {
+          "title": "Visit Talent",
+          "url": "https://www.richemont.com/talent/",
+          "location": null
+        },
+        {
+          "title": "Candidate Home",
+          "url": "https://richemont.wd3.myworkdayjobs.com/en-US/richemont/userHome",
+          "location": null
+        },
+        {
+          "title": "Job Alerts",
+          "url": "https://richemont.wd3.myworkdayjobs.com/en-US/richemont/jobAlerts",
+          "location": null
+        },
+        {
+          "title": "Deutsch",
+          "url": "https://careers.richemont.com/de/unsere-jobs/",
+          "location": null
+        },
+        {
+          "title": "Operations Supervisor",
+          "url": "https://careers.richemont.com/en/jobs/jr137081/operations-supervisor/",
+          "location": null
+        },
+        {
+          "title": "BOUTIQUE ASSISTANT",
+          "url": "https://careers.richemont.com/en/jobs/jr137041/boutique-assistant/",
+          "location": null
+        },
+        {
+          "title": "Werkstudent Communications & Events (m/w/d)",
+          "url": "https://careers.richemont.com/en/jobs/jr137064/werkstudent-communications-events-mwd/",
+          "location": null
+        },
+        {
+          "title": "Intern Sales Management (100%)",
+          "url": "https://careers.richemont.com/en/jobs/jr135262/intern-sales-management-100/",
+          "location": null
+        },
+        {
+          "title": "Responsable Conciergerie et Intendance",
+          "url": "https://careers.richemont.com/en/jobs/jr137067/responsable-conciergerie-et-intendance/",
+          "location": null
+        },
+        {
+          "title": "ICS Leader",
+          "url": "https://careers.richemont.com/en/jobs/jr136963/ics-leader/",
+          "location": null
+        },
+        {
+          "title": "Brand Ambassador, Dallas",
+          "url": "https://careers.richemont.com/en/jobs/jr137034/brand-ambassador-dallas/",
+          "location": null
+        },
+        {
+          "title": "Operations Executive",
+          "url": "https://careers.richemont.com/en/jobs/jr136987/operations-executive/",
+          "location": null
+        },
+        {
+          "title": "Sales Associate, Harrods",
+          "url": "https://careers.richemont.com/en/jobs/jr137009/sales-associate-harrods/",
+          "location": null
+        },
+        {
+          "title": "[Montblanc] Sales Associate_현대 송도 아울렛",
+          "url": "https://careers.richemont.com/en/jobs/jr137003/montblanc-sales-associate_%ED%98%84%EB%8C%80-%EC%86%A1%EB%8F%84-%EC%95%84%EC%9A%B8%EB%A0%9B/",
+          "location": null
+        },
+        {
+          "title": "Visiteuse",
+          "url": "https://careers.richemont.com/en/jobs/jr137028/visiteuse/",
+          "location": null
+        },
+        {
+          "title": "Senior Sales Associate",
+          "url": "https://careers.richemont.com/en/jobs/jr137005/senior-sales-associate/",
+          "location": null
+        },
+        {
+          "title": "Intern",
+          "url": "https://careers.richemont.com/en/jobs/jr137001/intern/",
+          "location": null
+        },
+        {
+          "title": "Senior Manager, Retail Performance",
+          "url": "https://careers.richemont.com/en/jobs/jr136968/senior-manager-retail-performance/",
+          "location": null
+        },
+        {
+          "title": "INTERN",
+          "url": "https://careers.richemont.com/en/jobs/jr136994/intern/",
+          "location": null
+        },
+        {
+          "title": "Procurement Category Manager - Logistics",
+          "url": "https://careers.richemont.com/en/jobs/jr137016/procurement-category-manager-logistics/",
+          "location": null
+        },
+        {
+          "title": "Marcom Planning & Operations Intern",
+          "url": "https://careers.richemont.com/en/jobs/jr137010/marcom-planning-operations-intern/",
+          "location": null
+        },
+        {
+          "title": "CDD 6 mois - Europe VM & Merchandising Director (H/F)",
+          "url": "https://careers.richemont.com/en/jobs/jr137004/cdd-6-mois-europe-vm-merchandising-director-hf/",
+          "location": null
+        },
+        {
+          "title": "Sales",
+          "url": "https://careers.richemont.com/en/jobs/jr136996/sales/",
+          "location": null
+        },
+        {
+          "title": "Retail Director",
+          "url": "https://careers.richemont.com/en/jobs/jr136988/retail-director/",
+          "location": null
+        },
+        {
+          "title": "About Us (Opens In new window)",
+          "url": "https://www.richemont.com/about-us/",
+          "location": null
+        },
+        {
+          "title": "General enquiries (Opens In new window)",
+          "url": "https://www.richemont.com/about-us/contact-us/",
+          "location": null
+        },
+        {
+          "title": "Investor, analyst & rating agency contacts (Opens In new window)",
+          "url": "https://www.richemont.com/investors/",
+          "location": null
+        },
+        {
+          "title": "Media contacts (Opens In new window)",
+          "url": "https://www.richemont.com/news-media/media-contacts/",
+          "location": null
+        },
+        {
+          "title": "Report your compliance concerns (Opens In new window)",
+          "url": "https://secure.ethicspoint.eu/domain/media/en/gui/108862/index.html",
+          "location": null
+        },
+        {
+          "title": "Our Maisons (Opens In new window)",
+          "url": "https://www.richemont.com/our-maisons/",
+          "location": null
+        },
+        {
+          "title": "Sustainability (Opens In new window)",
+          "url": "https://www.richemont.com/sustainability/",
+          "location": null
+        },
+        {
+          "title": "Media (Opens In new window)",
+          "url": "https://www.richemont.com/news-media/",
+          "location": null
+        },
+        {
+          "title": "Privacy Policy (Opens In new window)",
+          "url": "https://www.richemont.com/richemont-privacy-policy/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T07:28:26.984Z",
+      "note": "35 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Rivian (Software & IT)",
+      "careers_url": "https://careers.rivian.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Home",
+          "url": "https://careers.rivian.com/careers-home",
+          "location": null
+        },
+        {
+          "title": "English",
+          "url": "https://careers.rivian.com/careers-home/?lang=en-US",
+          "location": null
+        },
+        {
+          "title": "Français (Canada)",
+          "url": "https://careers.rivian.com/careers-home/?lang=fr-CA",
+          "location": null
+        },
+        {
+          "title": "Categories",
+          "url": "https://careers.rivian.com/careers-home/categories",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://careers.rivian.com/careers-home/locations",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T07:28:34.035Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Robinhood Markets",
+      "careers_url": "https://careers.robinhood.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 196,
+      "jobs": [
+        {
+          "title": "Early Talent",
+          "url": "https://robinhood.com/us/en/careers/early-talent/",
+          "location": null
+        },
+        {
+          "title": "Blog",
+          "url": "https://robinhood.com/us/en/careers/blog/",
+          "location": null
+        },
+        {
+          "title": "Tech Blog",
+          "url": "https://robinhood.com/us/en/careers/blog/category/tech-blog/",
+          "location": null
+        },
+        {
+          "title": "Work With Us",
+          "url": "https://robinhood.com/us/en/careers/blog/category/work-with-us/",
+          "location": null
+        },
+        {
+          "title": "Community",
+          "url": "https://robinhood.com/us/en/careers/blog/category/community/",
+          "location": null
+        },
+        {
+          "title": "Early Talent",
+          "url": "https://robinhood.com/us/en/careers/blog/category/early-talent/",
+          "location": null
+        },
+        {
+          "title": "AML Investigator",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8259642?gh_src=NaN&gh_jid=8259642",
+          "location": null
+        },
+        {
+          "title": "Chief Compliance Officer, RH Lithuania",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8447266?gh_src=NaN&gh_jid=8447266",
+          "location": null
+        },
+        {
+          "title": "Crypto Compliance Lead, DeFi",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8331424?gh_src=NaN&gh_jid=8331424",
+          "location": null
+        },
+        {
+          "title": "Crypto Compliance Senior Lead",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8399778?gh_src=NaN&gh_jid=8399778",
+          "location": null
+        },
+        {
+          "title": "Crypto Product Compliance Lead",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8226689?gh_src=NaN&gh_jid=8226689",
+          "location": null
+        },
+        {
+          "title": "Fraud and Disputes Vendor Management Specialist",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8357023?gh_src=NaN&gh_jid=8357023",
+          "location": null
+        },
+        {
+          "title": "ICT Risk Oversight Lead",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8105960?gh_src=NaN&gh_jid=8105960",
+          "location": null
+        },
+        {
+          "title": "Registration and Onboarding Specialist",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8356970?gh_src=NaN&gh_jid=8356970",
+          "location": null
+        },
+        {
+          "title": "Risk Specialist",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8334344?gh_src=NaN&gh_jid=8334344",
+          "location": null
+        },
+        {
+          "title": "Sanctions Crypto Investigator",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8162450?gh_src=NaN&gh_jid=8162450",
+          "location": null
+        },
+        {
+          "title": "Senior Manager of Compliance, CCO Robinhood Singapore",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8359804?gh_src=NaN&gh_jid=8359804",
+          "location": null
+        },
+        {
+          "title": "Customer Experience Associate, Money",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8327450?gh_src=NaN&gh_jid=8327450",
+          "location": null
+        },
+        {
+          "title": "Customer Experience Lead, Resolution Desk",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8415814?gh_src=NaN&gh_jid=8415814",
+          "location": null
+        },
+        {
+          "title": "Customer Experience Manager, Brokerage Services",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8374634?gh_src=NaN&gh_jid=8374634",
+          "location": null
+        },
+        {
+          "title": "Customer Experience Manager, Brokerage Services",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8436046?gh_src=NaN&gh_jid=8436046",
+          "location": null
+        },
+        {
+          "title": "Customer Experience Manager, Money",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8232331?gh_src=NaN&gh_jid=8232331",
+          "location": null
+        },
+        {
+          "title": "Customer Experience Representative, Active Trader",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8011599?gh_src=NaN&gh_jid=8011599",
+          "location": null
+        },
+        {
+          "title": "Customer Experience Representative, Advanced Services",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/7580272?gh_src=NaN&gh_jid=7580272",
+          "location": null
+        },
+        {
+          "title": "Customer Experience Representative, Brokerage Services",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/7958750?gh_src=NaN&gh_jid=7958750",
+          "location": null
+        },
+        {
+          "title": "Customer Experience Representative, Concierge",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/7958748?gh_src=NaN&gh_jid=7958748",
+          "location": null
+        },
+        {
+          "title": "Customer Experience Representative, Executive Office",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/7982916?gh_src=NaN&gh_jid=7982916",
+          "location": null
+        },
+        {
+          "title": "Customer Experience Team Lead",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8209838?gh_src=NaN&gh_jid=8209838",
+          "location": null
+        },
+        {
+          "title": "Customer Experience Team Lead, RHM Executive Office",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8357602?gh_src=NaN&gh_jid=8357602",
+          "location": null
+        },
+        {
+          "title": "Manager, Global BPO Management",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8074884?gh_src=NaN&gh_jid=8074884",
+          "location": null
+        },
+        {
+          "title": "Overnight Customer Experience Representative, Active Trader",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8224751?gh_src=NaN&gh_jid=8224751",
+          "location": null
+        },
+        {
+          "title": "Overnight Customer Experience Representative, Advanced Services",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8224813?gh_src=NaN&gh_jid=8224813",
+          "location": null
+        },
+        {
+          "title": "Overnight Customer Experience Representative, Brokerage Services",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8224764?gh_src=NaN&gh_jid=8224764",
+          "location": null
+        },
+        {
+          "title": "Overnight Customer Experience Representative, Concierge",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8224805?gh_src=NaN&gh_jid=8224805",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager, AI Platform & Agentic Apps",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8205579?gh_src=NaN&gh_jid=8205579",
+          "location": null
+        },
+        {
+          "title": "Senior Data Scientist, Experimentation",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8356065?gh_src=NaN&gh_jid=8356065",
+          "location": null
+        },
+        {
+          "title": "Senior Data Scientist, Product",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8080893?gh_src=NaN&gh_jid=8080893",
+          "location": null
+        },
+        {
+          "title": "Senior Manager, Finance & Strategy Data Science",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8180757?gh_src=NaN&gh_jid=8180757",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, AI Infra",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8189874?gh_src=NaN&gh_jid=8189874",
+          "location": null
+        },
+        {
+          "title": "Software Developer, Data Engineering",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/5616144?gh_src=NaN&gh_jid=5616144",
+          "location": null
+        },
+        {
+          "title": "Staff Data Scientist (People Analytics & Insights)",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8072766?gh_src=NaN&gh_jid=8072766",
+          "location": null
+        },
+        {
+          "title": "Staff Machine Learning Engineer, AI Platform & Agentic Apps",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8107212?gh_src=NaN&gh_jid=8107212",
+          "location": null
+        },
+        {
+          "title": "Staff Quantitative Researcher",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8080377?gh_src=NaN&gh_jid=8080377",
+          "location": null
+        },
+        {
+          "title": "Creative Director, Brand (Art)",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8346570?gh_src=NaN&gh_jid=8346570",
+          "location": null
+        },
+        {
+          "title": "Creative Director, Brand (Copy)",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8346575?gh_src=NaN&gh_jid=8346575",
+          "location": null
+        },
+        {
+          "title": "Principal Creative Director, Design Systems",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8265130?gh_src=NaN&gh_jid=8265130",
+          "location": null
+        },
+        {
+          "title": "Senior Content Designer, National Impact",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8310197?gh_src=NaN&gh_jid=8310197",
+          "location": null
+        },
+        {
+          "title": "Senior Product Designer, Banking",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8457531?gh_src=NaN&gh_jid=8457531",
+          "location": null
+        },
+        {
+          "title": "Senior Product Designer, Core Experience",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/6494244?gh_src=NaN&gh_jid=6494244",
+          "location": null
+        },
+        {
+          "title": "Senior Product Designer, Prediction Markets",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8159896?gh_src=NaN&gh_jid=8159896",
+          "location": null
+        },
+        {
+          "title": "Senior Product Designer, Trading",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8160668?gh_src=NaN&gh_jid=8160668",
+          "location": null
+        },
+        {
+          "title": "Staff Product Designer, National Impact",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/7804648?gh_src=NaN&gh_jid=7804648",
+          "location": null
+        },
+        {
+          "title": "Staff Visual Designer, Product Creative",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8070690?gh_src=NaN&gh_jid=8070690",
+          "location": null
+        },
+        {
+          "title": "Capital Markets Intern (Summer 2027)",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8417892?gh_src=NaN&gh_jid=8417892",
+          "location": null
+        },
+        {
+          "title": "Corporate and Commercial Legal Intern (Summer 2027)",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8415840?gh_src=NaN&gh_jid=8415840",
+          "location": null
+        },
+        {
+          "title": "Corporate Finance Intern (Summer 2027)",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8357464?gh_src=NaN&gh_jid=8357464",
+          "location": null
+        },
+        {
+          "title": "Corporate Systems Intern (Summer 2027)",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8383411?gh_src=NaN&gh_jid=8383411",
+          "location": null
+        },
+        {
+          "title": "Corporate Treasury Operations Intern (Summer 2027)",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8417835?gh_src=NaN&gh_jid=8417835",
+          "location": null
+        },
+        {
+          "title": "Crypto Compliance Intern (Summer 2027)",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8421058?gh_src=NaN&gh_jid=8421058",
+          "location": null
+        },
+        {
+          "title": "Crypto Legal Intern (Summer 2027)",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8417792?gh_src=NaN&gh_jid=8417792",
+          "location": null
+        },
+        {
+          "title": "Crypto Partnership Intern (Summer 2027)",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8193710?gh_src=NaN&gh_jid=8193710",
+          "location": null
+        },
+        {
+          "title": "Customer Experience Associate, Pathway",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8329280?gh_src=NaN&gh_jid=8329280",
+          "location": null
+        },
+        {
+          "title": "Enterprise Risk Management Intern (Summer 2027)",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8421861?gh_src=NaN&gh_jid=8421861",
+          "location": null
+        },
+        {
+          "title": "Enterprise Security Intern (Summer 2027)",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8383312?gh_src=NaN&gh_jid=8383312",
+          "location": null
+        },
+        {
+          "title": "External Affairs Intern (Summer 2027)",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8430292?gh_src=NaN&gh_jid=8430292",
+          "location": null
+        },
+        {
+          "title": "Finance and Strategy Intern (Summer 2027)",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8421830?gh_src=NaN&gh_jid=8421830",
+          "location": null
+        },
+        {
+          "title": "Financial Analyst Intern (Summer 2027)",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8430220?gh_src=NaN&gh_jid=8430220",
+          "location": null
+        },
+        {
+          "title": "Financial Reporting Intern (Summer 2027)",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8475675?gh_src=NaN&gh_jid=8475675",
+          "location": null
+        },
+        {
+          "title": "Government Affairs Intern (Summer 2027)",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8415762?gh_src=NaN&gh_jid=8415762",
+          "location": null
+        },
+        {
+          "title": "Internal Audit Intern (Summer 2027)",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8412547?gh_src=NaN&gh_jid=8412547",
+          "location": null
+        },
+        {
+          "title": "Internal Communications Intern (Summer 2027)",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8412429?gh_src=NaN&gh_jid=8412429",
+          "location": null
+        },
+        {
+          "title": "Investment Analyst MBA Intern, Robinhood Ventures (Summer 2027)",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8198187?gh_src=NaN&gh_jid=8198187",
+          "location": null
+        },
+        {
+          "title": "Investor Relations Intern (Summer 2027)",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8421891?gh_src=NaN&gh_jid=8421891",
+          "location": null
+        },
+        {
+          "title": "People Partner Intern (Summer 2027)",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8197614?gh_src=NaN&gh_jid=8197614",
+          "location": null
+        },
+        {
+          "title": "Product Design Intern (Summer 2027)",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8406644?gh_src=NaN&gh_jid=8406644",
+          "location": null
+        },
+        {
+          "title": "Product Regulatory and Privacy Intern (Summer 2027)",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8422091?gh_src=NaN&gh_jid=8422091",
+          "location": null
+        },
+        {
+          "title": "Software Engineering Intern, iOS (Summer 2027)",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?gh_src=NaN&gh_jid=8417735",
+          "location": null
+        },
+        {
+          "title": "Education Lead",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8404475?gh_src=NaN&gh_jid=8404475",
+          "location": null
+        },
+        {
+          "title": "Accounts Receivable Operations Analyst",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8379685?gh_src=NaN&gh_jid=8379685",
+          "location": null
+        },
+        {
+          "title": "Finance & Strategy Manager",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8448776?gh_src=NaN&gh_jid=8448776",
+          "location": null
+        },
+        {
+          "title": "Finance & Strategy Senior Manager",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8404511?gh_src=NaN&gh_jid=8404511",
+          "location": null
+        },
+        {
+          "title": "Financial Operations Manager",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8164884?gh_src=NaN&gh_jid=8164884",
+          "location": null
+        },
+        {
+          "title": "Indirect Tax Senior Manager",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8179979?gh_src=NaN&gh_jid=8179979",
+          "location": null
+        },
+        {
+          "title": "Internal Audit Manager",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8402673?gh_src=NaN&gh_jid=8402673",
+          "location": null
+        },
+        {
+          "title": "Internal Audit Senior Manager, Crypto",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8250286?gh_src=NaN&gh_jid=8250286",
+          "location": null
+        },
+        {
+          "title": "Investor Relations, Senior Manager",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8447883?gh_src=NaN&gh_jid=8447883",
+          "location": null
+        },
+        {
+          "title": "Manager of Crypto Accounting",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8402660?gh_src=NaN&gh_jid=8402660",
+          "location": null
+        },
+        {
+          "title": "Senior Payroll Tax Specialist",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8324648?gh_src=NaN&gh_jid=8324648",
+          "location": null
+        },
+        {
+          "title": "Senior Sourcing Manager",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8211219?gh_src=NaN&gh_jid=8211219",
+          "location": null
+        },
+        {
+          "title": "Senior Quality Engineer",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8329677?gh_src=NaN&gh_jid=8329677",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, Capacity & Efficiency",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8331571?gh_src=NaN&gh_jid=8331571",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, Developer Infrastructure",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8329091?gh_src=NaN&gh_jid=8329091",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, Observability",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8265786?gh_src=NaN&gh_jid=8265786",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, Storage Platform",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/7729019?gh_src=NaN&gh_jid=7729019",
+          "location": null
+        },
+        {
+          "title": "Senior Staff Software Developer, Developer Infrastructure",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8189869?gh_src=NaN&gh_jid=8189869",
+          "location": null
+        },
+        {
+          "title": "Senior Staff Software Engineer, Data Platform",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/7729014?gh_src=NaN&gh_jid=7729014",
+          "location": null
+        },
+        {
+          "title": "Senior Staff Software Engineer, Developer Infrastructure",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8189867?gh_src=NaN&gh_jid=8189867",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Backend Platform",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8244209?gh_src=NaN&gh_jid=8244209",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Backend Platform",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8266107?gh_src=NaN&gh_jid=8266107",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Exchange Platform",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8278312?gh_src=NaN&gh_jid=8278312",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Exchange Platform",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8186166?gh_src=NaN&gh_jid=8186166",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Observability",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8412800?gh_src=NaN&gh_jid=8412800",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Robinhood Command Center",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8036506?gh_src=NaN&gh_jid=8036506",
+          "location": null
+        },
+        {
+          "title": "Assistant General Counsel, Canada",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8093267?gh_src=NaN&gh_jid=8093267",
+          "location": null
+        },
+        {
+          "title": "Assistant General Counsel, Derivatives",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/7997547?gh_src=NaN&gh_jid=7997547",
+          "location": null
+        },
+        {
+          "title": "Director, AI Compliance",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8356383?gh_src=NaN&gh_jid=8356383",
+          "location": null
+        },
+        {
+          "title": "Director and Associate General Counsel, Banking and Credit Cards",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8379461?gh_src=NaN&gh_jid=8379461",
+          "location": null
+        },
+        {
+          "title": "Senior Counsel, Corporate & M&A",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8332458?gh_src=NaN&gh_jid=8332458",
+          "location": null
+        },
+        {
+          "title": "Director of Creative, Performance Marketing",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8435003?gh_src=NaN&gh_jid=8435003",
+          "location": null
+        },
+        {
+          "title": "Events Marketing Manager",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8400286?gh_src=NaN&gh_jid=8400286",
+          "location": null
+        },
+        {
+          "title": "Senior Performance Marketing Manager, Paid Social",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8464138?gh_src=NaN&gh_jid=8464138",
+          "location": null
+        },
+        {
+          "title": "Senior Performance Marketing Manager, SEM",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8411973?gh_src=NaN&gh_jid=8411973",
+          "location": null
+        },
+        {
+          "title": "Social Media Manager, Brand & Influencers",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8211366?gh_src=NaN&gh_jid=8211366",
+          "location": null
+        },
+        {
+          "title": "Staff MarTech Manager",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8374447?gh_src=NaN&gh_jid=8374447",
+          "location": null
+        },
+        {
+          "title": "Asset Movement Operations Senior Specialist",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8318663?gh_src=NaN&gh_jid=8318663",
+          "location": null
+        },
+        {
+          "title": "Brokerage Operations Specialist",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8238565?gh_src=NaN&gh_jid=8238565",
+          "location": null
+        },
+        {
+          "title": "Crypto Operations Specialist",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8417407?gh_src=NaN&gh_jid=8417407",
+          "location": null
+        },
+        {
+          "title": "Manager of Cashiering",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8435532?gh_src=NaN&gh_jid=8435532",
+          "location": null
+        },
+        {
+          "title": "Operations Risk & Controls Specialist",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8473446?gh_src=NaN&gh_jid=8473446",
+          "location": null
+        },
+        {
+          "title": "Platforms Risk and Control Specialist",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8313806?gh_src=NaN&gh_jid=8313806",
+          "location": null
+        },
+        {
+          "title": "President, Bitstamp Europe",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8350712?gh_src=NaN&gh_jid=8350712",
+          "location": null
+        },
+        {
+          "title": "Product Manager, Regulatory",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8331310?gh_src=NaN&gh_jid=8331310",
+          "location": null
+        },
+        {
+          "title": "Regulatory Management Senior Specialist",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8435401?gh_src=NaN&gh_jid=8435401",
+          "location": null
+        },
+        {
+          "title": "Senior Manager, Strategic Partnerships & Integrations",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8303985?gh_src=NaN&gh_jid=8303985",
+          "location": null
+        },
+        {
+          "title": "Senior Underwriting Associate",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/7979657?gh_src=NaN&gh_jid=7979657",
+          "location": null
+        },
+        {
+          "title": "Benefits Partner",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8379150?gh_src=NaN&gh_jid=8379150",
+          "location": null
+        },
+        {
+          "title": "Employee Relations Business Partner",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8051290?gh_src=NaN&gh_jid=8051290",
+          "location": null
+        },
+        {
+          "title": "Executive Sourcer",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8394397?gh_src=NaN&gh_jid=8394397",
+          "location": null
+        },
+        {
+          "title": "Manager, Global Mobility & Immigration",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8473628?gh_src=NaN&gh_jid=8473628",
+          "location": null
+        },
+        {
+          "title": "People Partner",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8202183?gh_src=NaN&gh_jid=8202183",
+          "location": null
+        },
+        {
+          "title": "PeopleX Transformation Manager",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8350199?gh_src=NaN&gh_jid=8350199",
+          "location": null
+        },
+        {
+          "title": "Senior Physical Security Operations Manager",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8259652?gh_src=NaN&gh_jid=8259652",
+          "location": null
+        },
+        {
+          "title": "Senior Product Manager, Advisor Marketplace",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8265728?gh_src=NaN&gh_jid=8265728",
+          "location": null
+        },
+        {
+          "title": "Senior Product Manager, Brokerage Platform",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8346658?gh_src=NaN&gh_jid=8346658",
+          "location": null
+        },
+        {
+          "title": "Senior Product Manager, Capital Markets",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8204521?gh_src=NaN&gh_jid=8204521",
+          "location": null
+        },
+        {
+          "title": "Senior Product Manager, Crypto Wallet",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8082718?gh_src=NaN&gh_jid=8082718",
+          "location": null
+        },
+        {
+          "title": "Senior Product Manager, Gold Growth",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8247333?gh_src=NaN&gh_jid=8247333",
+          "location": null
+        },
+        {
+          "title": "Senior Product Manager, Money Movement Experiences",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8257636?gh_src=NaN&gh_jid=8257636",
+          "location": null
+        },
+        {
+          "title": "Senior Product Manager, Paid Marketing",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8334663?gh_src=NaN&gh_jid=8334663",
+          "location": null
+        },
+        {
+          "title": "Senior Product Manager, Trading Tools",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8257655?gh_src=NaN&gh_jid=8257655",
+          "location": null
+        },
+        {
+          "title": "Staff PM, International Growth & Expansion",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8060585?gh_src=NaN&gh_jid=8060585",
+          "location": null
+        },
+        {
+          "title": "Staff Product Manager, AI",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8241579?gh_src=NaN&gh_jid=8241579",
+          "location": null
+        },
+        {
+          "title": "Staff Product Manager, Banking",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8044746?gh_src=NaN&gh_jid=8044746",
+          "location": null
+        },
+        {
+          "title": "Staff Product Manager, Canada Expansion",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8262947?gh_src=NaN&gh_jid=8262947",
+          "location": null
+        },
+        {
+          "title": "Staff Product Manager, Prediction Markets",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8384079?gh_src=NaN&gh_jid=8384079",
+          "location": null
+        },
+        {
+          "title": "Android Engineer",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/7776330?gh_src=NaN&gh_jid=7776330",
+          "location": null
+        },
+        {
+          "title": "Applications Developer, Workday",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8348035?gh_src=NaN&gh_jid=8348035",
+          "location": null
+        },
+        {
+          "title": "Network Engineer",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8458813?gh_src=NaN&gh_jid=8458813",
+          "location": null
+        },
+        {
+          "title": "Offensive Security Engineer",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/7460167?gh_src=NaN&gh_jid=7460167",
+          "location": null
+        },
+        {
+          "title": "Senior AI Operations Engineer, Enterprise Tech",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8348038?gh_src=NaN&gh_jid=8348038",
+          "location": null
+        },
+        {
+          "title": "Senior Client Platform Engineer",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8354333?gh_src=NaN&gh_jid=8354333",
+          "location": null
+        },
+        {
+          "title": "Senior Offensive Security Engineer",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8202858?gh_src=NaN&gh_jid=8202858",
+          "location": null
+        },
+        {
+          "title": "Senior SAP (FPSL) Engineer",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8463606?gh_src=NaN&gh_jid=8463606",
+          "location": null
+        },
+        {
+          "title": "Senior Security Engineer, Detection & Response",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8202863?gh_src=NaN&gh_jid=8202863",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Detection and Response Platform",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8220759?gh_src=NaN&gh_jid=8220759",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, AI Security",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8214383?gh_src=NaN&gh_jid=8214383",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Security Platform",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8167546?gh_src=NaN&gh_jid=8167546",
+          "location": null
+        },
+        {
+          "title": "Android Engineer, Government Products",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/6669758?gh_src=NaN&gh_jid=6669758",
+          "location": null
+        },
+        {
+          "title": "Android Engineer, Money Experience",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/7350823?gh_src=NaN&gh_jid=7350823",
+          "location": null
+        },
+        {
+          "title": "Android Engineer, Social",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8202874?gh_src=NaN&gh_jid=8202874",
+          "location": null
+        },
+        {
+          "title": "Director of Engineering, Infrastructure",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8474035?gh_src=NaN&gh_jid=8474035",
+          "location": null
+        },
+        {
+          "title": "Full Stack Software Engineer, Credit Cards & Banking",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8008723?gh_src=NaN&gh_jid=8008723",
+          "location": null
+        },
+        {
+          "title": "iOS Engineer, Government Products",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/6674980?gh_src=NaN&gh_jid=6674980",
+          "location": null
+        },
+        {
+          "title": "iOS Engineer, Money Experience",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/7794027?gh_src=NaN&gh_jid=7794027",
+          "location": null
+        },
+        {
+          "title": "Senior Android Engineer, Crypto Expansion",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8100160?gh_src=NaN&gh_jid=8100160",
+          "location": null
+        },
+        {
+          "title": "Senior Android Engineer, Event Contracts",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8335168?gh_src=NaN&gh_jid=8335168",
+          "location": null
+        },
+        {
+          "title": "Senior Android Engineer, Government Products",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/7982640?gh_src=NaN&gh_jid=7982640",
+          "location": null
+        },
+        {
+          "title": "Senior Android Engineer, iRAD",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8049885?gh_src=NaN&gh_jid=8049885",
+          "location": null
+        },
+        {
+          "title": "Senior Backend Engineer, Growth",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8346036?gh_src=NaN&gh_jid=8346036",
+          "location": null
+        },
+        {
+          "title": "Senior Full Stack Engineer, Credit Cards",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8438502?gh_src=NaN&gh_jid=8438502",
+          "location": null
+        },
+        {
+          "title": "Senior iOS Engineer, Crypto Trading",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8289388?gh_src=NaN&gh_jid=8289388",
+          "location": null
+        },
+        {
+          "title": "Senior iOS Engineer, Crypto Trading",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8319701?gh_src=NaN&gh_jid=8319701",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, Backend",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/7264931?gh_src=NaN&gh_jid=7264931",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, Full Stack, Government Products",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8355584?gh_src=NaN&gh_jid=8355584",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, Government Products",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8384669?gh_src=NaN&gh_jid=8384669",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, Prime",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8232853?gh_src=NaN&gh_jid=8232853",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, Web3 Backend",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8255840?gh_src=NaN&gh_jid=8255840",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, Web3 Backend",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8255842?gh_src=NaN&gh_jid=8255842",
+          "location": null
+        },
+        {
+          "title": "Senior Web Engineer, Options",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8248320?gh_src=NaN&gh_jid=8248320",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Backend",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/7263592?gh_src=NaN&gh_jid=7263592",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Backend - Government Products",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8385931?gh_src=NaN&gh_jid=8385931",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Crypto Expansion",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8207701?gh_src=NaN&gh_jid=8207701",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Full Stack, Government Products",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8355591?gh_src=NaN&gh_jid=8355591",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Prime",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8383140?gh_src=NaN&gh_jid=8383140",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Web3 Backend",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8258307?gh_src=NaN&gh_jid=8258307",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Web3 Backend",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8258305?gh_src=NaN&gh_jid=8258305",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Web, Government Products",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8355577?gh_src=NaN&gh_jid=8355577",
+          "location": null
+        },
+        {
+          "title": "Staff Android Engineer",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8114730?gh_src=NaN&gh_jid=8114730",
+          "location": null
+        },
+        {
+          "title": "Staff Backend Software Engineer, Government Products",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8333757?gh_src=NaN&gh_jid=8333757",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Customer Care Platforms (SupportX & Agentic Systems)",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8381244?gh_src=NaN&gh_jid=8381244",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Web3",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/7489952?gh_src=NaN&gh_jid=7489952",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Web3",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/7489950?gh_src=NaN&gh_jid=7489950",
+          "location": null
+        },
+        {
+          "title": "Staff Web Engineer, Advisory Products",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8302244?gh_src=NaN&gh_jid=8302244",
+          "location": null
+        },
+        {
+          "title": "Web Engineer, International",
+          "url": "https://boards.greenhouse.io/robinhood/jobs/8177444?gh_src=NaN&gh_jid=8177444",
+          "location": null
+        },
+        {
+          "title": "Canada General Integrated Accessibility Standards Policy.",
+          "url": "https://careers.robinhood.com/robinhoodcanadaaccessibilitystandardspolicy",
+          "location": null
+        },
+        {
+          "title": "Robinhood Applicant Privacy Policy page",
+          "url": "https://careers.robinhood.com/applicantprivacypolicy",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T07:28:49.750Z",
+      "note": "196 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Roblox Corporation",
+      "careers_url": "https://careers.roblox.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-12T07:28:56.727Z",
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://careers.roblox.com/)"
+    },
+    {
+      "company": "Roche",
+      "careers_url": "https://careers.roche.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 30,
+      "jobs": [
+        {
+          "title": "Why join us",
+          "url": "https://careers.roche.com/global/en/why-join-us",
+          "location": null
+        },
+        {
+          "title": "Our Locations",
+          "url": "https://careers.roche.com/global/en/our-locations",
+          "location": null
+        },
+        {
+          "title": "Search Results",
+          "url": "https://careers.roche.com/global/en/search-results",
+          "location": null
+        },
+        {
+          "title": "Our Blogs",
+          "url": "https://careers.roche.com/global/en/we-are-roche",
+          "location": null
+        },
+        {
+          "title": "Events",
+          "url": "https://careers.roche.com/global/en/events",
+          "location": null
+        },
+        {
+          "title": "Areas of Expertise",
+          "url": "https://careers.roche.com/global/en/areas-of-expertise",
+          "location": null
+        },
+        {
+          "title": "Student & Graduate Programmes",
+          "url": "https://careers.roche.com/global/en/student-and-graduate-programs",
+          "location": null
+        },
+        {
+          "title": "Join our Talent Community",
+          "url": "https://careers.roche.com/global/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "Your Application Guide",
+          "url": "https://careers.roche.com/global/en/your-application",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.roche.com/global/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "​​​​Learn more",
+          "url": "https://careers.roche.com/global/en/area-of-expertise",
+          "location": null
+        },
+        {
+          "title": "Perspectives Programs",
+          "url": "https://careers.roche.com/global/en/perspectives-programs",
+          "location": null
+        },
+        {
+          "title": "DACH Region Jobs",
+          "url": "https://careers.roche.com/global/en/dach-region-jobs",
+          "location": null
+        },
+        {
+          "title": "RSS Business Process Management",
+          "url": "https://careers.roche.com/global/en/roche-business-process-management",
+          "location": null
+        },
+        {
+          "title": "Rewards & Recognition",
+          "url": "https://careers.roche.com/global/en/rewards-recognition",
+          "location": null
+        },
+        {
+          "title": "Inclusion & Belonging",
+          "url": "https://careers.roche.com/global/en/inclusion-belonging",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://careers.roche.com/global/en/emailpersonalinfo",
+          "location": null
+        },
+        {
+          "title": "Tech4life",
+          "url": "https://careers.roche.com/global/en/tech4life",
+          "location": null
+        },
+        {
+          "title": "Research and Development",
+          "url": "https://careers.roche.com/global/en/research-development",
+          "location": null
+        },
+        {
+          "title": "People and Culture",
+          "url": "https://careers.roche.com/global/en/people-and-culture",
+          "location": null
+        },
+        {
+          "title": "Manufacturing & Supply",
+          "url": "https://careers.roche.com/global/en/manufacturing-supply",
+          "location": null
+        },
+        {
+          "title": "Engineering",
+          "url": "https://careers.roche.com/global/en/engineering",
+          "location": null
+        },
+        {
+          "title": "Digital & Technology",
+          "url": "https://careers.roche.com/global/en/digital-technology",
+          "location": null
+        },
+        {
+          "title": "Commercial, Marketing and Communications",
+          "url": "https://careers.roche.com/global/en/commercial-marketing-communications",
+          "location": null
+        },
+        {
+          "title": "Business Strategy and Finance",
+          "url": "https://careers.roche.com/global/en/business-strategy-finance",
+          "location": null
+        },
+        {
+          "title": "Privacy Notice",
+          "url": "https://careers.roche.com/global/en/privacy-notice",
+          "location": null
+        },
+        {
+          "title": "Resume parsing",
+          "url": "https://careers.roche.com/global/en/resume-parsing-faq",
+          "location": null
+        },
+        {
+          "title": "Awards",
+          "url": "https://careers.roche.com/global/en/awards-and-rankings",
+          "location": null
+        },
+        {
+          "title": "Genentech Careers",
+          "url": "https://careers.gene.com/us/en",
+          "location": null
+        },
+        {
+          "title": "WeChat",
+          "url": "https://careers.roche.com/global/en/step-by-step-guide-to-follow-roche-on-wechat",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T07:28:57.978Z",
+      "note": "30 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Rooms To Go",
+      "careers_url": "https://careers.roomstogo.com/search",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 15,
+      "jobs": [
+        {
+          "title": "Internal Associates Apply Here",
+          "url": "https://apply.jobappnetwork.com/rtg-internal/en",
+          "location": null
+        },
+        {
+          "title": "Login",
+          "url": "https://secure.jobappnetwork.com/apply/c_rtg/l_en/hourly.go#s",
+          "location": null
+        },
+        {
+          "title": "Interior Designer & Architectural Associate",
+          "url": "https://careers.roomstogo.com/clients/19313/posting/edf418eb-a758-4a7b-bc76-7abf9c6df9f4/en",
+          "location": null
+        },
+        {
+          "title": "-Manager Red Alert Training Compl & Proc",
+          "url": "https://careers.roomstogo.com/clients/19313/posting/cd2bf031-9b72-46ce-9211-f57fce0179ba/en",
+          "location": null
+        },
+        {
+          "title": "Assistant Outlet Operations Manager",
+          "url": "https://careers.roomstogo.com/clients/19313/posting/be0d3275-cb78-4170-8c66-8a21515c134d/en",
+          "location": null
+        },
+        {
+          "title": "Assistant Store Manager",
+          "url": "https://careers.roomstogo.com/clients/19313/posting/bbcb589a-1109-48f1-b6ba-023a842e4c3f/en",
+          "location": null
+        },
+        {
+          "title": "Assistant Store Manager",
+          "url": "https://careers.roomstogo.com/clients/19313/posting/4cb749a6-84e4-4d23-a602-05f1e5cb0893/en",
+          "location": null
+        },
+        {
+          "title": "Assistant Store Manager",
+          "url": "https://careers.roomstogo.com/clients/19313/posting/f3a90c48-d02d-4de0-a7dc-d5fd4729f4dc/en",
+          "location": null
+        },
+        {
+          "title": "Assistant Store Manager",
+          "url": "https://careers.roomstogo.com/clients/19313/posting/710132c0-af53-4cf3-84c6-fb09218b4c4d/en",
+          "location": null
+        },
+        {
+          "title": "Assistant Store Manager",
+          "url": "https://careers.roomstogo.com/clients/19313/posting/ca67d8d3-8864-4aab-bce3-35c0f5671710/en",
+          "location": null
+        },
+        {
+          "title": "Assistant Store Manager",
+          "url": "https://careers.roomstogo.com/clients/19313/posting/3b74c54f-acc0-4750-aba4-99c6d480b589/en",
+          "location": null
+        },
+        {
+          "title": "Assistant Store Manager",
+          "url": "https://careers.roomstogo.com/clients/19313/posting/d3a46c6b-a890-4314-a5ef-06d505b939fb/en",
+          "location": null
+        },
+        {
+          "title": "About",
+          "url": "https://apply.jobappnetwork.com/roomstogo/en#About-Us",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://apply.jobappnetwork.com/roomstogo/en#Benefits",
+          "location": null
+        },
+        {
+          "title": "Talent Community",
+          "url": "https://apply.jobappnetwork.com/roomstogo/en##Talent-Community",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T07:29:13.709Z",
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}
