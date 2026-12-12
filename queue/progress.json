@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 300,
-    "needs_review": 35,
+    "done": 323,
+    "needs_review": 37,
     "failed": 2
   },
-  "last_run_id": "48855731628",
-  "run_count": 11,
+  "last_run_id": "48912363787",
+  "run_count": 12,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -2365,8 +2365,183 @@
       "fetched_at": "2026-12-11T19:17:16.862Z",
       "jobs_found": 0,
       "note": "bot-guard: HTTP 403"
+    },
+    "Microsoft Corporation": {
+      "status": "done",
+      "run_id": "48912363787",
+      "fetched_at": "2026-12-12T01:22:53.670Z",
+      "jobs_found": 15,
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Milliken & Company": {
+      "status": "done",
+      "run_id": "48912363787",
+      "fetched_at": "2026-12-12T01:23:00.995Z",
+      "jobs_found": 13,
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Massachusetts Institute of Technology": {
+      "status": "done",
+      "run_id": "48912363787",
+      "fetched_at": "2026-12-12T01:23:12.140Z",
+      "jobs_found": 15,
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Molina Healthcare (IT)": {
+      "status": "done",
+      "run_id": "48912363787",
+      "fetched_at": "2026-12-12T01:23:22.554Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Mount Sinai Health System": {
+      "status": "done",
+      "run_id": "48912363787",
+      "fetched_at": "2026-12-12T01:23:31.931Z",
+      "jobs_found": 26,
+      "note": "26 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Mphasis Corporation": {
+      "status": "done",
+      "run_id": "48912363787",
+      "fetched_at": "2026-12-12T01:23:40.599Z",
+      "jobs_found": 26,
+      "note": "26 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Michigan State University": {
+      "status": "done",
+      "run_id": "48912363787",
+      "fetched_at": "2026-12-12T01:23:48.568Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "AAA Northern California, Nevada and Utah Insurance Exchange": {
+      "status": "done",
+      "run_id": "48912363787",
+      "fetched_at": "2026-12-12T01:23:56.107Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Bob's Discount Furniture": {
+      "status": "done",
+      "run_id": "48912363787",
+      "fetched_at": "2026-12-12T01:24:04.406Z",
+      "jobs_found": 20,
+      "note": "20 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "MyEyeDr": {
+      "status": "needs-review",
+      "run_id": "48912363787",
+      "fetched_at": "2026-12-12T01:24:19.408Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "International Motors": {
+      "status": "done",
+      "run_id": "48912363787",
+      "fetched_at": "2026-12-12T01:24:24.693Z",
+      "jobs_found": 16,
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Nebius": {
+      "status": "done",
+      "run_id": "48912363787",
+      "fetched_at": "2026-12-12T01:24:33.024Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "NetApp": {
+      "status": "done",
+      "run_id": "48912363787",
+      "fetched_at": "2026-12-12T01:24:40.756Z",
+      "jobs_found": 14,
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "The Wall Street Journal": {
+      "status": "done",
+      "run_id": "48912363787",
+      "fetched_at": "2026-12-12T01:24:50.143Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Price Chopper": {
+      "status": "done",
+      "run_id": "48912363787",
+      "fetched_at": "2026-12-12T01:24:57.153Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Novant Health": {
+      "status": "done",
+      "run_id": "48912363787",
+      "fetched_at": "2026-12-12T01:25:04.631Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Novo Nordisk (US)": {
+      "status": "done",
+      "run_id": "48912363787",
+      "fetched_at": "2026-12-12T01:25:12.719Z",
+      "jobs_found": 14,
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Nugget Markets": {
+      "status": "done",
+      "run_id": "48912363787",
+      "fetched_at": "2026-12-12T01:25:25.054Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "NVA General Practice": {
+      "status": "done",
+      "run_id": "48912363787",
+      "fetched_at": "2026-12-12T01:25:32.130Z",
+      "jobs_found": 15,
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Office Depot": {
+      "status": "needs-review",
+      "run_id": "48912363787",
+      "fetched_at": "2026-12-12T01:25:40.480Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Olympus": {
+      "status": "done",
+      "run_id": "48912363787",
+      "fetched_at": "2026-12-12T01:25:45.668Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Lineage Logistics": {
+      "status": "done",
+      "run_id": "48912363787",
+      "fetched_at": "2026-12-12T01:25:59.778Z",
+      "jobs_found": 40,
+      "note": "40 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Orlando Health": {
+      "status": "done",
+      "run_id": "48912363787",
+      "fetched_at": "2026-12-12T01:26:10.918Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Pacific Life": {
+      "status": "done",
+      "run_id": "48912363787",
+      "fetched_at": "2026-12-12T01:26:25.846Z",
+      "jobs_found": 29,
+      "note": "29 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Pacific Seafood Group": {
+      "status": "done",
+      "run_id": "48912363787",
+      "fetched_at": "2026-12-12T01:26:37.201Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-11T19:17:22.144Z",
+  "updated_at": "2026-12-12T01:26:44.945Z",
   "version": 1
 }

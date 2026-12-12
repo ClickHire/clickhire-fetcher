@@ -1,0 +1,1753 @@
+{
+  "summary": {
+    "run_id": "48912363787",
+    "run_at": "2026-12-12T01:26:44.945Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 23,
+    "needs_review": 2,
+    "failed": 0,
+    "raw_found": 288,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 2313
+  },
+  "results": [
+    {
+      "company": "Microsoft Corporation",
+      "careers_url": "https://careers.microsoft.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 15,
+      "jobs": [
+        {
+          "title": "Locations",
+          "url": "https://careers.microsoft.com/v2/global/en/locations.html",
+          "location": null
+        },
+        {
+          "title": "Professions",
+          "url": "https://careers.microsoft.com/v2/global/en/professions.html",
+          "location": null
+        },
+        {
+          "title": "Early in profession",
+          "url": "https://careers.microsoft.com/v2/global/en/programs/students.html",
+          "location": null
+        },
+        {
+          "title": "Military and veterans",
+          "url": "https://careers.microsoft.com/v2/global/en/programs/military.html",
+          "location": null
+        },
+        {
+          "title": "Neurodiversity",
+          "url": "https://careers.microsoft.com/v2/global/en/neurodiversity.html",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://careers.microsoft.com/v2/global/en/life-at-microsoft/benefits.html",
+          "location": null
+        },
+        {
+          "title": "Culture",
+          "url": "https://careers.microsoft.com/v2/global/en/life-at-microsoft/culture.html",
+          "location": null
+        },
+        {
+          "title": "Diversity and inclusion",
+          "url": "https://careers.microsoft.com/v2/global/en/life-at-microsoft/diversity-and-inclusion.html",
+          "location": null
+        },
+        {
+          "title": "Hiring tips",
+          "url": "https://careers.microsoft.com/v2/global/en/hiring-tips.html",
+          "location": null
+        },
+        {
+          "title": "Join talent network",
+          "url": "https://apply.careers.microsoft.com/careers/join",
+          "location": null
+        },
+        {
+          "title": "Support",
+          "url": "https://apply.careers.microsoft.com/careers/forms/create?templateId=yx2LlRBJ7wq&fullPageResponse=1&hl=en-US",
+          "location": null
+        },
+        {
+          "title": "Accessibility",
+          "url": "https://careers.microsoft.com/v2/global/en/accessibility.html",
+          "location": null
+        },
+        {
+          "title": "Transparency FAQ",
+          "url": "https://careers.microsoft.com/v2/global/en/transparency.html",
+          "location": null
+        },
+        {
+          "title": "Legal policies",
+          "url": "https://careers.microsoft.com/v2/global/en/legal-policies.html",
+          "location": null
+        },
+        {
+          "title": "Contractor roles",
+          "url": "https://careers.microsoft.com/v2/global/en/contractor-roles.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T01:22:53.670Z",
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Milliken & Company",
+      "careers_url": "https://careers.milliken.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 13,
+      "jobs": [
+        {
+          "title": "English (United States)",
+          "url": "https://careers.milliken.com/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Español (México)",
+          "url": "https://careers.milliken.com/?locale=es_MX",
+          "location": null
+        },
+        {
+          "title": "Français (France)",
+          "url": "https://careers.milliken.com/?locale=fr_FR",
+          "location": null
+        },
+        {
+          "title": "Nederlands (Nederland)",
+          "url": "https://careers.milliken.com/?locale=nl_NL",
+          "location": null
+        },
+        {
+          "title": "Português (Brasil)",
+          "url": "https://careers.milliken.com/?locale=pt_BR",
+          "location": null
+        },
+        {
+          "title": "简体中文 (中国大陆)",
+          "url": "https://careers.milliken.com/?locale=zh_CN",
+          "location": null
+        },
+        {
+          "title": "2021 EEO Notification Letter",
+          "url": "https://www.milliken.com/-/media/files/pdfs/careers/2021-eeo-notification-letter.pdf",
+          "location": null
+        },
+        {
+          "title": "EEO is the Law Poster",
+          "url": "https://www.milliken.com/-/media/files/pdfs/careers/eeo-is-the-law-poster.pdf",
+          "location": null
+        },
+        {
+          "title": "EEO is the Law Poster Supplement",
+          "url": "https://www.milliken.com/-/media/files/pdfs/careers/eeo-is-the-law-poster-supplement.pdf",
+          "location": null
+        },
+        {
+          "title": "Pay Transparency Nondiscrimination Provision",
+          "url": "https://www.milliken.com/-/media/files/pdfs/careers/pay-transparency-nondiscrimination-provision.pdf",
+          "location": null
+        },
+        {
+          "title": "Executive Order 13496",
+          "url": "https://www.milliken.com/-/media/files/pdfs/careers/executive-order-13496.pdf",
+          "location": null
+        },
+        {
+          "title": "Top Jobs",
+          "url": "https://careers.milliken.com/topjobs/",
+          "location": null
+        },
+        {
+          "title": "View All Jobs",
+          "url": "https://careers.milliken.com/search/?createNewAlert=false&q=&locationsearch=&optionsFacetsDD_country=&optionsFacetsDD_facility=",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T01:23:00.995Z",
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Massachusetts Institute of Technology",
+      "careers_url": "https://careers.mit.edu/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 15,
+      "jobs": [
+        {
+          "title": "Search Jobs",
+          "url": "https://hr.mit.edu/jobs/search",
+          "location": null
+        },
+        {
+          "title": "Information for Applicants",
+          "url": "https://hr.mit.edu/jobs/faqs",
+          "location": null
+        },
+        {
+          "title": "Your Career",
+          "url": "https://hr.mit.edu/your-career",
+          "location": null
+        },
+        {
+          "title": "Career Planning & Development",
+          "url": "https://hr.mit.edu/your-career/development",
+          "location": null
+        },
+        {
+          "title": "Career Development Podcast",
+          "url": "https://hr.mit.edu/your-career/development/podcast",
+          "location": null
+        },
+        {
+          "title": "Learn & Grow",
+          "url": "https://hr.mit.edu/your-career/learn",
+          "location": null
+        },
+        {
+          "title": "Managers' Feedback Program",
+          "url": "https://hr.mit.edu/your-career/learn/feedback",
+          "location": null
+        },
+        {
+          "title": "Management Foundations Cohort Program",
+          "url": "https://hr.mit.edu/your-career/learn/mfcp",
+          "location": null
+        },
+        {
+          "title": "Learning Topics",
+          "url": "https://hr.mit.edu/your-career/learn/learning-topics",
+          "location": null
+        },
+        {
+          "title": "Online Learning",
+          "url": "https://hr.mit.edu/your-career/learn/bundles",
+          "location": null
+        },
+        {
+          "title": "Search Inside Yourself Program",
+          "url": "https://hr.mit.edu/your-career/learn/siy",
+          "location": null
+        },
+        {
+          "title": "Susan Vogt Leadership Development Program",
+          "url": "https://hr.mit.edu/your-career/learn/vogt",
+          "location": null
+        },
+        {
+          "title": "More About the Program",
+          "url": "https://hr.mit.edu/your-career/learn/siy/more",
+          "location": null
+        },
+        {
+          "title": "Spouse or Domestic Partner Job Loss",
+          "url": "https://hr.mit.edu/benefits/life-events/job-loss",
+          "location": null
+        },
+        {
+          "title": "Supporting Employee Career Development",
+          "url": "https://hr.mit.edu/managers/career-development",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T01:23:12.140Z",
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Molina Healthcare (IT)",
+      "careers_url": "https://careers.molinahealthcare.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Employee Job Search",
+          "url": "https://hckd.fa.us2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_SEARCH_RESP",
+          "location": null
+        },
+        {
+          "title": "Start Matching Jobs",
+          "url": "https://careers.molinahealthcare.com/job_match/937900",
+          "location": null
+        },
+        {
+          "title": "CCPA",
+          "url": "https://tbcdn.talentbrew.com/company/21726/v1_0/doc/MolinaCCPAJobCandidatePrivacyNotice12_1_19Fnl.pdf",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T01:23:22.554Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Mount Sinai Health System",
+      "careers_url": "https://careers.mountsinai.org",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 26,
+      "jobs": [
+        {
+          "title": "Life at Mount Sinai",
+          "url": "https://careers.mountsinai.org/life-at-mount-sinai",
+          "location": null
+        },
+        {
+          "title": "Veterans",
+          "url": "https://careers.mountsinai.org/veterans",
+          "location": null
+        },
+        {
+          "title": "Beyond the Badge",
+          "url": "https://careers.mountsinai.org/beyond-the-badge",
+          "location": null
+        },
+        {
+          "title": "Career Areas",
+          "url": "https://careers.mountsinai.org/specialties",
+          "location": null
+        },
+        {
+          "title": "Advanced Practice Providers",
+          "url": "https://careers.mountsinai.org/advanced-practice-clinicians",
+          "location": null
+        },
+        {
+          "title": "Allied Health",
+          "url": "https://careers.mountsinai.org/specialties/allied-health-careers",
+          "location": null
+        },
+        {
+          "title": "Behavioral Health",
+          "url": "https://careers.mountsinai.org/behavioral-health",
+          "location": null
+        },
+        {
+          "title": "Clinical Laboratory",
+          "url": "https://careers.mountsinai.org/research",
+          "location": null
+        },
+        {
+          "title": "Digital Technology Partners",
+          "url": "https://careers.mountsinai.org/dtp",
+          "location": null
+        },
+        {
+          "title": "Health Partners",
+          "url": "https://careers.mountsinai.org/mount-sinai-health-partners",
+          "location": null
+        },
+        {
+          "title": "Non-Clinical & Administrative Professionals",
+          "url": "https://careers.mountsinai.org/non-clinical-professional-careers",
+          "location": null
+        },
+        {
+          "title": "Nursing",
+          "url": "https://careers.mountsinai.org/nursing-careers",
+          "location": null
+        },
+        {
+          "title": "Physicians",
+          "url": "https://careers.mountsinai.org/physician-careers",
+          "location": null
+        },
+        {
+          "title": "Support Services",
+          "url": "https://careers.mountsinai.org/specialties/support-services-careers",
+          "location": null
+        },
+        {
+          "title": "Fellowships",
+          "url": "https://careers.mountsinai.org/special-programs",
+          "location": null
+        },
+        {
+          "title": "Career Events",
+          "url": "https://careers.mountsinai.org/career-events",
+          "location": null
+        },
+        {
+          "title": "FAQ",
+          "url": "https://careers.mountsinai.org/faq",
+          "location": null
+        },
+        {
+          "title": "Explore Our System",
+          "url": "https://careers.mountsinai.org/our-system",
+          "location": null
+        },
+        {
+          "title": "Associate Director-Enterprise Strategy-MSHS",
+          "url": "https://careers.mountsinai.org/jobs/3043955?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Supervisor Radiology - Mount Sinai Brooklyn - Full-time - Evening",
+          "url": "https://careers.mountsinai.org/jobs/3045230?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Postdoctoral Fellow-MSH-32076-142",
+          "url": "https://careers.mountsinai.org/jobs/3044347?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "NP Clinical Program Manager - Primary Care - Mount Sinai Doctors-NoHo - Part Time Days",
+          "url": "https://careers.mountsinai.org/jobs/3045299?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Scheduling Coordinator II-FPA Access Center",
+          "url": "https://careers.mountsinai.org/jobs/3044894?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Pharmacist; Mount Sinai Specialty Pharmacy; NYC/ Hicksville/ Full Time; Variable",
+          "url": "https://careers.mountsinai.org/jobs/3038958?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Visit our facebook account",
+          "url": "https://www.facebook.com/MountSinaiJobs",
+          "location": null
+        },
+        {
+          "title": "Visit our instagram account",
+          "url": "https://www.instagram.com/mountsinaijobs/profilecard/?igsh=MTlsd2MyM3B2c3hsaA==",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T01:23:31.931Z",
+      "note": "26 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Mphasis Corporation",
+      "careers_url": "https://careers.mphasis.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 26,
+      "jobs": [
+        {
+          "title": "AMERICAS",
+          "url": "https://careers.mphasis.com/home/hot-jobs/location-search/usa.html",
+          "location": null
+        },
+        {
+          "title": "INDIA",
+          "url": "https://careers.mphasis.com/home/hot-jobs/location-search/india.html",
+          "location": null
+        },
+        {
+          "title": "ASIA PACIFIC",
+          "url": "https://careers.mphasis.com/home/hot-jobs/location-search/asia-pacific.html",
+          "location": null
+        },
+        {
+          "title": "UK AND EUROPE",
+          "url": "https://careers.mphasis.com/home/hot-jobs/location-search/europe.html",
+          "location": null
+        },
+        {
+          "title": "CANADA",
+          "url": "https://careers.mphasis.com/home/hot-jobs/location-search/canada.html",
+          "location": null
+        },
+        {
+          "title": ".NET",
+          "url": "https://careers.mphasis.com/home/hot-jobs/skill-search/dotnet-jobs.html",
+          "location": null
+        },
+        {
+          "title": "JAVA",
+          "url": "https://careers.mphasis.com/home/hot-jobs/skill-search/java-developer-jobs.html",
+          "location": null
+        },
+        {
+          "title": "UI/UX",
+          "url": "https://careers.mphasis.com/home/hot-jobs/skill-search/ui-ux-developer-jobs.html",
+          "location": null
+        },
+        {
+          "title": "NETWORK",
+          "url": "https://careers.mphasis.com/home/hot-jobs/skill-search/network-engineer-jobs.html",
+          "location": null
+        },
+        {
+          "title": "INFORMATION SECURITY",
+          "url": "https://careers.mphasis.com/home/hot-jobs/skill-search/information-security-jobs.html",
+          "location": null
+        },
+        {
+          "title": "HYBRID CLOUD",
+          "url": "https://careers.mphasis.com/home/hot-jobs/skill-search/hybrid-cloud-jobs.html",
+          "location": null
+        },
+        {
+          "title": "TESTING",
+          "url": "https://careers.mphasis.com/home/hot-jobs/skill-search/testing-jobs.html",
+          "location": null
+        },
+        {
+          "title": "CAMPUS PROGRAMS",
+          "url": "https://careers.mphasis.com/home/hot-jobs/category/campus-programs.html",
+          "location": null
+        },
+        {
+          "title": "DIGITAL RISK",
+          "url": "https://careers.mphasis.com/home/hot-jobs/category/digital-risk.html",
+          "location": null
+        },
+        {
+          "title": "CORPORATE FUNCTIONS",
+          "url": "https://careers.mphasis.com/home/hot-jobs/category/support-functions.html",
+          "location": null
+        },
+        {
+          "title": "BUSINESS PROCESS SERVICES",
+          "url": "https://careers.mphasis.com/home/hot-jobs/category/business-process-services.html",
+          "location": null
+        },
+        {
+          "title": "IT APPLICATION SERVICES",
+          "url": "https://careers.mphasis.com/home/hot-jobs/category/it-application-services.html",
+          "location": null
+        },
+        {
+          "title": "INFRASTRUCTURE SERVICES",
+          "url": "https://careers.mphasis.com/home/hot-jobs/category/infrastructue-services.html",
+          "location": null
+        },
+        {
+          "title": "SITEMAP",
+          "url": "https://careers.mphasis.com/sitemap.xml",
+          "location": null
+        },
+        {
+          "title": "MPHASIS CAREERS",
+          "url": "https://careers.mphasis.com/home/mphasis-careers.html",
+          "location": null
+        },
+        {
+          "title": "ABOUT MPHASIS",
+          "url": "https://careers.mphasis.com/home/about-mphasis.html",
+          "location": null
+        },
+        {
+          "title": "here",
+          "url": "https://www2.mphasis.com/rs/276-JHJ-873/images/careers_eeoc_self_print_poster.pdf",
+          "location": null
+        },
+        {
+          "title": "here",
+          "url": "https://www2.mphasis.com/rs/276-JHJ-873/images/careers_eeoc_gina_supplement.pdf",
+          "location": null
+        },
+        {
+          "title": "here",
+          "url": "https://www2.mphasis.com/rs/276-JHJ-873/images/careers_eeoc_pay_transparency.pdf",
+          "location": null
+        },
+        {
+          "title": "here",
+          "url": "https://www2.mphasis.com/rs/276-JHJ-873/images/careers_eeoc_everify_participation_poster.pdf",
+          "location": null
+        },
+        {
+          "title": "Mphasis Corporation LCA",
+          "url": "https://www2.mphasis.com/Careers_LCA.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T01:23:40.599Z",
+      "note": "26 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Michigan State University",
+      "careers_url": "https://careers.msu.edu/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Faculty and Academic Staff Teaching, research, Executive Management, & scholarship opportunities",
+          "url": "https://careers.msu.edu/jobs/search?page=1&employment_type_uids%5B%5D=602f657c9cdc8d10a519b35941d5688e&employment_type_uids%5B%5D=30c2d65e1bff7c02a39b78266368afee&query=",
+          "location": null
+        },
+        {
+          "title": "Support Staff Administrative, professional, IT, trades, clerical, services, and even more opportunities",
+          "url": "https://michigan-state-university.career-pages.com/jobs/search?page=1&employment_type_uids%5B%5D=f14d621a7e158fc2e100f7259cfb5a57&query=",
+          "location": null
+        },
+        {
+          "title": "Other Opportunities Temporary & on call employee opportunities",
+          "url": "https://michigan-state-university.career-pages.com/jobs/search?page=1&category_uids%5B%5D=75dcac6b07c1b69a6c2b4d851f170909&category_uids%5B%5D=a18900ac81bafcf52e61594b638b3859&query=",
+          "location": null
+        },
+        {
+          "title": "Sitemap",
+          "url": "https://careers.msu.edu/careers-sitemap",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T01:23:48.568Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "AAA Northern California, Nevada and Utah Insurance Exchange",
+      "careers_url": "https://careers.mwg.aaa.com/page/9",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 11,
+      "jobs": [
+        {
+          "title": "Join Talent Community Now",
+          "url": "https://ncnu.wd1.myworkdayjobs.com/en-US/AAA_NCNU_Careers/introduceYourself",
+          "location": null
+        },
+        {
+          "title": "Member Experience Associate (Sales) - $24.60/hr + Commissions!",
+          "url": "https://careers.mwg.aaa.com/member-experience-associate-sales-24-60-hr-commissions/job/027E4790A0DE6182CDE5FBAB891DE815",
+          "location": null
+        },
+        {
+          "title": "Member Experience Associate (Sales) - $26.95/hr + Commissions!",
+          "url": "https://careers.mwg.aaa.com/member-experience-associate-sales-26-95-hr-commissions/job/E4362F25B7D907E59339BB4A54255754",
+          "location": null
+        },
+        {
+          "title": "Member Experience Associate (Sales) - $26.95/hr + Commissions!",
+          "url": "https://careers.mwg.aaa.com/member-experience-associate-sales-26-95-hr-commissions/job/1A628F63F9FC8301588419F7ADCFEEA0",
+          "location": null
+        },
+        {
+          "title": "Member Experience Associate (Sales) - $26.95/hr + Commissions!",
+          "url": "https://careers.mwg.aaa.com/member-experience-associate-sales-26-95-hr-commissions/job/B35166218B3F009401042B0F2E39E6F4",
+          "location": null
+        },
+        {
+          "title": "Member Experience Associate (Sales) - $26.95/hr + commissions!",
+          "url": "https://careers.mwg.aaa.com/member-experience-associate-sales-26-95-hr-commissions/job/D0E3FF9B6A4538A0683DD1F5C9874F81",
+          "location": null
+        },
+        {
+          "title": "Member Experience Associate (sales) - $26.95/hr + Commissions!",
+          "url": "https://careers.mwg.aaa.com/member-experience-associate-sales-26-95-hr-commissions/job/A07A4DF0021E0A6D4B5B96474CD9CC69",
+          "location": null
+        },
+        {
+          "title": "Member Experience Associate - $21/hour + Commission",
+          "url": "https://careers.mwg.aaa.com/member-experience-associate-21-hour-commission/job/8B0126F3631606EFB2F76D14967B3379",
+          "location": null
+        },
+        {
+          "title": "Member Experience Associate - $21/hour + Commission",
+          "url": "https://careers.mwg.aaa.com/member-experience-associate-21-hour-commission/job/11369569614D2F286529B5E68204F4C3",
+          "location": null
+        },
+        {
+          "title": "Member Experience Associate - $21/hour + Commission",
+          "url": "https://careers.mwg.aaa.com/member-experience-associate-21-hour-commission/job/E331E59C37B499DA021573168D31896F",
+          "location": null
+        },
+        {
+          "title": "Member Experience Associate - Bilingual Spanish",
+          "url": "https://careers.mwg.aaa.com/member-experience-associate-bilingual-spanish/job/67D44AD5902C6A1CF7456020650033EB",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T01:23:56.107Z",
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Bob's Discount Furniture",
+      "careers_url": "https://careers.mybobs.com/us/en/leadpage",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 20,
+      "jobs": [
+        {
+          "title": "Retail Senior Sales Associate",
+          "url": "https://bobsdf.wd1.myworkdayjobs.com/en-US/Bobs_Careers/job/Robinson-Township-PA/Retail-Senior-Sales-Associate_R-33407",
+          "location": null
+        },
+        {
+          "title": "Retail Outlet Warehouse Associate",
+          "url": "https://bobsdf.wd1.myworkdayjobs.com/en-US/Bobs_Careers/job/Novi-MI/Retail-Outlet-Warehouse-Associate_R-33406",
+          "location": null
+        },
+        {
+          "title": "Assembly Material Handler",
+          "url": "https://bobsdf.wd1.myworkdayjobs.com/en-US/Bobs_Careers/job/DC5-San-Bernardino-CA/Assembly-Material-Handler_R-33405",
+          "location": null
+        },
+        {
+          "title": "Retail Sales Associate",
+          "url": "https://bobsdf.wd1.myworkdayjobs.com/en-US/Bobs_Careers/job/Riverhead-NY/Retail-Sales-Associate_R-33080",
+          "location": null
+        },
+        {
+          "title": "Sales Associate - Guest Experience Specialist",
+          "url": "https://bobsdf.wd1.myworkdayjobs.com/en-US/Bobs_Careers/job/Amherst-NY/Sales-Associate---Guest-Experience-Specialist_R-33401",
+          "location": null
+        },
+        {
+          "title": "Retail Senior Sales Associate",
+          "url": "https://bobsdf.wd1.myworkdayjobs.com/en-US/Bobs_Careers/job/Aurora-IL/Retail-Senior-Sales-Associate_R-32969",
+          "location": null
+        },
+        {
+          "title": "Retail Sales Associate",
+          "url": "https://bobsdf.wd1.myworkdayjobs.com/en-US/Bobs_Careers/job/Aurora-IL/Retail-Sales-Associate_R-33205-1",
+          "location": null
+        },
+        {
+          "title": "Retail Sales Associate",
+          "url": "https://bobsdf.wd1.myworkdayjobs.com/en-US/Bobs_Careers/job/Bethel-Park-PA/Retail-Sales-Associate_R-33050",
+          "location": null
+        },
+        {
+          "title": "Construction Manager ( Remote - Northeast)",
+          "url": "https://bobsdf.wd1.myworkdayjobs.com/en-US/Bobs_Careers/job/Corporate-Headquarters-Manchester-CT/Construction-Manager---Remote---Northeast-_R-33397",
+          "location": null
+        },
+        {
+          "title": "Retail Warehouse Associate",
+          "url": "https://bobsdf.wd1.myworkdayjobs.com/en-US/Bobs_Careers/job/Castleton-IN/Retail-Warehouse-Associate_R-33404",
+          "location": null
+        },
+        {
+          "title": "Retail Sales Associate",
+          "url": "https://bobsdf.wd1.myworkdayjobs.com/en-US/Bobs_Careers/job/Erie-PA/Retail-Sales-Associate_R-33317-1",
+          "location": null
+        },
+        {
+          "title": "Retail Warehouse Associate - Product Support",
+          "url": "https://bobsdf.wd1.myworkdayjobs.com/en-US/Bobs_Careers/job/Joliet-IL/Retail-Warehouse-Associate---Product-Support_R-33403",
+          "location": null
+        },
+        {
+          "title": "Warehouse Associate - Product Support",
+          "url": "https://bobsdf.wd1.myworkdayjobs.com/en-US/Bobs_Careers/job/Vestal-NY/Warehouse-Associate---Product-Support_R-33402",
+          "location": null
+        },
+        {
+          "title": "Retail Sales Associate",
+          "url": "https://bobsdf.wd1.myworkdayjobs.com/en-US/Bobs_Careers/job/Monroeville-PA/Retail-Sales-Associate_R-33400",
+          "location": null
+        },
+        {
+          "title": "Retail Sales Associate - New Store",
+          "url": "https://bobsdf.wd1.myworkdayjobs.com/en-US/Bobs_Careers/job/Kingsport-TN/Retail-Sales-Associate---New-Store_R-33222",
+          "location": null
+        },
+        {
+          "title": "Sales Associate - Guest Experience Specialist",
+          "url": "https://bobsdf.wd1.myworkdayjobs.com/en-US/Bobs_Careers/job/Colerain-Township-OH/Sales-Associate---Guest-Experience-Specialist_R-33399",
+          "location": null
+        },
+        {
+          "title": "Retail Outlet Sales Associate-New Store",
+          "url": "https://bobsdf.wd1.myworkdayjobs.com/en-US/Bobs_Careers/job/Stonecrest-GA-Outlet/Retail-Outlet-Sales-Associate-New-Store_R-33229",
+          "location": null
+        },
+        {
+          "title": "Warehouse Forklift Operator - Assembly",
+          "url": "https://bobsdf.wd1.myworkdayjobs.com/en-US/Bobs_Careers/job/DC5-San-Bernardino-CA/Warehouse-Forklift-Operator---Assembly_R-33398",
+          "location": null
+        },
+        {
+          "title": "Customer Support Resolution Specialist",
+          "url": "https://bobsdf.wd1.myworkdayjobs.com/en-US/Bobs_Careers/job/Remote-CT/Customer-Support-Resolution-Specialist_R-33322-1",
+          "location": null
+        },
+        {
+          "title": "Distribution Center Area Manager, Quality Control - 1st Shift",
+          "url": "https://bobsdf.wd1.myworkdayjobs.com/en-US/Bobs_Careers/job/DC7-Macon-GA/Distribution-Center-Area-Manager---Quality-Control--1st-Shift_R-33369",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T01:24:04.406Z",
+      "note": "20 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "MyEyeDr",
+      "careers_url": "https://careers.myeyedr.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-12T01:24:19.408Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "International Motors",
+      "careers_url": "https://careers.navistar.com/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 16,
+      "jobs": [
+        {
+          "title": "COLLEGE PROGRAMS",
+          "url": "https://careers.international.com/college-programs",
+          "location": null
+        },
+        {
+          "title": "ROTATIONAL PROGRAMS",
+          "url": "https://careers.international.com/rotational-programs",
+          "location": null
+        },
+        {
+          "title": "VETERANS",
+          "url": "https://careers.international.com/veterans",
+          "location": null
+        },
+        {
+          "title": "FAQ",
+          "url": "https://careers.international.com/faqs",
+          "location": null
+        },
+        {
+          "title": "EMPLOYEE APPLY / APPLICATION STATUS",
+          "url": "https://internalcareers.international.com/",
+          "location": null
+        },
+        {
+          "title": "Validation Intern",
+          "url": "https://careers.navistar.com/jobs/62124?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Human Resources Site Leader - Manufacturing",
+          "url": "https://careers.navistar.com/jobs/63235?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Strategic Pricing Manager",
+          "url": "https://careers.navistar.com/jobs/62474?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Accounting Assoc",
+          "url": "https://careers.navistar.com/jobs/63137?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Accounting Assoc",
+          "url": "https://careers.navistar.com/jobs/63136?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Accountant Sr",
+          "url": "https://careers.navistar.com/jobs/63134?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Accounting Assoc",
+          "url": "https://careers.navistar.com/jobs/63068?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Accountant Sr",
+          "url": "https://careers.navistar.com/jobs/62805?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Senior Sales Transformation Manager",
+          "url": "https://careers.navistar.com/jobs/62215?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Senior Test Engineer – ADAS Vehicle Validation - TRATON R&D US, LLC",
+          "url": "https://careers.navistar.com/jobs/60792?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "HRC@International.com",
+          "url": "mailto:HRC@international.com?subject=International%20Careers%20Accessibility%20Request",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T01:24:24.693Z",
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Nebius",
+      "careers_url": "https://careers.nebius.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Backend engineers​",
+          "url": "https://nebius.com/careers/interviews/backend",
+          "location": null
+        },
+        {
+          "title": "Frontend engineers​",
+          "url": "https://nebius.com/careers/interviews/frontend",
+          "location": null
+        },
+        {
+          "title": "Site reliability engineers​",
+          "url": "https://nebius.com/careers/interviews/sre",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T01:24:33.024Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "NetApp",
+      "careers_url": "https://careers.netapp.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 14,
+      "jobs": [
+        {
+          "title": "Join our talent network",
+          "url": "https://netapp.eightfold.ai/careers/join?domain=netapp.com",
+          "location": null
+        },
+        {
+          "title": "Saved jobs",
+          "url": "https://careers.netapp.com/saved-jobs",
+          "location": null
+        },
+        {
+          "title": "Current Employees",
+          "url": "https://internal-careers.netapp.com/",
+          "location": null
+        },
+        {
+          "title": "Early in Career",
+          "url": "https://careers.netapp.com/entry-level-careers",
+          "location": null
+        },
+        {
+          "title": "Engineering",
+          "url": "https://careers.netapp.com/engineering-careers",
+          "location": null
+        },
+        {
+          "title": "Sales",
+          "url": "https://careers.netapp.com/sales-careers",
+          "location": null
+        },
+        {
+          "title": "Cork, IRE",
+          "url": "https://careers.netapp.com/search-jobs?acm=ALL&alrpm=2635167-2641364-11353070-2652370,2963597-7521315-2965139-2965140&ascf=%5b%7B%22key%22:%22ALL%22,%22value%22:%22%22%7D%5d",
+          "location": null
+        },
+        {
+          "title": "Events",
+          "url": "https://careers.netapp.com/career-events",
+          "location": null
+        },
+        {
+          "title": "Find your dream role",
+          "url": "https://careers.netapp.com/search-jobs",
+          "location": null
+        },
+        {
+          "title": "Find your internship",
+          "url": "https://careers.netapp.com/category/internships-jobs/27600/8608640/1",
+          "location": null
+        },
+        {
+          "title": "Explore temporary opportunities",
+          "url": "https://careers.netapp.com/en/temporaryopportunities",
+          "location": null
+        },
+        {
+          "title": "Explore Sales roles",
+          "url": "https://careers.netapp.com/all-sales-jobs",
+          "location": null
+        },
+        {
+          "title": "Explore Engineering roles",
+          "url": "https://careers.netapp.com/all-engineering-jobs",
+          "location": null
+        },
+        {
+          "title": "Contact Us",
+          "url": "mailto:careers@netapp.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T01:24:40.756Z",
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "The Wall Street Journal",
+      "careers_url": "https://careers.newscorp.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-12T01:24:50.143Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Price Chopper",
+      "careers_url": "https://careers.northeastgrocery.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Northeast Shared Services",
+          "url": "https://careers.northeastgrocery.com/NortheastSharedServices",
+          "location": null
+        },
+        {
+          "title": "Price Chopper/Market 32",
+          "url": "https://careers.northeastgrocery.com/PriceChopper",
+          "location": null
+        },
+        {
+          "title": "Tops Friendly Markets",
+          "url": "https://careers.northeastgrocery.com/Tops",
+          "location": null
+        },
+        {
+          "title": "Northeast Shared Services",
+          "url": "https://thegolubcot1.valhalla.stage.jobs2web.com/NortheastSharedServices",
+          "location": null
+        },
+        {
+          "title": "Price Chopper/Market 32",
+          "url": "https://thegolubcot1.valhalla.stage.jobs2web.com/PriceChopper",
+          "location": null
+        },
+        {
+          "title": "Tops Friendly Market",
+          "url": "https://thegolubcot1.valhalla.stage.jobs2web.com/Tops",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T01:24:57.153Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Novant Health",
+      "careers_url": "https://careers.novanthealth.org",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Careers Home",
+          "url": "https://jobs.novanthealth.org/careers-home/",
+          "location": null
+        },
+        {
+          "title": "Explore Job Locations",
+          "url": "https://jobs.novanthealth.org/our-locations",
+          "location": null
+        },
+        {
+          "title": "Explore Internal Openings",
+          "url": "https://internal-jobs.novanthealth.org/internal",
+          "location": null
+        },
+        {
+          "title": "Categories",
+          "url": "https://jobs.novanthealth.org/careers-home/categories",
+          "location": null
+        },
+        {
+          "title": "Brands",
+          "url": "https://jobs.novanthealth.org/careers-home/brands",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://jobs.novanthealth.org/careers-home/locations",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T01:25:04.631Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Novo Nordisk (US)",
+      "careers_url": "https://careers.novonordisk.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 14,
+      "jobs": [
+        {
+          "title": "Dansk (Danmark)",
+          "url": "https://careers.novonordisk.com/?locale=da_DK",
+          "location": null
+        },
+        {
+          "title": "Deutsch (Deutschland)",
+          "url": "https://careers.novonordisk.com/?locale=de_DE",
+          "location": null
+        },
+        {
+          "title": "Ελληνικά (Ελλάδα)",
+          "url": "https://careers.novonordisk.com/?locale=el_GR",
+          "location": null
+        },
+        {
+          "title": "English (United Kingdom)",
+          "url": "https://careers.novonordisk.com/?locale=en_GB",
+          "location": null
+        },
+        {
+          "title": "English (United States)",
+          "url": "https://careers.novonordisk.com/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Español (España)",
+          "url": "https://careers.novonordisk.com/?locale=es_ES",
+          "location": null
+        },
+        {
+          "title": "Français (France)",
+          "url": "https://careers.novonordisk.com/?locale=fr_FR",
+          "location": null
+        },
+        {
+          "title": "Italiano (Italia)",
+          "url": "https://careers.novonordisk.com/?locale=it_IT",
+          "location": null
+        },
+        {
+          "title": "日本語 (日本)",
+          "url": "https://careers.novonordisk.com/?locale=ja_JP",
+          "location": null
+        },
+        {
+          "title": "Nederlands (Nederland)",
+          "url": "https://careers.novonordisk.com/?locale=nl_NL",
+          "location": null
+        },
+        {
+          "title": "Português (Brasil)",
+          "url": "https://careers.novonordisk.com/?locale=pt_BR",
+          "location": null
+        },
+        {
+          "title": "Русский язык (Россия)",
+          "url": "https://careers.novonordisk.com/?locale=ru_RU",
+          "location": null
+        },
+        {
+          "title": "Türkçe (Türkiye)",
+          "url": "https://careers.novonordisk.com/?locale=tr_TR",
+          "location": null
+        },
+        {
+          "title": "简体中文 (中国大陆)",
+          "url": "https://careers.novonordisk.com/?locale=zh_CN",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T01:25:12.719Z",
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Nugget Markets",
+      "careers_url": "https://careers.nuggetmarket.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-12T01:25:25.054Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "NVA General Practice",
+      "careers_url": "https://careers.nva.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 15,
+      "jobs": [
+        {
+          "title": "Home",
+          "url": "https://careers.nva.com/careers/Home",
+          "location": null
+        },
+        {
+          "title": "How We Lead",
+          "url": "https://careers.nva.com/careers/HowWeLead",
+          "location": null
+        },
+        {
+          "title": "Veterinarians",
+          "url": "https://careers.nva.com/careers/Veterinarians",
+          "location": null
+        },
+        {
+          "title": "General Practice",
+          "url": "https://careers.nva.com/careers/VetGeneralPractice",
+          "location": null
+        },
+        {
+          "title": "Specialty",
+          "url": "https://careers.nva.com/careers/VetSpecialty",
+          "location": null
+        },
+        {
+          "title": "ER/Urgent Care",
+          "url": "https://careers.nva.com/careers/VetER",
+          "location": null
+        },
+        {
+          "title": "New Grads",
+          "url": "https://careers.nva.com/careers/VetNewGrads",
+          "location": null
+        },
+        {
+          "title": "Equine",
+          "url": "https://careers.nva.com/careers/VetEquine",
+          "location": null
+        },
+        {
+          "title": "Hospital Staff",
+          "url": "https://careers.nva.com/careers/HospitalStaff",
+          "location": null
+        },
+        {
+          "title": "Pet Resorts",
+          "url": "https://careers.nva.com/careers/PetResorts",
+          "location": null
+        },
+        {
+          "title": "Support Center",
+          "url": "https://careers.nva.com/careers/SupportCenter",
+          "location": null
+        },
+        {
+          "title": "Campus Events",
+          "url": "https://careers.nva.com/careers/CampusNVAEvents",
+          "location": null
+        },
+        {
+          "title": "Externships",
+          "url": "https://careers.nva.com/careers/CampusExternships",
+          "location": null
+        },
+        {
+          "title": "Facebook",
+          "url": "https://www.facebook.com/NVACareers",
+          "location": null
+        },
+        {
+          "title": "Instagram",
+          "url": "https://www.instagram.com/nvacareers/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T01:25:32.130Z",
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Office Depot",
+      "careers_url": "https://careers.officedepot.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-12T01:25:40.480Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Olympus",
+      "careers_url": "https://careers.olympusamerica.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "English (United States)",
+          "url": "https://careers.olympusamerica.com/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Español (México)",
+          "url": "https://careers.olympusamerica.com/?locale=es_MX",
+          "location": null
+        },
+        {
+          "title": "Français (Canada)",
+          "url": "https://careers.olympusamerica.com/?locale=fr_CA",
+          "location": null
+        },
+        {
+          "title": "Português (Brasil)",
+          "url": "https://careers.olympusamerica.com/?locale=pt_BR",
+          "location": null
+        },
+        {
+          "title": "View All Jobs",
+          "url": "https://careers.olympusamerica.com/viewalljobs/",
+          "location": null
+        },
+        {
+          "title": "JOIN OUR TALENT COMMUNITY",
+          "url": "https://careers.olympusamerica.com/lp/New%20Talent%20Data%20Capture/9b74abb27bfdc5e5/?locale=en_US",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T01:25:45.668Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Lineage Logistics",
+      "careers_url": "https://careers.onelineage.com/us/en",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 40,
+      "jobs": [
+        {
+          "title": "Company Logo",
+          "url": "https://careers.onelineage.com/us/en/home",
+          "location": null
+        },
+        {
+          "title": "All jobs",
+          "url": "https://careers.onelineage.com/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "Corporate",
+          "url": "https://careers.onelineage.com/us/en/c/corporate-jobs",
+          "location": null
+        },
+        {
+          "title": "Customer Service",
+          "url": "https://careers.onelineage.com/us/en/c/customer-service-jobs",
+          "location": null
+        },
+        {
+          "title": "Finance",
+          "url": "https://careers.onelineage.com/us/en/c/finance-jobs",
+          "location": null
+        },
+        {
+          "title": "Human Resources",
+          "url": "https://careers.onelineage.com/us/en/c/human-resources-jobs",
+          "location": null
+        },
+        {
+          "title": "Information Technology",
+          "url": "https://careers.onelineage.com/us/en/c/information-technology-jobs",
+          "location": null
+        },
+        {
+          "title": "Legal",
+          "url": "https://careers.onelineage.com/us/en/c/legal-jobs",
+          "location": null
+        },
+        {
+          "title": "Logistics",
+          "url": "https://careers.onelineage.com/us/en/c/logistics-jobs",
+          "location": null
+        },
+        {
+          "title": "Maintenance & Engineering",
+          "url": "https://careers.onelineage.com/us/en/c/maintenance-engineering-jobs",
+          "location": null
+        },
+        {
+          "title": "Marketing",
+          "url": "https://careers.onelineage.com/us/en/c/marketing-jobs",
+          "location": null
+        },
+        {
+          "title": "Other",
+          "url": "https://careers.onelineage.com/us/en/c/other-jobs",
+          "location": null
+        },
+        {
+          "title": "Sales",
+          "url": "https://careers.onelineage.com/us/en/c/sales-jobs",
+          "location": null
+        },
+        {
+          "title": "Operations & Transportation",
+          "url": "https://careers.onelineage.com/us/en/c/operations-transportation-jobs",
+          "location": null
+        },
+        {
+          "title": "Life at Lineage",
+          "url": "https://careers.onelineage.com/us/en/life-at-lineage",
+          "location": null
+        },
+        {
+          "title": "Asia Pacific Careers",
+          "url": "https://careers.onelineage.com/us/en/asia-pacific-careers",
+          "location": null
+        },
+        {
+          "title": "Europe Careers",
+          "url": "https://careers.onelineage.com/us/en/europe-careers",
+          "location": null
+        },
+        {
+          "title": "North America Careers (Page)",
+          "url": "https://careers.onelineage.com/us/en/north-america-careers",
+          "location": null
+        },
+        {
+          "title": "Career Growth & Development",
+          "url": "https://careers.onelineage.com/us/en/career-growth-development",
+          "location": null
+        },
+        {
+          "title": "Careers for Military Community",
+          "url": "https://careers.onelineage.com/us/en/careers-military-community",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.onelineage.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Visit recruitment fraud page",
+          "url": "https://careers.onelineage.com/us/en/recruitment-fraud",
+          "location": null
+        },
+        {
+          "title": "Transcript",
+          "url": "https://assets.phenompeople.com/CareerConnectResources/prod/PMCNUS/documents/W3C_INTRO_SFHI1-1688724067716.pdf",
+          "location": null
+        },
+        {
+          "title": "Join Talent Community",
+          "url": "https://careers.onelineage.com/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "Junior HR Administrator (Part-Time)",
+          "url": "https://careers.onelineage.com/us/en/job/P-100179/Junior-HR-Administrator-Part-Time",
+          "location": null
+        },
+        {
+          "title": "Apply Now Junior HR Administrator (Part-Time)",
+          "url": "https://careers.onelineage.com/us/en/apply?jobSeqNo=LLLLLOUSP100179EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Supervisor (Operacje)",
+          "url": "https://careers.onelineage.com/us/en/job/P-100134/Supervisor-Operacje",
+          "location": null
+        },
+        {
+          "title": "Apply Now Supervisor (Operacje)",
+          "url": "https://careers.onelineage.com/us/en/apply?jobSeqNo=LLLLLOUSP100134EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Treasury Analyst",
+          "url": "https://careers.onelineage.com/us/en/job/P-100178/Treasury-Analyst",
+          "location": null
+        },
+        {
+          "title": "Apply Now Treasury Analyst",
+          "url": "https://careers.onelineage.com/us/en/apply?jobSeqNo=LLLLLOUSP100178EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Customer Service Representative",
+          "url": "https://careers.onelineage.com/us/en/job/P-100177/Customer-Service-Representative",
+          "location": null
+        },
+        {
+          "title": "Apply Now Customer Service Representative",
+          "url": "https://careers.onelineage.com/us/en/apply?jobSeqNo=LLLLLOUSP100177EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "HR Business Partner (parttime 24 uur)",
+          "url": "https://careers.onelineage.com/us/en/job/P-100176/HR-Business-Partner-parttime-24-uur",
+          "location": null
+        },
+        {
+          "title": "Apply Now HR Business Partner (parttime 24 uur)",
+          "url": "https://careers.onelineage.com/us/en/apply?jobSeqNo=LLLLLOUSP100176EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "DoD SkillBridge Internship - Operations Supervisor",
+          "url": "https://careers.onelineage.com/us/en/job/R0085316/DoD-SkillBridge-Internship-Operations-Supervisor",
+          "location": null
+        },
+        {
+          "title": "Apply Now DoD SkillBridge Internship - Operations Supervisor",
+          "url": "https://careers.onelineage.com/us/en/apply?jobSeqNo=LLLLLOUSR0085316EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Maintenance Technician",
+          "url": "https://careers.onelineage.com/us/en/job/R0104198/Maintenance-Technician",
+          "location": null
+        },
+        {
+          "title": "Apply Now Maintenance Technician",
+          "url": "https://careers.onelineage.com/us/en/apply?jobSeqNo=LLLLLOUSR0104198EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Cookie Policy",
+          "url": "https://careers.onelineage.com/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://careers.onelineage.com/us/en/emailpersonalinfo",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T01:25:59.778Z",
+      "note": "40 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Orlando Health",
+      "careers_url": "https://careers.orlandohealth.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Team Member Benefits",
+          "url": "https://www.orlandohealth.com/about-us/careers/team-member-benefits",
+          "location": null
+        },
+        {
+          "title": "Physician Opportunities",
+          "url": "https://physiciancareers-orlandohealth.icims.com/",
+          "location": null
+        },
+        {
+          "title": "Cardiac Intervention Registered Nurse - Orlando Health Watson Clinic Lakeland Highlands Hospital, LAKELAND, Florida",
+          "url": "https://careers.orlandohealth.com/jobs/344171",
+          "location": null
+        },
+        {
+          "title": "Operating Room Registered Nurse,",
+          "url": "https://careers.orlandohealth.com/jobs/151515",
+          "location": null
+        },
+        {
+          "title": "Respiratory Therapist (RRT) - NICU, ORLANDO, Florida",
+          "url": "https://careers.orlandohealth.com/jobs/326684",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T01:26:10.918Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Pacific Life",
+      "careers_url": "https://careers.pacificlife.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 29,
+      "jobs": [
+        {
+          "title": "Pacific Life Careers",
+          "url": "https://careers.pacificlife.com/us/en/pacific-life-jobs",
+          "location": null
+        },
+        {
+          "title": "Pacific Life Re Careers",
+          "url": "https://careers.pacificlife.com/us/en/pacific-life-re-jobs",
+          "location": null
+        },
+        {
+          "title": "UnderwriteMe Careers",
+          "url": "https://careers.pacificlife.com/us/en/underwriteme-jobs",
+          "location": null
+        },
+        {
+          "title": "All Careers",
+          "url": "https://careers.pacificlife.com/us/en/home",
+          "location": null
+        },
+        {
+          "title": "HIRING PROCESS",
+          "url": "https://careers.pacificlife.com/us/en/hiring-process",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.pacificlife.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Transcript",
+          "url": "https://assets.phenompeople.com/CareerConnectResources/prod/PMCNUS/documents/W3C_INTRO_SFHI1-1688724067716.pdf",
+          "location": null
+        },
+        {
+          "title": "Newport Beach, CA",
+          "url": "https://careers.pacificlife.com/us/en/newport-beach-jobs",
+          "location": null
+        },
+        {
+          "title": "Omaha",
+          "url": "https://careers.pacificlife.com/us/en/omaha-jobs",
+          "location": null
+        },
+        {
+          "title": "Charlotte",
+          "url": "https://careers.pacificlife.com/us/en/charlotte-jobs",
+          "location": null
+        },
+        {
+          "title": "London",
+          "url": "https://careers.pacificlife.com/us/en/london-jobs",
+          "location": null
+        },
+        {
+          "title": "Bermuda",
+          "url": "https://careers.pacificlife.com/us/en/bermuda-jobs",
+          "location": null
+        },
+        {
+          "title": "Singapore",
+          "url": "https://careers.pacificlife.com/us/en/singapore-jobs",
+          "location": null
+        },
+        {
+          "title": "Sydney",
+          "url": "https://careers.pacificlife.com/us/en/sydney-jobs",
+          "location": null
+        },
+        {
+          "title": "Tokyo",
+          "url": "https://careers.pacificlife.com/us/en/tokyo-jobs",
+          "location": null
+        },
+        {
+          "title": "Toronto",
+          "url": "https://careers.pacificlife.com/us/en/toronto-jobs",
+          "location": null
+        },
+        {
+          "title": "Senior Actuary (FSA) - Fixed Annuity Valuation",
+          "url": "https://careers.pacificlife.com/us/en/job/R17860/Senior-Actuary-FSA-Fixed-Annuity-Valuation",
+          "location": null
+        },
+        {
+          "title": "Apply Now Senior Actuary (FSA) - Fixed Annuity Valuation",
+          "url": "https://careers.pacificlife.com/us/en/hvhapply?jobSeqNo=PLBPLAUSR17860EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Senior Business Analyst - Institutional Pricing",
+          "url": "https://careers.pacificlife.com/us/en/job/R17809/Senior-Business-Analyst-Institutional-Pricing",
+          "location": null
+        },
+        {
+          "title": "Apply Now Senior Business Analyst - Institutional Pricing",
+          "url": "https://careers.pacificlife.com/us/en/hvhapply?jobSeqNo=PLBPLAUSR17809EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Financial Operations Associate",
+          "url": "https://careers.pacificlife.com/us/en/job/R17634/Financial-Operations-Associate",
+          "location": null
+        },
+        {
+          "title": "Apply Now Financial Operations Associate",
+          "url": "https://careers.pacificlife.com/us/en/hvhapply?jobSeqNo=PLBPLAUSR17634EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Manager, Financial Planning & Analysis (12 months FTC)",
+          "url": "https://careers.pacificlife.com/us/en/job/R17943/Manager-Financial-Planning-Analysis-12-months-FTC",
+          "location": null
+        },
+        {
+          "title": "Apply Now Manager, Financial Planning & Analysis (12 months FTC)",
+          "url": "https://careers.pacificlife.com/us/en/hvhapply?jobSeqNo=PLBPLAUSR17943EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Manager, Pricing, Protection, Korea and Japan",
+          "url": "https://careers.pacificlife.com/us/en/job/R16905/Manager-Pricing-Protection-Korea-and-Japan",
+          "location": null
+        },
+        {
+          "title": "Apply Now Manager, Pricing, Protection, Korea and Japan",
+          "url": "https://careers.pacificlife.com/us/en/hvhapply?jobSeqNo=PLBPLAUSR16905EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Sign up Join our talent community",
+          "url": "https://careers.pacificlife.com/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://careers.pacificlife.com/us/en/emailpersonalinfo",
+          "location": null
+        },
+        {
+          "title": "cookie policy",
+          "url": "https://careers.pacificlife.com/us/en/cookie-policy",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T01:26:25.846Z",
+      "note": "29 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Pacific Seafood Group",
+      "careers_url": "https://careers.pacificseafood.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Apply now",
+          "url": "https://careers.pacificseafood.com/all-positions",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T01:26:37.201Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}
