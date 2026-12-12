@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 346,
+    "done": 371,
     "needs_review": 39,
     "failed": 2
   },
-  "last_run_id": "48946745971",
-  "run_count": 13,
+  "last_run_id": "48977858610",
+  "run_count": 14,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -2715,8 +2715,183 @@
       "fetched_at": "2026-12-12T07:29:13.709Z",
       "jobs_found": 15,
       "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "RTX Corporation": {
+      "status": "done",
+      "run_id": "48977858610",
+      "fetched_at": "2026-12-12T13:07:53.869Z",
+      "jobs_found": 30,
+      "note": "30 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Aloha Air Cargo": {
+      "status": "done",
+      "run_id": "48977858610",
+      "fetched_at": "2026-12-12T13:08:01.880Z",
+      "jobs_found": 21,
+      "note": "21 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Northern Air Cargo": {
+      "status": "done",
+      "run_id": "48977858610",
+      "fetched_at": "2026-12-12T13:08:10.251Z",
+      "jobs_found": 9,
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Scientific Games": {
+      "status": "done",
+      "run_id": "48977858610",
+      "fetched_at": "2026-12-12T13:08:18.147Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "ServiceNow": {
+      "status": "done",
+      "run_id": "48977858610",
+      "fetched_at": "2026-12-12T13:08:25.230Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Shaw Industries": {
+      "status": "done",
+      "run_id": "48977858610",
+      "fetched_at": "2026-12-12T13:08:32.301Z",
+      "jobs_found": 21,
+      "note": "21 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Shoe Carnival": {
+      "status": "done",
+      "run_id": "48977858610",
+      "fetched_at": "2026-12-12T13:08:39.721Z",
+      "jobs_found": 41,
+      "note": "41 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Sleep Number": {
+      "status": "done",
+      "run_id": "48977858610",
+      "fetched_at": "2026-12-12T13:08:54.247Z",
+      "jobs_found": 30,
+      "note": "30 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Snap Inc. (Engineering)": {
+      "status": "done",
+      "run_id": "48977858610",
+      "fetched_at": "2026-12-12T13:09:05.208Z",
+      "jobs_found": 18,
+      "note": "18 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Snowflake": {
+      "status": "done",
+      "run_id": "48977858610",
+      "fetched_at": "2026-12-12T13:09:13.117Z",
+      "jobs_found": 16,
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Societe Generale": {
+      "status": "done",
+      "run_id": "48977858610",
+      "fetched_at": "2026-12-12T13:09:22.073Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "SouthState Bank": {
+      "status": "done",
+      "run_id": "48977858610",
+      "fetched_at": "2026-12-12T13:09:48.252Z",
+      "jobs_found": 13,
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Southwest Airlines (Technology)": {
+      "status": "done",
+      "run_id": "48977858610",
+      "fetched_at": "2026-12-12T13:09:55.526Z",
+      "jobs_found": 50,
+      "note": "50 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Square": {
+      "status": "done",
+      "run_id": "48977858610",
+      "fetched_at": "2026-12-12T13:10:04.483Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Maravilla Santa Barbara": {
+      "status": "done",
+      "run_id": "48977858610",
+      "fetched_at": "2026-12-12T13:10:11.781Z",
+      "jobs_found": 25,
+      "note": "25 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "SSM Health": {
+      "status": "done",
+      "run_id": "48977858610",
+      "fetched_at": "2026-12-12T13:10:19.650Z",
+      "jobs_found": 39,
+      "note": "39 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Staples Business Advantage": {
+      "status": "done",
+      "run_id": "48977858610",
+      "fetched_at": "2026-12-12T13:10:28.113Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Starbucks (Starbucks Technology)": {
+      "status": "done",
+      "run_id": "48977858610",
+      "fetched_at": "2026-12-12T13:10:37.903Z",
+      "jobs_found": 23,
+      "note": "23 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Stater Bros.": {
+      "status": "done",
+      "run_id": "48977858610",
+      "fetched_at": "2026-12-12T13:10:44.734Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Sun Country Airlines": {
+      "status": "done",
+      "run_id": "48977858610",
+      "fetched_at": "2026-12-12T13:10:55.429Z",
+      "jobs_found": 12,
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "SunPower": {
+      "status": "done",
+      "run_id": "48977858610",
+      "fetched_at": "2026-12-12T13:11:02.360Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Synovus Financial": {
+      "status": "done",
+      "run_id": "48977858610",
+      "fetched_at": "2026-12-12T13:11:09.391Z",
+      "jobs_found": 30,
+      "note": "30 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Sysco": {
+      "status": "done",
+      "run_id": "48977858610",
+      "fetched_at": "2026-12-12T13:11:21.115Z",
+      "jobs_found": 19,
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "TD SYNNEX": {
+      "status": "done",
+      "run_id": "48977858610",
+      "fetched_at": "2026-12-12T13:11:35.540Z",
+      "jobs_found": 38,
+      "note": "38 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Tecan": {
+      "status": "done",
+      "run_id": "48977858610",
+      "fetched_at": "2026-12-12T13:11:48.251Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-12T07:29:20.961Z",
+  "updated_at": "2026-12-12T13:12:00.222Z",
   "version": 1
 }

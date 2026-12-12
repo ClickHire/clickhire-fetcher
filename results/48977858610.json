@@ -1,0 +1,2666 @@
+{
+  "summary": {
+    "run_id": "48977858610",
+    "run_at": "2026-12-12T13:12:00.222Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 25,
+    "needs_review": 0,
+    "failed": 0,
+    "raw_found": 470,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 2263
+  },
+  "results": [
+    {
+      "company": "RTX Corporation",
+      "careers_url": "https://careers.rtx.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 30,
+      "jobs": [
+        {
+          "title": "Company Logo",
+          "url": "https://careers.rtx.com/global/en/home",
+          "location": null
+        },
+        {
+          "title": "Overview",
+          "url": "https://careers.rtx.com/global/en/lifeatrtx",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://careers.rtx.com/global/en/locations",
+          "location": null
+        },
+        {
+          "title": "Overview",
+          "url": "https://careers.rtx.com/global/en/find-your-path",
+          "location": null
+        },
+        {
+          "title": "Engineers",
+          "url": "https://careers.rtx.com/global/en/engineers",
+          "location": null
+        },
+        {
+          "title": "Campus Programs",
+          "url": "https://careers.rtx.com/global/en/campusprograms",
+          "location": null
+        },
+        {
+          "title": "Production & Maintenance",
+          "url": "https://careers.rtx.com/global/en/production-maintenance",
+          "location": null
+        },
+        {
+          "title": "Military & Veterans",
+          "url": "https://careers.rtx.com/global/en/militaryandveterans",
+          "location": null
+        },
+        {
+          "title": "View all opportunities",
+          "url": "https://careers.rtx.com/global/en/search-results",
+          "location": null
+        },
+        {
+          "title": "Overview",
+          "url": "https://careers.rtx.com/global/en/our-businesses",
+          "location": null
+        },
+        {
+          "title": "Collins Aerospace",
+          "url": "https://careers.rtx.com/global/en/collins-aerospace",
+          "location": null
+        },
+        {
+          "title": "Pratt & Whitney",
+          "url": "https://careers.rtx.com/global/en/pratt-whitney",
+          "location": null
+        },
+        {
+          "title": "Raytheon",
+          "url": "https://careers.rtx.com/global/en/raytheon",
+          "location": null
+        },
+        {
+          "title": "RTX Corporate",
+          "url": "https://careers.rtx.com/global/en/corporate",
+          "location": null
+        },
+        {
+          "title": "Saved Jobs",
+          "url": "https://careers.rtx.com/global/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Recruitment Fraud",
+          "url": "https://careers.rtx.com/global/en/recruitment-fraud",
+          "location": null
+        },
+        {
+          "title": "Professional Events",
+          "url": "https://careers.rtx.com/global/en/rtx-events",
+          "location": null
+        },
+        {
+          "title": "Click here to change your Cookie Settings",
+          "url": "https://careers.rtx.com/global/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Transcript",
+          "url": "https://assets.phenompeople.com/CareerConnectResources/prod/PMCNUS/documents/W3C_INTRO_SFHI1-1688724067716.pdf",
+          "location": null
+        },
+        {
+          "title": "EEO is the Law",
+          "url": "https://cdn.phenompeople.com/CareerConnectResources/prod/RAYTGLOBAL/documents/22-088_EEOC_KnowYourRights_10_20-1675898414617.pdf",
+          "location": null
+        },
+        {
+          "title": "EEO is the Law - en Espanol",
+          "url": "https://cdn.phenompeople.com/CareerConnectResources/prod/RAYTGLOBAL/documents/22-088_EEOC_KnowYourRightsSp_10_20-1675898415565.pdf",
+          "location": null
+        },
+        {
+          "title": "E-Verify Participation",
+          "url": "https://cdn.phenompeople.com/CareerConnectResources/prod/RAYTGLOBAL/documents/E-VerifyParticipation-1641595436168.pdf",
+          "location": null
+        },
+        {
+          "title": "E-Verify Participation - en Espanol",
+          "url": "https://cdn.phenompeople.com/CareerConnectResources/prod/RAYTGLOBAL/documents/E-VerifyParticipationenEspanol-1641595435260.pdf",
+          "location": null
+        },
+        {
+          "title": "FMLA",
+          "url": "https://cdn.phenompeople.com/CareerConnectResources/prod/RAYTGLOBAL/documents/FMLA-1641595434178.pdf",
+          "location": null
+        },
+        {
+          "title": "Pay Transparency",
+          "url": "https://cdn.phenompeople.com/CareerConnectResources/prod/RAYTGLOBAL/documents/PayTransparency-1641595433326.pdf",
+          "location": null
+        },
+        {
+          "title": "EE Polygraph Protection Act",
+          "url": "https://cdn.phenompeople.com/CareerConnectResources/prod/RAYTGLOBAL/documents/EEPolygraphProtectionAct-1641595432536.pdf",
+          "location": null
+        },
+        {
+          "title": "Right to Work",
+          "url": "https://cdn.phenompeople.com/CareerConnectResources/prod/RAYTGLOBAL/documents/RighttoWork-1641595431759.pdf",
+          "location": null
+        },
+        {
+          "title": "Right to Work - en Espanol",
+          "url": "https://cdn.phenompeople.com/CareerConnectResources/prod/RAYTGLOBAL/documents/RighttoWorkenEspanol-1641595430603.pdf",
+          "location": null
+        },
+        {
+          "title": "Candidate Account Assistance",
+          "url": "https://cdn.phenompeople.com/CareerConnectResources/prod/RAYTGLOBAL/documents/RTXCandidateTroubleshooting_4.16.24-1713292102715.pdf",
+          "location": null
+        },
+        {
+          "title": "Australian Anti-Discrimination Factsheet",
+          "url": "https://cdn.phenompeople.com/CareerConnectResources/prod/RAYTGLOBAL/documents/AustralianAnti-DiscriminationFactsheet-1641595429880.pdf",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T13:07:53.869Z",
+      "note": "30 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Aloha Air Cargo",
+      "careers_url": "https://careers.saltchuk.com/company/aloha-air-cargo/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 21,
+      "jobs": [
+        {
+          "title": "About Us",
+          "url": "https://careers.saltchuk.com/about-us/",
+          "location": null
+        },
+        {
+          "title": "AAC GSE Mechanic",
+          "url": "https://careers.saltchuk.com/jobs/aac-gse-mechanic-in-kahului-hawaii-us/",
+          "location": null
+        },
+        {
+          "title": "Kahului, Hawaii",
+          "url": "https://careers.saltchuk.com/jobs-in/hawaii-kahului/",
+          "location": null
+        },
+        {
+          "title": "Full Time",
+          "url": "https://careers.saltchuk.com/job-type/full_time/",
+          "location": null
+        },
+        {
+          "title": "AAC – Full Time Cargo Agent ITO",
+          "url": "https://careers.saltchuk.com/jobs/aac-full-time-cargo-agent-ito-in-hilo-hawaii-us/",
+          "location": null
+        },
+        {
+          "title": "Hilo, Hawaii",
+          "url": "https://careers.saltchuk.com/jobs-in/hawaii-hilo/",
+          "location": null
+        },
+        {
+          "title": "AAC – FT/PT Cargo Agent KOA",
+          "url": "https://careers.saltchuk.com/jobs/aac-ftpt-cargo-agent-koa-in-kailua-kona-hawaii-96740-us-2/",
+          "location": null
+        },
+        {
+          "title": "Kailua-Kona, Hawaii",
+          "url": "https://careers.saltchuk.com/jobs-in/hawaii-kailua-kona/",
+          "location": null
+        },
+        {
+          "title": "Part Time",
+          "url": "https://careers.saltchuk.com/job-type/part_time/",
+          "location": null
+        },
+        {
+          "title": "AAC Crew Chief – ITO",
+          "url": "https://careers.saltchuk.com/jobs/aac-crew-chief-ito-in-hilo-hawaii-us/",
+          "location": null
+        },
+        {
+          "title": "AAC – Full Time Cargo Agent HNL",
+          "url": "https://careers.saltchuk.com/jobs/aac-full-time-cargo-agent-hnl-in-honolulu-hawaii-us/",
+          "location": null
+        },
+        {
+          "title": "Honolulu, Hawaii",
+          "url": "https://careers.saltchuk.com/jobs-in/hawaii-honolulu/",
+          "location": null
+        },
+        {
+          "title": "AAC – Full Time Cargo Services Supervisor ITO",
+          "url": "https://careers.saltchuk.com/jobs/aac-full-time-cargo-services-supervisor-ito-in-hilo-hawaii-us/",
+          "location": null
+        },
+        {
+          "title": "AAC – Full Time Aircraft Mechanic HNL",
+          "url": "https://careers.saltchuk.com/jobs/aac-full-time-aircraft-mechanic-hnl-in-honolulu-hawaii-us/",
+          "location": null
+        },
+        {
+          "title": "AAC – FT/PT Cargo Agent OGG",
+          "url": "https://careers.saltchuk.com/jobs/aac-ftpt-cargo-agent-ogg-in-kahului-hawaii-us/",
+          "location": null
+        },
+        {
+          "title": "AAC – Full Time Aircraft Mechanic LIH",
+          "url": "https://careers.saltchuk.com/jobs/aac-full-time-aircraft-mechanic-lih-in-lihue-hawaii-us/",
+          "location": null
+        },
+        {
+          "title": "Lihue, Hawaii",
+          "url": "https://careers.saltchuk.com/jobs-in/hawaii-lihue/",
+          "location": null
+        },
+        {
+          "title": "AAC – Maintenance Trainer I",
+          "url": "https://careers.saltchuk.com/jobs/aac-maintenance-trainer-i-in-honolulu-hawaii-us/",
+          "location": null
+        },
+        {
+          "title": "Careerleaf Job Board Software",
+          "url": "http://www.careerleaf.com/",
+          "location": null
+        },
+        {
+          "title": "Privacy Policy",
+          "url": "https://careers.saltchuk.com/privacy/",
+          "location": null
+        },
+        {
+          "title": "Terms of Service",
+          "url": "https://careers.saltchuk.com/terms/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T13:08:01.880Z",
+      "note": "21 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Northern Air Cargo",
+      "careers_url": "https://careers.saltchuk.com/company/northern-air-cargo/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 9,
+      "jobs": [
+        {
+          "title": "About Us",
+          "url": "https://careers.saltchuk.com/about-us/",
+          "location": null
+        },
+        {
+          "title": "NAC Technician",
+          "url": "https://careers.saltchuk.com/jobs/nac-technician-in-anchorage-alaska-99502-us/",
+          "location": null
+        },
+        {
+          "title": "Anchorage, Alaska",
+          "url": "https://careers.saltchuk.com/jobs-in/alaska-anchorage/",
+          "location": null
+        },
+        {
+          "title": "Full Time",
+          "url": "https://careers.saltchuk.com/job-type/full_time/",
+          "location": null
+        },
+        {
+          "title": "NAC Lead Technician",
+          "url": "https://careers.saltchuk.com/jobs/nac-lead-technician-in-anchorage-alaska-99502-us/",
+          "location": null
+        },
+        {
+          "title": "NAC CARGO & RAMP SERVICE AGENT",
+          "url": "https://careers.saltchuk.com/jobs/nac-cargo-ramp-service-agent-in-anchorage-alaska-99502-us/",
+          "location": null
+        },
+        {
+          "title": "Careerleaf Job Board Software",
+          "url": "http://www.careerleaf.com/",
+          "location": null
+        },
+        {
+          "title": "Privacy Policy",
+          "url": "https://careers.saltchuk.com/privacy/",
+          "location": null
+        },
+        {
+          "title": "Terms of Service",
+          "url": "https://careers.saltchuk.com/terms/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T13:08:10.251Z",
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Scientific Games",
+      "careers_url": "https://careers.scientificgames.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Explore Job Openings",
+          "url": "https://careers.scientificgames.com/careers-listing/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T13:08:18.147Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "ServiceNow",
+      "careers_url": "https://careers.servicenow.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Early Careers",
+          "url": "https://careers.servicenow.com/early-careers/",
+          "location": null
+        },
+        {
+          "title": "Saved Jobs 0",
+          "url": "https://careers.servicenow.com/jobs/saved-jobs/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T13:08:25.230Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Shaw Industries",
+      "careers_url": "https://careers.shawinc.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 21,
+      "jobs": [
+        {
+          "title": "Company Logo",
+          "url": "https://careers.shawinc.com/us/en/",
+          "location": null
+        },
+        {
+          "title": "Life at Shaw",
+          "url": "https://careers.shawinc.com/us/en/life-at-shaw",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://careers.shawinc.com/us/en/benefits",
+          "location": null
+        },
+        {
+          "title": "Browse Jobs",
+          "url": "https://careers.shawinc.com/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "About the Company",
+          "url": "https://careers.shawinc.com/us/en/about-the-company",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.shawinc.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Click here to change your Cookie Settings",
+          "url": "https://careers.shawinc.com/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Proudly hiring veterans",
+          "url": "https://careers.shawinc.com/us/en/veterans",
+          "location": null
+        },
+        {
+          "title": "Roles at Shaw",
+          "url": "https://careers.shawinc.com/us/en/roletypes",
+          "location": null
+        },
+        {
+          "title": "Early careers programs",
+          "url": "https://careers.shawinc.com/us/en/college-to-career-programs",
+          "location": null
+        },
+        {
+          "title": "Shaw Transport",
+          "url": "https://careers.shawinc.com/us/en/transportation-content-page",
+          "location": null
+        },
+        {
+          "title": "College To Career",
+          "url": "https://careers.shawinc.com/us/en/c/college-to-career-jobs",
+          "location": null
+        },
+        {
+          "title": "Manufacturing & Operations",
+          "url": "https://careers.shawinc.com/us/en/c/manufacturing-operations-jobs",
+          "location": null
+        },
+        {
+          "title": "Transportation",
+          "url": "https://careers.shawinc.com/us/en/c/transportation-jobs",
+          "location": null
+        },
+        {
+          "title": "Information Technology (IT)",
+          "url": "https://careers.shawinc.com/us/en/c/information-technology-it-jobs",
+          "location": null
+        },
+        {
+          "title": "Sales",
+          "url": "https://careers.shawinc.com/us/en/c/sales-marketing-jobs",
+          "location": null
+        },
+        {
+          "title": "Engineering",
+          "url": "https://careers.shawinc.com/us/en/c/engineering-jobs",
+          "location": null
+        },
+        {
+          "title": "Electrical/Mechanical Technicians",
+          "url": "https://careers.shawinc.com/us/en/c/electricalmechanical-technicians-jobs",
+          "location": null
+        },
+        {
+          "title": "Professional",
+          "url": "https://careers.shawinc.com/us/en/c/professional-jobs",
+          "location": null
+        },
+        {
+          "title": "Other",
+          "url": "https://careers.shawinc.com/us/en/c/other-jobs",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://careers.shawinc.com/us/en/emailpersonalinfo",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T13:08:32.301Z",
+      "note": "21 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Shoe Carnival",
+      "careers_url": "https://careers.shoecarnival.com/en-US",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 41,
+      "jobs": [
+        {
+          "title": "Job Details",
+          "url": "https://careers.shoecarnival.com/en-US/jobs/5d8b1b71-bb75-4020-a47c-0e001842ad81",
+          "location": null
+        },
+        {
+          "title": "Job Details",
+          "url": "https://careers.shoecarnival.com/en-US/jobs/c390486e-fd23-4819-9fd5-f23c106ecc78",
+          "location": null
+        },
+        {
+          "title": "Job Details",
+          "url": "https://careers.shoecarnival.com/en-US/jobs/64c0182e-4c1f-45c2-8401-1c4ee883bb44",
+          "location": null
+        },
+        {
+          "title": "Job Details",
+          "url": "https://careers.shoecarnival.com/en-US/jobs/8dbde2c4-9ad5-4bb5-9619-04629af0e008",
+          "location": null
+        },
+        {
+          "title": "Job Details",
+          "url": "https://careers.shoecarnival.com/en-US/jobs/79202532-c710-4e1f-9d05-a181c07f247a",
+          "location": null
+        },
+        {
+          "title": "Job Details",
+          "url": "https://careers.shoecarnival.com/en-US/jobs/f3e6267b-431b-46f3-9940-0313a2516beb",
+          "location": null
+        },
+        {
+          "title": "Job Details",
+          "url": "https://careers.shoecarnival.com/en-US/jobs/f3fbe157-d9a2-4f7a-b428-cc1ec8524ee7",
+          "location": null
+        },
+        {
+          "title": "Job Details",
+          "url": "https://careers.shoecarnival.com/en-US/jobs/95c97518-3dbc-456d-b4a9-4da3f1e41b05",
+          "location": null
+        },
+        {
+          "title": "Job Details",
+          "url": "https://careers.shoecarnival.com/en-US/jobs/ee308b95-c735-4680-a0f5-9c2da0a1a5bb",
+          "location": null
+        },
+        {
+          "title": "Job Details",
+          "url": "https://careers.shoecarnival.com/en-US/jobs/1b4e33a2-35b3-4a27-a98c-b638cd3d8760",
+          "location": null
+        },
+        {
+          "title": "Job Details",
+          "url": "https://careers.shoecarnival.com/en-US/jobs/b5f19aa5-3737-4fa3-a84d-d2a9c175c18b",
+          "location": null
+        },
+        {
+          "title": "Job Details",
+          "url": "https://careers.shoecarnival.com/en-US/jobs/f2ddd80e-2201-485b-8278-80fedc6ce88b",
+          "location": null
+        },
+        {
+          "title": "Job Details",
+          "url": "https://careers.shoecarnival.com/en-US/jobs/b9c9ac2a-e09d-4561-beee-0b824aa172ea",
+          "location": null
+        },
+        {
+          "title": "Job Details",
+          "url": "https://careers.shoecarnival.com/en-US/jobs/08cf1630-0f08-48af-b602-2e5a27291b22",
+          "location": null
+        },
+        {
+          "title": "Job Details",
+          "url": "https://careers.shoecarnival.com/en-US/jobs/487eee20-c776-43cc-ab3e-e659a77c827f",
+          "location": null
+        },
+        {
+          "title": "Job Details",
+          "url": "https://careers.shoecarnival.com/en-US/jobs/eef2f86e-64bd-490e-9768-4abec27b3141",
+          "location": null
+        },
+        {
+          "title": "Job Details",
+          "url": "https://careers.shoecarnival.com/en-US/jobs/ef2f0fe3-baf3-489b-b23f-2479164f702c",
+          "location": null
+        },
+        {
+          "title": "Job Details",
+          "url": "https://careers.shoecarnival.com/en-US/jobs/664d0207-ebed-4f4f-9be3-a591707389a0",
+          "location": null
+        },
+        {
+          "title": "Job Details",
+          "url": "https://careers.shoecarnival.com/en-US/jobs/086836ff-714e-423d-9827-6efe5cd176c9",
+          "location": null
+        },
+        {
+          "title": "Job Details",
+          "url": "https://careers.shoecarnival.com/en-US/jobs/6ec8b244-9a41-4268-ae8d-a19b3512222a",
+          "location": null
+        },
+        {
+          "title": "Assistant Store Manager",
+          "url": "https://us-3.fountain.com/apply/shoe-carnival/opening/62-assistant-store-manager",
+          "location": null
+        },
+        {
+          "title": "Daytime-Store Associate Weekdays Monday through Friday",
+          "url": "https://us-3.fountain.com/apply/shoe-carnival/opening/5010-store-associate",
+          "location": null
+        },
+        {
+          "title": "Temporary Store Associate",
+          "url": "https://us-3.fountain.com/apply/shoe-carnival/opening/223-14-day-temp",
+          "location": null
+        },
+        {
+          "title": "General Accounting - FM-24850 - Sales Reconciliation Associate",
+          "url": "https://us-3.fountain.com/apply/shoe-carnival/opening/general-accounting-fm-24850-sales-reconciliation-associate",
+          "location": null
+        },
+        {
+          "title": "Store Associate",
+          "url": "https://us-3.fountain.com/apply/shoe-carnival/opening/6012-store-associate",
+          "location": null
+        },
+        {
+          "title": "Store Associate",
+          "url": "https://us-3.fountain.com/apply/shoe-carnival/opening/383-store-associate",
+          "location": null
+        },
+        {
+          "title": "Store Associate",
+          "url": "https://us-3.fountain.com/apply/shoe-carnival/opening/243-store-associate",
+          "location": null
+        },
+        {
+          "title": "Store Associate",
+          "url": "https://us-3.fountain.com/apply/shoe-carnival/opening/608-store-associate",
+          "location": null
+        },
+        {
+          "title": "Store Associate",
+          "url": "https://us-3.fountain.com/apply/shoe-carnival/opening/228-store-associate",
+          "location": null
+        },
+        {
+          "title": "Store Associate",
+          "url": "https://us-3.fountain.com/apply/shoe-carnival/opening/256-store-associate",
+          "location": null
+        },
+        {
+          "title": "Store Associate",
+          "url": "https://us-3.fountain.com/apply/shoe-carnival/opening/5030-store-associate",
+          "location": null
+        },
+        {
+          "title": "Store Associate",
+          "url": "https://us-3.fountain.com/apply/shoe-carnival/opening/566-store-associate",
+          "location": null
+        },
+        {
+          "title": "Store Associate",
+          "url": "https://us-3.fountain.com/apply/shoe-carnival/opening/626-store-associate",
+          "location": null
+        },
+        {
+          "title": "Store Associate",
+          "url": "https://us-3.fountain.com/apply/shoe-carnival/opening/39-store-associate",
+          "location": null
+        },
+        {
+          "title": "Assistant Store Manager",
+          "url": "https://us-3.fountain.com/apply/shoe-carnival/opening/342-assistant-store-manager",
+          "location": null
+        },
+        {
+          "title": "Temporary Store Associate",
+          "url": "https://us-3.fountain.com/apply/shoe-carnival/opening/332-14-day-temp",
+          "location": null
+        },
+        {
+          "title": "Assistant Store Manager",
+          "url": "https://us-3.fountain.com/apply/shoe-carnival/opening/639-assistant-store-manager",
+          "location": null
+        },
+        {
+          "title": "Store Associate",
+          "url": "https://us-3.fountain.com/apply/shoe-carnival/opening/216-store-associate",
+          "location": null
+        },
+        {
+          "title": "Assistant Store Manager",
+          "url": "https://us-3.fountain.com/apply/shoe-carnival/opening/149-assistant-store-manager",
+          "location": null
+        },
+        {
+          "title": "575 - Floor Supervisor",
+          "url": "https://us-3.fountain.com/apply/shoe-carnival/opening/575-floor-supervisor",
+          "location": null
+        },
+        {
+          "title": "Privacy Policy",
+          "url": "https://www.shoecarnival.com/content/careers-privacy-policy",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T13:08:39.721Z",
+      "note": "41 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Sleep Number",
+      "careers_url": "https://careers.sleepnumber.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 30,
+      "jobs": [
+        {
+          "title": "Join our talent community",
+          "url": "https://careers.sleepnumber.com/us/en/talent-community",
+          "location": null
+        },
+        {
+          "title": "Cookie Settings",
+          "url": "https://careers.sleepnumber.com/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Company Logo",
+          "url": "https://careers.sleepnumber.com/us/en/home",
+          "location": null
+        },
+        {
+          "title": "Who we are",
+          "url": "https://careers.sleepnumber.com/us/en/who-we-are",
+          "location": null
+        },
+        {
+          "title": "Why work here",
+          "url": "https://careers.sleepnumber.com/us/en/why-work-here",
+          "location": null
+        },
+        {
+          "title": "Belonging",
+          "url": "https://careers.sleepnumber.com/us/en/belonging",
+          "location": null
+        },
+        {
+          "title": "Benefits | Sleep Number",
+          "url": "https://careers.sleepnumber.com/us/en/benefits",
+          "location": null
+        },
+        {
+          "title": "People at Sleep Number | blog",
+          "url": "https://careers.sleepnumber.com/us/en/blog",
+          "location": null
+        },
+        {
+          "title": "Corporate",
+          "url": "https://careers.sleepnumber.com/us/en/corporate",
+          "location": null
+        },
+        {
+          "title": "Customer service",
+          "url": "https://careers.sleepnumber.com/us/en/customer-service",
+          "location": null
+        },
+        {
+          "title": "Field services",
+          "url": "https://careers.sleepnumber.com/us/en/field-services",
+          "location": null
+        },
+        {
+          "title": "Manufacturing",
+          "url": "https://careers.sleepnumber.com/us/en/supply-chain-manufacturing",
+          "location": null
+        },
+        {
+          "title": "Sales",
+          "url": "https://careers.sleepnumber.com/us/en/sales",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.sleepnumber.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Join our team",
+          "url": "https://careers.sleepnumber.com/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "Sleep Lab Careers",
+          "url": "https://careers.sleepnumber.com/us/en/sleep-number-labs",
+          "location": null
+        },
+        {
+          "title": "Delivery Driver",
+          "url": "https://careers.sleepnumber.com/us/en/job/R28596/Delivery-Driver",
+          "location": null
+        },
+        {
+          "title": "Apply Now Delivery Driver",
+          "url": "https://careers.sleepnumber.com/us/en/apply?jobSeqNo=SNLSNHUSR28596EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Sales Representative",
+          "url": "https://careers.sleepnumber.com/us/en/job/R28595/Sales-Representative",
+          "location": null
+        },
+        {
+          "title": "Apply Now Sales Representative",
+          "url": "https://careers.sleepnumber.com/us/en/apply?jobSeqNo=SNLSNHUSR28595EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Sales Representative",
+          "url": "https://careers.sleepnumber.com/us/en/job/R28597/Sales-Representative",
+          "location": null
+        },
+        {
+          "title": "Apply Now Sales Representative",
+          "url": "https://careers.sleepnumber.com/us/en/apply?jobSeqNo=SNLSNHUSR28597EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Delivery Driver",
+          "url": "https://careers.sleepnumber.com/us/en/job/R28603/Delivery-Driver",
+          "location": null
+        },
+        {
+          "title": "Apply Now Delivery Driver",
+          "url": "https://careers.sleepnumber.com/us/en/apply?jobSeqNo=SNLSNHUSR28603EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Store Manager",
+          "url": "https://careers.sleepnumber.com/us/en/job/R28598/Store-Manager",
+          "location": null
+        },
+        {
+          "title": "Apply Now Store Manager",
+          "url": "https://careers.sleepnumber.com/us/en/apply?jobSeqNo=SNLSNHUSR28598EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "California Team Member Privacy Notice (PDF)",
+          "url": "https://cdn.phenompeople.com/CareerConnectResources/SNLSNHUS/documents/CASLEEPNUMBERTEAMMEMBERINFORMATIONPRIVACYNOTICE_August2026-1785767852614.pdf",
+          "location": null
+        },
+        {
+          "title": "Sitemap",
+          "url": "https://jobs.sleepnumber.com/sitemap",
+          "location": null
+        },
+        {
+          "title": "instagram",
+          "url": "https://www.instagram.com/sleepnumbercareers/",
+          "location": null
+        },
+        {
+          "title": "facebook",
+          "url": "https://www.facebook.com/sleepnumbercareers/?fref=nf",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T13:08:54.247Z",
+      "note": "30 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Snap Inc. (Engineering)",
+      "careers_url": "https://careers.snap.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 18,
+      "jobs": [
+        {
+          "title": "Snap Inc.",
+          "url": "https://www.snap.com/?lang=en-US",
+          "location": null
+        },
+        {
+          "title": "News",
+          "url": "https://newsroom.snap.com/?lang=en-US",
+          "location": null
+        },
+        {
+          "title": "Privacy and Safety",
+          "url": "https://values.snap.com/?lang=en-US",
+          "location": null
+        },
+        {
+          "title": "Snapchat Support",
+          "url": "https://help.snapchat.com/hc?lang=en-US",
+          "location": null
+        },
+        {
+          "title": "Spectacles Support",
+          "url": "https://support.spectacles.com/?lang=en-US",
+          "location": null
+        },
+        {
+          "title": "Community Guidelines",
+          "url": "https://values.snap.com/privacy/transparency/community-guidelines?lang=en-US",
+          "location": null
+        },
+        {
+          "title": "Snapchat Ads",
+          "url": "https://forbusiness.snapchat.com/?lang=en-US",
+          "location": null
+        },
+        {
+          "title": "Advertising Policies",
+          "url": "https://www.snap.com/ad-policies?lang=en-US",
+          "location": null
+        },
+        {
+          "title": "Political Ads Library",
+          "url": "https://www.snap.com/political-ads?lang=en-US",
+          "location": null
+        },
+        {
+          "title": "Brand Guidelines",
+          "url": "https://www.snap.com/brand-guidelines?lang=en-US",
+          "location": null
+        },
+        {
+          "title": "Promotions Rules",
+          "url": "https://help.snapchat.com/hc/articles/7047502545044?lang=en-US",
+          "location": null
+        },
+        {
+          "title": "Other Terms & Policies",
+          "url": "https://www.snap.com/policies?lang=en-US",
+          "location": null
+        },
+        {
+          "title": "Law Enforcement",
+          "url": "https://values.snap.com/safety/safety-enforcement?lang=en-US",
+          "location": null
+        },
+        {
+          "title": "Cookie Policy",
+          "url": "https://www.snap.com/cookie-policy?lang=en-US",
+          "location": null
+        },
+        {
+          "title": "Cookie Settings",
+          "url": "https://snap.com/cookie-settings?lang=en-US",
+          "location": null
+        },
+        {
+          "title": "Report Infringement",
+          "url": "https://help.snapchat.com/hc/articles/7012332110996?lang=en-US",
+          "location": null
+        },
+        {
+          "title": "Privacy Policy",
+          "url": "https://values.snap.com/privacy/privacy-policy?lang=en-US",
+          "location": null
+        },
+        {
+          "title": "Terms of Service",
+          "url": "https://www.snap.com/terms?lang=en-US",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T13:09:05.208Z",
+      "note": "18 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Snowflake",
+      "careers_url": "https://careers.snowflake.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 16,
+      "jobs": [
+        {
+          "title": "Return home",
+          "url": "https://careers.snowflake.com/us/en/home",
+          "location": null
+        },
+        {
+          "title": "View all jobs",
+          "url": "https://careers.snowflake.com/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "View all teams",
+          "url": "https://careers.snowflake.com/us/en/teams",
+          "location": null
+        },
+        {
+          "title": "University Recruiting",
+          "url": "https://careers.snowflake.com/us/en/university",
+          "location": null
+        },
+        {
+          "title": "GenSWE",
+          "url": "https://careers.snowflake.com/us/en/generalsoftwareengineeringprogram",
+          "location": null
+        },
+        {
+          "title": "View Life at Snowflake",
+          "url": "https://careers.snowflake.com/us/en/snowflake-life",
+          "location": null
+        },
+        {
+          "title": "View employee blog",
+          "url": "https://careers.snowflake.com/us/en/blog",
+          "location": null
+        },
+        {
+          "title": "View Snowflake Locations",
+          "url": "https://careers.snowflake.com/us/en/locations",
+          "location": null
+        },
+        {
+          "title": "View benefits",
+          "url": "https://careers.snowflake.com/us/en/benefits",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.snowflake.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "careers page",
+          "url": "https://careers.snowflake.com/",
+          "location": null
+        },
+        {
+          "title": "Latest Features",
+          "url": "https://careers.snowflake.com/us/en/builtby",
+          "location": null
+        },
+        {
+          "title": "HOW WE HIRE",
+          "url": "https://careers.snowflake.com/us/en/gethired",
+          "location": null
+        },
+        {
+          "title": "SIGN ME UP Sign Up for Talent Community",
+          "url": "https://careers.snowflake.com/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "Equal Opportunity",
+          "url": "https://careers.snowflake.com/us/en/equal-opportunity",
+          "location": null
+        },
+        {
+          "title": "Click to visit AEDT Notice (NYC) page",
+          "url": "https://careers.snowflake.com/us/en/aedt-notice-nyc",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T13:09:13.117Z",
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Societe Generale",
+      "careers_url": "https://careers.societegenerale.com/en/Technical/all-job-offers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 11,
+      "jobs": [
+        {
+          "title": "Create my profile",
+          "url": "https://socgen.taleo.net/careersection/sgcareers/profile.ftl?lang=&src=CWS-1&pcid=mxkfltm3d7imz6yd",
+          "location": null
+        },
+        {
+          "title": "Log in",
+          "url": "https://socgen.taleo.net/careersection/sgcareers/profile.ftl?lang=en&src=CWS-1&pcid=mxkfltm3d7imz6yd",
+          "location": null
+        },
+        {
+          "title": "IT & Digital",
+          "url": "https://careers.societegenerale.com/en/jobs/it",
+          "location": null
+        },
+        {
+          "title": "Data",
+          "url": "https://careers.societegenerale.com/en/jobs/data",
+          "location": null
+        },
+        {
+          "title": "Global Banking & Investor Solutions",
+          "url": "https://careers.societegenerale.com/en/jobs/global-banking-investor-solutions",
+          "location": null
+        },
+        {
+          "title": "Risk",
+          "url": "https://careers.societegenerale.com/en/jobs/risk",
+          "location": null
+        },
+        {
+          "title": "Compliance",
+          "url": "https://careers.societegenerale.com/en/jobs/compliance",
+          "location": null
+        },
+        {
+          "title": "Legal",
+          "url": "https://careers.societegenerale.com/en/jobs/legal",
+          "location": null
+        },
+        {
+          "title": "Financial Department",
+          "url": "https://careers.societegenerale.com/en/jobs/financial-department",
+          "location": null
+        },
+        {
+          "title": "General Inspection, Audit & Consulting",
+          "url": "https://careers.societegenerale.com/en/jobs/general-inspection-audit-consulting",
+          "location": null
+        },
+        {
+          "title": "Buyer",
+          "url": "https://careers.societegenerale.com/en/jobs/more-jobs/buyer",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T13:09:22.073Z",
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "SouthState Bank",
+      "careers_url": "https://careers.southstatebank.com/us/en/early-careers-programs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 13,
+      "jobs": [
+        {
+          "title": "Company Logo",
+          "url": "https://careers.southstatebank.com/us/en/home",
+          "location": null
+        },
+        {
+          "title": "About Us",
+          "url": "https://careers.southstatebank.com/us/en/about-us",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://careers.southstatebank.com/us/en/benefits",
+          "location": null
+        },
+        {
+          "title": "Learning & Development",
+          "url": "https://careers.southstatebank.com/us/en/learning-development",
+          "location": null
+        },
+        {
+          "title": "SouthState Giving Back",
+          "url": "https://careers.southstatebank.com/us/en/southstate-gives-back",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://careers.southstatebank.com/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.southstatebank.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Click here to learn more about Covid 19",
+          "url": "https://careers.southstatebank.com/us/en/covid",
+          "location": null
+        },
+        {
+          "title": "Cookie Settings",
+          "url": "https://careers.southstatebank.com/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://careers.southstatebank.com/us/en/search-results?keywords=intern",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://careers.southstatebank.com/us/en/search-results?keywords=Commercial%20Associate",
+          "location": null
+        },
+        {
+          "title": "Register Now Program Details",
+          "url": "https://careers.southstatebank.com/us/en/events",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://careers.southstatebank.com/us/en/emailpersonalinfo",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T13:09:48.252Z",
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Southwest Airlines (Technology)",
+      "careers_url": "https://careers.southwestair.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 50,
+      "jobs": [
+        {
+          "title": "Company Logo",
+          "url": "https://careers.southwestair.com/us/en/",
+          "location": null
+        },
+        {
+          "title": "Browse Jobs",
+          "url": "https://careers.southwestair.com/us/en/search-results/",
+          "location": null
+        },
+        {
+          "title": "Join our Talent Community",
+          "url": "https://careers.southwestair.com/us/en/jointalentcommunity/",
+          "location": null
+        },
+        {
+          "title": "Airport Operations",
+          "url": "https://careers.southwestair.com/us/en/c/airport-operations-jobs/",
+          "location": null
+        },
+        {
+          "title": "College Internship Jobs",
+          "url": "https://careers.southwestair.com/us/en/c/campus-reach-jobs/",
+          "location": null
+        },
+        {
+          "title": "Contract Jobs",
+          "url": "https://careers.southwestair.com/us/en/temporaryjobs/",
+          "location": null
+        },
+        {
+          "title": "Customer CARE",
+          "url": "https://careers.southwestair.com/us/en/customer-care/",
+          "location": null
+        },
+        {
+          "title": "Flight Attendants & Inflight Operations",
+          "url": "https://careers.southwestair.com/us/en/flight-attendants/",
+          "location": null
+        },
+        {
+          "title": "Pilots",
+          "url": "https://careers.southwestair.com/us/en/pilots/",
+          "location": null
+        },
+        {
+          "title": "Technical Operations",
+          "url": "https://careers.southwestair.com/us/en/tech-ops/",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://careers.southwestair.com/us/en/benefits/",
+          "location": null
+        },
+        {
+          "title": "Careers with Heart Blog",
+          "url": "https://careers.southwestair.com/us/en/blog/",
+          "location": null
+        },
+        {
+          "title": "Culture",
+          "url": "https://careers.southwestair.com/us/en/culture/",
+          "location": null
+        },
+        {
+          "title": "Inclusion & Belonging",
+          "url": "https://careers.southwestair.com/us/en/inclusion/",
+          "location": null
+        },
+        {
+          "title": "Military",
+          "url": "https://careers.southwestair.com/us/en/military/",
+          "location": null
+        },
+        {
+          "title": "Accommodations",
+          "url": "https://careers.southwestair.com/us/en/inclusion#Accommodations/?utm_medium=MenuBar&utm_source=CareerSite&utm_campaign=Accommodations",
+          "location": null
+        },
+        {
+          "title": "Hiring Process Overview",
+          "url": "https://careers.southwestair.com/us/en/hiring-process/",
+          "location": null
+        },
+        {
+          "title": "College Internships",
+          "url": "https://careers.southwestair.com/us/en/campus-reach/",
+          "location": null
+        },
+        {
+          "title": "Destination 225° Pilot Pathways",
+          "url": "https://careers.southwestair.com/us/en/D225/",
+          "location": null
+        },
+        {
+          "title": "Military Aviator Program",
+          "url": "https://careers.southwestair.com/us/en/military-aviator-program/",
+          "location": null
+        },
+        {
+          "title": "Direct College Hire",
+          "url": "https://careers.southwestair.com/us/en/direct-college-hire/",
+          "location": null
+        },
+        {
+          "title": "Kindergarten - 12th Grade Resources",
+          "url": "https://careers.southwestair.com/us/en/K-12resources/",
+          "location": null
+        },
+        {
+          "title": "Events",
+          "url": "https://careers.southwestair.com/us/en/events/",
+          "location": null
+        },
+        {
+          "title": "Link to join our Talent Community",
+          "url": "https://careers.southwestair.com/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "Click the button to search for job opportunities at Southwest.",
+          "url": "https://careers.southwestair.com/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "Click the button to learn about benefits at Southwest Airlines.",
+          "url": "https://careers.southwestair.com/us/en/benefits",
+          "location": null
+        },
+        {
+          "title": "Click the button to learn more about the Culture at Southwest Airlines.",
+          "url": "https://careers.southwestair.com/us/en/culture",
+          "location": null
+        },
+        {
+          "title": "Click the button to learn more about the Team at Southwest Airlines.",
+          "url": "https://careers.southwestair.com/us/en/inclusion",
+          "location": null
+        },
+        {
+          "title": "Pilots & Flight Operations 2 Jobs",
+          "url": "https://careers.southwestair.com/us/en/c/pilots-flight-operations-jobs",
+          "location": null
+        },
+        {
+          "title": "Aircraft Maintenance & Engineering 2 Jobs",
+          "url": "https://careers.southwestair.com/us/en/c/aircraft-maintenance-engineering-jobs",
+          "location": null
+        },
+        {
+          "title": "Airport Operations 3 Jobs",
+          "url": "https://careers.southwestair.com/us/en/c/airport-operations-jobs",
+          "location": null
+        },
+        {
+          "title": "Corporate Careers 4 Jobs",
+          "url": "https://careers.southwestair.com/us/en/c/corporate-careers-jobs",
+          "location": null
+        },
+        {
+          "title": "Campus Reach 0 Jobs",
+          "url": "https://careers.southwestair.com/us/en/c/campus-reach-jobs",
+          "location": null
+        },
+        {
+          "title": "Customer Support 0 Jobs",
+          "url": "https://careers.southwestair.com/us/en/c/customer-support-jobs",
+          "location": null
+        },
+        {
+          "title": "Flight Attendants & Inflight 0 Jobs",
+          "url": "https://careers.southwestair.com/us/en/c/flight-attendants-inflight-jobs",
+          "location": null
+        },
+        {
+          "title": "Technology 2 Jobs",
+          "url": "https://careers.southwestair.com/us/en/c/technology-jobs",
+          "location": null
+        },
+        {
+          "title": "Other 1 Job",
+          "url": "https://careers.southwestair.com/us/en/c/other-jobs",
+          "location": null
+        },
+        {
+          "title": "Marketing & Southwest Business 0 Jobs",
+          "url": "https://careers.southwestair.com/us/en/c/marketing-southwest-business-jobs",
+          "location": null
+        },
+        {
+          "title": "Check out our Commercial Transformation page",
+          "url": "https://careers.southwestair.com/us/en/commercial-transformation/",
+          "location": null
+        },
+        {
+          "title": "Explore our hiring process",
+          "url": "https://careers.southwestair.com/us/en/hiring-process",
+          "location": null
+        },
+        {
+          "title": "From avgeek to difference-maker",
+          "url": "https://careers.southwestair.com/us/en/blogarticle/Mike",
+          "location": null
+        },
+        {
+          "title": "Seeing my Team's \"lightbulb moments\"",
+          "url": "https://careers.southwestair.com/us/en/blogarticle/Richard",
+          "location": null
+        },
+        {
+          "title": "When you can't help but wonder, \"why not?\"",
+          "url": "https://careers.southwestair.com/us/en/blogarticle/Kiran",
+          "location": null
+        },
+        {
+          "title": "View More",
+          "url": "https://careers.southwestair.com/us/en/blog",
+          "location": null
+        },
+        {
+          "title": "Go back to the top of the Home page",
+          "url": "https://careers.southwestair.com/us/en/home#Home-Backtotop",
+          "location": null
+        },
+        {
+          "title": "EOE statement",
+          "url": "https://www.southwest.com/swa-resources/pdfs/careers/eeo_26-01_final.pdf",
+          "location": null
+        },
+        {
+          "title": "Terms and Conditions",
+          "url": "https://www.southwest.com/about-southwest/careers-terms-and-conditions/",
+          "location": null
+        },
+        {
+          "title": "facebook",
+          "url": "https://www.facebook.com/SouthwestAir",
+          "location": null
+        },
+        {
+          "title": "facebook",
+          "url": "https://www.instagram.com/southwestair/",
+          "location": null
+        },
+        {
+          "title": "facebook",
+          "url": "https://www.tiktok.com/@southwestair",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T13:09:55.526Z",
+      "note": "50 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Square",
+      "careers_url": "https://careers.squareup.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Our interview process",
+          "url": "https://careers.squareup.com/us/en/interviews",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://careers.squareup.com/us/en/locations",
+          "location": null
+        },
+        {
+          "title": "Emerging Talent",
+          "url": "https://careers.squareup.com/us/en/emerging-talent",
+          "location": null
+        },
+        {
+          "title": "Life at Square",
+          "url": "https://careers.squareup.com/us/en/life-at-square",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T13:10:04.483Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Maravilla Santa Barbara",
+      "careers_url": "https://careers.srgseniorliving.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 25,
+      "jobs": [
+        {
+          "title": "Career Development",
+          "url": "https://careers.srgseniorliving.com/career-development",
+          "location": null
+        },
+        {
+          "title": "Arizona",
+          "url": "https://careers.srgseniorliving.com/senior-living-jobs-in-arizona",
+          "location": null
+        },
+        {
+          "title": "California",
+          "url": "https://careers.srgseniorliving.com/senior-living-jobs-in-california",
+          "location": null
+        },
+        {
+          "title": "Florida",
+          "url": "https://careers.srgseniorliving.com/senior-living-jobs-in-florida",
+          "location": null
+        },
+        {
+          "title": "Georgia",
+          "url": "https://careers.srgseniorliving.com/senior-living-jobs-in-georgia",
+          "location": null
+        },
+        {
+          "title": "Illinois",
+          "url": "https://careers.srgseniorliving.com/senior-living-jobs-in-illinois",
+          "location": null
+        },
+        {
+          "title": "Oregon",
+          "url": "https://careers.srgseniorliving.com/senior-living-jobs-in-oregon",
+          "location": null
+        },
+        {
+          "title": "South Carolina",
+          "url": "https://careers.srgseniorliving.com/senior-living-jobs-in-south-carolina",
+          "location": null
+        },
+        {
+          "title": "Texas",
+          "url": "https://careers.srgseniorliving.com/senior-living-jobs-in-texas",
+          "location": null
+        },
+        {
+          "title": "Caregiving & Clinical jobs",
+          "url": "https://careers.srgseniorliving.com/caregiving-clinical-jobs",
+          "location": null
+        },
+        {
+          "title": "Dining and Food Services jobs",
+          "url": "https://careers.srgseniorliving.com/dining-food-services-jobs",
+          "location": null
+        },
+        {
+          "title": "Housekeeping jobs",
+          "url": "https://careers.srgseniorliving.com/housekeeping-jobs",
+          "location": null
+        },
+        {
+          "title": "Maintenance jobs",
+          "url": "https://careers.srgseniorliving.com/maintenance-jobs",
+          "location": null
+        },
+        {
+          "title": "Sales & Marketing jobs",
+          "url": "https://careers.srgseniorliving.com/sales-marketing-jobs",
+          "location": null
+        },
+        {
+          "title": "Administrative jobs",
+          "url": "https://careers.srgseniorliving.com/administrative-jobs",
+          "location": null
+        },
+        {
+          "title": "Host/Hostess- The Carrington at Lincolnwood",
+          "url": "https://careers.srgseniorliving.com/job/host-hostess-the-carrington-at-lincolnwood-in-lincolnwood-il-jid-7278",
+          "location": null
+        },
+        {
+          "title": "Kitchen Assistant/Dishwasher- The Carrington at Lincolnwood",
+          "url": "https://careers.srgseniorliving.com/job/kitchen-assistant-dishwasher-the-carrington-at-lincolnwood-in-lincolnwood-il-jid-7277",
+          "location": null
+        },
+        {
+          "title": "Server- The Carrington at Lincolnwood",
+          "url": "https://careers.srgseniorliving.com/job/server-the-carrington-at-lincolnwood-in-lincolnwood-il-jid-7276",
+          "location": null
+        },
+        {
+          "title": "Housekeeper - The Village at Northridge",
+          "url": "https://careers.srgseniorliving.com/job/housekeeper-the-village-at-northridge-in-los-angeles-ca-jid-7275",
+          "location": null
+        },
+        {
+          "title": "Maintenance Director - The Heritage Tradition",
+          "url": "https://careers.srgseniorliving.com/job/maintenance-director-the-heritage-tradition-in-sun-city-west-az-jid-7041",
+          "location": null
+        },
+        {
+          "title": "Maintenance Director - The Heritage Tradition",
+          "url": "https://careers.srgseniorliving.com/job/maintenance-director-the-heritage-tradition-in-sun-city-west-az-jid-7274",
+          "location": null
+        },
+        {
+          "title": "Dining Room Supervisor - SpringRidge",
+          "url": "https://careers.srgseniorliving.com/job/dining-room-supervisor-springridge-in-wilsonville-or-jid-7273",
+          "location": null
+        },
+        {
+          "title": "Certified Caregiver - Villa Hermosa",
+          "url": "https://careers.srgseniorliving.com/job/certified-caregiver-villa-hermosa-in-tucson-az-jid-4510",
+          "location": null
+        },
+        {
+          "title": "Dining Room Supervisor - SpringRidge",
+          "url": "https://careers.srgseniorliving.com/job/dining-room-supervisor-springridge-in-wilsonville-or-jid-7168",
+          "location": null
+        },
+        {
+          "title": "Certified Caregiver - Villa Hermosa",
+          "url": "https://careers.srgseniorliving.com/job/certified-caregiver-villa-hermosa-in-tucson-az-jid-7272",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T13:10:11.781Z",
+      "note": "25 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "SSM Health",
+      "careers_url": "https://careers.ssmhealth.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 39,
+      "jobs": [
+        {
+          "title": "Click to read about our benefits",
+          "url": "https://jobs.ssmhealth.com/us/en/benefits",
+          "location": null
+        },
+        {
+          "title": "Healthy Culture",
+          "url": "https://jobs.ssmhealth.com/us/en/culture",
+          "location": null
+        },
+        {
+          "title": "Hiring Process",
+          "url": "https://jobs.ssmhealth.com/us/en/hiring-process/",
+          "location": null
+        },
+        {
+          "title": "events",
+          "url": "https://jobs.ssmhealth.com/us/en/events",
+          "location": null
+        },
+        {
+          "title": "Allied Health – Career Areas",
+          "url": "https://jobs.ssmhealth.com/us/en/c/allied-health-jobs",
+          "location": null
+        },
+        {
+          "title": "Behavioral Health & Social Services",
+          "url": "https://jobs.ssmhealth.com/us/en/c/behavioral-health-social-services-jobs",
+          "location": null
+        },
+        {
+          "title": "Executive Leadership – Career Areas",
+          "url": "https://jobs.ssmhealth.com/us/en/c/executive-leadership-jobs",
+          "location": null
+        },
+        {
+          "title": "Facilities",
+          "url": "https://jobs.ssmhealth.com/us/en/c/facilities-jobs",
+          "location": null
+        },
+        {
+          "title": "Imaging & Diagnostics",
+          "url": "https://jobs.ssmhealth.com/us/en/c/imaging-diagnostics-jobs",
+          "location": null
+        },
+        {
+          "title": "Information Technology jobs",
+          "url": "https://jobs.ssmhealth.com/us/en/c/information-technology-jobs",
+          "location": null
+        },
+        {
+          "title": "Laboratory",
+          "url": "https://jobs.ssmhealth.com/us/en/c/laboratory-jobs",
+          "location": null
+        },
+        {
+          "title": "Mission Focused",
+          "url": "https://jobs.ssmhealth.com/us/en/c/mission-focused-jobs",
+          "location": null
+        },
+        {
+          "title": "Nursing",
+          "url": "https://jobs.ssmhealth.com/us/en/nursing",
+          "location": null
+        },
+        {
+          "title": "Nursing Support",
+          "url": "https://jobs.ssmhealth.com/us/en/c/nursing-support-jobs",
+          "location": null
+        },
+        {
+          "title": "Pharmacy",
+          "url": "https://jobs.ssmhealth.com/us/en/c/pharmacy-jobs",
+          "location": null
+        },
+        {
+          "title": "Professional Services – Career Areas",
+          "url": "https://jobs.ssmhealth.com/us/en/professional-services",
+          "location": null
+        },
+        {
+          "title": "Support Services",
+          "url": "https://jobs.ssmhealth.com/us/en/support-services",
+          "location": null
+        },
+        {
+          "title": "Surgical Services",
+          "url": "https://jobs.ssmhealth.com/us/en/c/surgical-services-jobs",
+          "location": null
+        },
+        {
+          "title": "Explore All Careers",
+          "url": "https://jobs.ssmhealth.com/us/en/explore-careers",
+          "location": null
+        },
+        {
+          "title": "All locations",
+          "url": "https://jobs.ssmhealth.com/us/en/location",
+          "location": null
+        },
+        {
+          "title": "St. Louis",
+          "url": "https://jobs.ssmhealth.com/us/en/locations/st-louis",
+          "location": null
+        },
+        {
+          "title": "Mid-Missouri",
+          "url": "https://jobs.ssmhealth.com/us/en/locations/mid-mo",
+          "location": null
+        },
+        {
+          "title": "Southern Illinois",
+          "url": "https://jobs.ssmhealth.com/us/en/locations/southern-illinois/",
+          "location": null
+        },
+        {
+          "title": "Wisconsin",
+          "url": "https://jobs.ssmhealth.com/us/en/locations/wisconsin",
+          "location": null
+        },
+        {
+          "title": "Oklahoma",
+          "url": "https://jobs.ssmhealth.com/us/en/locations/oklahoma",
+          "location": null
+        },
+        {
+          "title": "Click to read the SSM Health Mission Moments Blog",
+          "url": "https://jobs.ssmhealth.com/us/en/blog",
+          "location": null
+        },
+        {
+          "title": "Join Talent Community",
+          "url": "https://jobs.ssmhealth.com/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://jobs.ssmhealth.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Click to view all jobs",
+          "url": "https://jobs.ssmhealth.com/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "Learn more about flexible nursing options",
+          "url": "https://jobs.ssmhealth.com/us/en/flexible-nursing-options",
+          "location": null
+        },
+        {
+          "title": "America's Greatest Workplaces for Job Starters 2024",
+          "url": "https://www.newsweek.com/rankings/americas-greatest-workplaces-job-starters-2024",
+          "location": null
+        },
+        {
+          "title": "About Us",
+          "url": "https://jobs.ssmhealth.com/us/en/about-us",
+          "location": null
+        },
+        {
+          "title": "Mission, Vision, Values",
+          "url": "https://jobs.ssmhealth.com/us/en/mission-vision-values",
+          "location": null
+        },
+        {
+          "title": "Advanced Practice Providers",
+          "url": "https://jobs.ssmhealth.com/us/en/c/advanced-practice-providers-jobs",
+          "location": null
+        },
+        {
+          "title": "Information Technology",
+          "url": "https://jobs.ssmhealth.com/us/en/c/it-ehr-jobs",
+          "location": null
+        },
+        {
+          "title": "Contact Us",
+          "url": "https://jobs.ssmhealth.com/us/en/contact",
+          "location": null
+        },
+        {
+          "title": "SSM Health Jobs Facebook page",
+          "url": "https://www.facebook.com/ssmhealthjobs",
+          "location": null
+        },
+        {
+          "title": "Instagram",
+          "url": "https://www.instagram.com/ssmhealthjobs/",
+          "location": null
+        },
+        {
+          "title": "YouTube",
+          "url": "https://www.youtube.com/@ssmhealthjobs",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T13:10:19.650Z",
+      "note": "39 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Staples Business Advantage",
+      "careers_url": "https://careers.staples.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 11,
+      "jobs": [
+        {
+          "title": "Saved Jobs(0)",
+          "url": "https://careers.staples.com/saved-jobs",
+          "location": null
+        },
+        {
+          "title": "Staples Retail Jobs",
+          "url": "https://retailcareers.staples.com/",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://careers.staples.com/search-jobs",
+          "location": null
+        },
+        {
+          "title": "View Remote Jobs",
+          "url": "https://careers.staples.com/en/remote-jobs",
+          "location": null
+        },
+        {
+          "title": "View 15 Jobs",
+          "url": "https://careers.staples.com/merchandisingjobs",
+          "location": null
+        },
+        {
+          "title": "Administration",
+          "url": "https://careers.staples.com/administration-jobs",
+          "location": null
+        },
+        {
+          "title": "View Retail Roles",
+          "url": "https://www.staples-jobs.com/welcome#retail",
+          "location": null
+        },
+        {
+          "title": "Maintenance Tech II Full Time 3rd Shift",
+          "url": "https://careers.staples.com/en/job/portland/maintenance-tech-ii-full-time-3rd-shift/44412/101125062336",
+          "location": null
+        },
+        {
+          "title": "Warehouse Putaway Full Time 1st Shift",
+          "url": "https://careers.staples.com/en/job/ontario/warehouse-putaway-full-time-1st-shift/44412/104511479568",
+          "location": null
+        },
+        {
+          "title": "Warehouse Personalization Associate Full Time 2nd Shift",
+          "url": "https://careers.staples.com/en/job/la-vergne/warehouse-personalization-associate-full-time-2nd-shift/44412/104347331136",
+          "location": null
+        },
+        {
+          "title": "Warehouse MHEO Bulk Full Time 2nd shift",
+          "url": "https://careers.staples.com/en/job/london/warehouse-mheo-bulk-full-time-2nd-shift/44412/104356191280",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T13:10:28.113Z",
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Starbucks (Starbucks Technology)",
+      "careers_url": "https://careers.starbucks.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 23,
+      "jobs": [
+        {
+          "title": "Coffeehouses",
+          "url": "https://careers.starbucks.com/discover-opportunities/coffeehouses/",
+          "location": null
+        },
+        {
+          "title": "Coffeehouse Leadership",
+          "url": "https://careers.starbucks.com/discover-opportunities/coffeehouse-leadership/",
+          "location": null
+        },
+        {
+          "title": "Corporate",
+          "url": "https://careers.starbucks.com/discover-opportunities/corporate/",
+          "location": null
+        },
+        {
+          "title": "Technology",
+          "url": "https://careers.starbucks.com/discover-opportunities/technology/",
+          "location": null
+        },
+        {
+          "title": "Manufacturing & Distribution",
+          "url": "https://careers.starbucks.com/discover-opportunities/manufacturing-distribution/",
+          "location": null
+        },
+        {
+          "title": "Roastery & Reserve",
+          "url": "https://careers.starbucks.com/discover-opportunities/roastery-and-reserve/",
+          "location": null
+        },
+        {
+          "title": "Internships",
+          "url": "https://careers.starbucks.com/discover-opportunities/internships/",
+          "location": null
+        },
+        {
+          "title": "International Careers",
+          "url": "https://careers.starbucks.com/discover-opportunities/international-careers/",
+          "location": null
+        },
+        {
+          "title": "FAQs & Tips",
+          "url": "https://careers.starbucks.com/discover-opportunities/faqs-tips/",
+          "location": null
+        },
+        {
+          "title": "Hiring Process",
+          "url": "https://careers.starbucks.com/discover-opportunities/hiring-process/",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://careers.starbucks.com/benefits/",
+          "location": null
+        },
+        {
+          "title": "Health & Well-being",
+          "url": "https://careers.starbucks.com/benefits/health-and-wellbeing/",
+          "location": null
+        },
+        {
+          "title": "Financial Support",
+          "url": "https://careers.starbucks.com/benefits/financial-support/",
+          "location": null
+        },
+        {
+          "title": "Education",
+          "url": "https://careers.starbucks.com/benefits/education/",
+          "location": null
+        },
+        {
+          "title": "Perks",
+          "url": "https://careers.starbucks.com/benefits/perks/",
+          "location": null
+        },
+        {
+          "title": "Culture",
+          "url": "https://careers.starbucks.com/culture/",
+          "location": null
+        },
+        {
+          "title": "Mission & Values",
+          "url": "https://careers.starbucks.com/culture/mission-and-values/",
+          "location": null
+        },
+        {
+          "title": "Social Impact",
+          "url": "https://careers.starbucks.com/culture/social-impact/",
+          "location": null
+        },
+        {
+          "title": "Belonging",
+          "url": "https://careers.starbucks.com/culture/belonging/",
+          "location": null
+        },
+        {
+          "title": "Grow",
+          "url": "https://careers.starbucks.com/culture/grow/",
+          "location": null
+        },
+        {
+          "title": "Current Partner",
+          "url": "https://careerjourney.starbucks.com/careerhub",
+          "location": null
+        },
+        {
+          "title": "here",
+          "url": "https://careerjourney.starbucks.com/careerhub/",
+          "location": null
+        },
+        {
+          "title": "Follow us on Instagram",
+          "url": "https://www.instagram.com/starbucksjobs/?hl=en",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T13:10:37.903Z",
+      "note": "23 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Stater Bros.",
+      "careers_url": "https://careers.staterbros.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "English (United States)",
+          "url": "https://careers.staterbros.com/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Español (México)",
+          "url": "https://careers.staterbros.com/?locale=es_MX",
+          "location": null
+        },
+        {
+          "title": "Retail Careers",
+          "url": "https://careers.staterbros.com/go/Retail-Careers/9291200/",
+          "location": null
+        },
+        {
+          "title": "Corporate Careers",
+          "url": "https://careers.staterbros.com/go/Corporate-Careers/9291300/",
+          "location": null
+        },
+        {
+          "title": "Distribution Careers",
+          "url": "https://careers.staterbros.com/go/Distribution-Careers/9291500/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T13:10:44.734Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Sun Country Airlines",
+      "careers_url": "https://careers.suncountry.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 12,
+      "jobs": [
+        {
+          "title": "Our Business",
+          "url": "https://careers.suncountry.com/our-business",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://careers.suncountry.com/benefits",
+          "location": null
+        },
+        {
+          "title": "Pilots",
+          "url": "https://careers.suncountry.com/pilots",
+          "location": null
+        },
+        {
+          "title": "Flight Attendants",
+          "url": "https://careers.suncountry.com/flight-attendants",
+          "location": null
+        },
+        {
+          "title": "Airline Operations",
+          "url": "https://careers.suncountry.com/airline-operations",
+          "location": null
+        },
+        {
+          "title": "Tech Ops & Maintenance",
+          "url": "https://careers.suncountry.com/tech-ops-maintenance",
+          "location": null
+        },
+        {
+          "title": "Customer Service",
+          "url": "https://careers.suncountry.com/customer-service",
+          "location": null
+        },
+        {
+          "title": "Corporate",
+          "url": "https://careers.suncountry.com/corporate",
+          "location": null
+        },
+        {
+          "title": "Internships",
+          "url": "https://careers.suncountry.com/internships",
+          "location": null
+        },
+        {
+          "title": "Life at SCA",
+          "url": "https://careers.suncountry.com/life-at-sca",
+          "location": null
+        },
+        {
+          "title": "Events",
+          "url": "https://careers.suncountry.com/events",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://recruiting2.ultipro.com/SUN1000SUNCO/JobBoard/5882c1c5-18e3-8740-5e61-37d8f7574d64/?q=&o=postedDateDesc",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T13:10:55.429Z",
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "SunPower",
+      "careers_url": "https://careers.sunpower.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-12T13:11:02.360Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Synovus Financial",
+      "careers_url": "https://careers.synovus.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 30,
+      "jobs": [
+        {
+          "title": "Company Logo",
+          "url": "https://careers.synovus.com/us/en/",
+          "location": null
+        },
+        {
+          "title": "Check Application Status",
+          "url": "https://careers.synovus.com/us/en/hiringprocess",
+          "location": null
+        },
+        {
+          "title": "View All Roles",
+          "url": "https://careers.synovus.com/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.synovus.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Click here to change your Cookie Settings",
+          "url": "https://careers.synovus.com/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Operations Manager Corporate Trust",
+          "url": "https://careers.synovus.com/us/en/job/26138/Operations-Manager-Corporate-Trust",
+          "location": null
+        },
+        {
+          "title": "Vice President, Treasury Portfolio Analytics & Controls",
+          "url": "https://careers.synovus.com/us/en/job/26150/Vice-President-Treasury-Portfolio-Analytics-Controls",
+          "location": null
+        },
+        {
+          "title": "Mortgage Advisor - Augusta",
+          "url": "https://careers.synovus.com/us/en/job/26163/Mortgage-Advisor-Augusta",
+          "location": null
+        },
+        {
+          "title": "Senior Information Security Engineer",
+          "url": "https://careers.synovus.com/us/en/job/26145/Senior-Information-Security-Engineer",
+          "location": null
+        },
+        {
+          "title": "Relationships matter here",
+          "url": "https://careers.synovus.com/us/en/home#Relationships_matter_here",
+          "location": null
+        },
+        {
+          "title": "Community matters here",
+          "url": "https://careers.synovus.com/us/en/home#invest_here",
+          "location": null
+        },
+        {
+          "title": "You matter here",
+          "url": "https://careers.synovus.com/us/en/home#you_matter_here",
+          "location": null
+        },
+        {
+          "title": "Consumer/Small Business Banking 61 Jobs",
+          "url": "https://careers.synovus.com/us/en/c/consumersmall-business-banking-jobs",
+          "location": null
+        },
+        {
+          "title": "Technology/Security 27 Jobs",
+          "url": "https://careers.synovus.com/us/en/c/technologysecurity-jobs",
+          "location": null
+        },
+        {
+          "title": "Mortgage 11 Jobs",
+          "url": "https://careers.synovus.com/us/en/c/mortgage-jobs",
+          "location": null
+        },
+        {
+          "title": "Wealth Services 11 Jobs",
+          "url": "https://careers.synovus.com/us/en/search-results?category=Wealth%20Services",
+          "location": null
+        },
+        {
+          "title": "Accounting/Finance 8 Jobs",
+          "url": "https://careers.synovus.com/us/en/c/accountingfinance-jobs",
+          "location": null
+        },
+        {
+          "title": "Commercial Banking 7 Jobs",
+          "url": "https://careers.synovus.com/us/en/c/commercial-banking-jobs",
+          "location": null
+        },
+        {
+          "title": "Credit/Collections 7 Jobs",
+          "url": "https://careers.synovus.com/us/en/c/creditcollections-jobs",
+          "location": null
+        },
+        {
+          "title": "Audit/Risk/Compliance/Legal 6 Jobs",
+          "url": "https://careers.synovus.com/us/en/c/auditriskcompliancelegal-jobs",
+          "location": null
+        },
+        {
+          "title": "Operations 5 Jobs",
+          "url": "https://careers.synovus.com/us/en/c/operations-jobs",
+          "location": null
+        },
+        {
+          "title": "Treasury/Payment Solutions 5 Jobs",
+          "url": "https://careers.synovus.com/us/en/c/treasurypayment-solutions-jobs",
+          "location": null
+        },
+        {
+          "title": "Wholesale Banking 5 Jobs",
+          "url": "https://careers.synovus.com/us/en/c/wholesale-banking-jobs",
+          "location": null
+        },
+        {
+          "title": "Corporate and Investment Banking 2 Jobs",
+          "url": "https://careers.synovus.com/us/en/c/corporate-and-investment-banking-jobs",
+          "location": null
+        },
+        {
+          "title": "Facilities/Security 2 Jobs",
+          "url": "https://careers.synovus.com/us/en/c/facilitiessecurity-jobs",
+          "location": null
+        },
+        {
+          "title": "Customer Care 1 Job",
+          "url": "https://careers.synovus.com/us/en/c/customer-care-jobs",
+          "location": null
+        },
+        {
+          "title": "Embedded Finance 1 Job",
+          "url": "https://careers.synovus.com/us/en/c/embedded-finance-jobs",
+          "location": null
+        },
+        {
+          "title": "Human Resources 1 Job",
+          "url": "https://careers.synovus.com/us/en/c/human-resources-jobs",
+          "location": null
+        },
+        {
+          "title": "Institutional/Corporate Trust 1 Job",
+          "url": "https://careers.synovus.com/us/en/c/institutionalcorporate-trust-jobs",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://careers.synovus.com/us/en/emailpersonalinfo",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T13:11:09.391Z",
+      "note": "30 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Sysco",
+      "careers_url": "https://careers.sysco.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 19,
+      "jobs": [
+        {
+          "title": "Saved Jobs 0",
+          "url": "https://careers.sysco.com/saved-jobs",
+          "location": null
+        },
+        {
+          "title": "Ireland",
+          "url": "https://careers.syscoireland.com/en",
+          "location": null
+        },
+        {
+          "title": "Costa Rica",
+          "url": "https://www.syscocareers.cr/",
+          "location": null
+        },
+        {
+          "title": "Canada",
+          "url": "https://careers.sysco.ca/",
+          "location": null
+        },
+        {
+          "title": "FreshPoint",
+          "url": "https://careers.sysco.com/freshpoint-careers",
+          "location": null
+        },
+        {
+          "title": "Greco & Sons",
+          "url": "https://careers.sysco.com/greco-careers",
+          "location": null
+        },
+        {
+          "title": "Edward Don & Company",
+          "url": "https://careers.sysco.com/DONCareers",
+          "location": null
+        },
+        {
+          "title": "Asian Foods",
+          "url": "https://careers.sysco.com/sysco-asian-foods-careers",
+          "location": null
+        },
+        {
+          "title": "See Remote Jobs",
+          "url": "https://careers.sysco.com/remote-jobs",
+          "location": null
+        },
+        {
+          "title": "View All Open Positions",
+          "url": "https://careers.sysco.com/search-jobs",
+          "location": null
+        },
+        {
+          "title": "View open Transportation Positions",
+          "url": "https://careers.sysco.com/transportation-jobs",
+          "location": null
+        },
+        {
+          "title": "View open Warehouse Positions",
+          "url": "https://careers.sysco.com/warehouse-jobs",
+          "location": null
+        },
+        {
+          "title": "View open Sales Positions",
+          "url": "https://careers.sysco.com/sales-jobs",
+          "location": null
+        },
+        {
+          "title": "View open Merchandising Positions",
+          "url": "https://careers.sysco.com/merchandising-jobs",
+          "location": null
+        },
+        {
+          "title": "View open Maintenance Positions",
+          "url": "https://careers.sysco.com/maintenance-jobs",
+          "location": null
+        },
+        {
+          "title": "View open Technology Positions",
+          "url": "https://careers.sysco.com/tech-jobs",
+          "location": null
+        },
+        {
+          "title": "CDL A Local Delivery Truck Driver",
+          "url": "https://careers.sysco.com/en/job/modesto/cdl-a-local-delivery-truck-driver/1105/104498727248",
+          "location": null
+        },
+        {
+          "title": "CDL A Local Delivery Truck Driver",
+          "url": "https://careers.sysco.com/en/job/riverside/cdl-a-local-delivery-truck-driver/1105/104451438768",
+          "location": null
+        },
+        {
+          "title": "CDL A Local Delivery Truck Driver",
+          "url": "https://careers.sysco.com/en/job/rapid-city/cdl-a-local-delivery-truck-driver/1105/104495235984",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T13:11:21.115Z",
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "TD SYNNEX",
+      "careers_url": "https://careers.tdsynnex.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 38,
+      "jobs": [
+        {
+          "title": "Company Logo",
+          "url": "https://careers.tdsynnex.com/us/en/home",
+          "location": null
+        },
+        {
+          "title": "Join the Talent Community",
+          "url": "https://careers.tdsynnex.com/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "Careers Blog",
+          "url": "https://careers.tdsynnex.com/us/en/blog",
+          "location": null
+        },
+        {
+          "title": "University Recruiting",
+          "url": "https://careers.tdsynnex.com/us/en/university-recruiting",
+          "location": null
+        },
+        {
+          "title": "University Recruiting Latin America",
+          "url": "https://careers.tdsynnex.com/us/en/university-recruiting-latin-america",
+          "location": null
+        },
+        {
+          "title": "Diversity, Equity, and Inclusion",
+          "url": "https://careers.tdsynnex.com/us/en/diversity,-equity,-and-inclusion",
+          "location": null
+        },
+        {
+          "title": "Military Recruiting",
+          "url": "https://careers.tdsynnex.com/us/en/military-recruiting",
+          "location": null
+        },
+        {
+          "title": "click-to-open-Benefits-page",
+          "url": "https://careers.tdsynnex.com/us/en/benefits",
+          "location": null
+        },
+        {
+          "title": "Early Careers - Search Results",
+          "url": "https://careers.tdsynnex.com/us/en/early-careers---search-results",
+          "location": null
+        },
+        {
+          "title": "Finance and Accounting",
+          "url": "https://careers.tdsynnex.com/us/en/c/finance-and-accounting-jobs",
+          "location": null
+        },
+        {
+          "title": "Human Resources",
+          "url": "https://careers.tdsynnex.com/us/en/c/human-resources-jobs",
+          "location": null
+        },
+        {
+          "title": "Legal",
+          "url": "https://careers.tdsynnex.com/us/en/c/legal-jobs",
+          "location": null
+        },
+        {
+          "title": "Marketing and Communications",
+          "url": "https://careers.tdsynnex.com/us/en/c/marketing-and-communications-jobs",
+          "location": null
+        },
+        {
+          "title": "Project Management",
+          "url": "https://careers.tdsynnex.com/us/en/c/project-management-jobs",
+          "location": null
+        },
+        {
+          "title": "Sales and Business Development",
+          "url": "https://careers.tdsynnex.com/us/en/c/sales-and-business-development-jobs",
+          "location": null
+        },
+        {
+          "title": "Technical Engineering",
+          "url": "https://careers.tdsynnex.com/us/en/c/technical-engineering-jobs",
+          "location": null
+        },
+        {
+          "title": "Warehouse, Technicians, Operations, and Procurement",
+          "url": "https://careers.tdsynnex.com/us/en/c/warehouse-technicians-operations-and-procurement-jobs",
+          "location": null
+        },
+        {
+          "title": "Internships and Other Roles",
+          "url": "https://careers.tdsynnex.com/us/en/c/internships-and-other-roles-jobs",
+          "location": null
+        },
+        {
+          "title": "Asia-Pacific & Japan",
+          "url": "https://careers.tdsynnex.com/us/en/featured-office-locations#APJ",
+          "location": null
+        },
+        {
+          "title": "Europe",
+          "url": "https://careers.tdsynnex.com/us/en/featured-office-locations#Europe",
+          "location": null
+        },
+        {
+          "title": "Latin America",
+          "url": "https://careers.tdsynnex.com/us/en/featured-office-locations#LATAM",
+          "location": null
+        },
+        {
+          "title": "North America",
+          "url": "https://careers.tdsynnex.com/us/en/featured-office-locations#NAMER",
+          "location": null
+        },
+        {
+          "title": "TD SYNNEX Jobs",
+          "url": "https://careers.tdsynnex.com/us/en/td-synnex-jobs",
+          "location": null
+        },
+        {
+          "title": "DLT Public Sector",
+          "url": "https://careers.tdsynnex.com/us/en/dlt-public-sector",
+          "location": null
+        },
+        {
+          "title": "Shyft Global Services",
+          "url": "https://careers.tdsynnex.com/us/en/shyft-global-services",
+          "location": null
+        },
+        {
+          "title": "Tec D",
+          "url": "https://careers.tdsynnex.com/us/en/tec-d",
+          "location": null
+        },
+        {
+          "title": "Tech Data",
+          "url": "https://careers.tdsynnex.com/us/en/tech-data",
+          "location": null
+        },
+        {
+          "title": "How we Hire",
+          "url": "https://careers.tdsynnex.com/us/en/how-we-hire",
+          "location": null
+        },
+        {
+          "title": "click-to-open-page",
+          "url": "https://careers.tdsynnex.com/us/en/events",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.tdsynnex.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Product Specialist",
+          "url": "https://careers.tdsynnex.com/us/en/job/R15991/Product-Specialist",
+          "location": null
+        },
+        {
+          "title": "software engineer",
+          "url": "https://careers.tdsynnex.com/us/en/job/R25188/software-engineer",
+          "location": null
+        },
+        {
+          "title": "AR Specialist",
+          "url": "https://careers.tdsynnex.com/us/en/job/R28830/AR-Specialist",
+          "location": null
+        },
+        {
+          "title": "Order Processing Coordinator",
+          "url": "https://careers.tdsynnex.com/us/en/job/R29738/Order-Processing-Coordinator",
+          "location": null
+        },
+        {
+          "title": "Business Development Manager - Distribución IT",
+          "url": "https://careers.tdsynnex.com/us/en/job/R39079/Business-Development-Manager-Distribuci%C3%B3n-IT",
+          "location": null
+        },
+        {
+          "title": "IT 88 Jobs",
+          "url": "https://careers.tdsynnex.com/us/en/c/it-jobs",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://careers.tdsynnex.com/us/en/emailpersonalinfo",
+          "location": null
+        },
+        {
+          "title": "click-to-open",
+          "url": "https://careers.tdsynnex.com/us/en/disability-support",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T13:11:35.540Z",
+      "note": "38 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Tecan",
+      "careers_url": "https://careers.tecan.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Tecan",
+          "url": "https://careers.tecan.com/?locale=en_US",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-12T13:11:48.251Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}
