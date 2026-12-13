@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 438,
-    "needs_review": 47,
+    "done": 459,
+    "needs_review": 51,
     "failed": 2
   },
-  "last_run_id": "49084038533",
-  "run_count": 17,
+  "last_run_id": "49113581302",
+  "run_count": 18,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -3415,8 +3415,183 @@
       "fetched_at": "2026-12-13T07:56:21.649Z",
       "jobs_found": 0,
       "note": "board read, no job links found"
+    },
+    "Excitingtravelnow": {
+      "status": "done",
+      "run_id": "49113581302",
+      "fetched_at": "2026-12-13T13:10:16.575Z",
+      "jobs_found": 33,
+      "note": "33 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "University of Florida": {
+      "status": "done",
+      "run_id": "49113581302",
+      "fetched_at": "2026-12-13T13:10:31.034Z",
+      "jobs_found": 32,
+      "note": "32 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "UNSW": {
+      "status": "done",
+      "run_id": "49113581302",
+      "fetched_at": "2026-12-13T13:10:45.689Z",
+      "jobs_found": 19,
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Associated Wholesale Grocers": {
+      "status": "done",
+      "run_id": "49113581302",
+      "fetched_at": "2026-12-13T13:11:02.109Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Fastenal": {
+      "status": "needs-review",
+      "run_id": "49113581302",
+      "fetched_at": "2026-12-13T13:11:13.610Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: Timeout 20000ms exceeded.)"
+    },
+    "Google Fiber": {
+      "status": "done",
+      "run_id": "49113581302",
+      "fetched_at": "2026-12-13T13:11:34.669Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Fireworks AI": {
+      "status": "done",
+      "run_id": "49113581302",
+      "fetched_at": "2026-12-13T13:12:00.086Z",
+      "jobs_found": 103,
+      "note": "103 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Flatiron Health": {
+      "status": "done",
+      "run_id": "49113581302",
+      "fetched_at": "2026-12-13T13:12:07.254Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Flex Ltd. (IT & Supply Tech)": {
+      "status": "done",
+      "run_id": "49113581302",
+      "fetched_at": "2026-12-13T13:12:14.182Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Flix": {
+      "status": "done",
+      "run_id": "49113581302",
+      "fetched_at": "2026-12-13T13:12:39.528Z",
+      "jobs_found": 35,
+      "note": "35 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Fly.io": {
+      "status": "done",
+      "run_id": "49113581302",
+      "fetched_at": "2026-12-13T13:12:48.028Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Zipline": {
+      "status": "done",
+      "run_id": "49113581302",
+      "fetched_at": "2026-12-13T13:12:54.871Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Food Lion": {
+      "status": "needs-review",
+      "run_id": "49113581302",
+      "fetched_at": "2026-12-13T13:13:02.665Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Freefly Systems": {
+      "status": "done",
+      "run_id": "49113581302",
+      "fetched_at": "2026-12-13T13:13:07.874Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Frenchies of Santa Barbara": {
+      "status": "done",
+      "run_id": "49113581302",
+      "fetched_at": "2026-12-13T13:13:22.998Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Fujirebio Diagnostics Inc": {
+      "status": "done",
+      "run_id": "49113581302",
+      "fetched_at": "2026-12-13T13:13:30.313Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Funnelcockpit": {
+      "status": "done",
+      "run_id": "49113581302",
+      "fetched_at": "2026-12-13T13:13:38.167Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "GEODIS": {
+      "status": "done",
+      "run_id": "49113581302",
+      "fetched_at": "2026-12-13T13:13:45.379Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "GlobalFoundries": {
+      "status": "done",
+      "run_id": "49113581302",
+      "fetched_at": "2026-12-13T13:13:54.301Z",
+      "jobs_found": 8,
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "GitHub, Inc.": {
+      "status": "done",
+      "run_id": "49113581302",
+      "fetched_at": "2026-12-13T13:14:02.061Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Fujitsu North America": {
+      "status": "needs-review",
+      "run_id": "49113581302",
+      "fetched_at": "2026-12-13T13:14:09.644Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 429"
+    },
+    "Planet Technologies": {
+      "status": "needs-review",
+      "run_id": "49113581302",
+      "fetched_at": "2026-12-13T13:14:14.773Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block wording found on page"
+    },
+    "GovCIO": {
+      "status": "done",
+      "run_id": "49113581302",
+      "fetched_at": "2026-12-13T13:14:20.230Z",
+      "jobs_found": 16,
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Groq": {
+      "status": "done",
+      "run_id": "49113581302",
+      "fetched_at": "2026-12-13T13:14:28.823Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Guardant Health": {
+      "status": "done",
+      "run_id": "49113581302",
+      "fetched_at": "2026-12-13T13:14:35.629Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-13T07:56:32.876Z",
+  "updated_at": "2026-12-13T13:14:53.766Z",
   "version": 1
 }
