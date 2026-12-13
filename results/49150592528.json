@@ -1,0 +1,1026 @@
+{
+  "summary": {
+    "run_id": "49150592528",
+    "run_at": "2026-12-13T19:06:35.039Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 21,
+    "needs_review": 4,
+    "failed": 0,
+    "raw_found": 143,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 2138
+  },
+  "results": [
+    {
+      "company": "Gusto",
+      "careers_url": "https://gusto.com/about/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-13T19:02:47.241Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Hannaford",
+      "careers_url": "https://hannaford.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Early Career Programs",
+          "url": "https://hannaford.careerswithus.com/early-career-programs",
+          "location": null
+        },
+        {
+          "title": "Corporate Jobs",
+          "url": "https://hannaford.careerswithus.com/corporate-jobs",
+          "location": null
+        },
+        {
+          "title": "Retail Jobs",
+          "url": "https://hannaford.careerswithus.com/retail-jobs",
+          "location": null
+        },
+        {
+          "title": "https://dol.ny.gov/posting-requirements-0",
+          "url": "https://dol.ny.gov/posting-requirements-0",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T19:02:52.418Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "HAN Staffing (Han Staffing)",
+      "careers_url": "https://hanstaffing.com/job-seeker.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-13T19:02:59.420Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Houston Community College",
+      "careers_url": "https://hccs.edu/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "Find your Career Path",
+          "url": "https://www.hccs.edu/programs--courses/find-your-career-path/",
+          "location": null
+        },
+        {
+          "title": "Career & Internship Resources",
+          "url": "https://www.hccs.edu/student-life--services/career--internship-resources/",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.hccs.edu/careers/benefits/",
+          "location": null
+        },
+        {
+          "title": "Faculty Salary",
+          "url": "https://www.hccs.edu/careers/faculty-salary/",
+          "location": null
+        },
+        {
+          "title": "HCC Credentialing Standards",
+          "url": "https://www.hccs.edu/careers/hcc-credentialing-standards/",
+          "location": null
+        },
+        {
+          "title": "Military Employment Preference",
+          "url": "https://www.hccs.edu/careers/military-employment-preference/",
+          "location": null
+        },
+        {
+          "title": "Frequently Asked Questions",
+          "url": "https://www.hccs.edu/careers/frequently-asked-questions/",
+          "location": null
+        },
+        {
+          "title": "Amazon Career Choice",
+          "url": "https://www.hccs.edu/careers/amazon-career-choice/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T19:03:07.168Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Digital Realty",
+      "careers_url": "https://hdep.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Data Center Engineer",
+          "url": "https://hdep.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/pages/data-center-engineer-jobs",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T19:03:14.414Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "HD Supply",
+      "careers_url": "https://hdsupply.jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 29,
+      "jobs": [
+        {
+          "title": "Company Logo",
+          "url": "https://hdsupply.jobs/us/en/",
+          "location": null
+        },
+        {
+          "title": "Career Home",
+          "url": "https://hdsupply.jobs/us/en/home",
+          "location": null
+        },
+        {
+          "title": "About Us",
+          "url": "https://hdsupply.jobs/us/en/about-us",
+          "location": null
+        },
+        {
+          "title": "Our Culture",
+          "url": "https://hdsupply.jobs/us/en/ourcorevalues",
+          "location": null
+        },
+        {
+          "title": "Our Benefits",
+          "url": "https://hdsupply.jobs/us/en/benefits",
+          "location": null
+        },
+        {
+          "title": "Diversity & Inclusion",
+          "url": "https://hdsupply.jobs/us/en/diversityandinclusion",
+          "location": null
+        },
+        {
+          "title": "Returning Applicants",
+          "url": "https://hdsupply.jobs/us/en/returning-applicants",
+          "location": null
+        },
+        {
+          "title": "Internal Applicants",
+          "url": "https://hdsupply.jobs/us/en/internal-applicants",
+          "location": null
+        },
+        {
+          "title": "Veterans",
+          "url": "https://hdsupply.jobs/us/en/veterans",
+          "location": null
+        },
+        {
+          "title": "Internships",
+          "url": "https://hdsupply.jobs/us/en/internships",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://hdsupply.jobs/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Click here to change your Cookie Settings",
+          "url": "https://hdsupply.jobs/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Learn more Learn More about DC",
+          "url": "https://hdsupply.jobs/us/en/c/supply-chain-logistics-operations-jobs",
+          "location": null
+        },
+        {
+          "title": "Learn more Learn More about customer service",
+          "url": "https://hdsupply.jobs/us/en/c/salescustomer-service-jobs",
+          "location": null
+        },
+        {
+          "title": "Learn more Learn More",
+          "url": "https://hdsupply.jobs/us/en/c/driverstransportation-jobs",
+          "location": null
+        },
+        {
+          "title": "Human Resources 5 opportunities",
+          "url": "https://hdsupply.jobs/us/en/c/human-resources-jobs",
+          "location": null
+        },
+        {
+          "title": "Information Technology 6 opportunities",
+          "url": "https://hdsupply.jobs/us/en/c/information-technology-jobs",
+          "location": null
+        },
+        {
+          "title": "Legal 1 Opportunity",
+          "url": "https://hdsupply.jobs/us/en/c/legal-jobs",
+          "location": null
+        },
+        {
+          "title": "Marketing 4 opportunities",
+          "url": "https://hdsupply.jobs/us/en/c/marketing-jobs",
+          "location": null
+        },
+        {
+          "title": "Merchandising 8 opportunities",
+          "url": "https://hdsupply.jobs/us/en/c/merchandising-jobs",
+          "location": null
+        },
+        {
+          "title": "Field Operations 1 Opportunity",
+          "url": "https://hdsupply.jobs/us/en/c/field-operations-jobs",
+          "location": null
+        },
+        {
+          "title": "Finance/Accounting 13 opportunities",
+          "url": "https://hdsupply.jobs/us/en/c/financeaccounting-jobs",
+          "location": null
+        },
+        {
+          "title": "Warehouse/Manufacturing 3 opportunities",
+          "url": "https://hdsupply.jobs/us/en/c/warehousemanufacturing-jobs",
+          "location": null
+        },
+        {
+          "title": "Other Opportunities 9 opportunities",
+          "url": "https://hdsupply.jobs/us/en/c/other-opportunities-jobs",
+          "location": null
+        },
+        {
+          "title": "Sign Up",
+          "url": "https://hdsupply.jobs/us/en/jointalentcommunity?applyType=JTC",
+          "location": null
+        },
+        {
+          "title": "E-Verify Participant Poster (English & Spanish)",
+          "url": "https://pp-cdn.phenompeople.com/CareerConnectResources/prod/HDSUUS/documents/E-Verify_Participation_Poster_Eng_Es-1754504755529.pdf",
+          "location": null
+        },
+        {
+          "title": "HD Supply’s EEO Policy Statement",
+          "url": "https://pp-cdn.phenompeople.com/CareerConnectResources/prod/HDSUUS/documents/EqualEmploymentOpportunityPolicyStatement-HDS-revised1.1.20251-1754505071506.pdf",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://hdsupply.jobs/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "Browse Categories",
+          "url": "https://hdsupply.jobs/us/en/categorywidgets",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T19:03:40.213Z",
+      "note": "29 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Huntington Ingalls Industries (HII Mission Tech)",
+      "careers_url": "https://hii.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 14,
+      "jobs": [
+        {
+          "title": "Ingalls Shipbuilding Careers",
+          "url": "https://www.hii.com/careers/ingalls-shipbuilding",
+          "location": null
+        },
+        {
+          "title": "Mission Technologies Careers",
+          "url": "https://www.hii.com/careers/mission-technologies",
+          "location": null
+        },
+        {
+          "title": "Newport News Shipbuilding Careers",
+          "url": "https://www.hii.com/careers/newport-news-shipbuilding",
+          "location": null
+        },
+        {
+          "title": "Corporate Careers",
+          "url": "https://www.hii.com/careers/corporate",
+          "location": null
+        },
+        {
+          "title": "Search internal jobs",
+          "url": "https://www.hii.com/careers/internal-careers-program",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://careers.huntingtoningalls.com/search/?createNewAlert=false&q=%22Entity%3A+Ingalls+Shipbuilding%22",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://jobs.hii-tsd.com/search/?q=&sortColumn=referencedate&sortDirection=desc",
+          "location": null
+        },
+        {
+          "title": "Referral Program",
+          "url": "https://www.hii.com/careers/mt-referral-program",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://careers.huntingtoningalls.com/search/?createNewAlert=false&q=%22Entity%3A+Newport+News+Shipbuilding%22",
+          "location": null
+        },
+        {
+          "title": "Referral Program",
+          "url": "https://www.hii.com/careers/nns-referral-program",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://careers.huntingtoningalls.com/search/?createNewAlert=false&q=%22Entity%3A+HII+Corporate+Office%22",
+          "location": null
+        },
+        {
+          "title": "NNS Marine Trades Trainee Programs",
+          "url": "https://www.hii.com/careers/nns-marine-trades-trainee-programs",
+          "location": null
+        },
+        {
+          "title": "Ingalls Apprentice School",
+          "url": "https://www.hii.com/careers/ingalls-apprentice-school",
+          "location": null
+        },
+        {
+          "title": "buildyourcareer@hii-co.com",
+          "url": "mailto:buildyourcareer@hii-co.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T19:03:56.456Z",
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Johns Hopkins University",
+      "careers_url": "https://hiring.jhu.edu/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 19,
+      "jobs": [
+        {
+          "title": "Dashboard",
+          "url": "https://hiring.jhu.edu/careers/dashboard",
+          "location": null
+        },
+        {
+          "title": "Profile",
+          "url": "https://hiring.jhu.edu/careers/profile",
+          "location": null
+        },
+        {
+          "title": "Manage",
+          "url": "https://hiring.jhu.edu/careers/settings",
+          "location": null
+        },
+        {
+          "title": "Research Data Specialist (BSPH-Epidemiology)Baltimore, MD, United StatesPosted 2 days ago",
+          "url": "https://hiring.jhu.edu/careers/job/1133917388838",
+          "location": null
+        },
+        {
+          "title": "Research Technologist (School of Medicine-Pathology)Baltimore, MD, United StatesPosted 2 days ago",
+          "url": "https://hiring.jhu.edu/careers/job/1133917388842",
+          "location": null
+        },
+        {
+          "title": "Custodial Services Supervisor (Johns Hopkins Facilities & Real Estate)Baltimore, MD, United StatesPosted 2 days ago",
+          "url": "https://hiring.jhu.edu/careers/job/1133911147013",
+          "location": null
+        },
+        {
+          "title": "Clinical Nurse Manager (School of Medicina-Urology)Baltimore, MD, United StatesPosted 2 days ago",
+          "url": "https://hiring.jhu.edu/careers/job/1133917362732",
+          "location": null
+        },
+        {
+          "title": "Ophthalmic Technician (School of Medicine-Ophthalmology)Lutherville, MD, United StatesPosted 2 days ago",
+          "url": "https://hiring.jhu.edu/careers/job/1133917387281",
+          "location": null
+        },
+        {
+          "title": "Ophthalmic Technician Assistant (School of Medicine-Ophthalmology)Lutherville, MD, United StatesPosted 2 days ago",
+          "url": "https://hiring.jhu.edu/careers/job/1133917387287",
+          "location": null
+        },
+        {
+          "title": "CO Ophthalmic TechnicianBaltimore, MD, United StatesPosted 2 days ago",
+          "url": "https://hiring.jhu.edu/careers/job/1133917351964",
+          "location": null
+        },
+        {
+          "title": "Nurse Practitioner (SOM-Anesthesiology & Critical Care Medicine)Baltimore, MD, United StatesPosted 2 days ago",
+          "url": "https://hiring.jhu.edu/careers/job/1133917380121",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://hiring.jhu.edu/careers/apply?pid=1133917360956",
+          "location": null
+        },
+        {
+          "title": "Research Technologist (SOM-Department of Medicine- Infectious Diseases)Baltimore, MD, United StatesPosted 10 days ago",
+          "url": "https://hiring.jhu.edu/careers/job/1133917240347",
+          "location": null
+        },
+        {
+          "title": "Clinical Research Assistant IIBaltimore, MD, United StatesPosted 6 days ago",
+          "url": "https://hiring.jhu.edu/careers/job/1133917279801",
+          "location": null
+        },
+        {
+          "title": "Research Technologist (Department of Biomedical Engineering)Baltimore, MD, United StatesPosted a month ago",
+          "url": "https://hiring.jhu.edu/careers/job/1133916643061",
+          "location": null
+        },
+        {
+          "title": "Research Specialist II (SOM- Department of Neurology)Baltimore, MD, United StatesPosted 9 days ago",
+          "url": "https://hiring.jhu.edu/careers/job/1133917210158",
+          "location": null
+        },
+        {
+          "title": "Research Technologist (Cell Biology)Baltimore, MD, United StatesPosted 2 months ago",
+          "url": "https://hiring.jhu.edu/careers/job/1133916049067",
+          "location": null
+        },
+        {
+          "title": "Research Technologist (Institute for Cell Engineering)Baltimore, MD, United StatesPosted 4 months ago",
+          "url": "https://hiring.jhu.edu/careers/job/1133915138311",
+          "location": null
+        },
+        {
+          "title": "Research Technologist (Oncology)Baltimore, MD, United StatesPosted 4 months ago",
+          "url": "https://hiring.jhu.edu/careers/job/1133915083071",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T19:04:17.838Z",
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Houlihan Lokey",
+      "careers_url": "https://hl.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "CAMPUS AND EARLY CAREERS",
+          "url": "https://hl.wd1.myworkdayjobs.com/Campus",
+          "location": null
+        },
+        {
+          "title": "LATERAL AND EXPERIENCED",
+          "url": "https://hl.wd1.myworkdayjobs.com/Lateral",
+          "location": null
+        },
+        {
+          "title": "CORPORATE AND ADMINISTRATIVE",
+          "url": "https://hl.wd1.myworkdayjobs.com/Corporate",
+          "location": null
+        },
+        {
+          "title": "Unparalleled Early Career Opportunities - LEARN MORE ABOUT EARLY CAREER OPPORTUNITIES",
+          "url": "https://hl.com/careers/early-careers/",
+          "location": null
+        },
+        {
+          "title": "Additional Information for California Residents",
+          "url": "https://hl.com/media/yhzoeqru/ccap-limited-privacy-notice-job-applicants.pdf",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T19:04:25.198Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "HOAMCO",
+      "careers_url": "https://hoamco.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Go to our job portal.",
+          "url": "https://venturacommunitypartners.clearcompany.com/careers/portal",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T19:04:32.330Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Barclays Bank",
+      "careers_url": "https://home.barclays/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 12,
+      "jobs": [
+        {
+          "title": "Statements and policy positions",
+          "url": "https://home.barclays/our-sustainability-/sustainability-resource-hub/statements-and-policy-positions/",
+          "location": null
+        },
+        {
+          "title": "Barclays' position on the anti-defence movement",
+          "url": "https://home.barclays/how-Barclays-supports-the-defence-sector/barclays-position-on-the-anti-defence-movement/",
+          "location": null
+        },
+        {
+          "title": "Search jobs",
+          "url": "https://search.jobs.barclays/",
+          "location": null
+        },
+        {
+          "title": "The Barclays story",
+          "url": "https://search.jobs.barclays/about-us",
+          "location": null
+        },
+        {
+          "title": "Life at Barclays",
+          "url": "https://search.jobs.barclays/life-at-barclays",
+          "location": null
+        },
+        {
+          "title": "Contract roles Help us to redefine the future of finance and see where you can fit in as a Contractor at Barclays.",
+          "url": "https://barclays.talent-community.com/",
+          "location": null
+        },
+        {
+          "title": "Glasgow",
+          "url": "https://search.jobs.barclays/Glasgow",
+          "location": null
+        },
+        {
+          "title": "Northampton",
+          "url": "https://search.jobs.barclays/barclays-northampton",
+          "location": null
+        },
+        {
+          "title": "Radbroke",
+          "url": "https://search.jobs.barclays/Barclays-Manchester-Radbroke-campus",
+          "location": null
+        },
+        {
+          "title": "Prague",
+          "url": "https://search.jobs.barclays/barclays-prague",
+          "location": null
+        },
+        {
+          "title": "India",
+          "url": "https://search.jobs.barclays/barclays-india",
+          "location": null
+        },
+        {
+          "title": "Whippany",
+          "url": "https://search.jobs.barclays/whippany",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T19:04:40.419Z",
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Georgia Institute of Technology",
+      "careers_url": "https://hr.gatech.edu/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Explore Open Roles",
+          "url": "https://careers.hprod.onehcm.usg.edu/psc/careers/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?FOCUS=Applicant&SiteId=03000",
+          "location": null
+        },
+        {
+          "title": "Go To Campus Jobs Board",
+          "url": "https://career.gatech.edu/careerbuzz/",
+          "location": null
+        },
+        {
+          "title": "Read full article about Career Boosters on Georgia Tech Human Resources website",
+          "url": "https://hr.gatech.edu/careers/hr.gatech.edu/2026/01/07/career-boosters-georgia-techs-new-learning-program-empowers-professionals-to-grow/",
+          "location": null
+        },
+        {
+          "title": "Connect With Us",
+          "url": "https://linktr.ee/gatechcareers?fbclid=PAZXh0bgNhZW0CMTEAAaZC2umLuSFPRblglRhibvYHZMozImx0PvPhoYPlakiaxXpIDA76OC3B9s4_aem_ASdiFGpB3tqN-NtE5sjqHw",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T19:04:47.611Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Northwestern University",
+      "careers_url": "https://hr.northwestern.edu/careers/paths/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "Staff Positions",
+          "url": "https://hr.northwestern.edu/careers/paths/staff-positions.html",
+          "location": null
+        },
+        {
+          "title": "Temporary Staff Positions",
+          "url": "https://hr.northwestern.edu/careers/paths/temporary-positions.html",
+          "location": null
+        },
+        {
+          "title": "Events",
+          "url": "https://hr.northwestern.edu/careers/talent-acquisition/career-fair-coming-soon.html",
+          "location": null
+        },
+        {
+          "title": "Job Descriptions",
+          "url": "https://hr.northwestern.edu/compensation/job-descriptions/index.html",
+          "location": null
+        },
+        {
+          "title": "Career Path Framework",
+          "url": "https://hr.northwestern.edu/compensation/job-descriptions/career-path-framework-initiative.html",
+          "location": null
+        },
+        {
+          "title": "Career Tools",
+          "url": "https://hr.northwestern.edu/talent-development/development/career-tools/index.html",
+          "location": null
+        },
+        {
+          "title": "Job Listings for External Applicants",
+          "url": "https://careers.northwestern.edu/",
+          "location": null
+        },
+        {
+          "title": "Current Openings",
+          "url": "https://careers.northwestern.edu/psc/hrnu_er/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB&Action=U&FOCUS=Applicant&SiteId=1&",
+          "location": null
+        },
+        {
+          "title": "Available Opportunities",
+          "url": "https://myhr.northwestern.edu/psc/hr860prd/EMPLOYEE/HRMS/c/HRS_HRAM_EMP_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB&Action=U&FOCUS=Employee&SiteId=1",
+          "location": null
+        },
+        {
+          "title": "See Open Positions",
+          "url": "https://www.tgs.northwestern.edu/resources-for/postdocs/open-northwestern-positions.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T19:04:55.403Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Pennsylvania State University",
+      "careers_url": "https://hr.psu.edu/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 12,
+      "jobs": [
+        {
+          "title": "Your Career",
+          "url": "https://hr.psu.edu/current-employee/your-career",
+          "location": null
+        },
+        {
+          "title": "Onboarding",
+          "url": "https://hr.psu.edu/current-employee/your-career/onboarding",
+          "location": null
+        },
+        {
+          "title": "Compensation",
+          "url": "https://hr.psu.edu/current-employee/your-career/compensation",
+          "location": null
+        },
+        {
+          "title": "Performance Management",
+          "url": "https://hr.psu.edu/current-employee/your-career/performance-mgmnt",
+          "location": null
+        },
+        {
+          "title": "Awards & Recognition",
+          "url": "https://hr.psu.edu/current-employee/your-career/awards-recognition",
+          "location": null
+        },
+        {
+          "title": "Learning & Development",
+          "url": "https://hr.psu.edu/current-employee/your-career/learn-dev",
+          "location": null
+        },
+        {
+          "title": "Career Progression",
+          "url": "https://hr.psu.edu/current-employee/your-career/career-progression",
+          "location": null
+        },
+        {
+          "title": "Working Outside of Pennsylvania",
+          "url": "https://hr.psu.edu/current-employee/your-career/working-outside-pennsylvania",
+          "location": null
+        },
+        {
+          "title": "View Academic Positions",
+          "url": "https://psu.wd1.myworkdayjobs.com/PSU_Academic",
+          "location": null
+        },
+        {
+          "title": "View Non-Academic Positions",
+          "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff",
+          "location": null
+        },
+        {
+          "title": "Application Step-by-Step Guide",
+          "url": "https://hr.psu.edu/sites/hr/files/HowToApplyForJobsAtPennState.pdf",
+          "location": null
+        },
+        {
+          "title": "Offer Acceptance Guide",
+          "url": "https://hr.psu.edu/sites/hr/files/HowDoesCandidateAcceptJobOffer.pdf",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T19:05:06.041Z",
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "University of North Carolina at Chapel Hill",
+      "careers_url": "https://hr.unc.edu/work-at-carolina/employment-opportunities/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-13T19:05:13.806Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Urban Outfitters",
+      "careers_url": "https://hub-urbn.icims.com/jobs/search?searchRelation=keyword_all&mobile=true&needsRedirect=false",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-13T19:05:18.916Z",
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    {
+      "company": "University of Illinois Urbana-Champaign",
+      "careers_url": "https://humanresources.illinois.edu/job-seekers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Jobs",
+          "url": "https://uofitheme.illinoishumanr.web.illinois.edu/job-seekers/",
+          "location": null
+        },
+        {
+          "title": "Explore Job Postings",
+          "url": "https://www.humanresources.illinois.edu/job-seekers/find-jobs/",
+          "location": null
+        },
+        {
+          "title": "Explore Why Work at Illinois",
+          "url": "https://www.humanresources.illinois.edu/job-seekers/why-work-at-illinois/",
+          "location": null
+        },
+        {
+          "title": "Connect With Recruiters",
+          "url": "https://www.humanresources.illinois.edu/recruiting-and-career-connections/",
+          "location": null
+        },
+        {
+          "title": "Extra Help & Temporary Jobs",
+          "url": "https://www.humanresources.illinois.edu/job-seekers/extra-help/",
+          "location": null
+        },
+        {
+          "title": "Executive Level Positions",
+          "url": "https://www.humanresources.illinois.edu/job-seekers/executive-level-positions/",
+          "location": null
+        },
+        {
+          "title": "Jobs",
+          "url": "https://jobs.illinois.edu/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T19:05:24.379Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Independence Blue Cross",
+      "careers_url": "https://ibxhome.referrals.selectminds.com/externalprivate/latest-jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "Summer Intern: AHNJ Underwriting Analyst",
+          "url": "https://ibxhome.referrals.selectminds.com/externalprivate/jobs/summer-intern-ahnj-underwriting-analyst-7437",
+          "location": null
+        },
+        {
+          "title": "🔍Philadelphia, Pennsylvania",
+          "url": "https://ibxhome.referrals.selectminds.com/externalprivate/jobs/7437/other-jobs-matching/location-only",
+          "location": null
+        },
+        {
+          "title": "Summer Intern: Client Setup Analyst",
+          "url": "https://ibxhome.referrals.selectminds.com/externalprivate/jobs/summer-intern-client-setup-analyst-7435",
+          "location": null
+        },
+        {
+          "title": "🔍Philadelphia, Pennsylvania",
+          "url": "https://ibxhome.referrals.selectminds.com/externalprivate/jobs/7435/other-jobs-matching/location-only",
+          "location": null
+        },
+        {
+          "title": "Associate Sales Executive -Medicare",
+          "url": "https://ibxhome.referrals.selectminds.com/externalprivate/jobs/associate-sales-executive-medicare-7433",
+          "location": null
+        },
+        {
+          "title": "🔍Philadelphia, Pennsylvania",
+          "url": "https://ibxhome.referrals.selectminds.com/externalprivate/jobs/7433/other-jobs-matching/location-only",
+          "location": null
+        },
+        {
+          "title": "Go to Profile",
+          "url": "https://ibxhome.taleo.net/careersection/ex6/profile.ftl?lang=en",
+          "location": null
+        },
+        {
+          "title": "Current Associates",
+          "url": "https://ibxhome.taleo.net/careersection/ex6/mysubmissions.ftl?lang=en",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T19:05:31.781Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Iconectiv LLC",
+      "careers_url": "https://iconectiv.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "careers@iconectiv.com",
+          "url": "mailto:careers@iconectiv.com",
+          "location": null
+        },
+        {
+          "title": "View full description",
+          "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7cf2fb51-6207-4e4f-bc51-66e9507c846b&ccId=19000101_000001&source=CC2&lang=en_US&&selectedMenuKey=CurrentOpenings&jobId=569677",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T19:05:39.044Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "InfoStride, Inc.",
+      "careers_url": "https://infostride.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-13T19:05:45.951Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Ingles Markets",
+      "careers_url": "https://inglescareers.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "View All Jobs",
+          "url": "https://jobs.inglescareers.com/go/All-Jobs/8949700/",
+          "location": null
+        },
+        {
+          "title": "Follow us on Instagram",
+          "url": "https://www.instagram.com/inglescareers",
+          "location": null
+        },
+        {
+          "title": "Visit our Facebook page",
+          "url": "https://www.facebook.com/inglescareers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T19:06:01.180Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Innowise",
+      "careers_url": "https://innowise.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-13T19:06:08.748Z",
+      "note": "bot-guard: block wording found on page"
+    },
+    {
+      "company": "Inspired Flight Technologies",
+      "careers_url": "https://inspiredflight.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "jobs@inspiredflight.com",
+          "url": "mailto:jobs@inspiredflight.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T19:06:13.976Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Instacart",
+      "careers_url": "https://instacart.careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Open Roles",
+          "url": "https://www.instacart.careers/current-openings",
+          "location": null
+        },
+        {
+          "title": "Privacy Policy",
+          "url": "https://www.instacart.careers/job-applicant-privacy-notice",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T19:06:21.040Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Victory Capital",
+      "careers_url": "https://investor.vcm.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "View Open Jobs - opens in a new tab",
+          "url": "https://recruiting.ultipro.com/VIC1003/JobBoard/11134378-1d50-0a15-afaf-715c22796301",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T19:06:28.013Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}
