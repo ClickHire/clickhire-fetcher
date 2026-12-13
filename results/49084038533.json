@@ -1,0 +1,2297 @@
+{
+  "summary": {
+    "run_id": "49084038533",
+    "run_at": "2026-12-13T07:56:32.876Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 22,
+    "needs_review": 3,
+    "failed": 0,
+    "raw_found": 398,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 2188
+  },
+  "results": [
+    {
+      "company": "CCMC",
+      "careers_url": "https://ccmcnet.hrmdirect.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 11,
+      "jobs": [
+        {
+          "title": "Resident Services Administrator",
+          "url": "https://apply.clearcompany.com/ccmcnet?noheader=False&jobId=36716995-3985-80cc-fec0-7753299c48c6",
+          "location": null
+        },
+        {
+          "title": "Community Manager",
+          "url": "https://apply.clearcompany.com/ccmcnet?noheader=False&jobId=f43b1961-3c1f-1875-41c9-25f5c4e17561",
+          "location": null
+        },
+        {
+          "title": "Community Standards Coordinator",
+          "url": "https://apply.clearcompany.com/ccmcnet?noheader=False&jobId=8ad4c773-0e80-59b5-31e1-ef1a666f3c64",
+          "location": null
+        },
+        {
+          "title": "Community Standards Coordinator",
+          "url": "https://apply.clearcompany.com/ccmcnet?noheader=False&jobId=7feccc61-e7e7-acf6-7ecc-0c6cae297718",
+          "location": null
+        },
+        {
+          "title": "Resident Experience Coordinator",
+          "url": "https://apply.clearcompany.com/ccmcnet?noheader=False&jobId=eefd393f-3a32-9b28-7229-c5481121a35c",
+          "location": null
+        },
+        {
+          "title": "Design Review Coordinator",
+          "url": "https://apply.clearcompany.com/ccmcnet?noheader=False&jobId=0725747a-b453-ff8c-b3b6-4c7bbae4bfb7",
+          "location": null
+        },
+        {
+          "title": "Compliance Coordinator",
+          "url": "https://apply.clearcompany.com/ccmcnet?noheader=False&jobId=4760b6ab-c439-acef-65dd-fd65d83c425c",
+          "location": null
+        },
+        {
+          "title": "Executive Director",
+          "url": "https://apply.clearcompany.com/ccmcnet?noheader=False&jobId=77119187-1868-6f55-1c65-65e71ad69490",
+          "location": null
+        },
+        {
+          "title": "Community Manager",
+          "url": "https://apply.clearcompany.com/ccmcnet?noheader=False&jobId=73274bc7-f9c9-9c72-4218-6354d36d07d7",
+          "location": null
+        },
+        {
+          "title": "Member Services Assistant",
+          "url": "https://apply.clearcompany.com/ccmcnet?noheader=False&jobId=c97d3cea-cbbf-1f20-dedf-a55b5c19f719",
+          "location": null
+        },
+        {
+          "title": "Go to our job portal.",
+          "url": "https://venturacommunitypartners.clearcompany.com/careers/portal",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T07:53:03.754Z",
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Changent",
+      "careers_url": "https://changent.org/who-we-are/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "post a job here",
+          "url": "https://changent.org/submit-a-job/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T07:53:10.548Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "ClickHouse",
+      "careers_url": "https://clickhouse.com/company/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 120,
+      "jobs": [
+        {
+          "title": "Langfuse - Senior Product Designer",
+          "url": "https://jobs.ashbyhq.com/clickhouse/2d3f9ad1-4471-4bf6-a13f-8a5636cacbc2",
+          "location": null
+        },
+        {
+          "title": "Training Operations Specialist - EMEA",
+          "url": "https://jobs.ashbyhq.com/clickhouse/4189ca97-c383-4d3a-af52-be7f2bfd2137",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer - Integrations - AI/ML",
+          "url": "https://jobs.ashbyhq.com/clickhouse/863956bc-9a2e-4531-ba9e-45c409e4f1ca",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer - Integrations - AI/ML",
+          "url": "https://jobs.ashbyhq.com/clickhouse/b66b5501-17ca-4887-878b-c3c5a7273142",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer - Integrations - AI/ML",
+          "url": "https://jobs.ashbyhq.com/clickhouse/7fb1aca5-b7d2-463b-aac0-28b75cfbec7d",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer - Integrations - AI/ML",
+          "url": "https://jobs.ashbyhq.com/clickhouse/bf41aec7-162d-4e97-bcbe-44e4febb877e",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer - Integrations - AI/ML",
+          "url": "https://jobs.ashbyhq.com/clickhouse/4590946c-3e3c-4ce9-9d59-dbe41b0503b8",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer (Typescript / Front-end) - AI/ML",
+          "url": "https://jobs.ashbyhq.com/clickhouse/1c633f41-6c9f-46a2-87fa-25f846cd54ef",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer (Typescript / Front-end) - AI/ML",
+          "url": "https://jobs.ashbyhq.com/clickhouse/0d26ad9b-ff73-49e3-80a0-5886b7bab172",
+          "location": null
+        },
+        {
+          "title": "Langfuse - Senior Product Engineer (Remote)",
+          "url": "https://jobs.ashbyhq.com/clickhouse/e1a83e12-d19b-40e8-b946-18d5a88b8f1c",
+          "location": null
+        },
+        {
+          "title": "Langfuse - Senior Backend Engineer (Remote)",
+          "url": "https://jobs.ashbyhq.com/clickhouse/9fbe839e-6ccf-436d-8d83-7a0b3481bfc8",
+          "location": null
+        },
+        {
+          "title": "Director of Product, ClickHouse Cloud",
+          "url": "https://jobs.ashbyhq.com/clickhouse/c06d1e07-e6e9-4129-9f0c-093f7ebd56b2",
+          "location": null
+        },
+        {
+          "title": "Full Stack Software Engineer - Billing Team",
+          "url": "https://jobs.ashbyhq.com/clickhouse/447d74c7-22bd-47e4-ae67-db5035ca6592",
+          "location": null
+        },
+        {
+          "title": "QA Engineer - Core Database (remote)",
+          "url": "https://jobs.ashbyhq.com/clickhouse/cbbb4347-341f-4100-8241-2d317ae7effe",
+          "location": null
+        },
+        {
+          "title": "QA Engineer - Core Database (remote)",
+          "url": "https://jobs.ashbyhq.com/clickhouse/3bdf2378-11ae-4406-aa8a-60c18bd2a386",
+          "location": null
+        },
+        {
+          "title": "QA Engineer - Core Database (remote)",
+          "url": "https://jobs.ashbyhq.com/clickhouse/d4f2f359-428b-40bf-9eba-46a2ff4b267c",
+          "location": null
+        },
+        {
+          "title": "QA Engineer - Core Database (remote)",
+          "url": "https://jobs.ashbyhq.com/clickhouse/dabecba2-7464-4fee-ac62-ead8df2c49d4",
+          "location": null
+        },
+        {
+          "title": "QA Engineer - Core Database (remote)",
+          "url": "https://jobs.ashbyhq.com/clickhouse/9d3e1529-5164-4fb1-b73a-b1b772bb890c",
+          "location": null
+        },
+        {
+          "title": "Principal Product Manager, Security",
+          "url": "https://jobs.ashbyhq.com/clickhouse/e294a839-0c55-4fc1-8208-0c1df496fd00",
+          "location": null
+        },
+        {
+          "title": "QA Engineer - Core Database (remote)",
+          "url": "https://jobs.ashbyhq.com/clickhouse/de617ed2-7ce7-4e2c-bfad-bb4d811e5e8b",
+          "location": null
+        },
+        {
+          "title": "Principal Product Manager - ClickHouse Cloud",
+          "url": "https://jobs.ashbyhq.com/clickhouse/0b37e462-04ce-43c9-b5e1-1f65e279fc05",
+          "location": null
+        },
+        {
+          "title": "Principal Product Manager - ClickHouse Cloud",
+          "url": "https://jobs.ashbyhq.com/clickhouse/b8abb814-8505-435a-9c08-f2b5593ae134",
+          "location": null
+        },
+        {
+          "title": "Senior Infrastructure Engineer - Postgres",
+          "url": "https://jobs.ashbyhq.com/clickhouse/cad55156-d34b-4071-9c0f-c730a1d09d55",
+          "location": null
+        },
+        {
+          "title": "Senior Full Stack Engineer - ClickStack",
+          "url": "https://jobs.ashbyhq.com/clickhouse/00d30b77-5f95-4ae3-be98-b1c8319bcdce",
+          "location": null
+        },
+        {
+          "title": "Core Software Engineer (C++) - Remote",
+          "url": "https://jobs.ashbyhq.com/clickhouse/eb0f2127-9dd0-4a3b-8f7d-f0d4f728312c",
+          "location": null
+        },
+        {
+          "title": "Core Software Engineer (C++) - Remote",
+          "url": "https://jobs.ashbyhq.com/clickhouse/368bda6e-28bf-43ff-b2ec-3e3a6ad66a8d",
+          "location": null
+        },
+        {
+          "title": "Core Software Engineer (C++) - Remote",
+          "url": "https://jobs.ashbyhq.com/clickhouse/20545015-18e8-4dc4-a779-0cc1d669c17c",
+          "location": null
+        },
+        {
+          "title": "Senior Cloud Performance Engineer",
+          "url": "https://jobs.ashbyhq.com/clickhouse/a7182394-b016-4681-8e76-e71ad22cbe02",
+          "location": null
+        },
+        {
+          "title": "Senior Cloud Performance Engineer",
+          "url": "https://jobs.ashbyhq.com/clickhouse/9a571673-6f44-430e-b3ab-aaec64f64e3c",
+          "location": null
+        },
+        {
+          "title": "Senior Cloud Performance Engineer",
+          "url": "https://jobs.ashbyhq.com/clickhouse/94996a25-9e50-455e-beda-3f3cdbf16a99",
+          "location": null
+        },
+        {
+          "title": "Senior Cloud Performance Engineer",
+          "url": "https://jobs.ashbyhq.com/clickhouse/9a1a6474-87ca-4b19-bf3f-7f52dcfcc6af",
+          "location": null
+        },
+        {
+          "title": "Technical Account Manager Architect - Singapore",
+          "url": "https://jobs.ashbyhq.com/clickhouse/5012ea5c-05e5-4733-ab32-d1d2b979b716",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer - Cloud Infrastructure - (US Remote)",
+          "url": "https://jobs.ashbyhq.com/clickhouse/caf49f06-ed35-4637-9372-f4df114e852f",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer - Cloud Infrastructure",
+          "url": "https://jobs.ashbyhq.com/clickhouse/77bd10be-b4f0-4ca7-8e64-403be164a0da",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer - Cloud Infrastructure - (Canada Remote)",
+          "url": "https://jobs.ashbyhq.com/clickhouse/2fdde21b-48de-419f-96e6-b0016c7133e1",
+          "location": null
+        },
+        {
+          "title": "Senior Backend Engineer - ClickStack",
+          "url": "https://jobs.ashbyhq.com/clickhouse/3504db6e-e54e-4066-ac66-7ce65b7b2274",
+          "location": null
+        },
+        {
+          "title": "Principal Software Engineer - Postgres",
+          "url": "https://jobs.ashbyhq.com/clickhouse/a11e0267-85fb-4eaa-920b-849edbb5b625",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive - New England",
+          "url": "https://jobs.ashbyhq.com/clickhouse/6c29a351-b02c-4134-8bab-bf7dbbf9d07f",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer - Postgres",
+          "url": "https://jobs.ashbyhq.com/clickhouse/b196cca6-6cb3-4019-8d0f-1eaa7850bc07",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer (Typescript / Front-end) - AI/ML",
+          "url": "https://jobs.ashbyhq.com/clickhouse/999e3811-e002-49f8-88b0-2d418b16cc80",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer (Typescript / Front-end) - AI/ML",
+          "url": "https://jobs.ashbyhq.com/clickhouse/33313f14-1a98-4cd1-8baa-edb818316e2b",
+          "location": null
+        },
+        {
+          "title": "Database Reliability Engineer - Core Team",
+          "url": "https://jobs.ashbyhq.com/clickhouse/c3617664-a679-406a-8fd5-71d51a407243",
+          "location": null
+        },
+        {
+          "title": "Database Reliability Engineer - Core Team",
+          "url": "https://jobs.ashbyhq.com/clickhouse/2ce901c2-5f8f-412f-b150-0f1701093cde",
+          "location": null
+        },
+        {
+          "title": "Database Reliability Engineer - Core Team",
+          "url": "https://jobs.ashbyhq.com/clickhouse/fd1e8b68-744d-480b-b38c-42ee999ecc6e",
+          "location": null
+        },
+        {
+          "title": "Database Reliability Engineer - Core Team",
+          "url": "https://jobs.ashbyhq.com/clickhouse/b10f5461-a5c0-4e5f-a8a1-7b705a92153d",
+          "location": null
+        },
+        {
+          "title": "Database Reliability Engineer - Core Team",
+          "url": "https://jobs.ashbyhq.com/clickhouse/12eb05d0-98a6-46e2-a100-b637f534849c",
+          "location": null
+        },
+        {
+          "title": "Product Marketing Engineer",
+          "url": "https://jobs.ashbyhq.com/clickhouse/96178d88-9e95-4919-8eca-330b94dd4954",
+          "location": null
+        },
+        {
+          "title": "Product Marketing Engineer",
+          "url": "https://jobs.ashbyhq.com/clickhouse/b2df834b-fff8-46fa-80a3-f5ad7e7e0b96",
+          "location": null
+        },
+        {
+          "title": "Senior Consulting Engineer - India",
+          "url": "https://jobs.ashbyhq.com/clickhouse/c3a55a5b-479c-409c-b5c5-8e0eec6b25f2",
+          "location": null
+        },
+        {
+          "title": "Cloud Security Engineer - EMEA",
+          "url": "https://jobs.ashbyhq.com/clickhouse/a1159cde-3628-4b5e-aa4b-7b9e73f1dafc",
+          "location": null
+        },
+        {
+          "title": "Strategic Account Executive - Financial Services",
+          "url": "https://jobs.ashbyhq.com/clickhouse/87be5888-afac-4871-93e5-c1444db52afb",
+          "location": null
+        },
+        {
+          "title": "Senior Consulting Engineer - Singapore",
+          "url": "https://jobs.ashbyhq.com/clickhouse/e4b96bc5-fdd1-477a-908d-815bf03dce0a",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer (Backend) - AI/ML",
+          "url": "https://jobs.ashbyhq.com/clickhouse/84b6515f-6afb-4503-b73c-3dcc1bc17cb4",
+          "location": null
+        },
+        {
+          "title": "Product Marketing, Postgres",
+          "url": "https://jobs.ashbyhq.com/clickhouse/e30864bd-e36d-483f-8de2-a95d4aa3db26",
+          "location": null
+        },
+        {
+          "title": "Product Marketing, Postgres",
+          "url": "https://jobs.ashbyhq.com/clickhouse/dae8ec41-213e-41d8-9ba6-edff9778934f",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer (Backend) - AI/ML",
+          "url": "https://jobs.ashbyhq.com/clickhouse/c4bb5a89-45de-4761-8d19-f8207faf49ea",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, Identity & Authorization Platform - EMEA",
+          "url": "https://jobs.ashbyhq.com/clickhouse/4dc25e4c-6710-4b47-aedc-7caa260f043a",
+          "location": null
+        },
+        {
+          "title": "Senior Cloud Engineer - Product Metrics",
+          "url": "https://jobs.ashbyhq.com/clickhouse/80ce3e2e-bc01-403c-b836-043d1302feff",
+          "location": null
+        },
+        {
+          "title": "Senior Site Reliability Engineer- (APJ-Remote)",
+          "url": "https://jobs.ashbyhq.com/clickhouse/586876a1-0847-4652-b799-1680eb2ef880",
+          "location": null
+        },
+        {
+          "title": "Senior Cloud Engineer - Product Metrics (EMEA Remote)",
+          "url": "https://jobs.ashbyhq.com/clickhouse/b2ac526a-4dd3-4a32-83cb-9bfe41189632",
+          "location": null
+        },
+        {
+          "title": "Langfuse - Product Manager",
+          "url": "https://jobs.ashbyhq.com/clickhouse/adf52ecd-e075-4a65-89b9-d129960b67f5",
+          "location": null
+        },
+        {
+          "title": "Solutions Architect - Mexico",
+          "url": "https://jobs.ashbyhq.com/clickhouse/298a4b50-3d69-41f4-98e0-1d8dcdb0ffa2",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer - Cloud Partner Integrations",
+          "url": "https://jobs.ashbyhq.com/clickhouse/bdb81a3b-dd72-4785-a908-9fd394025f73",
+          "location": null
+        },
+        {
+          "title": "Principal Database Performance Engineer - Core Engineering (C++)",
+          "url": "https://jobs.ashbyhq.com/clickhouse/54bbf446-8b59-419d-b52e-035ed06fa645",
+          "location": null
+        },
+        {
+          "title": "Senior Cloud Data Infrastructure Engineer (US Remote)",
+          "url": "https://jobs.ashbyhq.com/clickhouse/9e205698-0e50-42e5-8783-a79a7ff7efaa",
+          "location": null
+        },
+        {
+          "title": "Senior Cloud Software Engineer - Observability Platform",
+          "url": "https://jobs.ashbyhq.com/clickhouse/e863d643-244a-422a-b750-292e0a0d555f",
+          "location": null
+        },
+        {
+          "title": "Offensive Security Engineer - EMEA",
+          "url": "https://jobs.ashbyhq.com/clickhouse/75561c67-9c76-4f45-b1a3-70848470bd1e",
+          "location": null
+        },
+        {
+          "title": "Data Platform Engineer",
+          "url": "https://jobs.ashbyhq.com/clickhouse/6d2d05da-c1f4-4ff6-9d02-a30306940857",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive - Minnesota",
+          "url": "https://jobs.ashbyhq.com/clickhouse/cdca3956-daa8-4d45-a5ea-c599924b7e2f",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive - Nordics (Sweden or Denmark)",
+          "url": "https://jobs.ashbyhq.com/clickhouse/874ab976-6e27-4d89-9e16-8ae452bbaaac",
+          "location": null
+        },
+        {
+          "title": "Senior Consulting Engineer - Australia",
+          "url": "https://jobs.ashbyhq.com/clickhouse/d277e904-27cb-486b-b226-f13584803774",
+          "location": null
+        },
+        {
+          "title": "Senior Consulting Engineer - AMER",
+          "url": "https://jobs.ashbyhq.com/clickhouse/acaa223a-663e-445f-85f7-a5a4eb7f4f05",
+          "location": null
+        },
+        {
+          "title": "Technical Account Manager Architect - India",
+          "url": "https://jobs.ashbyhq.com/clickhouse/68a6a77c-f289-474f-987c-42bea4faca40",
+          "location": null
+        },
+        {
+          "title": "Director of Product Management, Security",
+          "url": "https://jobs.ashbyhq.com/clickhouse/92e03020-45c8-4585-b308-2b9a856b91a2",
+          "location": null
+        },
+        {
+          "title": "AI Operations Engineer - NAMER",
+          "url": "https://jobs.ashbyhq.com/clickhouse/e0a5ee0f-44b9-4b96-8504-b576cc843966",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive - Delhi",
+          "url": "https://jobs.ashbyhq.com/clickhouse/f038a7b6-2329-4d27-aeca-7c93fdb043c8",
+          "location": null
+        },
+        {
+          "title": "Solutions Architect - Pacific Northwest",
+          "url": "https://jobs.ashbyhq.com/clickhouse/58e30f20-26a9-4940-bd56-f2021d3ae91d",
+          "location": null
+        },
+        {
+          "title": "Senior AI Product Engineer - ClickStack",
+          "url": "https://jobs.ashbyhq.com/clickhouse/03b2433e-6a7b-4f79-a75e-c7371365d527",
+          "location": null
+        },
+        {
+          "title": "Solutions Architect - Netherlands",
+          "url": "https://jobs.ashbyhq.com/clickhouse/d10194a8-a919-49ec-8beb-b2f13e5098dd",
+          "location": null
+        },
+        {
+          "title": "Incident Response Security Engineer",
+          "url": "https://jobs.ashbyhq.com/clickhouse/11642227-5e2f-493c-8473-865e893d1d84",
+          "location": null
+        },
+        {
+          "title": "Langfuse - Senior Product Engineer, Integrations",
+          "url": "https://jobs.ashbyhq.com/clickhouse/2344ae13-045c-4513-ad01-94189029c46e",
+          "location": null
+        },
+        {
+          "title": "Langfuse - Senior Backend Engineer",
+          "url": "https://jobs.ashbyhq.com/clickhouse/31500bec-b690-4795-b4d6-0dce06a4c180",
+          "location": null
+        },
+        {
+          "title": "Langfuse - DevRel Engineer, Events & Community (EMEA)",
+          "url": "https://jobs.ashbyhq.com/clickhouse/62e56a74-e1a8-4cbd-8314-a6f9788a4dd2",
+          "location": null
+        },
+        {
+          "title": "Langfuse - Senior Cloud Infra Engineer",
+          "url": "https://jobs.ashbyhq.com/clickhouse/cf36e6db-3939-4ff0-8bcf-a3bb200d9e46",
+          "location": null
+        },
+        {
+          "title": "Langfuse - Senior Product Engineer",
+          "url": "https://jobs.ashbyhq.com/clickhouse/0087feaa-a275-427d-bf4a-14a508708687",
+          "location": null
+        },
+        {
+          "title": "Langfuse - Senior Software Engineer, SDK",
+          "url": "https://jobs.ashbyhq.com/clickhouse/870b82b7-6550-45b4-90a3-4019226b0470",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer - ClickHouse Private (Remote)",
+          "url": "https://jobs.ashbyhq.com/clickhouse/0783beef-b3db-4396-918a-cd8cc7758fde",
+          "location": null
+        },
+        {
+          "title": "Senior Instructor - AMER",
+          "url": "https://jobs.ashbyhq.com/clickhouse/f4a68601-c202-42fe-ab4d-3e7be7ec437e",
+          "location": null
+        },
+        {
+          "title": "Director, People Systems",
+          "url": "https://jobs.ashbyhq.com/clickhouse/e747f432-d6c9-45de-a216-59b030a1d6df",
+          "location": null
+        },
+        {
+          "title": "Sr. Frontend Software Engineer - Console Experience",
+          "url": "https://jobs.ashbyhq.com/clickhouse/da6f6da1-eabf-4647-ab1c-6e138b14a6fe",
+          "location": null
+        },
+        {
+          "title": "Enterprise Solutions Architect-Greater China Region",
+          "url": "https://jobs.ashbyhq.com/clickhouse/b1d83314-030f-4335-88d6-8f440ee0039d",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager, Postgres",
+          "url": "https://jobs.ashbyhq.com/clickhouse/c832d609-ec6c-4f0f-8808-269e804846b6",
+          "location": null
+        },
+        {
+          "title": "Principal Product Manager - AI/ML",
+          "url": "https://jobs.ashbyhq.com/clickhouse/9758b742-f787-47ff-8f42-c0402c5cc64f",
+          "location": null
+        },
+        {
+          "title": "Principal Product Manager - AI/ML",
+          "url": "https://jobs.ashbyhq.com/clickhouse/27ef5c5a-d73d-4320-9ab4-bd86044ff9a3",
+          "location": null
+        },
+        {
+          "title": "Senior Site Reliability Engineer - (US-Remote)",
+          "url": "https://jobs.ashbyhq.com/clickhouse/6b2709a0-ee6b-481a-b72c-87a669acd055",
+          "location": null
+        },
+        {
+          "title": "Release Engineer - Data Plane Internal Tooling and Productivity",
+          "url": "https://jobs.ashbyhq.com/clickhouse/a68db3e5-0ec3-472a-8597-8586f40d43a5",
+          "location": null
+        },
+        {
+          "title": "Release Engineer - Data Plane Internal Tooling and Productivity",
+          "url": "https://jobs.ashbyhq.com/clickhouse/095fdff6-c00e-4635-92a6-fa3ec99288d5",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer (Backend) - AI/ML",
+          "url": "https://jobs.ashbyhq.com/clickhouse/73b9f159-1493-40d1-a61c-555fd6faa76e",
+          "location": null
+        },
+        {
+          "title": "Full Stack Software Engineer - SQL Console",
+          "url": "https://jobs.ashbyhq.com/clickhouse/1176ec78-e10d-4acd-8af8-47406af929ee",
+          "location": null
+        },
+        {
+          "title": "Principal Product Manager, Partner Integrations",
+          "url": "https://jobs.ashbyhq.com/clickhouse/e608cde7-ebe3-4fd0-83d3-74da3e20663e",
+          "location": null
+        },
+        {
+          "title": "Technical Account Manager Architect - Japan",
+          "url": "https://jobs.ashbyhq.com/clickhouse/1965ac6c-c160-4476-95e0-84c82a926dc9",
+          "location": null
+        },
+        {
+          "title": "テクニカルアカウントマネージャー アーキテクト - 日本",
+          "url": "https://jobs.ashbyhq.com/clickhouse/b69a9efb-c309-47b9-b787-8e975c40a1e3",
+          "location": null
+        },
+        {
+          "title": "Senior Backend Engineer - ClickPipes Platform",
+          "url": "https://jobs.ashbyhq.com/clickhouse/e6ea501b-70dc-4d50-8e53-68ec87139b6d",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer (Backend) - AI/ML",
+          "url": "https://jobs.ashbyhq.com/clickhouse/af27c13b-e61a-4c56-8c63-a12037c4465f",
+          "location": null
+        },
+        {
+          "title": "Senior Full Stack Software Engineer - Postgres",
+          "url": "https://jobs.ashbyhq.com/clickhouse/8d7ef0a5-5a0a-4598-b39d-c4c0ac011547",
+          "location": null
+        },
+        {
+          "title": "Principal Product Manager, Billing & Marketplaces",
+          "url": "https://jobs.ashbyhq.com/clickhouse/66b11644-d1d7-4cbb-9351-194b81ad34aa",
+          "location": null
+        },
+        {
+          "title": "Principal Product Manager, Billing & Marketplaces",
+          "url": "https://jobs.ashbyhq.com/clickhouse/dab5bb2b-db63-49b4-b839-684dc4743675",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager - Control Plane Platform Engineer",
+          "url": "https://jobs.ashbyhq.com/clickhouse/aefd66e4-d812-48b3-a9f6-160e19882136",
+          "location": null
+        },
+        {
+          "title": "Principal, Technical GTM Enablement",
+          "url": "https://jobs.ashbyhq.com/clickhouse/118ccca5-be8b-46da-91f7-efeaa691a555",
+          "location": null
+        },
+        {
+          "title": "Enterprise Solutions Architect-Sydney",
+          "url": "https://jobs.ashbyhq.com/clickhouse/6e469104-0a1c-454e-848c-ce0f6eedcafe",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive - Philadelphia",
+          "url": "https://jobs.ashbyhq.com/clickhouse/fe7a2a60-f8cf-4b46-8c15-1b29364eadf5",
+          "location": null
+        },
+        {
+          "title": "Senior Technical Customer Support Engineer - Singapore",
+          "url": "https://jobs.ashbyhq.com/clickhouse/b14a26ad-26e6-4d8b-be1a-b00517da3b41",
+          "location": null
+        },
+        {
+          "title": "Regional Vice President, Spanish-Speaking Latin America",
+          "url": "https://jobs.ashbyhq.com/clickhouse/80791932-d554-4b66-8999-c6ad2ec1dd01",
+          "location": null
+        },
+        {
+          "title": "Senior Cloud Engineer - Product Metrics (Remote)",
+          "url": "https://jobs.ashbyhq.com/clickhouse/57c9aa0c-ffca-4759-9bfd-878ce7a7ea8e",
+          "location": null
+        },
+        {
+          "title": "Senior Site Reliability Engineer - (Canada-Remote)",
+          "url": "https://jobs.ashbyhq.com/clickhouse/d1339d58-daaf-4ac6-9c48-87b0361be11d",
+          "location": null
+        },
+        {
+          "title": "シニア テクニカルサポートエンジニア — 日本（リモート、東京への出張あり）",
+          "url": "https://jobs.ashbyhq.com/clickhouse/a3a9cebb-e3ee-4eb0-80e8-dfaca76b9948",
+          "location": null
+        },
+        {
+          "title": "Senior Technical Support Engineer - Japan",
+          "url": "https://jobs.ashbyhq.com/clickhouse/dff279b0-4b9d-4aad-b2bf-9385dbeedd8a",
+          "location": null
+        },
+        {
+          "title": "Research Intern, ClickHouse Labs",
+          "url": "https://jobs.ashbyhq.com/clickhouse/558c0c16-5fde-407a-966b-7a2255d3531b",
+          "location": null
+        },
+        {
+          "title": "Senior Forward Deployed Engineer - Japan",
+          "url": "https://jobs.ashbyhq.com/clickhouse/c90e381e-b407-42c7-ae1b-6d2af457ced9",
+          "location": null
+        },
+        {
+          "title": "Database Research Scientist",
+          "url": "https://jobs.ashbyhq.com/clickhouse/962f45f3-d8d3-4073-add2-af763f7c3ffb",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T07:53:18.743Z",
+      "note": "120 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Sutter Health",
+      "careers_url": "https://cliniciancareers.sutterhealth.org",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 22,
+      "jobs": [
+        {
+          "title": "Inclusion and Belonging (opens in new window/tab)",
+          "url": "https://jobs.sutterhealth.org/us/en/inclusion-and-belonging",
+          "location": null
+        },
+        {
+          "title": "Physicians",
+          "url": "https://cliniciancareers.sutterhealth.org/physician-jobs",
+          "location": null
+        },
+        {
+          "title": "APCs",
+          "url": "https://cliniciancareers.sutterhealth.org/apc-jobs",
+          "location": null
+        },
+        {
+          "title": "Administrative",
+          "url": "https://cliniciancareers.sutterhealth.org/administrative-jobs",
+          "location": null
+        },
+        {
+          "title": "Saved Jobs",
+          "url": "https://cliniciancareers.sutterhealth.org/saved-jobs",
+          "location": null
+        },
+        {
+          "title": "Candidate Login (opens in new window/tab)",
+          "url": "https://physicianjobs-sutterhealth.icims.com/jobs/intro?mobile=false&width=1896&height=500&bga=true&needsRedirect=false&jan1offset=-480&jun1offset=-420",
+          "location": null
+        },
+        {
+          "title": "Primary Care",
+          "url": "https://cliniciancareers.sutterhealth.org/primary-care-jobs",
+          "location": null
+        },
+        {
+          "title": "OBGYN",
+          "url": "https://cliniciancareers.sutterhealth.org/obgyn-jobs",
+          "location": null
+        },
+        {
+          "title": "Neurology",
+          "url": "https://cliniciancareers.sutterhealth.org/neurology-jobs",
+          "location": null
+        },
+        {
+          "title": "Radiology",
+          "url": "https://cliniciancareers.sutterhealth.org/radiology-jobs",
+          "location": null
+        },
+        {
+          "title": "Anesthesiology",
+          "url": "https://cliniciancareers.sutterhealth.org/anesthesiology-jobs",
+          "location": null
+        },
+        {
+          "title": "Behavioral Health",
+          "url": "https://cliniciancareers.sutterhealth.org/behavioral-health-jobs",
+          "location": null
+        },
+        {
+          "title": "Central Coast Jobs",
+          "url": "https://cliniciancareers.sutterhealth.org/central-coast-jobs",
+          "location": null
+        },
+        {
+          "title": "Central Valley Jobs",
+          "url": "https://cliniciancareers.sutterhealth.org/central-valley-jobs",
+          "location": null
+        },
+        {
+          "title": "East Bay Jobs",
+          "url": "https://cliniciancareers.sutterhealth.org/east-bay-jobs",
+          "location": null
+        },
+        {
+          "title": "North Bay Jobs",
+          "url": "https://cliniciancareers.sutterhealth.org/north-bay-jobs",
+          "location": null
+        },
+        {
+          "title": "Northern California Jobs",
+          "url": "https://cliniciancareers.sutterhealth.org/northern-ca-jobs",
+          "location": null
+        },
+        {
+          "title": "Peninsula/South Bay Jobs",
+          "url": "https://cliniciancareers.sutterhealth.org/peninsula-south-bay-jobs",
+          "location": null
+        },
+        {
+          "title": "Greater Sacramento Jobs",
+          "url": "https://cliniciancareers.sutterhealth.org/sacramento-jobs",
+          "location": null
+        },
+        {
+          "title": "San Francisco Jobs",
+          "url": "https://cliniciancareers.sutterhealth.org/san-francisco-jobs",
+          "location": null
+        },
+        {
+          "title": "Upcoming Events (link opens in new window)",
+          "url": "https://jobs.sutterhealth.org/us/en/events",
+          "location": null
+        },
+        {
+          "title": "Other Sutter Health Opportunities",
+          "url": "https://jobs.sutterhealth.org/us/en",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T07:53:43.671Z",
+      "note": "22 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Cloudinary",
+      "careers_url": "https://cloudinary.com/careers/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 12,
+      "jobs": [
+        {
+          "title": "Account Manager - (Digital Accounts EMEA)LondonGo-To-Market (GTM)Full-time->",
+          "url": "https://cloudinary.com/careers/jobs/london/account-manager---digital-accounts-emea/",
+          "location": null
+        },
+        {
+          "title": "Account Manager - (Digital Accounts EMEA)IsraelGo-To-Market (GTM)Full-time->",
+          "url": "https://cloudinary.com/careers/jobs/israel/account-manager---digital-accounts-emea/",
+          "location": null
+        },
+        {
+          "title": "Customer Success Manager, Enterprise AccountsIsraelCustomer SuccessFull-time->",
+          "url": "https://cloudinary.com/careers/jobs/israel/customer-success-manager-enterprise-accounts/",
+          "location": null
+        },
+        {
+          "title": "Director of Digital MarketingUnited StatesMarketingFull-time->",
+          "url": "https://cloudinary.com/careers/jobs/united-states/director-of-digital-marketing/",
+          "location": null
+        },
+        {
+          "title": "Growth Marketing ManagerUnited StatesMarketingFull-time->",
+          "url": "https://cloudinary.com/careers/jobs/united-states/growth-marketing-manager/",
+          "location": null
+        },
+        {
+          "title": "Head of MISIsraelCTOFull-time->",
+          "url": "https://cloudinary.com/careers/jobs/israel/head-of-mis/",
+          "location": null
+        },
+        {
+          "title": "Lead Field & Partner Marketing ManagerUnited StatesGo-To-Market (GTM)Full-time->",
+          "url": "https://cloudinary.com/careers/jobs/united-states/lead-field--partner-marketing-manager/",
+          "location": null
+        },
+        {
+          "title": "Lead Product Manager, GrowthIsraelProductFull-time->",
+          "url": "https://cloudinary.com/careers/jobs/israel/lead-product-manager-growth/",
+          "location": null
+        },
+        {
+          "title": "Senior Full-Stack Engineer (Backend Focus) - Product GrowthKrakówCTOFull-time->",
+          "url": "https://cloudinary.com/careers/jobs/krakw/senior-full-stack-engineer-backend-focus---product-growth/",
+          "location": null
+        },
+        {
+          "title": "Staff Backend Engineer - AccountsIsraelCTOFull-time->",
+          "url": "https://cloudinary.com/careers/jobs/israel/staff-backend-engineer---accounts/",
+          "location": null
+        },
+        {
+          "title": "Strategic Account Director (EMEA)LondonGo-To-Market (GTM)Full-time->",
+          "url": "https://cloudinary.com/careers/jobs/london/strategic-account-director-emea/",
+          "location": null
+        },
+        {
+          "title": "Technical Customer Success ManagerSan Jose, CACustomer SuccessFull-time->",
+          "url": "https://cloudinary.com/careers/jobs/san-jose-ca/technical-customer-success-manager/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T07:53:50.835Z",
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Collin College",
+      "careers_url": "https://collin.edu/hr/employment/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Career Center",
+          "url": "https://collin.edu/studentresources/career/index.html",
+          "location": null
+        },
+        {
+          "title": "For Employers",
+          "url": "https://collin.edu/studentresources/career/Employers.html",
+          "location": null
+        },
+        {
+          "title": "Search Faculty Jobs",
+          "url": "https://collin.wd1.myworkdayjobs.com/ExternalFacultyCareerSite",
+          "location": null
+        },
+        {
+          "title": "Search Administrator and Staff Jobs",
+          "url": "https://collin.wd1.myworkdayjobs.com/ExternalStaffCareerSite",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T07:53:57.609Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Concurrent Technologies",
+      "careers_url": "https://concurrent-technologies-corporation.breezy.hr/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-13T07:54:04.484Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "The Children's Place",
+      "careers_url": "https://corporate.childrensplace.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "APPLY FOR US CORPORATE JOBS",
+          "url": "https://childrensplace.wd1.myworkdayjobs.com/TCP01",
+          "location": null
+        },
+        {
+          "title": "APPLY FOR US STORE JOBS",
+          "url": "https://childrensplace.wd1.myworkdayjobs.com/TCP02",
+          "location": null
+        },
+        {
+          "title": "APPLY FOR CANADA STORE JOBS",
+          "url": "https://childrensplace.wd1.myworkdayjobs.com/TCP05",
+          "location": null
+        },
+        {
+          "title": "Apply for US Distribution Jobs",
+          "url": "https://childrensplace.wd1.myworkdayjobs.com/TCP04",
+          "location": null
+        },
+        {
+          "title": "Apply for International Jobs",
+          "url": "https://childrensplace.wd1.myworkdayjobs.com/TCP03",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T07:54:11.403Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Ford Motor Company (Ford Tech)",
+      "careers_url": "https://corporate.ford.com/careers.html",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-13T07:54:18.199Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Lunds & Byerlys",
+      "careers_url": "https://corporate.lundsandbyerlys.com/careers/food-manufacturing-jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Benefits & Development",
+          "url": "https://corporate.lundsandbyerlys.com/careers/benefits/",
+          "location": null
+        },
+        {
+          "title": "Retail Jobs",
+          "url": "https://corporate.lundsandbyerlys.com/careers/retail-jobs/",
+          "location": null
+        },
+        {
+          "title": "Corporate Jobs",
+          "url": "https://corporate.lundsandbyerlys.com/careers/corporate-jobs/",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://jobs.dayforcehcm.com/en-US/lundsandbyerlys/CANDIDATEPORTAL/",
+          "location": null
+        },
+        {
+          "title": "Search jobs",
+          "url": "https://lundsandbyerlys.applicantpro.com/pages/JobOpportunities/",
+          "location": null
+        },
+        {
+          "title": "Email our Talent Acquisition team",
+          "url": "mailto:careers@lfhi.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T07:54:23.288Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "O'Reilly Auto Parts (IT)",
+      "careers_url": "https://corporate.oreillyauto.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-13T07:54:30.597Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Anysphere (Cursor)",
+      "careers_url": "https://cursor.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-13T07:54:35.674Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "DataForce by TransPerfect",
+      "careers_url": "https://dataforcecommunity.transperfect.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-13T07:54:42.504Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Decagon",
+      "careers_url": "https://decagon.ai/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 88,
+      "jobs": [
+        {
+          "title": "Agent Deployment Engineer Australia",
+          "url": "https://jobs.ashbyhq.com/decagon/30b94a32-66bb-49cb-8879-03c9d00240f0",
+          "location": null
+        },
+        {
+          "title": "Agent Deployment Engineer - German Speaking London",
+          "url": "https://jobs.ashbyhq.com/decagon/2059c9be-8da0-49a5-9849-e45f6f6a14d8",
+          "location": null
+        },
+        {
+          "title": "Agent Deployment Engineer - Spanish & Portuguese Speaking...",
+          "url": "https://jobs.ashbyhq.com/decagon/5069134e-6af9-4274-9b81-c8e394bd7b6f",
+          "location": null
+        },
+        {
+          "title": "Agent Development Manager San Francisco",
+          "url": "https://jobs.ashbyhq.com/decagon/e973eabb-2544-4323-ba60-e443dae140e5",
+          "location": null
+        },
+        {
+          "title": "Agent Development Manager Australia",
+          "url": "https://jobs.ashbyhq.com/decagon/d3fc9efe-2a61-4a15-b1fc-42bbb6a3119b",
+          "location": null
+        },
+        {
+          "title": "Agent Experience Designer San Francisco, New York City",
+          "url": "https://jobs.ashbyhq.com/decagon/08b34a9e-6e98-40f3-9a81-ee6667bef97b",
+          "location": null
+        },
+        {
+          "title": "Agent Product Manager San Francisco",
+          "url": "https://jobs.ashbyhq.com/decagon/63face0d-b26a-4ea7-b03d-2fa842013063",
+          "location": null
+        },
+        {
+          "title": "Agent Product Manager New York City",
+          "url": "https://jobs.ashbyhq.com/decagon/04ecd31d-338c-443a-8937-4ce371e5fa55",
+          "location": null
+        },
+        {
+          "title": "Agent Product Manager - Spanish Speaking New York City",
+          "url": "https://jobs.ashbyhq.com/decagon/900c16c2-57b4-483c-9ec3-e2fab77f897a",
+          "location": null
+        },
+        {
+          "title": "Agent Strategy Manager Australia",
+          "url": "https://jobs.ashbyhq.com/decagon/6caa1b9e-2bc7-4a79-8674-cef4eb58b754",
+          "location": null
+        },
+        {
+          "title": "Agent Strategy Manager - Spanish Speaking São Paulo, Mexico",
+          "url": "https://jobs.ashbyhq.com/decagon/c8e4cb5e-ed7d-48f8-97b2-e1fa4bce5734",
+          "location": null
+        },
+        {
+          "title": "Agent UX Designer San Francisco, New York City",
+          "url": "https://jobs.ashbyhq.com/decagon/56ca2731-eb4b-44cc-9f3f-c677a6ccb9df",
+          "location": null
+        },
+        {
+          "title": "Conversation Designer San Francisco, New York City",
+          "url": "https://jobs.ashbyhq.com/decagon/ad6db669-0ff9-41c6-b86b-8e567ad7fbbd",
+          "location": null
+        },
+        {
+          "title": "Enterprise Solutions Engineer Australia",
+          "url": "https://jobs.ashbyhq.com/decagon/95dadea4-8bd2-421a-bf3f-51c04e102ee2",
+          "location": null
+        },
+        {
+          "title": "Senior Agent Product Manager São Paulo",
+          "url": "https://jobs.ashbyhq.com/decagon/2e561f25-77bd-4199-b5c4-3618f1743a0d",
+          "location": null
+        },
+        {
+          "title": "Senior Agent Product Manager, Healthcare New York City,...",
+          "url": "https://jobs.ashbyhq.com/decagon/95524337-b5e7-4156-9022-af5c192f174d",
+          "location": null
+        },
+        {
+          "title": "Senior Solutions Engineer San Francisco",
+          "url": "https://jobs.ashbyhq.com/decagon/63dd8fb8-8c5b-44e4-8371-5ad453b56eb8",
+          "location": null
+        },
+        {
+          "title": "Senior Solutions Engineer London",
+          "url": "https://jobs.ashbyhq.com/decagon/1a7adb8e-f652-4556-9540-651f5299a0cd",
+          "location": null
+        },
+        {
+          "title": "Senior Solutions Engineer New York City",
+          "url": "https://jobs.ashbyhq.com/decagon/73ef8e9d-a6b3-4817-ab02-893c4ac72bad",
+          "location": null
+        },
+        {
+          "title": "Solutions Architect, Voice - London London",
+          "url": "https://jobs.ashbyhq.com/decagon/c9d15c3c-e5e8-4b5b-8b28-dbeb6d5da2c0",
+          "location": null
+        },
+        {
+          "title": "Data Scientist, Analytics San Francisco",
+          "url": "https://jobs.ashbyhq.com/decagon/da7b2a8d-e090-4ee3-b4fb-359827c6a3ec",
+          "location": null
+        },
+        {
+          "title": "Engineering Lead, Strategic Deployments New York City",
+          "url": "https://jobs.ashbyhq.com/decagon/13056902-5ab6-4451-83a8-aa72e9f72532",
+          "location": null
+        },
+        {
+          "title": "Engineering Lead, Strategic Deployments San Francisco",
+          "url": "https://jobs.ashbyhq.com/decagon/9d2c7eb2-d442-449d-b581-59eb6d2de610",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager, Agent Orchestration San Francisco",
+          "url": "https://jobs.ashbyhq.com/decagon/b295b323-3d01-4126-94c1-9fc7489ebdf0",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager, Research San Francisco, New York City",
+          "url": "https://jobs.ashbyhq.com/decagon/c7cd7c5b-0ec9-44cd-9e74-c973acdfa4ba",
+          "location": null
+        },
+        {
+          "title": "IT Engineer London",
+          "url": "https://jobs.ashbyhq.com/decagon/d755c3a4-d73a-4e78-8119-aad24b623c6b",
+          "location": null
+        },
+        {
+          "title": "Research Engineer San Francisco, New York City",
+          "url": "https://jobs.ashbyhq.com/decagon/9231a1ba-d9f5-4ddd-b398-158297ea7db9",
+          "location": null
+        },
+        {
+          "title": "Research Engineer, Safety San Francisco, New York City",
+          "url": "https://jobs.ashbyhq.com/decagon/f84db19b-8de3-49d6-a954-c9ee2e365956",
+          "location": null
+        },
+        {
+          "title": "Research Engineer, Speech Models San Francisco, New York...",
+          "url": "https://jobs.ashbyhq.com/decagon/69fd28a8-0de2-45a5-9b98-33725515add4",
+          "location": null
+        },
+        {
+          "title": "Senior Research Engineer San Francisco, New York City",
+          "url": "https://jobs.ashbyhq.com/decagon/c1ac7d78-028b-451e-a10a-48c3c11308ea",
+          "location": null
+        },
+        {
+          "title": "Senior Research Engineer, Safety San Francisco, New York...",
+          "url": "https://jobs.ashbyhq.com/decagon/aa6c2bf9-cba1-47f7-b268-bcbba41080c0",
+          "location": null
+        },
+        {
+          "title": "Senior Research Engineer, Speech Models San Francisco,...",
+          "url": "https://jobs.ashbyhq.com/decagon/4a69b01d-6388-462a-8336-7cb288a87a0e",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, Agent Platform San Francisco",
+          "url": "https://jobs.ashbyhq.com/decagon/75f544ae-7838-4ffa-9e6b-33d7e2b6ea2b",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, Application Security San...",
+          "url": "https://jobs.ashbyhq.com/decagon/9cf2db48-bfc8-4819-874c-785925bdfb86",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, Data Infrastructure San...",
+          "url": "https://jobs.ashbyhq.com/decagon/97f14fcf-d8ff-41b2-9108-d35ddd9f595e",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, Platform Security San...",
+          "url": "https://jobs.ashbyhq.com/decagon/59330f7d-3489-40c1-bff1-60e95d56b112",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, Product San Francisco",
+          "url": "https://jobs.ashbyhq.com/decagon/d6636cf6-7750-424a-90a3-7a79ac0c35ca",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, Product New York City",
+          "url": "https://jobs.ashbyhq.com/decagon/cfc21b6c-75ed-4b01-925a-6636778ebf04",
+          "location": null
+        },
+        {
+          "title": "Senior/Staff Software Engineer, Data Lifecycle New York City",
+          "url": "https://jobs.ashbyhq.com/decagon/37a12b9f-fe2d-4379-90e5-ee9f3a52d0cb",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Cloud Infrastructure San Francisco,...",
+          "url": "https://jobs.ashbyhq.com/decagon/87d6c46a-365c-4d97-98ca-de7e29b6cf72",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Developer Platform San Francisco, New...",
+          "url": "https://jobs.ashbyhq.com/decagon/491d67c4-b877-4ddc-895a-496eed6777ed",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Product London",
+          "url": "https://jobs.ashbyhq.com/decagon/28366d07-ae89-428c-8593-1840591bfc18",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Agent Platform San Francisco",
+          "url": "https://jobs.ashbyhq.com/decagon/7df0a996-5a9f-496f-9f8b-c302983765b2",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Computer Use Agents San Francisco",
+          "url": "https://jobs.ashbyhq.com/decagon/da8a1da7-2b24-4678-8548-fd2985cd6a18",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Data Infrastructure San...",
+          "url": "https://jobs.ashbyhq.com/decagon/68a779f4-5d46-42c9-ab7b-1c7ad3624939",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Platform Security San Francisco,...",
+          "url": "https://jobs.ashbyhq.com/decagon/36a16618-abdc-41bd-80f6-a1203e38026b",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Product San Francisco",
+          "url": "https://jobs.ashbyhq.com/decagon/b7e894bd-686f-4cce-b165-0d77ba5f935f",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Product New York City",
+          "url": "https://jobs.ashbyhq.com/decagon/cf01f336-471f-482a-b4fc-91a5a3266b0b",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Voice Agent San Francisco",
+          "url": "https://jobs.ashbyhq.com/decagon/2351ca53-b7fd-4835-b967-4ae2b976b5b4",
+          "location": null
+        },
+        {
+          "title": "AI Acceleration Engineer San Francisco, New York City",
+          "url": "https://jobs.ashbyhq.com/decagon/c68de30e-1293-48bd-8f8e-dbbbb7d204b9",
+          "location": null
+        },
+        {
+          "title": "Business Systems Manager Remote",
+          "url": "https://jobs.ashbyhq.com/decagon/40107edb-55f2-4153-914e-de78e092cd5f",
+          "location": null
+        },
+        {
+          "title": "Strategic Finance San Francisco",
+          "url": "https://jobs.ashbyhq.com/decagon/772ed573-277d-4df2-bc2d-7b330f0bd1cd",
+          "location": null
+        },
+        {
+          "title": "Strategic Finance New York City",
+          "url": "https://jobs.ashbyhq.com/decagon/19120431-c144-4acc-a6a0-a9ff1409624a",
+          "location": null
+        },
+        {
+          "title": "Strategic Finance, GTM New York City",
+          "url": "https://jobs.ashbyhq.com/decagon/ca3766a9-73d4-417b-8957-0ba41a2c2b67",
+          "location": null
+        },
+        {
+          "title": "Technical Accounting & Financial Reporting Manager San...",
+          "url": "https://jobs.ashbyhq.com/decagon/08795f54-bea3-4cb7-aa97-d358cd9629a2",
+          "location": null
+        },
+        {
+          "title": "Business Development, Healthcare New York City, San...",
+          "url": "https://jobs.ashbyhq.com/decagon/08e27f35-f902-4b27-9812-4904b47ed342",
+          "location": null
+        },
+        {
+          "title": "Founders' Office, Business Operations San Francisco",
+          "url": "https://jobs.ashbyhq.com/decagon/c309c767-3553-42e1-81ec-73cc3b88c2ce",
+          "location": null
+        },
+        {
+          "title": "Partner Development Manager, Strategic New York City, San...",
+          "url": "https://jobs.ashbyhq.com/decagon/e45a677a-8fce-4528-8dbb-214d750c3e6c",
+          "location": null
+        },
+        {
+          "title": "Partner Development Manager, Voice San Francisco, New...",
+          "url": "https://jobs.ashbyhq.com/decagon/e451083b-aeb1-4eeb-940a-f9d611ecee62",
+          "location": null
+        },
+        {
+          "title": "Head of Commercial Legal San Francisco",
+          "url": "https://jobs.ashbyhq.com/decagon/aabfb41a-fc3d-4981-91e4-6ae9d5315ec0",
+          "location": null
+        },
+        {
+          "title": "Legal Operations Manager New York City, San Francisco",
+          "url": "https://jobs.ashbyhq.com/decagon/a582a521-3e24-45a4-addf-f3432d08207a",
+          "location": null
+        },
+        {
+          "title": "Senior Counsel, Product, Privacy & AI Governance San...",
+          "url": "https://jobs.ashbyhq.com/decagon/8483bd2c-b277-4f2e-a6a8-0fe48264619f",
+          "location": null
+        },
+        {
+          "title": "Field Marketing Manager San Francisco",
+          "url": "https://jobs.ashbyhq.com/decagon/a39c6519-3347-4562-8c5c-533cee4224e4",
+          "location": null
+        },
+        {
+          "title": "Product Marketing Manager San Francisco",
+          "url": "https://jobs.ashbyhq.com/decagon/8e27d42e-df66-4e87-b045-b2b650538d4b",
+          "location": null
+        },
+        {
+          "title": "Compensation Lead San Francisco, New York City",
+          "url": "https://jobs.ashbyhq.com/decagon/856e2d2b-7378-47e6-80c3-b87c17a91670",
+          "location": null
+        },
+        {
+          "title": "Executive Assistant San Francisco, New York City",
+          "url": "https://jobs.ashbyhq.com/decagon/8a05ee9e-d732-4306-a628-43b79c5e36d3",
+          "location": null
+        },
+        {
+          "title": "Head of Workplace Services San Francisco, New York City",
+          "url": "https://jobs.ashbyhq.com/decagon/483b5f33-a16c-4d43-9396-9bf66124ba15",
+          "location": null
+        },
+        {
+          "title": "Senior HR Business Partner - Engineering, Product, and...",
+          "url": "https://jobs.ashbyhq.com/decagon/9ce2499d-9950-4afc-82be-fa9af1d1f1e9",
+          "location": null
+        },
+        {
+          "title": "Product Manager San Francisco",
+          "url": "https://jobs.ashbyhq.com/decagon/d790a2a2-958d-4f49-96ed-adbd68d2e6ce",
+          "location": null
+        },
+        {
+          "title": "Product Manager, Enterprise Agent Platform San Francisco",
+          "url": "https://jobs.ashbyhq.com/decagon/e27fcbdf-891c-4b2f-9c47-d2bdc26eb2d4",
+          "location": null
+        },
+        {
+          "title": "Staff Product Designer San Francisco",
+          "url": "https://jobs.ashbyhq.com/decagon/1117aac8-58b5-4b24-bc82-849317a52719",
+          "location": null
+        },
+        {
+          "title": "Business Value Consultant San Francisco, New York City",
+          "url": "https://jobs.ashbyhq.com/decagon/4b9b6980-26dc-42b3-9c13-936777539c48",
+          "location": null
+        },
+        {
+          "title": "Director of Sales, Enterprise San Francisco",
+          "url": "https://jobs.ashbyhq.com/decagon/ca69cd40-646d-44a8-a052-6f40294b123b",
+          "location": null
+        },
+        {
+          "title": "Director of Sales, Enterprise Boston",
+          "url": "https://jobs.ashbyhq.com/decagon/7772f4ec-4180-4869-a367-6ff1a5f5940e",
+          "location": null
+        },
+        {
+          "title": "Director of Sales, Enterprise Austin",
+          "url": "https://jobs.ashbyhq.com/decagon/498c7574-d666-45f1-b749-5699354044bd",
+          "location": null
+        },
+        {
+          "title": "Director of Sales, Enterprise - New York New York City",
+          "url": "https://jobs.ashbyhq.com/decagon/7cc60c36-138c-408c-98df-55f1b1df2f51",
+          "location": null
+        },
+        {
+          "title": "Director, Strategic Accounts - Toronto Remote",
+          "url": "https://jobs.ashbyhq.com/decagon/085f454e-6236-4d09-b526-65a1be987791",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive London",
+          "url": "https://jobs.ashbyhq.com/decagon/a60722ec-7a38-4d1b-a603-568f1cec92c4",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive Australia",
+          "url": "https://jobs.ashbyhq.com/decagon/a3c63e40-5e2b-432b-ab23-44bef924634d",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive San Francisco",
+          "url": "https://jobs.ashbyhq.com/decagon/67c794bd-e423-44b2-8b80-d7b759994cde",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive New York City",
+          "url": "https://jobs.ashbyhq.com/decagon/db2926db-4f62-49fc-bbcd-29825ada8d8c",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive - Austin Austin",
+          "url": "https://jobs.ashbyhq.com/decagon/42700a40-1eda-44c7-b171-0afd7ab45be4",
+          "location": null
+        },
+        {
+          "title": "Sales Development Representative (SDR) San Francisco",
+          "url": "https://jobs.ashbyhq.com/decagon/5bf50bc3-f676-4edc-90d2-bc8154d7ee84",
+          "location": null
+        },
+        {
+          "title": "Sales Development Representative (SDR) New York City",
+          "url": "https://jobs.ashbyhq.com/decagon/e86490e3-3045-4224-8db3-f288899cad83",
+          "location": null
+        },
+        {
+          "title": "Strategic Account Director Germany, Switzerland, Austria",
+          "url": "https://jobs.ashbyhq.com/decagon/6b83d88a-0f44-47c5-856f-84f3dbc942b9",
+          "location": null
+        },
+        {
+          "title": "Strategic Account Director - East Washington D.C.,...",
+          "url": "https://jobs.ashbyhq.com/decagon/9875ed62-9d62-4485-8d47-fc897d43493b",
+          "location": null
+        },
+        {
+          "title": "Strategic Account Director - São Paulo Remote",
+          "url": "https://jobs.ashbyhq.com/decagon/3c2c018f-5f77-49fc-b7cf-b88b0ad60f2e",
+          "location": null
+        },
+        {
+          "title": "Strategic Account Director - West Remote",
+          "url": "https://jobs.ashbyhq.com/decagon/f42e38fc-aa61-44c2-8e04-3e6d0ae5a7a3",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T07:54:49.957Z",
+      "note": "88 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "DeLorean Motor Company",
+      "careers_url": "https://delorean.com/corporate/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-13T07:54:56.956Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Delta Air Lines (Information Technology)",
+      "careers_url": "https://delta.avature.net/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 57,
+      "jobs": [
+        {
+          "title": "Delta Careers Tracking",
+          "url": "https://delta.avature.net/en_US/careers/Tracking",
+          "location": null
+        },
+        {
+          "title": "Search jobs",
+          "url": "https://delta.avature.net/en_US/careers/SearchJobs",
+          "location": null
+        },
+        {
+          "title": "EEO/ACCOMMODATIONS",
+          "url": "https://delta.avature.net/en_US/careers/EEO",
+          "location": null
+        },
+        {
+          "title": "Pilot Careers",
+          "url": "https://www.delta.com/us/en/careers/pilots/overview",
+          "location": null
+        },
+        {
+          "title": "Register",
+          "url": "https://delta.avature.net/en_US/careers/RegistrationMethods",
+          "location": null
+        },
+        {
+          "title": "Next >>",
+          "url": "https://delta.avature.net/en_US/careers/SearchJobs/?jobOffset=10",
+          "location": null
+        },
+        {
+          "title": "Ad Products Lead, Media Network",
+          "url": "https://delta.avature.net/en_US/careers/JobDetail/Ad-Products-Lead-Media-Network/34503?jobId=34503",
+          "location": null
+        },
+        {
+          "title": "Share Ad Products Lead, Media Network with LinkedIn",
+          "url": "https://delta.avature.net/_linkedinApiv2?portalUrl=https%3A%2F%2Fdelta.avature.net%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fdelta.avature.net%2Fen_US%2Fcareers%2FJobDetail%2FAd-Products-Lead-Media-Network%2F34503%3FjobId%3D34503",
+          "location": null
+        },
+        {
+          "title": "Share Ad Products Lead, Media Network with Twitter",
+          "url": "http://twitter.com/intent/tweet?url=https%3A%2F%2Fdelta.avature.net%2Fen_US%2Fcareers%2FJobDetail%2FAd-Products-Lead-Media-Network%2F34503%3FjobId%3D34503&text=Ad+Products+Lead%2C+Media+Network",
+          "location": null
+        },
+        {
+          "title": "Share Ad Products Lead, Media Network with Facebook",
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdelta.avature.net%2Fen_US%2Fcareers%2FJobDetail%2FAd-Products-Lead-Media-Network%2F34503%3FjobId%3D34503&display=popup",
+          "location": null
+        },
+        {
+          "title": "Share Ad Products Lead, Media Network with a friend via email",
+          "url": "mailto:?body=https://delta.avature.net/en_US/careers/JobDetail/Ad-Products-Lead-Media-Network/34503?jobId=34503",
+          "location": null
+        },
+        {
+          "title": "Ad Products Senior Analyst, Media Network",
+          "url": "https://delta.avature.net/en_US/careers/JobDetail/Ad-Products-Senior-Analyst-Media-Network/35247?jobId=35247",
+          "location": null
+        },
+        {
+          "title": "Share Ad Products Senior Analyst, Media Network with LinkedIn",
+          "url": "https://delta.avature.net/_linkedinApiv2?portalUrl=https%3A%2F%2Fdelta.avature.net%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fdelta.avature.net%2Fen_US%2Fcareers%2FJobDetail%2FAd-Products-Senior-Analyst-Media-Network%2F35247%3FjobId%3D35247",
+          "location": null
+        },
+        {
+          "title": "Share Ad Products Senior Analyst, Media Network with Twitter",
+          "url": "http://twitter.com/intent/tweet?url=https%3A%2F%2Fdelta.avature.net%2Fen_US%2Fcareers%2FJobDetail%2FAd-Products-Senior-Analyst-Media-Network%2F35247%3FjobId%3D35247&text=Ad+Products+Senior+Analyst%2C+Media+Network",
+          "location": null
+        },
+        {
+          "title": "Share Ad Products Senior Analyst, Media Network with Facebook",
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdelta.avature.net%2Fen_US%2Fcareers%2FJobDetail%2FAd-Products-Senior-Analyst-Media-Network%2F35247%3FjobId%3D35247&display=popup",
+          "location": null
+        },
+        {
+          "title": "Share Ad Products Senior Analyst, Media Network with a friend via email",
+          "url": "mailto:?body=https://delta.avature.net/en_US/careers/JobDetail/Ad-Products-Senior-Analyst-Media-Network/35247?jobId=35247",
+          "location": null
+        },
+        {
+          "title": "Ad Sales Lead, Media Network",
+          "url": "https://delta.avature.net/en_US/careers/JobDetail/Ad-Sales-Lead-Media-Network/35240?jobId=35240",
+          "location": null
+        },
+        {
+          "title": "Share Ad Sales Lead, Media Network with LinkedIn",
+          "url": "https://delta.avature.net/_linkedinApiv2?portalUrl=https%3A%2F%2Fdelta.avature.net%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fdelta.avature.net%2Fen_US%2Fcareers%2FJobDetail%2FAd-Sales-Lead-Media-Network%2F35240%3FjobId%3D35240",
+          "location": null
+        },
+        {
+          "title": "Share Ad Sales Lead, Media Network with Twitter",
+          "url": "http://twitter.com/intent/tweet?url=https%3A%2F%2Fdelta.avature.net%2Fen_US%2Fcareers%2FJobDetail%2FAd-Sales-Lead-Media-Network%2F35240%3FjobId%3D35240&text=Ad+Sales+Lead%2C+Media+Network",
+          "location": null
+        },
+        {
+          "title": "Share Ad Sales Lead, Media Network with Facebook",
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdelta.avature.net%2Fen_US%2Fcareers%2FJobDetail%2FAd-Sales-Lead-Media-Network%2F35240%3FjobId%3D35240&display=popup",
+          "location": null
+        },
+        {
+          "title": "Share Ad Sales Lead, Media Network with a friend via email",
+          "url": "mailto:?body=https://delta.avature.net/en_US/careers/JobDetail/Ad-Sales-Lead-Media-Network/35240?jobId=35240",
+          "location": null
+        },
+        {
+          "title": "Ad Sales Senior Analyst, Media Network",
+          "url": "https://delta.avature.net/en_US/careers/JobDetail/Ad-Sales-Senior-Analyst-Media-Network/34771?jobId=34771",
+          "location": null
+        },
+        {
+          "title": "Share Ad Sales Senior Analyst, Media Network with LinkedIn",
+          "url": "https://delta.avature.net/_linkedinApiv2?portalUrl=https%3A%2F%2Fdelta.avature.net%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fdelta.avature.net%2Fen_US%2Fcareers%2FJobDetail%2FAd-Sales-Senior-Analyst-Media-Network%2F34771%3FjobId%3D34771",
+          "location": null
+        },
+        {
+          "title": "Share Ad Sales Senior Analyst, Media Network with Twitter",
+          "url": "http://twitter.com/intent/tweet?url=https%3A%2F%2Fdelta.avature.net%2Fen_US%2Fcareers%2FJobDetail%2FAd-Sales-Senior-Analyst-Media-Network%2F34771%3FjobId%3D34771&text=Ad+Sales+Senior+Analyst%2C+Media+Network",
+          "location": null
+        },
+        {
+          "title": "Share Ad Sales Senior Analyst, Media Network with Facebook",
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdelta.avature.net%2Fen_US%2Fcareers%2FJobDetail%2FAd-Sales-Senior-Analyst-Media-Network%2F34771%3FjobId%3D34771&display=popup",
+          "location": null
+        },
+        {
+          "title": "Share Ad Sales Senior Analyst, Media Network with a friend via email",
+          "url": "mailto:?body=https://delta.avature.net/en_US/careers/JobDetail/Ad-Sales-Senior-Analyst-Media-Network/34771?jobId=34771",
+          "location": null
+        },
+        {
+          "title": "Ad Sales Senior Manager Endemic Partnerships, Media Network",
+          "url": "https://delta.avature.net/en_US/careers/JobDetail/Ad-Sales-Senior-Manager-Endemic-Partnerships-Media-Network/35305?jobId=35305",
+          "location": null
+        },
+        {
+          "title": "Share Ad Sales Senior Manager Endemic Partnerships, Media Network with LinkedIn",
+          "url": "https://delta.avature.net/_linkedinApiv2?portalUrl=https%3A%2F%2Fdelta.avature.net%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fdelta.avature.net%2Fen_US%2Fcareers%2FJobDetail%2FAd-Sales-Senior-Manager-Endemic-Partnerships-Media-Network%2F35305%3FjobId%3D35305",
+          "location": null
+        },
+        {
+          "title": "Share Ad Sales Senior Manager Endemic Partnerships, Media Network with Twitter",
+          "url": "http://twitter.com/intent/tweet?url=https%3A%2F%2Fdelta.avature.net%2Fen_US%2Fcareers%2FJobDetail%2FAd-Sales-Senior-Manager-Endemic-Partnerships-Media-Network%2F35305%3FjobId%3D35305&text=Ad+Sales+Senior+Manager+Endemic+Partnerships%2C+Media+Network",
+          "location": null
+        },
+        {
+          "title": "Share Ad Sales Senior Manager Endemic Partnerships, Media Network with Facebook",
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdelta.avature.net%2Fen_US%2Fcareers%2FJobDetail%2FAd-Sales-Senior-Manager-Endemic-Partnerships-Media-Network%2F35305%3FjobId%3D35305&display=popup",
+          "location": null
+        },
+        {
+          "title": "Share Ad Sales Senior Manager Endemic Partnerships, Media Network with a friend via email",
+          "url": "mailto:?body=https://delta.avature.net/en_US/careers/JobDetail/Ad-Sales-Senior-Manager-Endemic-Partnerships-Media-Network/35305?jobId=35305",
+          "location": null
+        },
+        {
+          "title": "Ad Sales Specialist Agency Partnerships, Media Network",
+          "url": "https://delta.avature.net/en_US/careers/JobDetail/Ad-Sales-Specialist-Agency-Partnerships-Media-Network/35324?jobId=35324",
+          "location": null
+        },
+        {
+          "title": "Share Ad Sales Specialist Agency Partnerships, Media Network with LinkedIn",
+          "url": "https://delta.avature.net/_linkedinApiv2?portalUrl=https%3A%2F%2Fdelta.avature.net%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fdelta.avature.net%2Fen_US%2Fcareers%2FJobDetail%2FAd-Sales-Specialist-Agency-Partnerships-Media-Network%2F35324%3FjobId%3D35324",
+          "location": null
+        },
+        {
+          "title": "Share Ad Sales Specialist Agency Partnerships, Media Network with Twitter",
+          "url": "http://twitter.com/intent/tweet?url=https%3A%2F%2Fdelta.avature.net%2Fen_US%2Fcareers%2FJobDetail%2FAd-Sales-Specialist-Agency-Partnerships-Media-Network%2F35324%3FjobId%3D35324&text=Ad+Sales+Specialist+Agency+Partnerships%2C+Media+Network",
+          "location": null
+        },
+        {
+          "title": "Share Ad Sales Specialist Agency Partnerships, Media Network with Facebook",
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdelta.avature.net%2Fen_US%2Fcareers%2FJobDetail%2FAd-Sales-Specialist-Agency-Partnerships-Media-Network%2F35324%3FjobId%3D35324&display=popup",
+          "location": null
+        },
+        {
+          "title": "Share Ad Sales Specialist Agency Partnerships, Media Network with a friend via email",
+          "url": "mailto:?body=https://delta.avature.net/en_US/careers/JobDetail/Ad-Sales-Specialist-Agency-Partnerships-Media-Network/35324?jobId=35324",
+          "location": null
+        },
+        {
+          "title": "Ad Sales Specialist Non-Endemic Partnerships, Media Network",
+          "url": "https://delta.avature.net/en_US/careers/JobDetail/Ad-Sales-Specialist-Non-Endemic-Partnerships-Media-Network/35323?jobId=35323",
+          "location": null
+        },
+        {
+          "title": "Share Ad Sales Specialist Non-Endemic Partnerships, Media Network with LinkedIn",
+          "url": "https://delta.avature.net/_linkedinApiv2?portalUrl=https%3A%2F%2Fdelta.avature.net%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fdelta.avature.net%2Fen_US%2Fcareers%2FJobDetail%2FAd-Sales-Specialist-Non-Endemic-Partnerships-Media-Network%2F35323%3FjobId%3D35323",
+          "location": null
+        },
+        {
+          "title": "Share Ad Sales Specialist Non-Endemic Partnerships, Media Network with Twitter",
+          "url": "http://twitter.com/intent/tweet?url=https%3A%2F%2Fdelta.avature.net%2Fen_US%2Fcareers%2FJobDetail%2FAd-Sales-Specialist-Non-Endemic-Partnerships-Media-Network%2F35323%3FjobId%3D35323&text=Ad+Sales+Specialist+Non-Endemic+Partnerships%2C+Media+Network",
+          "location": null
+        },
+        {
+          "title": "Share Ad Sales Specialist Non-Endemic Partnerships, Media Network with Facebook",
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdelta.avature.net%2Fen_US%2Fcareers%2FJobDetail%2FAd-Sales-Specialist-Non-Endemic-Partnerships-Media-Network%2F35323%3FjobId%3D35323&display=popup",
+          "location": null
+        },
+        {
+          "title": "Share Ad Sales Specialist Non-Endemic Partnerships, Media Network with a friend via email",
+          "url": "mailto:?body=https://delta.avature.net/en_US/careers/JobDetail/Ad-Sales-Specialist-Non-Endemic-Partnerships-Media-Network/35323?jobId=35323",
+          "location": null
+        },
+        {
+          "title": "Administrative Assistant to SVP, Chief Talent Officer",
+          "url": "https://delta.avature.net/en_US/careers/JobDetail/Administrative-Assistant-to-SVP-Chief-Talent-Officer/35270?jobId=35270",
+          "location": null
+        },
+        {
+          "title": "Share Administrative Assistant to SVP, Chief Talent Officer with LinkedIn",
+          "url": "https://delta.avature.net/_linkedinApiv2?portalUrl=https%3A%2F%2Fdelta.avature.net%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fdelta.avature.net%2Fen_US%2Fcareers%2FJobDetail%2FAdministrative-Assistant-to-SVP-Chief-Talent-Officer%2F35270%3FjobId%3D35270",
+          "location": null
+        },
+        {
+          "title": "Share Administrative Assistant to SVP, Chief Talent Officer with Twitter",
+          "url": "http://twitter.com/intent/tweet?url=https%3A%2F%2Fdelta.avature.net%2Fen_US%2Fcareers%2FJobDetail%2FAdministrative-Assistant-to-SVP-Chief-Talent-Officer%2F35270%3FjobId%3D35270&text=Administrative+Assistant+to+SVP%2C+Chief+Talent+Officer",
+          "location": null
+        },
+        {
+          "title": "Share Administrative Assistant to SVP, Chief Talent Officer with Facebook",
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdelta.avature.net%2Fen_US%2Fcareers%2FJobDetail%2FAdministrative-Assistant-to-SVP-Chief-Talent-Officer%2F35270%3FjobId%3D35270&display=popup",
+          "location": null
+        },
+        {
+          "title": "Share Administrative Assistant to SVP, Chief Talent Officer with a friend via email",
+          "url": "mailto:?body=https://delta.avature.net/en_US/careers/JobDetail/Administrative-Assistant-to-SVP-Chief-Talent-Officer/35270?jobId=35270",
+          "location": null
+        },
+        {
+          "title": "Aircraft Maintenance Technician",
+          "url": "https://delta.avature.net/en_US/careers/JobDetail/Aircraft-Maintenance-Technician/35151?jobId=35151",
+          "location": null
+        },
+        {
+          "title": "Share Aircraft Maintenance Technician with LinkedIn",
+          "url": "https://delta.avature.net/_linkedinApiv2?portalUrl=https%3A%2F%2Fdelta.avature.net%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fdelta.avature.net%2Fen_US%2Fcareers%2FJobDetail%2FAircraft-Maintenance-Technician%2F35151%3FjobId%3D35151",
+          "location": null
+        },
+        {
+          "title": "Share Aircraft Maintenance Technician with Twitter",
+          "url": "http://twitter.com/intent/tweet?url=https%3A%2F%2Fdelta.avature.net%2Fen_US%2Fcareers%2FJobDetail%2FAircraft-Maintenance-Technician%2F35151%3FjobId%3D35151&text=Aircraft+Maintenance+Technician",
+          "location": null
+        },
+        {
+          "title": "Share Aircraft Maintenance Technician with Facebook",
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdelta.avature.net%2Fen_US%2Fcareers%2FJobDetail%2FAircraft-Maintenance-Technician%2F35151%3FjobId%3D35151&display=popup",
+          "location": null
+        },
+        {
+          "title": "Share Aircraft Maintenance Technician with a friend via email",
+          "url": "mailto:?body=https://delta.avature.net/en_US/careers/JobDetail/Aircraft-Maintenance-Technician/35151?jobId=35151",
+          "location": null
+        },
+        {
+          "title": "Aircraft Maintenance Technician",
+          "url": "https://delta.avature.net/en_US/careers/JobDetail/Aircraft-Maintenance-Technician/34907?jobId=34907",
+          "location": null
+        },
+        {
+          "title": "Share Aircraft Maintenance Technician with LinkedIn",
+          "url": "https://delta.avature.net/_linkedinApiv2?portalUrl=https%3A%2F%2Fdelta.avature.net%2F&portalUrlPath=careers&action=INIT_SHARE&shareUrl=https%3A%2F%2Fdelta.avature.net%2Fen_US%2Fcareers%2FJobDetail%2FAircraft-Maintenance-Technician%2F34907%3FjobId%3D34907",
+          "location": null
+        },
+        {
+          "title": "Share Aircraft Maintenance Technician with Twitter",
+          "url": "http://twitter.com/intent/tweet?url=https%3A%2F%2Fdelta.avature.net%2Fen_US%2Fcareers%2FJobDetail%2FAircraft-Maintenance-Technician%2F34907%3FjobId%3D34907&text=Aircraft+Maintenance+Technician",
+          "location": null
+        },
+        {
+          "title": "Share Aircraft Maintenance Technician with Facebook",
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdelta.avature.net%2Fen_US%2Fcareers%2FJobDetail%2FAircraft-Maintenance-Technician%2F34907%3FjobId%3D34907&display=popup",
+          "location": null
+        },
+        {
+          "title": "Share Aircraft Maintenance Technician with a friend via email",
+          "url": "mailto:?body=https://delta.avature.net/en_US/careers/JobDetail/Aircraft-Maintenance-Technician/34907?jobId=34907",
+          "location": null
+        },
+        {
+          "title": "Privacy",
+          "url": "https://delta.avature.net/en_US/careers/RecruitmentPrivacyNotice",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T07:55:03.867Z",
+      "note": "57 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Signature Consultants (Dexian)",
+      "careers_url": "https://dexian.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 41,
+      "jobs": [
+        {
+          "title": "Job Seeker Info",
+          "url": "https://dexian.com/job-seeker/",
+          "location": null
+        },
+        {
+          "title": "Tier 1 Tech Support (Hybrid in Des Moines, IA or Charlotte, NC)",
+          "url": "https://dexian.com/jobs/tier-1-tech-support-hybrid-in-des-moines-ia-or-charlotte-nc-1026961-21593/",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://dexian.com/jobs/tier-1-tech-support-hybrid-in-des-moines-ia-or-charlotte-nc-1026961-21593/#apply",
+          "location": null
+        },
+        {
+          "title": "Project Manager- Operational Excellence",
+          "url": "https://dexian.com/jobs/project-manager-operational-excellence-1023530-21592/",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://dexian.com/jobs/project-manager-operational-excellence-1023530-21592/#apply",
+          "location": null
+        },
+        {
+          "title": "Full Stack (JavaScript/React) Developer",
+          "url": "https://dexian.com/jobs/full-stack-javascript-react-developer-1026880-21591/",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://dexian.com/jobs/full-stack-javascript-react-developer-1026880-21591/#apply",
+          "location": null
+        },
+        {
+          "title": "Supervisors of Transportation and Material Moving Workers – ADV",
+          "url": "https://dexian.com/jobs/supervisors-of-transportation-and-material-moving-workers-adv-1025695-21590/",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://dexian.com/jobs/supervisors-of-transportation-and-material-moving-workers-adv-1025695-21590/#apply",
+          "location": null
+        },
+        {
+          "title": "Fabricator – MST",
+          "url": "https://dexian.com/jobs/fabricator-mst-1025853-21589/",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://dexian.com/jobs/fabricator-mst-1025853-21589/#apply",
+          "location": null
+        },
+        {
+          "title": "Supervisors of Production Workers – EXP",
+          "url": "https://dexian.com/jobs/supervisors-of-production-workers-exp-1026666-21588/",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://dexian.com/jobs/supervisors-of-production-workers-exp-1026666-21588/#apply",
+          "location": null
+        },
+        {
+          "title": "Manufacturing Engineer – EXP",
+          "url": "https://dexian.com/jobs/manufacturing-engineer-exp-1026145-21587/",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://dexian.com/jobs/manufacturing-engineer-exp-1026145-21587/#apply",
+          "location": null
+        },
+        {
+          "title": "Service Scheduler – ENT",
+          "url": "https://dexian.com/jobs/service-scheduler-ent-1026921-21586/",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://dexian.com/jobs/service-scheduler-ent-1026921-21586/#apply",
+          "location": null
+        },
+        {
+          "title": "Transportation Coordinator – EXP",
+          "url": "https://dexian.com/jobs/transportation-coordinator-exp-1026003-21585/",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://dexian.com/jobs/transportation-coordinator-exp-1026003-21585/#apply",
+          "location": null
+        },
+        {
+          "title": "Junior QA Tester",
+          "url": "https://dexian.com/jobs/junior-qa-tester-1026625-21584/",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://dexian.com/jobs/junior-qa-tester-1026625-21584/#apply",
+          "location": null
+        },
+        {
+          "title": "Executive Assistant III | USA",
+          "url": "https://dexian.com/jobs/executive-assistant-iii-usa-1026884-21583/",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://dexian.com/jobs/executive-assistant-iii-usa-1026884-21583/#apply",
+          "location": null
+        },
+        {
+          "title": "Modernization Fixtures Drafter",
+          "url": "https://dexian.com/jobs/modernization-fixtures-drafter-1026791-21582/",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://dexian.com/jobs/modernization-fixtures-drafter-1026791-21582/#apply",
+          "location": null
+        },
+        {
+          "title": "Operations Spec",
+          "url": "https://dexian.com/jobs/operations-spec-1026696-21581/",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://dexian.com/jobs/operations-spec-1026696-21581/#apply",
+          "location": null
+        },
+        {
+          "title": "Biologist Entry Level",
+          "url": "https://dexian.com/jobs/biologist-entry-level-1026844-21580/",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://dexian.com/jobs/biologist-entry-level-1026844-21580/#apply",
+          "location": null
+        },
+        {
+          "title": "Project Manager- Operational Excellence",
+          "url": "https://dexian.com/jobs/project-manager-operational-excellence-1023530-21579/",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://dexian.com/jobs/project-manager-operational-excellence-1023530-21579/#apply",
+          "location": null
+        },
+        {
+          "title": "CAD Designer",
+          "url": "https://dexian.com/jobs/cad-designer-1026500-21578/",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://dexian.com/jobs/cad-designer-1026500-21578/#apply",
+          "location": null
+        },
+        {
+          "title": "Repair Technician I",
+          "url": "https://dexian.com/jobs/repair-technician-i-1023591-21577/",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://dexian.com/jobs/repair-technician-i-1023591-21577/#apply",
+          "location": null
+        },
+        {
+          "title": "Editor – IV",
+          "url": "https://dexian.com/jobs/editor-iv-1025040-21576/",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://dexian.com/jobs/editor-iv-1025040-21576/#apply",
+          "location": null
+        },
+        {
+          "title": "Desktop/Conference Room Technician",
+          "url": "https://dexian.com/jobs/desktop-conference-room-technician-1026842-21575/",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://dexian.com/jobs/desktop-conference-room-technician-1026842-21575/#apply",
+          "location": null
+        },
+        {
+          "title": "Data Entry Clerk: Workforce Management",
+          "url": "https://dexian.com/jobs/data-entry-clerk-workforce-management-1026763-21574/",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://dexian.com/jobs/data-entry-clerk-workforce-management-1026763-21574/#apply",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T07:55:10.988Z",
+      "note": "41 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Disys / Dexian",
+      "careers_url": "https://dexian.com/find-a-job/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Job Seeker Info",
+          "url": "https://dexian.com/job-seeker/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T07:55:18.593Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Donegal Insurance Group",
+      "careers_url": "https://donegalinsurancegroup.applytojob.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "View All Jobs",
+          "url": "http://donegalinsurancegroup.applytojob.com/apply/",
+          "location": null
+        },
+        {
+          "title": "Claim Representative - Casualty",
+          "url": "https://donegalinsurancegroup.applytojob.com/apply/akBPAiaS8d/Claim-Representative-Casualty",
+          "location": null
+        },
+        {
+          "title": "Commercial Lines Product Manager",
+          "url": "https://donegalinsurancegroup.applytojob.com/apply/XuwK1489lO/Commercial-Lines-Product-Manager",
+          "location": null
+        },
+        {
+          "title": "Commercial Lines Service Center Account Manager",
+          "url": "https://donegalinsurancegroup.applytojob.com/apply/8M8EGyRkTR/Commercial-Lines-Service-Center-Account-Manager",
+          "location": null
+        },
+        {
+          "title": "Loss Control Consultant",
+          "url": "https://donegalinsurancegroup.applytojob.com/apply/CufNoQxqwC/Loss-Control-Consultant",
+          "location": null
+        },
+        {
+          "title": "Future Opportunities",
+          "url": "https://donegalinsurancegroup.applytojob.com/apply/VVwDpPjBDz/Future-Opportunities",
+          "location": null
+        },
+        {
+          "title": "Powered by",
+          "url": "https://info.jazzhr.com/job-seekers.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T07:55:26.297Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "DroneUp",
+      "careers_url": "https://droneup.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-13T07:55:33.244Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "DZYNE Technologies",
+      "careers_url": "https://dzyne.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-13T07:55:40.561Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Eastern Fish Company",
+      "careers_url": "https://easternfisheries.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-13T07:55:47.563Z",
+      "note": "bot-guard: block wording found on page"
+    },
+    {
+      "company": "University of California, San Diego",
+      "careers_url": "https://employment.ucsd.edu/uc-san-diego-careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 16,
+      "jobs": [
+        {
+          "title": "UCSD Staff",
+          "url": "https://employment.ucsd.edu/uc-san-diego-staff-jobs",
+          "location": null
+        },
+        {
+          "title": "Internal Opportunites",
+          "url": "https://employment.ucsd.edu/all-uc-san-diego-internal-careers",
+          "location": null
+        },
+        {
+          "title": "Manager, Real Property Leasing - 142533",
+          "url": "https://employment.ucsd.edu/manager-real-property-leasing-142533/job/415B0DF8C79BF875D012DEC8114A5E86",
+          "location": null
+        },
+        {
+          "title": "Events & Production Specialist - 142522",
+          "url": "https://employment.ucsd.edu/events-production-specialist-142522/job/C0DBF93C48F0AF38A370E017EF129A18",
+          "location": null
+        },
+        {
+          "title": "Retail Lead Food Service Worker - TP142514",
+          "url": "https://employment.ucsd.edu/retail-lead-food-service-worker-tp142514/job/7BD1F30532981D36371AEF0C2DAB63C2",
+          "location": null
+        },
+        {
+          "title": "Fiscal and Administrative Analyst - 142438",
+          "url": "https://employment.ucsd.edu/fiscal-and-administrative-analyst-142438/job/A5C38868D77FF948B6B02DC544B1A0D2",
+          "location": null
+        },
+        {
+          "title": "Business & Fiscal Officer - 141391",
+          "url": "https://employment.ucsd.edu/business-fiscal-officer-141391/job/5BC1AB6044487B95DB6279A29A66679C",
+          "location": null
+        },
+        {
+          "title": "Metasys and Building Automation Systems Analyst - 142374",
+          "url": "https://employment.ucsd.edu/metasys-and-building-automation-systems-analyst-142374/job/057609BCD7F3724F4C3942D3E222972D",
+          "location": null
+        },
+        {
+          "title": "HMBP Chemical Inventory Specialist - 142447",
+          "url": "https://employment.ucsd.edu/hmbp-chemical-inventory-specialist-142447/job/F4489A273C7A69E59031F7BC7BD44001",
+          "location": null
+        },
+        {
+          "title": "Senior Financial Analyst - 140622",
+          "url": "https://employment.ucsd.edu/senior-financial-analyst-140622/job/7B1A278039A4F76FF0668631F4406EE0",
+          "location": null
+        },
+        {
+          "title": "Executive Director of Development, CFR - 142373",
+          "url": "https://employment.ucsd.edu/executive-director-of-development-cfr-142373/job/2E69615D72DB4A9DDB951317A29C12A3",
+          "location": null
+        },
+        {
+          "title": "Page 1",
+          "url": "https://employment.ucsd.edu/uc-san-diego-careers/page/1",
+          "location": null
+        },
+        {
+          "title": "Page 2",
+          "url": "https://employment.ucsd.edu/uc-san-diego-careers/page/2",
+          "location": null
+        },
+        {
+          "title": "Page 3",
+          "url": "https://employment.ucsd.edu/uc-san-diego-careers/page/3",
+          "location": null
+        },
+        {
+          "title": "Page 4",
+          "url": "https://employment.ucsd.edu/uc-san-diego-careers/page/4",
+          "location": null
+        },
+        {
+          "title": "Page 5",
+          "url": "https://employment.ucsd.edu/uc-san-diego-careers/page/5",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T07:55:52.984Z",
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Enphase Energy",
+      "careers_url": "https://enphase.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Senior Manager, Mechanical (9816) Mechanical Engineering Austin, TX, United States",
+          "url": "https://enphase.com/job/oOtNAfwo",
+          "location": null
+        },
+        {
+          "title": "Staff Firmware Engineer (9804) Engineering Austin, TX, United States",
+          "url": "https://enphase.com/job/oPBMAfww",
+          "location": null
+        },
+        {
+          "title": "Field Service Technician (9971) Technical Support United States",
+          "url": "https://enphase.com/job/opNaBfwH",
+          "location": null
+        },
+        {
+          "title": "Field Service Technician - NY/NJ (9968) Technical Support United States, opoaBfwi",
+          "url": "https://enphase.com/job/opoaBfwi",
+          "location": null
+        },
+        {
+          "title": "Field Service Technician - NY/NJ (9968) Technical Support United States, opoaBfwi CxUiXfwq",
+          "url": "https://enphase.com/job/opoaBfwi-CxUiXfwq",
+          "location": null
+        },
+        {
+          "title": "Senior Compliance Test Engineer (9979) Engineering Christchurch, New Zealand",
+          "url": "https://enphase.com/job/oqVcBfwS",
+          "location": null
+        },
+        {
+          "title": "Field Service Technician - Oklahoma, OK (9972) Technical Support United States",
+          "url": "https://enphase.com/job/orNaBfwJ",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T07:56:07.503Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "eSkillz Corp",
+      "careers_url": "https://eskillz.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-13T07:56:21.649Z",
+      "note": "board read, no job links found"
+    }
+  ]
+}

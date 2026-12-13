@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 416,
-    "needs_review": 44,
+    "done": 438,
+    "needs_review": 47,
     "failed": 2
   },
-  "last_run_id": "49051635050",
-  "run_count": 16,
+  "last_run_id": "49084038533",
+  "run_count": 17,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -3240,8 +3240,183 @@
       "fetched_at": "2026-12-13T01:37:07.512Z",
       "jobs_found": 7,
       "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "CCMC": {
+      "status": "done",
+      "run_id": "49084038533",
+      "fetched_at": "2026-12-13T07:53:03.754Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Changent": {
+      "status": "done",
+      "run_id": "49084038533",
+      "fetched_at": "2026-12-13T07:53:10.548Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "ClickHouse": {
+      "status": "done",
+      "run_id": "49084038533",
+      "fetched_at": "2026-12-13T07:53:18.743Z",
+      "jobs_found": 120,
+      "note": "120 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Sutter Health": {
+      "status": "done",
+      "run_id": "49084038533",
+      "fetched_at": "2026-12-13T07:53:43.671Z",
+      "jobs_found": 22,
+      "note": "22 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Cloudinary": {
+      "status": "done",
+      "run_id": "49084038533",
+      "fetched_at": "2026-12-13T07:53:50.835Z",
+      "jobs_found": 12,
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Collin College": {
+      "status": "done",
+      "run_id": "49084038533",
+      "fetched_at": "2026-12-13T07:53:57.609Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Concurrent Technologies": {
+      "status": "done",
+      "run_id": "49084038533",
+      "fetched_at": "2026-12-13T07:54:04.484Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "The Children's Place": {
+      "status": "done",
+      "run_id": "49084038533",
+      "fetched_at": "2026-12-13T07:54:11.403Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Ford Motor Company (Ford Tech)": {
+      "status": "needs-review",
+      "run_id": "49084038533",
+      "fetched_at": "2026-12-13T07:54:18.199Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Lunds & Byerlys": {
+      "status": "done",
+      "run_id": "49084038533",
+      "fetched_at": "2026-12-13T07:54:23.288Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "O'Reilly Auto Parts (IT)": {
+      "status": "needs-review",
+      "run_id": "49084038533",
+      "fetched_at": "2026-12-13T07:54:30.597Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Anysphere (Cursor)": {
+      "status": "done",
+      "run_id": "49084038533",
+      "fetched_at": "2026-12-13T07:54:35.674Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "DataForce by TransPerfect": {
+      "status": "done",
+      "run_id": "49084038533",
+      "fetched_at": "2026-12-13T07:54:42.504Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Decagon": {
+      "status": "done",
+      "run_id": "49084038533",
+      "fetched_at": "2026-12-13T07:54:49.957Z",
+      "jobs_found": 88,
+      "note": "88 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "DeLorean Motor Company": {
+      "status": "done",
+      "run_id": "49084038533",
+      "fetched_at": "2026-12-13T07:54:56.956Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Delta Air Lines (Information Technology)": {
+      "status": "done",
+      "run_id": "49084038533",
+      "fetched_at": "2026-12-13T07:55:03.867Z",
+      "jobs_found": 57,
+      "note": "57 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Signature Consultants (Dexian)": {
+      "status": "done",
+      "run_id": "49084038533",
+      "fetched_at": "2026-12-13T07:55:10.988Z",
+      "jobs_found": 41,
+      "note": "41 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Disys / Dexian": {
+      "status": "done",
+      "run_id": "49084038533",
+      "fetched_at": "2026-12-13T07:55:18.593Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Donegal Insurance Group": {
+      "status": "done",
+      "run_id": "49084038533",
+      "fetched_at": "2026-12-13T07:55:26.297Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "DroneUp": {
+      "status": "done",
+      "run_id": "49084038533",
+      "fetched_at": "2026-12-13T07:55:33.244Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "DZYNE Technologies": {
+      "status": "done",
+      "run_id": "49084038533",
+      "fetched_at": "2026-12-13T07:55:40.561Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Eastern Fish Company": {
+      "status": "needs-review",
+      "run_id": "49084038533",
+      "fetched_at": "2026-12-13T07:55:47.563Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block wording found on page"
+    },
+    "University of California, San Diego": {
+      "status": "done",
+      "run_id": "49084038533",
+      "fetched_at": "2026-12-13T07:55:52.984Z",
+      "jobs_found": 16,
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Enphase Energy": {
+      "status": "done",
+      "run_id": "49084038533",
+      "fetched_at": "2026-12-13T07:56:07.503Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "eSkillz Corp": {
+      "status": "done",
+      "run_id": "49084038533",
+      "fetched_at": "2026-12-13T07:56:21.649Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
     }
   },
-  "updated_at": "2026-12-13T01:37:18.557Z",
+  "updated_at": "2026-12-13T07:56:32.876Z",
   "version": 1
 }
