@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 393,
-    "needs_review": 42,
+    "done": 416,
+    "needs_review": 44,
     "failed": 2
   },
-  "last_run_id": "49013363147",
-  "run_count": 15,
+  "last_run_id": "49051635050",
+  "run_count": 16,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -3065,8 +3065,183 @@
       "fetched_at": "2026-12-12T19:04:14.210Z",
       "jobs_found": 1,
       "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "UnityPoint Health": {
+      "status": "done",
+      "run_id": "49051635050",
+      "fetched_at": "2026-12-13T01:33:22.935Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "UPMC": {
+      "status": "done",
+      "run_id": "49051635050",
+      "fetched_at": "2026-12-13T01:33:30.878Z",
+      "jobs_found": 38,
+      "note": "38 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Skanska USA": {
+      "status": "done",
+      "run_id": "49051635050",
+      "fetched_at": "2026-12-13T01:33:38.095Z",
+      "jobs_found": 15,
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "U.S. Bank (Technology & Digital)": {
+      "status": "done",
+      "run_id": "49051635050",
+      "fetched_at": "2026-12-13T01:33:46.730Z",
+      "jobs_found": 17,
+      "note": "17 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "US Foods": {
+      "status": "done",
+      "run_id": "49051635050",
+      "fetched_at": "2026-12-13T01:33:53.829Z",
+      "jobs_found": 39,
+      "note": "39 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Veeva Systems": {
+      "status": "done",
+      "run_id": "49051635050",
+      "fetched_at": "2026-12-13T01:34:02.072Z",
+      "jobs_found": 40,
+      "note": "40 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "ViaSat": {
+      "status": "done",
+      "run_id": "49051635050",
+      "fetched_at": "2026-12-13T01:34:16.157Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Walmart Pharmacy": {
+      "status": "done",
+      "run_id": "49051635050",
+      "fetched_at": "2026-12-13T01:34:23.784Z",
+      "jobs_found": 18,
+      "note": "18 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "CNN": {
+      "status": "done",
+      "run_id": "49051635050",
+      "fetched_at": "2026-12-13T01:34:39.841Z",
+      "jobs_found": 21,
+      "note": "21 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Wellstar Health System": {
+      "status": "done",
+      "run_id": "49051635050",
+      "fetched_at": "2026-12-13T01:34:55.264Z",
+      "jobs_found": 34,
+      "note": "34 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Wex Inc.": {
+      "status": "done",
+      "run_id": "49051635050",
+      "fetched_at": "2026-12-13T01:35:02.607Z",
+      "jobs_found": 20,
+      "note": "20 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Whole Foods Market": {
+      "status": "done",
+      "run_id": "49051635050",
+      "fetched_at": "2026-12-13T01:35:10.343Z",
+      "jobs_found": 18,
+      "note": "18 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Windstream": {
+      "status": "done",
+      "run_id": "49051635050",
+      "fetched_at": "2026-12-13T01:35:18.012Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Wipro Limited (US)": {
+      "status": "done",
+      "run_id": "49051635050",
+      "fetched_at": "2026-12-13T01:35:25.143Z",
+      "jobs_found": 19,
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Wix": {
+      "status": "done",
+      "run_id": "49051635050",
+      "fetched_at": "2026-12-13T01:35:34.683Z",
+      "jobs_found": 18,
+      "note": "18 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "West Liberty Foods": {
+      "status": "done",
+      "run_id": "49051635050",
+      "fetched_at": "2026-12-13T01:35:41.556Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "WTW (Willis Towers Watson Tech)": {
+      "status": "done",
+      "run_id": "49051635050",
+      "fetched_at": "2026-12-13T01:35:48.700Z",
+      "jobs_found": 55,
+      "note": "55 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "X Corp. (Twitter)": {
+      "status": "done",
+      "run_id": "49051635050",
+      "fetched_at": "2026-12-13T01:36:07.419Z",
+      "jobs_found": 8,
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Yale University": {
+      "status": "done",
+      "run_id": "49051635050",
+      "fetched_at": "2026-12-13T01:36:15.092Z",
+      "jobs_found": 23,
+      "note": "23 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Yardi Systems": {
+      "status": "needs-review",
+      "run_id": "49051635050",
+      "fetched_at": "2026-12-13T01:36:25.918Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Zimmer Biomet": {
+      "status": "done",
+      "run_id": "49051635050",
+      "fetched_at": "2026-12-13T01:36:31.042Z",
+      "jobs_found": 19,
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Zoom": {
+      "status": "done",
+      "run_id": "49051635050",
+      "fetched_at": "2026-12-13T01:36:40.107Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Quanta Services": {
+      "status": "needs-review",
+      "run_id": "49051635050",
+      "fetched_at": "2026-12-13T01:36:47.454Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    "Casper": {
+      "status": "done",
+      "run_id": "49051635050",
+      "fetched_at": "2026-12-13T01:36:52.752Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Complete Care at Laurelton": {
+      "status": "done",
+      "run_id": "49051635050",
+      "fetched_at": "2026-12-13T01:37:07.512Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-12T19:04:21.049Z",
+  "updated_at": "2026-12-13T01:37:18.557Z",
   "version": 1
 }

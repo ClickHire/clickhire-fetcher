@@ -1,0 +1,2450 @@
+{
+  "summary": {
+    "run_id": "49051635050",
+    "run_at": "2026-12-13T01:37:18.557Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 23,
+    "needs_review": 2,
+    "failed": 0,
+    "raw_found": 427,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 2213
+  },
+  "results": [
+    {
+      "company": "UnityPoint Health",
+      "careers_url": "https://careers.unitypoint.org",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Clinical and non-clinical",
+          "url": "https://www.unitypoint.org/types-of-jobs-at-unitypoint-health.aspx",
+          "location": null
+        },
+        {
+          "title": "Travel RN team",
+          "url": "https://www.unitypoint.org/traveling-jobs.aspx",
+          "location": null
+        },
+        {
+          "title": "For Meriter Applications",
+          "url": "https://sjobs.brassring.com/TGnewUI/Search/Home/Home?partnerid=25790&siteid=5083#home",
+          "location": null
+        },
+        {
+          "title": "View Saved Jobs (0)",
+          "url": "https://careers.unitypoint.org/account#saved-jobs",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T01:33:22.935Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "UPMC",
+      "careers_url": "https://careers.upmc.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 38,
+      "jobs": [
+        {
+          "title": "facebook opens in new window",
+          "url": "https://www.facebook.com/UPMCCareers",
+          "location": null
+        },
+        {
+          "title": "instagram opens in new window",
+          "url": "https://www.instagram.com/upmc_careers/",
+          "location": null
+        },
+        {
+          "title": "tiktok",
+          "url": "https://www.tiktok.com/@upmccareers",
+          "location": null
+        },
+        {
+          "title": "youtube",
+          "url": "https://www.youtube.com/@upmc_careers",
+          "location": null
+        },
+        {
+          "title": "UPMC Careers Blog link open in new window",
+          "url": "https://mycareer.upmc.com/",
+          "location": null
+        },
+        {
+          "title": "Saved Jobs",
+          "url": "https://careers.upmc.com/job-cart/",
+          "location": null
+        },
+        {
+          "title": "Physicians",
+          "url": "https://www.upmcproviderjobs.com/",
+          "location": null
+        },
+        {
+          "title": "Nursing",
+          "url": "https://careers.upmc.com/nursing/",
+          "location": null
+        },
+        {
+          "title": "Career Areas",
+          "url": "https://careers.upmc.com/careerareas/",
+          "location": null
+        },
+        {
+          "title": "Advanced Practice Professionals",
+          "url": "https://careers.upmc.com/app/",
+          "location": null
+        },
+        {
+          "title": "Imaging",
+          "url": "https://careers.upmc.com/imaging/",
+          "location": null
+        },
+        {
+          "title": "Respiratory Therapy",
+          "url": "https://careers.upmc.com/respiratory/",
+          "location": null
+        },
+        {
+          "title": "Allied Health",
+          "url": "https://careers.upmc.com/alliedhealth/",
+          "location": null
+        },
+        {
+          "title": "Laboratory Services",
+          "url": "https://careers.upmc.com/labs/",
+          "location": null
+        },
+        {
+          "title": "Supply Chain and Warehousing",
+          "url": "https://careers.upmc.com/job-search-results/?category=Supply%20Chain%20%26%20Warehousing",
+          "location": null
+        },
+        {
+          "title": "Behavioral Health",
+          "url": "https://careers.upmc.com/behavioralhealth/",
+          "location": null
+        },
+        {
+          "title": "Surgical Services",
+          "url": "https://careers.upmc.com/surgicalservices/",
+          "location": null
+        },
+        {
+          "title": "Corporate and Professional",
+          "url": "https://careers.upmc.com/professional/",
+          "location": null
+        },
+        {
+          "title": "Nursing Support and Patient Care Support",
+          "url": "https://careers.upmc.com/patientcare/",
+          "location": null
+        },
+        {
+          "title": "Students",
+          "url": "https://careers.upmc.com/students/",
+          "location": null
+        },
+        {
+          "title": "Customer Service & Administrative Support",
+          "url": "https://careers.upmc.com/customerservice/",
+          "location": null
+        },
+        {
+          "title": "Pharmacy",
+          "url": "https://careers.upmc.com/pharmacy/",
+          "location": null
+        },
+        {
+          "title": "UPMC Enterprises",
+          "url": "https://careers.upmc.com/enterprises/",
+          "location": null
+        },
+        {
+          "title": "Facilities, Hospitality, and Support Services",
+          "url": "https://careers.upmc.com/supportservices/",
+          "location": null
+        },
+        {
+          "title": "UPMC International",
+          "url": "https://careers.upmc.com/upmcinternational/",
+          "location": null
+        },
+        {
+          "title": "Health Information Management",
+          "url": "https://careers.upmc.com/job-search-results/?category%5b%5d=Health%20Information%20Management",
+          "location": null
+        },
+        {
+          "title": "Research",
+          "url": "https://careers.upmc.com/job-search-results/?category=Research",
+          "location": null
+        },
+        {
+          "title": "Additional Opportunities",
+          "url": "https://careers.upmc.com/job-search-results/?category%5b%5d=Other",
+          "location": null
+        },
+        {
+          "title": "Information Technology",
+          "url": "https://careers.upmc.com/informationtechnology/",
+          "location": null
+        },
+        {
+          "title": "Working Here",
+          "url": "https://careers.upmc.com/workinghere/",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://careers.upmc.com/job-search-results/",
+          "location": null
+        },
+        {
+          "title": "Equal Opportunity Employment",
+          "url": "https://careers.upmc.com/eoe/",
+          "location": null
+        },
+        {
+          "title": "UPMCTrinity_Tile",
+          "url": "https://careers.upmc.com/job-search-results/?brand%5B%5D=UPMC%20Trinity",
+          "location": null
+        },
+        {
+          "title": "Opportunities for Students",
+          "url": "https://gohealthuc.wd12.myworkdayjobs.com/External?q=UPMC&jobFamilyGroup=2182b85e4c64100d873c519828910000&jobFamilyGroup=2182b85e4c64100d873c29e80d380000",
+          "location": null
+        },
+        {
+          "title": "Learn More about UPMC Career Areas",
+          "url": "https://careers.upmc.com/careerareas",
+          "location": null
+        },
+        {
+          "title": "FAQs opens in new window",
+          "url": "https://mycareer.upmc.com/how-we-hire/",
+          "location": null
+        },
+        {
+          "title": "Employment Scam Alert",
+          "url": "https://careers.upmc.com/employment-scam-alert/",
+          "location": null
+        },
+        {
+          "title": "E-Verify Program",
+          "url": "https://careers.upmc.com/e-verify/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T01:33:30.878Z",
+      "note": "38 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Skanska USA",
+      "careers_url": "https://careers.usa.skanska.com/careers-home/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 15,
+      "jobs": [
+        {
+          "title": "Opportunities",
+          "url": "https://www.skanska.com/us/en/careers/opportunities",
+          "location": null
+        },
+        {
+          "title": "Life at Skanska",
+          "url": "https://www.skanska.com/us/en/careers/life-at-skanska",
+          "location": null
+        },
+        {
+          "title": "Career Contacts",
+          "url": "https://www.skanska.com/us/en/careers/career-contacts",
+          "location": null
+        },
+        {
+          "title": "EHS Manager",
+          "url": "https://careers.usa.skanska.com/careers-home/jobs/11053?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "EHS Manager",
+          "url": "https://careers.usa.skanska.com/careers-home/jobs/11052?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Superintendent I (Area)",
+          "url": "https://careers.usa.skanska.com/careers-home/jobs/11051?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Assistant Superintendent",
+          "url": "https://careers.usa.skanska.com/careers-home/jobs/11050?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Project Engineer - Semiconductor",
+          "url": "https://careers.usa.skanska.com/careers-home/jobs/11049?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Assistant Project Manager",
+          "url": "https://careers.usa.skanska.com/careers-home/jobs/11045?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Assistant EHS Manager",
+          "url": "https://careers.usa.skanska.com/careers-home/jobs/9793?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Electrical Project Engineer (Heavy Civil Construction)",
+          "url": "https://careers.usa.skanska.com/careers-home/jobs/11046?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Electrical Project Engineer (Heavy Civil Construction)",
+          "url": "https://careers.usa.skanska.com/careers-home/jobs/11047?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Electrical Project Manager (Heavy Civil Construction)",
+          "url": "https://careers.usa.skanska.com/careers-home/jobs/11048?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Categories",
+          "url": "https://careers.usa.skanska.com/careers-home/categories",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://careers.usa.skanska.com/careers-home/locations",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T01:33:38.095Z",
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "U.S. Bank (Technology & Digital)",
+      "careers_url": "https://careers.usbank.com/global/en",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 17,
+      "jobs": [
+        {
+          "title": "https://careers.usbank.com/",
+          "url": "https://careers.usbank.com/",
+          "location": null
+        },
+        {
+          "title": "Cookie Policy",
+          "url": "https://careers.usbank.com/global/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "header logo",
+          "url": "https://careers.usbank.com/global/en/home",
+          "location": null
+        },
+        {
+          "title": "0 Saved jobs",
+          "url": "https://careers.usbank.com/global/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "What we do",
+          "url": "https://careers.usbank.com/global/en/about-u-s-bank",
+          "location": null
+        },
+        {
+          "title": "Business Lines",
+          "url": "https://careers.usbank.com/global/en/blog",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://careers.usbank.com/global/en/ways-we-work",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://careers.usbank.com/global/en/benefits",
+          "location": null
+        },
+        {
+          "title": "Student",
+          "url": "https://careers.usbank.com/global/en/inclusion_and_belonging",
+          "location": null
+        },
+        {
+          "title": "Veterans",
+          "url": "https://careers.usbank.com/global/en/global-student",
+          "location": null
+        },
+        {
+          "title": "Vet and Acess",
+          "url": "https://careers.usbank.com/global/en/military",
+          "location": null
+        },
+        {
+          "title": "Events",
+          "url": "https://careers.usbank.com/global/en/events",
+          "location": null
+        },
+        {
+          "title": "Accessibility",
+          "url": "https://careers.usbank.com/global/en/disability-accommodations-for-applicants",
+          "location": null
+        },
+        {
+          "title": "Search and apply to jobs",
+          "url": "https://careers.usbank.com/global/en/search-results",
+          "location": null
+        },
+        {
+          "title": "Join the community 6",
+          "url": "https://careers.usbank.com/global/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://careers.usbank.com/global/en/emailpersonalinfo",
+          "location": null
+        },
+        {
+          "title": "How we hire",
+          "url": "https://careers.usbank.com/global/en/recruitment-process",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T01:33:46.730Z",
+      "note": "17 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "US Foods",
+      "careers_url": "https://careers.usfoods.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 39,
+      "jobs": [
+        {
+          "title": "Company Logo",
+          "url": "https://careers.usfoods.com/us/en/",
+          "location": null
+        },
+        {
+          "title": "Job Application Accommodation",
+          "url": "https://www.usfoods.com/careers/job-application-accomodation.html",
+          "location": null
+        },
+        {
+          "title": "Who We Are",
+          "url": "https://www.usfoods.com/careers/who-we-are.html",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.usfoods.com/careers/benefits.html",
+          "location": null
+        },
+        {
+          "title": "Join Our Talent Community",
+          "url": "https://careers.usfoods.com/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "Campus",
+          "url": "https://careers.usfoods.com/us/en/Campus",
+          "location": null
+        },
+        {
+          "title": "Corporate",
+          "url": "https://careers.usfoods.com/us/en/Corporate",
+          "location": null
+        },
+        {
+          "title": "Drivers",
+          "url": "https://careers.usfoods.com/us/en/Drivers",
+          "location": null
+        },
+        {
+          "title": "DigiTech",
+          "url": "https://careers.usfoods.com/us/en/IT",
+          "location": null
+        },
+        {
+          "title": "Military-Veterans",
+          "url": "https://careers.usfoods.com/us/en/Military/Veterans",
+          "location": null
+        },
+        {
+          "title": "Sales",
+          "url": "https://careers.usfoods.com/us/en/Sales",
+          "location": null
+        },
+        {
+          "title": "Stock Yards® Collective",
+          "url": "https://careers.usfoods.com/us/en/StockYards",
+          "location": null
+        },
+        {
+          "title": "Warehouse",
+          "url": "https://careers.usfoods.com/us/en/Warehouse",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.usfoods.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Cookie Settings",
+          "url": "https://careers.usfoods.com/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Accounting & Finance 15 Jobs",
+          "url": "https://careers.usfoods.com/us/en/c/accounting-finance-jobs",
+          "location": null
+        },
+        {
+          "title": "Communications 1 Job",
+          "url": "https://careers.usfoods.com/us/en/c/communications-jobs",
+          "location": null
+        },
+        {
+          "title": "DigiTech 1 Job",
+          "url": "https://careers.usfoods.com/us/en/c/digitech-jobs",
+          "location": null
+        },
+        {
+          "title": "Culinary & Innovation 6 Jobs",
+          "url": "https://careers.usfoods.com/us/en/c/culinary-innovation-jobs",
+          "location": null
+        },
+        {
+          "title": "Food Production & Food Quality 22 Jobs",
+          "url": "https://careers.usfoods.com/us/en/c/food-production-food-quality-jobs",
+          "location": null
+        },
+        {
+          "title": "General Management & Strategy 5 Jobs",
+          "url": "https://careers.usfoods.com/us/en/c/general-management-strategy-jobs",
+          "location": null
+        },
+        {
+          "title": "Human Resources 12 Jobs",
+          "url": "https://careers.usfoods.com/us/en/c/human-resources-jobs",
+          "location": null
+        },
+        {
+          "title": "Legal 1 Job",
+          "url": "https://careers.usfoods.com/us/en/c/legal-jobs",
+          "location": null
+        },
+        {
+          "title": "Maintenance 53 Jobs",
+          "url": "https://careers.usfoods.com/us/en/c/maintenance-jobs",
+          "location": null
+        },
+        {
+          "title": "Marketing & Merchandising 5 Jobs",
+          "url": "https://careers.usfoods.com/us/en/c/marketing-merchandising-jobs",
+          "location": null
+        },
+        {
+          "title": "Office Support & Customer Service 3 Jobs",
+          "url": "https://careers.usfoods.com/us/en/c/office-support-customer-service-jobs",
+          "location": null
+        },
+        {
+          "title": "Other Opportunities Jobs",
+          "url": "https://careers.usfoods.com/us/en/c/other-opportunities-jobs",
+          "location": null
+        },
+        {
+          "title": "Purchasing & Replenishment 2 Jobs",
+          "url": "https://careers.usfoods.com/us/en/c/purchasing-replenishment-jobs",
+          "location": null
+        },
+        {
+          "title": "Retail 26 Jobs",
+          "url": "https://careers.usfoods.com/us/en/c/retail-jobs",
+          "location": null
+        },
+        {
+          "title": "Real Estate 1 Job",
+          "url": "https://careers.usfoods.com/us/en/c/real-estate-jobs",
+          "location": null
+        },
+        {
+          "title": "Safety Jobs",
+          "url": "https://careers.usfoods.com/us/en/c/safety-jobs",
+          "location": null
+        },
+        {
+          "title": "Sales 123 Jobs",
+          "url": "https://careers.usfoods.com/us/en/c/sales-jobs",
+          "location": null
+        },
+        {
+          "title": "Transportation & Logistics 230 Jobs",
+          "url": "https://careers.usfoods.com/us/en/c/transportation-logistics-jobs",
+          "location": null
+        },
+        {
+          "title": "Warehouse & Operations 104 Jobs",
+          "url": "https://careers.usfoods.com/us/en/c/warehouse-operations-jobs",
+          "location": null
+        },
+        {
+          "title": "JOIN OUR COMMUNITY Join Our Talent Community And Get The Right Job For You.",
+          "url": "https://careers.usfoods.com/us/en/jointalentcommunity#jtcForm",
+          "location": null
+        },
+        {
+          "title": "here.",
+          "url": "https://cdn.phenompeople.com/CareerConnectResources/UFSUFAUS/documents/KnowYourRights-1749581355669.pdf",
+          "location": null
+        },
+        {
+          "title": "here",
+          "url": "https://cdn.phenompeople.com/CareerConnectResources/UFSUFAUS/documents/PayTransparencyNondiscriminationProvision-1749580988902.pdf",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://careers.usfoods.com/us/en/emailpersonalinfo",
+          "location": null
+        },
+        {
+          "title": "SEARCH JOBS",
+          "url": "https://careers.usfoods.com/us/en/search-results",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T01:33:53.829Z",
+      "note": "39 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Veeva Systems",
+      "careers_url": "https://careers.veeva.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 40,
+      "jobs": [
+        {
+          "title": "United States",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&teams=&regions=United+States&office_locations=",
+          "location": null
+        },
+        {
+          "title": "Canada",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&teams=&regions=Canada&office_locations=",
+          "location": null
+        },
+        {
+          "title": "Europe",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&teams=&regions=Europe&office_locations=",
+          "location": null
+        },
+        {
+          "title": "Asia Pacific",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&teams=&regions=Asia+Pacific&office_locations=",
+          "location": null
+        },
+        {
+          "title": "China",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&teams=&regions=China&office_locations=",
+          "location": null
+        },
+        {
+          "title": "Japan",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&teams=&regions=Japan&office_locations=",
+          "location": null
+        },
+        {
+          "title": "Latin America",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&teams=&regions=Latin+America&office_locations=",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://careers.veeva.com/job-search-results",
+          "location": null
+        },
+        {
+          "title": "Why Veeva",
+          "url": "https://careers.veeva.com/why-veeva/",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://careers.veeva.com/job-search-results/",
+          "location": null
+        },
+        {
+          "title": "View jobs →",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=Recent+University+Graduates&regions=&office_locations=",
+          "location": null
+        },
+        {
+          "title": "View Analytics jobs →",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=Analytics&regions=&office_locations=",
+          "location": null
+        },
+        {
+          "title": "View Data Operations jobs →",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=Data+Operations&regions=&office_locations=",
+          "location": null
+        },
+        {
+          "title": "View jobs →",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=Marketing&regions=&office_locations=",
+          "location": null
+        },
+        {
+          "title": "View jobs →",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=Finance+%26+Accounting&regions=&office_locations=",
+          "location": null
+        },
+        {
+          "title": "View Engineering jobs →",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=Engineering&regions=&office_locations=",
+          "location": null
+        },
+        {
+          "title": "View QA & Release Engineering jobs →",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=QA+%26+Release+Engineering&regions=&office_locations=",
+          "location": null
+        },
+        {
+          "title": "View jobs →",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=Strategy&regions=&office_locations=",
+          "location": null
+        },
+        {
+          "title": "View Business Consulting jobs →",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=Business+Consulting&regions=&office_locations=",
+          "location": null
+        },
+        {
+          "title": "View Professional Services jobs →",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=Professional+Services&regions=&office_locations=",
+          "location": null
+        },
+        {
+          "title": "View Training Services jobs →",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=Training+Services&regions=&office_locations=",
+          "location": null
+        },
+        {
+          "title": "View Product Support jobs →",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=Product+Support&regions=&office_locations=",
+          "location": null
+        },
+        {
+          "title": "View jobs →",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=Legal&regions=&office_locations=",
+          "location": null
+        },
+        {
+          "title": "View Product Management jobs →",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=Product+Management+%26+Alliances&regions=&office_locations=",
+          "location": null
+        },
+        {
+          "title": "View Design & User Experience jobs →",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=Design+%26+User+Experience&regions=&office_locations=",
+          "location": null
+        },
+        {
+          "title": "View jobs →",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=Sales&regions=&office_locations=",
+          "location": null
+        },
+        {
+          "title": "View jobs →",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=Employee+Success&regions=&office_locations=",
+          "location": null
+        },
+        {
+          "title": "View IT jobs →",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=IT&regions=&office_locations=",
+          "location": null
+        },
+        {
+          "title": "View Quality, Security & Compliance jobs →",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=Quality+%26+Security+%26+Compliance&regions=&office_locations=",
+          "location": null
+        },
+        {
+          "title": "View Facilities jobs →",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=Facilities&regions=&office_locations=",
+          "location": null
+        },
+        {
+          "title": "View jobs in Pleasanton →",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=&regions=&office_locations=Pleasanton",
+          "location": null
+        },
+        {
+          "title": "View jobs in Columbus →",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=&regions=&office_locations=Columbus",
+          "location": null
+        },
+        {
+          "title": "View jobs in Boston →",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=&regions=&office_locations=Boston",
+          "location": null
+        },
+        {
+          "title": "View jobs in Kansas City →",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=&regions=&office_locations=Kansas+City",
+          "location": null
+        },
+        {
+          "title": "View jobs in New York City →",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=&regions=&office_locations=New+York+City",
+          "location": null
+        },
+        {
+          "title": "View jobs in Raleigh →",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=&regions=&office_locations=Raleigh",
+          "location": null
+        },
+        {
+          "title": "Learn about our Toronto location →",
+          "url": "https://www.veeva.com/meet-veeva/careers-toronto/",
+          "location": null
+        },
+        {
+          "title": "View jobs in Toronto →",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=&regions=&office_locations=Toronto",
+          "location": null
+        },
+        {
+          "title": "Veeva Black Community",
+          "url": "https://www.veeva.com/meet-veeva/careers/diversity/",
+          "location": null
+        },
+        {
+          "title": "Applicant Privacy Notice",
+          "url": "https://www.veeva.com/job-applicant-data-privacy-notice/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T01:34:02.072Z",
+      "note": "40 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "ViaSat",
+      "careers_url": "https://careers.viasat.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Viasat Employees",
+          "url": "https://internal-careers.viasat.com/",
+          "location": null
+        },
+        {
+          "title": "Early career full-time",
+          "url": "https://careers.viasat.com/earlycareers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T01:34:16.157Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Walmart Pharmacy",
+      "careers_url": "https://careers.walmart.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 18,
+      "jobs": [
+        {
+          "title": "Military",
+          "url": "https://careers.walmart.com/content/careers/us/en/home/careers-areas/Military",
+          "location": null
+        },
+        {
+          "title": "Tech Careers, Opens in new tab",
+          "url": "https://careers.walmart.com/content/careers/us/en/results?searchQuery=All&careerareas=Technology",
+          "location": null
+        },
+        {
+          "title": "Stores & Clubs Careers, Opens in new tab",
+          "url": "https://careers.walmart.com/content/careers/us/en/results?searchQuery=All&careerareas=Stores/Clubs",
+          "location": null
+        },
+        {
+          "title": "Supply Chain Careers, Opens in new tab",
+          "url": "https://careers.walmart.com/content/careers/us/en/results?searchQuery=All&careerareas=Supply%20Chain%20and%20Transportation",
+          "location": null
+        },
+        {
+          "title": "Healthcare Careers, Opens in new tab",
+          "url": "https://careers.walmart.com/content/careers/us/en/results?searchQuery=All&careerareas=Healthcare",
+          "location": null
+        },
+        {
+          "title": "Corporate Careers, Opens in new tab",
+          "url": "https://careers.walmart.com/content/careers/us/en/results?searchQuery=All&careerareas=Corporate",
+          "location": null
+        },
+        {
+          "title": "Stores and Clubs",
+          "url": "https://careers.walmart.com/content/careers/us/en/home/careers-areas/stores-and-clubs",
+          "location": null
+        },
+        {
+          "title": "Supply Chain & Transportation",
+          "url": "https://careers.walmart.com/content/careers/us/en/home/careers-areas/supply-chain-and-transportation",
+          "location": null
+        },
+        {
+          "title": "Healthcare",
+          "url": "https://careers.walmart.com/content/careers/us/en/home/careers-areas/healthcare",
+          "location": null
+        },
+        {
+          "title": "Technology",
+          "url": "https://careers.walmart.com/content/careers/us/en/home/careers-areas/technology",
+          "location": null
+        },
+        {
+          "title": "Corporate",
+          "url": "https://careers.walmart.com/content/careers/us/en/home/careers-areas/corporate",
+          "location": null
+        },
+        {
+          "title": "Walmart",
+          "url": "https://careers.walmart.com/content/careers/us/en/home",
+          "location": null
+        },
+        {
+          "title": "Sam's Club",
+          "url": "https://careers.walmart.com/content/careers/us/en/sams-home",
+          "location": null
+        },
+        {
+          "title": "VIZIO",
+          "url": "https://careers.walmart.com/content/careers/us/en/home/vizio",
+          "location": null
+        },
+        {
+          "title": "How we hire",
+          "url": "https://careers.walmart.com/content/careers/us/en/home/resources/hiring-process",
+          "location": null
+        },
+        {
+          "title": "Office Locations",
+          "url": "https://careers.walmart.com/content/careers/us/en/home/resources/location",
+          "location": null
+        },
+        {
+          "title": "applicant rights under Federal Employment Laws.",
+          "url": "https://cms.careers.walmart.com/content/dam/careers/federal-employment-laws/applicant-rights-under-federal-employment-laws.pdf",
+          "location": null
+        },
+        {
+          "title": "Terms & Conditions",
+          "url": "https://careers.walmart.com/content/careers/us/en/home/resources/terms-and-conditions",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T01:34:23.784Z",
+      "note": "18 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "CNN",
+      "careers_url": "https://careers.wbd.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 21,
+      "jobs": [
+        {
+          "title": "Company Logo",
+          "url": "https://careers.wbd.com/global/en/home",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://careers.wbd.com/global/en/search-results",
+          "location": null
+        },
+        {
+          "title": "Early Talent Programs",
+          "url": "https://careers.wbd.com/global/en/wbd-internships-early-careers",
+          "location": null
+        },
+        {
+          "title": "Global Intern Programs",
+          "url": "https://careers.wbd.com/global/en/global-intern-programs",
+          "location": null
+        },
+        {
+          "title": "Global Tech and Games Programs",
+          "url": "https://careers.wbd.com/global/en/global-tech-and-games-early-talent-programs",
+          "location": null
+        },
+        {
+          "title": "Join Talent Community",
+          "url": "https://careers.wbd.com/global/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "Français",
+          "url": "https://careers.wbd.com/fr/fr/home",
+          "location": null
+        },
+        {
+          "title": "日本語",
+          "url": "https://careers.wbd.com/jp/ja/home",
+          "location": null
+        },
+        {
+          "title": "Spanish",
+          "url": "https://careers.wbd.com/es/es/home",
+          "location": null
+        },
+        {
+          "title": "Polish",
+          "url": "https://careers.wbd.com/pl/pl/home",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.wbd.com/global/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Click here to change your Cookie Settings",
+          "url": "https://careers.wbd.com/global/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Search Flex Talent Roles Join our FlexTalent Program",
+          "url": "https://careers.wbd.com/global/en/flex-talent-program",
+          "location": null
+        },
+        {
+          "title": "Oliver Chivers: From Tech Services Technician to Tech Services Team Lead",
+          "url": "https://careers.wbd.com/global/en/blogarticle/oliver-chivers-team-lead",
+          "location": null
+        },
+        {
+          "title": "Conor Kimber: From Interactor to Studio Operations Assistant",
+          "url": "https://careers.wbd.com/global/en/blogarticle/conor-kimber-studio-operations",
+          "location": null
+        },
+        {
+          "title": "Beth Chaplin: From Retail to PR and Communications",
+          "url": "https://careers.wbd.com/global/en/blogarticle/beth-chaplin-publicity",
+          "location": null
+        },
+        {
+          "title": "View More",
+          "url": "https://careers.wbd.com/global/en/blog",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://careers.wbd.com/global/en/emailpersonalinfo",
+          "location": null
+        },
+        {
+          "title": "Internships & Early Careers",
+          "url": "https://warnermediacareers.com/global/en/wbd-internships-early-careers",
+          "location": null
+        },
+        {
+          "title": "Accessibility",
+          "url": "https://careers.wbd.com/global/en/accessibility",
+          "location": null
+        },
+        {
+          "title": "Technical Assistance",
+          "url": "https://careers.wbd.com/global/en/technical-assistance",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T01:34:39.841Z",
+      "note": "21 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Wellstar Health System",
+      "careers_url": "https://careers.wellstar.org",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 34,
+      "jobs": [
+        {
+          "title": "Cookie Settings",
+          "url": "https://careers.wellstar.org/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "About Us",
+          "url": "https://careers.wellstar.org/us/en/about-us",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://careers.wellstar.org/us/en/total-rewards",
+          "location": null
+        },
+        {
+          "title": "Diversity, Equity, Inclusion & Belonging",
+          "url": "https://careers.wellstar.org/us/en/diversity-and-inclusion",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://careers.wellstar.org/us/en/locations",
+          "location": null
+        },
+        {
+          "title": "FAQs",
+          "url": "https://careers.wellstar.org/us/en/faqs",
+          "location": null
+        },
+        {
+          "title": "Admin and Clerical",
+          "url": "https://careers.wellstar.org/us/en/c/administrative-services-jobs",
+          "location": null
+        },
+        {
+          "title": "Allied Health",
+          "url": "https://careers.wellstar.org/us/en/allied-health",
+          "location": null
+        },
+        {
+          "title": "Coding, Compliance and Health Information Systems",
+          "url": "https://careers.wellstar.org/us/en/coding-compliance-and-health-information-systems",
+          "location": null
+        },
+        {
+          "title": "Facility, Environmental and Nutrition & Food Services",
+          "url": "https://careers.wellstar.org/us/en/fns-evs-landing-page",
+          "location": null
+        },
+        {
+          "title": "Home Care and Hospice",
+          "url": "https://careers.wellstar.org/us/en/hospice-and-homecare",
+          "location": null
+        },
+        {
+          "title": "Information Systems and Technology",
+          "url": "https://careers.wellstar.org/us/en/c/it-jobs",
+          "location": null
+        },
+        {
+          "title": "Nursing at Wellstar",
+          "url": "https://careers.wellstar.org/us/en/nursing-at-wellstar",
+          "location": null
+        },
+        {
+          "title": "Physician and Advanced Practice Providers",
+          "url": "https://careers.wellstar.org/us/en/provider-recruitment",
+          "location": null
+        },
+        {
+          "title": "Professional",
+          "url": "https://careers.wellstar.org/us/en/professional",
+          "location": null
+        },
+        {
+          "title": "Wellstar Medical Group",
+          "url": "https://careers.wellstar.org/us/en/wellstar-medical-group",
+          "location": null
+        },
+        {
+          "title": "Nurse Residency Program",
+          "url": "https://careers.wellstar.org/us/en/nurse-residency-program",
+          "location": null
+        },
+        {
+          "title": "Student Nurse",
+          "url": "https://careers.wellstar.org/us/en/student-nurse-externship-program",
+          "location": null
+        },
+        {
+          "title": "Nursing Support Roles",
+          "url": "https://careers.wellstar.org/us/en/nursing-support",
+          "location": null
+        },
+        {
+          "title": "Nursing Leadership Roles",
+          "url": "https://careers.wellstar.org/us/en/nursing-leadership-roles",
+          "location": null
+        },
+        {
+          "title": "Nursing: Direct Care Roles",
+          "url": "https://careers.wellstar.org/us/en/nursing-direct-care-roles",
+          "location": null
+        },
+        {
+          "title": "Nursing: Non-Bedside Roles",
+          "url": "https://careers.wellstar.org/us/en/nursing-non-bedside",
+          "location": null
+        },
+        {
+          "title": "Imaging",
+          "url": "https://careers.wellstar.org/us/en/imaging-content",
+          "location": null
+        },
+        {
+          "title": "All",
+          "url": "https://careers.wellstar.org/us/en/events",
+          "location": null
+        },
+        {
+          "title": "Hiring Events",
+          "url": "https://careers.wellstar.org/us/en/events?category=Hiring+Event",
+          "location": null
+        },
+        {
+          "title": "College Recruitment",
+          "url": "https://careers.wellstar.org/us/en/events?category=College+Recruitment",
+          "location": null
+        },
+        {
+          "title": "Job Cart",
+          "url": "https://careers.wellstar.org/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Transcript",
+          "url": "https://assets.phenompeople.com/CareerConnectResources/prod/PMCNUS/documents/W3C_INTRO_SFHI1-1688724067716.pdf",
+          "location": null
+        },
+        {
+          "title": "Find out more here",
+          "url": "https://careers.wellstar.org/us/en/columbia-county-medical-center",
+          "location": null
+        },
+        {
+          "title": "Sign Up",
+          "url": "https://careers.wellstar.org/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://careers.wellstar.org/us/en/emailpersonalinfo",
+          "location": null
+        },
+        {
+          "title": "facebook",
+          "url": "https://www.facebook.com/wellstarcareersofficial/",
+          "location": null
+        },
+        {
+          "title": "instagram",
+          "url": "https://www.instagram.com/wellstarcareers/",
+          "location": null
+        },
+        {
+          "title": "X/twitter",
+          "url": "https://x.com/WellstarCareers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T01:34:55.264Z",
+      "note": "34 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Wex Inc.",
+      "careers_url": "https://careers.wexinc.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 20,
+      "jobs": [
+        {
+          "title": "Home",
+          "url": "https://careers.wexinc.com/us/en/home",
+          "location": null
+        },
+        {
+          "title": "Early Careers",
+          "url": "https://careers.wexinc.com/us/en/early-career-opportunities",
+          "location": null
+        },
+        {
+          "title": "Employee Benefits",
+          "url": "https://careers.wexinc.com/us/en/employee-benefits",
+          "location": null
+        },
+        {
+          "title": "Talent Community",
+          "url": "https://careers.wexinc.com/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "Veterans",
+          "url": "https://careers.wexinc.com/us/en/militaryandveterans",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.wexinc.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Join the community Join our Talent Community",
+          "url": "https://careers.wexinc.com/us/en/jointalentcommunity#jtcForm",
+          "location": null
+        },
+        {
+          "title": "Search jobs WEX is shaping the global landscape for commerce and payments technology",
+          "url": "https://careers.wexinc.com/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "Digital/Product Management 4 Jobs",
+          "url": "https://careers.wexinc.com/us/en/search-results?category=Digital%2FProduct%20Management",
+          "location": null
+        },
+        {
+          "title": "Finance and Administration 8 Jobs",
+          "url": "https://careers.wexinc.com/us/en/c/finance-and-administration-jobs",
+          "location": null
+        },
+        {
+          "title": "Human Resources 1 Job",
+          "url": "https://careers.wexinc.com/us/en/c/human-resources-jobs",
+          "location": null
+        },
+        {
+          "title": "Information Technology 10 Jobs",
+          "url": "https://careers.wexinc.com/us/en/c/information-technology-jobs",
+          "location": null
+        },
+        {
+          "title": "Marketing/Business Development 4 Jobs",
+          "url": "https://careers.wexinc.com/us/en/c/marketingbusiness-development-jobs",
+          "location": null
+        },
+        {
+          "title": "Other 1 Job",
+          "url": "https://careers.wexinc.com/us/en/c/other-jobs",
+          "location": null
+        },
+        {
+          "title": "Product Development/Engineering 39 Jobs",
+          "url": "https://careers.wexinc.com/us/en/c/product-developmentengineering-jobs",
+          "location": null
+        },
+        {
+          "title": "Professional Svcs Consulting/Outsourcing Svcs 2 Jobs",
+          "url": "https://careers.wexinc.com/us/en/c/professional-svcs-consultingoutsourcing-svcs-jobs",
+          "location": null
+        },
+        {
+          "title": "Sales 15 Jobs",
+          "url": "https://careers.wexinc.com/us/en/c/sales-jobs",
+          "location": null
+        },
+        {
+          "title": "Service/Support 3 Jobs",
+          "url": "https://careers.wexinc.com/us/en/c/servicesupport-jobs",
+          "location": null
+        },
+        {
+          "title": "Veteran skills match",
+          "url": "https://www.wexinc.com/about/careers/diversity-and-inclusion/wex-vets/match-your-military-skills/",
+          "location": null
+        },
+        {
+          "title": "Learn More A fully inclusive workplace at WEX worldwide",
+          "url": "https://www.wexinc.com/about/careers/diversity-and-inclusion/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T01:35:02.607Z",
+      "note": "20 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Whole Foods Market",
+      "careers_url": "https://careers.wholefoods.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 18,
+      "jobs": [
+        {
+          "title": "Stores",
+          "url": "https://careers.wholefoods.com/store-careers",
+          "location": null
+        },
+        {
+          "title": "Offices",
+          "url": "https://amazon.jobs/content/en/teams/worldwide-grocery-stores/whole-foods-market",
+          "location": null
+        },
+        {
+          "title": "Non-Retail Facilities",
+          "url": "https://careers.wholefoods.com/non-retail-facilities-careers",
+          "location": null
+        },
+        {
+          "title": "Assistant Category Merchant",
+          "url": "https://careers.wholefoods.com/assistant-category-merchant/job/Req-202611012260",
+          "location": null
+        },
+        {
+          "title": "Assistant Store Manager (Associate Store Team Leader) -Westchester Metro",
+          "url": "https://careers.wholefoods.com/assistant-store-manager-associate-store-team-leader-westchester-metro/job/Req-202508012204",
+          "location": null
+        },
+        {
+          "title": "Associate Store Team Leader",
+          "url": "https://careers.wholefoods.com/associate-store-team-leader/job/Req-202612000228",
+          "location": null
+        },
+        {
+          "title": "Associate Store Team Leader",
+          "url": "https://careers.wholefoods.com/associate-store-team-leader/job/Req-202612003999",
+          "location": null
+        },
+        {
+          "title": "Associate Store Team Leader",
+          "url": "https://careers.wholefoods.com/associate-store-team-leader/job/Req-202608009302",
+          "location": null
+        },
+        {
+          "title": "Associate Store Team Leader",
+          "url": "https://careers.wholefoods.com/associate-store-team-leader/job/Req-202612004000",
+          "location": null
+        },
+        {
+          "title": "Associate Store Team Leader - Bozeman",
+          "url": "https://careers.wholefoods.com/associate-store-team-leader-bozeman/job/Req-202611012446",
+          "location": null
+        },
+        {
+          "title": "Associate Store Team Leader - DFW Metro",
+          "url": "https://careers.wholefoods.com/associate-store-team-leader-dfw-metro/job/Req-202608006303",
+          "location": null
+        },
+        {
+          "title": "Associate Team Leader, Warehouse, Junior Kitchen",
+          "url": "https://careers.wholefoods.com/associate-team-leader-warehouse-junior-kitchen/job/Req-202612002397",
+          "location": null
+        },
+        {
+          "title": "Bakery & Prepared Foods Associate Team Leader (Bakery, Culinary, Deli Assistant Department Manager)",
+          "url": "https://careers.wholefoods.com/bakery-prepared-foods-associate-team-leader-bakery-culinary-deli-assistant-department-manager/job/Req-202609013370",
+          "location": null
+        },
+        {
+          "title": "Canada Hiring Site (opens in new tab)",
+          "url": "https://careers.wholefoods.com/en-ca",
+          "location": null
+        },
+        {
+          "title": "Team Members (opens in new tab)",
+          "url": "https://internalcareers.wholefoods.com/",
+          "location": null
+        },
+        {
+          "title": "Whole Foods Market Careers on Facebook (opens in a new tab)",
+          "url": "https://www.facebook.com/wholefoodsmarketcareers/",
+          "location": null
+        },
+        {
+          "title": "Whole Foods Market Careers on X (opens in a new tab)",
+          "url": "https://twitter.com/WFMcareers",
+          "location": null
+        },
+        {
+          "title": "Whole Foods Market Careers on Instagram (opens in a new tab)",
+          "url": "https://www.instagram.com/wholefoodscareers/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T01:35:10.343Z",
+      "note": "18 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Windstream",
+      "careers_url": "https://careers.windstream.com/search?facetcategory=Sales&pagenumber=1",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Careers@Uniti.com",
+          "url": "mailto:Careers@Uniti.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T01:35:18.012Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Wipro Limited (US)",
+      "careers_url": "https://careers.wipro.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 19,
+      "jobs": [
+        {
+          "title": "العَرَبِيَّة (السعودية)",
+          "url": "https://careers.wipro.com/?locale=ar_SA",
+          "location": null
+        },
+        {
+          "title": "Deutsch (Deutschland)",
+          "url": "https://careers.wipro.com/?locale=de_DE",
+          "location": null
+        },
+        {
+          "title": "English (United States)",
+          "url": "https://careers.wipro.com/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Español (España)",
+          "url": "https://careers.wipro.com/?locale=es_ES",
+          "location": null
+        },
+        {
+          "title": "Español (México)",
+          "url": "https://careers.wipro.com/?locale=es_MX",
+          "location": null
+        },
+        {
+          "title": "Français (Canada)",
+          "url": "https://careers.wipro.com/?locale=fr_CA",
+          "location": null
+        },
+        {
+          "title": "Français (France)",
+          "url": "https://careers.wipro.com/?locale=fr_FR",
+          "location": null
+        },
+        {
+          "title": "Italiano (Italia)",
+          "url": "https://careers.wipro.com/?locale=it_IT",
+          "location": null
+        },
+        {
+          "title": "日本語 (日本)",
+          "url": "https://careers.wipro.com/?locale=ja_JP",
+          "location": null
+        },
+        {
+          "title": "Polski",
+          "url": "https://careers.wipro.com/?locale=pl_PL",
+          "location": null
+        },
+        {
+          "title": "Português (Brasil)",
+          "url": "https://careers.wipro.com/?locale=pt_BR",
+          "location": null
+        },
+        {
+          "title": "Português (Portugal)",
+          "url": "https://careers.wipro.com/?locale=pt_PT",
+          "location": null
+        },
+        {
+          "title": "Limba Română (România)",
+          "url": "https://careers.wipro.com/?locale=ro_RO",
+          "location": null
+        },
+        {
+          "title": "简体中文 (中国大陆)",
+          "url": "https://careers.wipro.com/?locale=zh_CN",
+          "location": null
+        },
+        {
+          "title": "Early Careers",
+          "url": "https://careers.wipro.com/content/Early-Careers/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Know More",
+          "url": "https://careers.wipro.com/content/Life-at-Wipro/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "H1B LCA e-postings >",
+          "url": "https://synergy.wipro.com/LCAEPosting/",
+          "location": null
+        },
+        {
+          "title": "Wipro Facebook",
+          "url": "https://www.facebook.com/wiprocareers/",
+          "location": null
+        },
+        {
+          "title": "Wipro Instagram",
+          "url": "https://www.instagram.com/wiprocareers/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T01:35:25.143Z",
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Wix",
+      "careers_url": "https://careers.wix.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 18,
+      "jobs": [
+        {
+          "title": "Wix Teams",
+          "url": "https://careers.wix.com/teams",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://careers.wix.com/locations",
+          "location": null
+        },
+        {
+          "title": "Early Talent",
+          "url": "https://careers.wix.com/early-talent",
+          "location": null
+        },
+        {
+          "title": "Life at Wix",
+          "url": "https://careers.wix.com/life-at-wix",
+          "location": null
+        },
+        {
+          "title": "The Wix Way",
+          "url": "https://careers.wix.com/wix-way",
+          "location": null
+        },
+        {
+          "title": "How We Hire",
+          "url": "https://careers.wix.com/how-we-hire",
+          "location": null
+        },
+        {
+          "title": "See team",
+          "url": "https://careers.wix.com/team/backend-eng",
+          "location": null
+        },
+        {
+          "title": "See team",
+          "url": "https://careers.wix.com/team/infra",
+          "location": null
+        },
+        {
+          "title": "See team",
+          "url": "https://careers.wix.com/team/qa",
+          "location": null
+        },
+        {
+          "title": "See team",
+          "url": "https://careers.wix.com/team/data",
+          "location": null
+        },
+        {
+          "title": "See team",
+          "url": "https://careers.wix.com/team/prod-mgt",
+          "location": null
+        },
+        {
+          "title": "See team",
+          "url": "https://careers.wix.com/team/design",
+          "location": null
+        },
+        {
+          "title": "See team",
+          "url": "https://careers.wix.com/team/uxui",
+          "location": null
+        },
+        {
+          "title": "See team",
+          "url": "https://careers.wix.com/team/marketing",
+          "location": null
+        },
+        {
+          "title": "See team",
+          "url": "https://careers.wix.com/team/sales-n-success",
+          "location": null
+        },
+        {
+          "title": "See team",
+          "url": "https://careers.wix.com/team/customer-care",
+          "location": null
+        },
+        {
+          "title": "See team",
+          "url": "https://careers.wix.com/team/people",
+          "location": null
+        },
+        {
+          "title": "Privacy",
+          "url": "https://careers.wix.com/privacy-policy",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T01:35:34.683Z",
+      "note": "18 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "West Liberty Foods",
+      "careers_url": "https://careers.wlfoods.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "West Liberty, IA",
+          "url": "https://myjobs.adp.com/westlibertyfoodscareers/cx/job-listing?FIELD2=West%20Liberty",
+          "location": null
+        },
+        {
+          "title": "Tremonton, UT",
+          "url": "https://myjobs.adp.com/westlibertyfoodscareers/cx/job-listing?FIELD2=Tremonton",
+          "location": null
+        },
+        {
+          "title": "Bolingbrook, IL",
+          "url": "https://myjobs.adp.com/westlibertyfoodscareers/cx/job-listing?FIELD2=Bolingbrook",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://careers.wlfoods.com/benefits/",
+          "location": null
+        },
+        {
+          "title": "All Jobs",
+          "url": "https://myjobs.adp.com/westlibertyfoodscareers/cx",
+          "location": null
+        },
+        {
+          "title": "Internship Program",
+          "url": "https://careers.wlfoods.com/internship-program/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T01:35:41.556Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "WTW (Willis Towers Watson Tech)",
+      "careers_url": "https://careers.wtwco.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 55,
+      "jobs": [
+        {
+          "title": "Español (América Latina)",
+          "url": "https://careers.wtwco.com/es/blogs/life-at-wtw/search?page=3",
+          "location": null
+        },
+        {
+          "title": "Français",
+          "url": "https://careers.wtwco.com/fr-FR/blogs/life-at-wtw/search?page=3",
+          "location": null
+        },
+        {
+          "title": "Français (Canada)",
+          "url": "https://careers.wtwco.com/fr-CA/blogs/life-at-wtw/search?page=3",
+          "location": null
+        },
+        {
+          "title": "简体中文",
+          "url": "https://careers.wtwco.com/zh/blogs/life-at-wtw/search?page=3",
+          "location": null
+        },
+        {
+          "title": "Português (Brasil)",
+          "url": "https://careers.wtwco.com/pt/blogs/life-at-wtw/search?page=3",
+          "location": null
+        },
+        {
+          "title": "Deutsch",
+          "url": "https://careers.wtwco.com/de/blogs/life-at-wtw/search?page=3",
+          "location": null
+        },
+        {
+          "title": "Health, Wealth & Career",
+          "url": "https://careers.wtwco.com/experienced-professionals-health-wealth-career",
+          "location": null
+        },
+        {
+          "title": "Early Careers",
+          "url": "https://careers.wtwco.com/early-careers",
+          "location": null
+        },
+        {
+          "title": "Application Process & FAQ",
+          "url": "https://careers.wtwco.com/early-careers-application-process-faqs",
+          "location": null
+        },
+        {
+          "title": "Our Programs",
+          "url": "https://careers.wtwco.com/early-careers-our-programs",
+          "location": null
+        },
+        {
+          "title": "Career Growth and Development",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/search?tag=Career+Growth+and+Development",
+          "location": null
+        },
+        {
+          "title": "Early Careers",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/search?tag=Early+Careers",
+          "location": null
+        },
+        {
+          "title": "Colleague Spotlight",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/search?tag=Colleague+Spotlight",
+          "location": null
+        },
+        {
+          "title": "Read more: Turning analytical curiosity into real‑world insight",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/turning-analytical-curiosity-into-real-world-insight-wen-shan-pang",
+          "location": null
+        },
+        {
+          "title": "Read more: Building confidence in a fast‑paced role",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/building-confidence-in-a-fast-paced-role-zhing-wen-woon",
+          "location": null
+        },
+        {
+          "title": "Read more: Applying construction knowledge beyond the traditional path",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/applying-construction-knowledge-beyond-the-traditional-path-zikry-bin-sabarudin",
+          "location": null
+        },
+        {
+          "title": "Experienced Professionals",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/search?tag=Experienced+Professionals",
+          "location": null
+        },
+        {
+          "title": "WTW Careers",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/search?tag=WTW+Careers",
+          "location": null
+        },
+        {
+          "title": "Read more: From taking the leap to leading the way: Veronica’s career journey at WTW",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/from-taking-the-leap-to-leading-the-way-veronica-s-career-journey-at-wtw",
+          "location": null
+        },
+        {
+          "title": "Candidate Hints and Tips",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/search?tag=Candidate+Hints+and+Tips",
+          "location": null
+        },
+        {
+          "title": "Highlights",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/search?tag=Highlights",
+          "location": null
+        },
+        {
+          "title": "Read more: Your candidate journey at WTW",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/Your-candidate-journey-at-WTW",
+          "location": null
+        },
+        {
+          "title": "Read more: What keeps work interesting after years in Retirement Consulting",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/What-keeps-the-work-interesting-after-years-in-Retirement-Consulting",
+          "location": null
+        },
+        {
+          "title": "Read more: From curiosity to code: Notes from a technology team lead",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/From-curiosity-to-code-notes-from-a-technology-team-lead",
+          "location": null
+        },
+        {
+          "title": "Read more: Starting Strong: Amanda Norris on building a career through WTW’s Graduate Development Program",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/starting-strong-amanda-norris-on-building-a-career-through-wtw-s-graduate-development-program",
+          "location": null
+        },
+        {
+          "title": "I&D",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/search?tag=I%26D",
+          "location": null
+        },
+        {
+          "title": "Read more: How we support our neurodiverse colleagues: experiences, perspectives and inclusive practices",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/how-we-support-our-neurodiverse-colleagues",
+          "location": null
+        },
+        {
+          "title": "Flexibility",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/search?tag=Flexibility",
+          "location": null
+        },
+        {
+          "title": "Read more: Work-life balance in Insurance careers: How WTW makes it work",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/Work-life-balance-in-Insurance-careers-How-WTW-makes-it-work",
+          "location": null
+        },
+        {
+          "title": "Read more: Why work at WTW Dublin?",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/why-work-at-wtw-dublin",
+          "location": null
+        },
+        {
+          "title": "WTW in the News",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/search?tag=WTW+in+the+News",
+          "location": null
+        },
+        {
+          "title": "Read more: Celebrating global recognition for our Early Careers programs",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/celebrating-global-recognition-for-our-early-careers-programs",
+          "location": null
+        },
+        {
+          "title": "Read more: Authenticity over automation: how to make your resume stand out",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/authenticity-over-automation-how-to-make-your-resume-stand-out",
+          "location": null
+        },
+        {
+          "title": "Read more: How to optimize your LinkedIn profile to get noticed by WTW recruiters",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/how-to-optimize-linkedin-profile-to-get-noticed-by-wtw-recruiters",
+          "location": null
+        },
+        {
+          "title": "Read more: An exciting internship experience: an interview with Madison Johnson, Corporate Risk and Broking intern",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/an-exciting-internship-experience-an-interview-with-madison-johnson-corporate-risk-and-broking-intern",
+          "location": null
+        },
+        {
+          "title": "Read more: From application to cyber career: Jeff’s growth journey in WTW’s Graduate Development Program",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/from-application-to-cyber-career-jeff-s-growth-journey-in-wtw-s-graduate-development-program",
+          "location": null
+        },
+        {
+          "title": "Read more: Should you message a WTW recruiter on LinkedIn? Here's when (and how) to do it",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/should-you-message-wtw-recruiter-on-linkedin",
+          "location": null
+        },
+        {
+          "title": "Read more: Spotlight on Actuarial recruiter Gosia Aftyka",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/Spotlight-on-Actuarial-recruiter-Gosia-Aftyka",
+          "location": null
+        },
+        {
+          "title": "Inclusion at WTW",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/search?tag=Inclusion+at+WTW",
+          "location": null
+        },
+        {
+          "title": "Read more: Women making history: Monica and Jing’s stories",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/women-making-history-monica-and-jing-stories",
+          "location": null
+        },
+        {
+          "title": "Read more: From career break to career momentum – Pooja’s comeback with WTW",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/From-career-break-to-career-momentum----Pooja%E2%80%99s-comeback-with-WTW",
+          "location": null
+        },
+        {
+          "title": "Read more: Inclusion in action: supporting our colleagues through trust and flexibility",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/Inclusion-in-action-supporting-our-colleagues-through-trust-and-flexibility",
+          "location": null
+        },
+        {
+          "title": "Read more: Black voices at WTW: how they build legacy, belonging and community",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/black-history-month-2026-united-states-voices-from-wtw",
+          "location": null
+        },
+        {
+          "title": "Read more: What an assistance dog teaches us about belonging at work",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/working-with-an-assistance-dog-at-wtw",
+          "location": null
+        },
+        {
+          "title": "Read more: Celebrating Career Growth: Sarah Howell wins HR Rising Star Award",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/Celebrating-Career-Growth-Sara-Howell-wins-HR-Rising-Star-Award",
+          "location": null
+        },
+        {
+          "title": "Read more: Building connections: the power of networking for Strategic Sellers",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/building-connections-the-power-of-networking-for-strategic-sellers",
+          "location": null
+        },
+        {
+          "title": "Read more: Careers that move you: growth stories from our Pensions Administration team",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/growth-stories-from-our-pensions-administration-team-uk",
+          "location": null
+        },
+        {
+          "title": "Read more: How collaboration with Strategic Sellers fuels global success",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/how-collaboration-with-strategic-sellers-fuels-global-success",
+          "location": null
+        },
+        {
+          "title": "Read more: Why you should join the Pensions Administration Outsourcing Team in the UK",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/join-pensions-administration-outsourcing-team-uk",
+          "location": null
+        },
+        {
+          "title": "Read more: A day in the life: Strategic Sellers edition",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/a-day-in-the-life-strategic-sellers-edition",
+          "location": null
+        },
+        {
+          "title": "Read more: Our impact across industries: how our Strategic Sellers drive value for clients",
+          "url": "https://careers.wtwco.com/blogs/life-at-wtw/our-impact-across-industries-how-our-strategic-sellers-drive-value-for-clients",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://careers.wtwco.com/jobs/search",
+          "location": null
+        },
+        {
+          "title": "Contact opens in new window",
+          "url": "mailto:candidatehelpdesk@wtwco.com?Subject=Enquiry%20from%20Willis%20Towers%20Watson%20careers%20site&body=NOTE:%20Please%20include%20your%20full%20name,%20office/location%20and%20requisition%20number%20(if%20you%20have%20one)",
+          "location": null
+        },
+        {
+          "title": "Facebook Opens in new window",
+          "url": "https://www.facebook.com/willistowerswatsoncareers/",
+          "location": null
+        },
+        {
+          "title": "Data Protection Policy",
+          "url": "https://careers.wtwco.com/applicant-privacy-notice/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T01:35:48.700Z",
+      "note": "55 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "X Corp. (Twitter)",
+      "careers_url": "https://careers.x.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "Starbase SupercomputeStarbase, TXManager, Supply Chain - New Supercomputer Deployment",
+          "url": "https://boards.greenhouse.io/spacex/jobs/8984555002?gh_jid=8984555002",
+          "location": null
+        },
+        {
+          "title": "Legal and Environmental Operations - StarbaseHawthorne, CASr. Counsel, Datacenter Development & Infrastructure",
+          "url": "https://boards.greenhouse.io/spacex/jobs/8975372002?gh_jid=8975372002",
+          "location": null
+        },
+        {
+          "title": "Legal and Environmental Operations - StarbaseCape Canaveral, FLSr. Counsel, Datacenter Development & Infrastructure",
+          "url": "https://boards.greenhouse.io/spacex/jobs/8975371002?gh_jid=8975371002",
+          "location": null
+        },
+        {
+          "title": "Legal and Environmental Operations - StarbaseStarbase, TXSr. Counsel, Datacenter Development & Infrastructure",
+          "url": "https://boards.greenhouse.io/spacex/jobs/8975368002?gh_jid=8975368002",
+          "location": null
+        },
+        {
+          "title": "Starmind Supply ChainHawthorne, CASr. Supplier Development Engineer (SpaceXSI)",
+          "url": "https://boards.greenhouse.io/spacex/jobs/8982135002?gh_jid=8982135002",
+          "location": null
+        },
+        {
+          "title": "Starmind Supply ChainPalo Alto, CASr. Supplier Development Engineer (SpaceXSI)",
+          "url": "https://boards.greenhouse.io/spacex/jobs/8982103002?gh_jid=8982103002",
+          "location": null
+        },
+        {
+          "title": "Supercompute and OperationsMemphis, TNAutomation & Controls Specialist, Data Center Facilities",
+          "url": "https://boards.greenhouse.io/spacex/jobs/8981335002?gh_jid=8981335002",
+          "location": null
+        },
+        {
+          "title": "Safety OperationsAustin, TXSr. Analyst - Legal Operations",
+          "url": "https://boards.greenhouse.io/spacex/jobs/8976458002?gh_jid=8976458002",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T01:36:07.419Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Yale University",
+      "careers_url": "https://careers.yale.edu/us/en",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 23,
+      "jobs": [
+        {
+          "title": "Cookie Settings",
+          "url": "https://careers.yale.edu/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Careers Home",
+          "url": "https://careers.yale.edu/us/en/home",
+          "location": null
+        },
+        {
+          "title": "Yale Facilities",
+          "url": "https://careers.yale.edu/us/en/Yale-Facilities",
+          "location": null
+        },
+        {
+          "title": "Events",
+          "url": "https://careers.yale.edu/us/en/events",
+          "location": null
+        },
+        {
+          "title": "Applicant Resources- external page",
+          "url": "https://your.yale.edu/work-yale/careers/applicant-support-resources",
+          "location": null
+        },
+        {
+          "title": "Join Talent Community Link",
+          "url": "https://careers.yale.edu/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.yale.edu/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Internal Login",
+          "url": "https://careers.yale.edu/i",
+          "location": null
+        },
+        {
+          "title": "Yale Interfolio External Site",
+          "url": "https://academicpositions.yale.edu/",
+          "location": null
+        },
+        {
+          "title": "Internal Careers Link",
+          "url": "https://careers.yale.edu/i/us/en/welcome",
+          "location": null
+        },
+        {
+          "title": "New Haven Hiring Initiative Link",
+          "url": "https://your.yale.edu/work-yale/careers/new-haven-hiring-initiative",
+          "location": null
+        },
+        {
+          "title": "Cardiothoracic - Teleradiologist",
+          "url": "https://careers.yale.edu/us/en/job/129680WD/Cardiothoracic-Teleradiologist",
+          "location": null
+        },
+        {
+          "title": "Apply Now Cardiothoracic - Teleradiologist",
+          "url": "https://careers.yale.edu/us/en/apply?jobSeqNo=YUCYUHUS129680WDEXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Staff Scientist, Cleanroom",
+          "url": "https://careers.yale.edu/us/en/job/131928WD/Staff-Scientist-Cleanroom",
+          "location": null
+        },
+        {
+          "title": "Apply Now Staff Scientist, Cleanroom",
+          "url": "https://careers.yale.edu/us/en/apply?jobSeqNo=YUCYUHUS131928WDEXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Teleradiologist - Neuroradiology",
+          "url": "https://careers.yale.edu/us/en/job/132071WD/Teleradiologist-Neuroradiology",
+          "location": null
+        },
+        {
+          "title": "Apply Now Teleradiologist - Neuroradiology",
+          "url": "https://careers.yale.edu/us/en/apply?jobSeqNo=YUCYUHUS132071WDEXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Rounds Master Grounds Maintenance Mechanic",
+          "url": "https://careers.yale.edu/us/en/job/131810WD/Rounds-Master-Grounds-Maintenance-Mechanic",
+          "location": null
+        },
+        {
+          "title": "Apply Now Rounds Master Grounds Maintenance Mechanic",
+          "url": "https://careers.yale.edu/us/en/apply?jobSeqNo=YUCYUHUS131810WDEXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Clinical Research Nurse 1",
+          "url": "https://careers.yale.edu/us/en/job/133699WD/Clinical-Research-Nurse-1",
+          "location": null
+        },
+        {
+          "title": "Apply Now Clinical Research Nurse 1",
+          "url": "https://careers.yale.edu/us/en/apply?jobSeqNo=YUCYUHUS133699WDEXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Transcript",
+          "url": "https://assets.phenompeople.com/CareerConnectResources/prod/PMCNUS/documents/W3C_INTRO_SFHI1-1688724067716.pdf",
+          "location": null
+        },
+        {
+          "title": "Personalization",
+          "url": "https://careers.yale.edu/us/en/emailpersonalinfo",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T01:36:15.092Z",
+      "note": "23 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Yardi Systems",
+      "careers_url": "https://careers.yardi.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-13T01:36:25.918Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Zimmer Biomet",
+      "careers_url": "https://careers.zimmerbiomet.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 19,
+      "jobs": [
+        {
+          "title": "Living Our Mission",
+          "url": "https://careers.zimmerbiomet.com/us/en/living-our-mission",
+          "location": null
+        },
+        {
+          "title": "Events",
+          "url": "https://careers.zimmerbiomet.com/us/en/grow-with-us",
+          "location": null
+        },
+        {
+          "title": "Browse All Openings",
+          "url": "https://careers.zimmerbiomet.com/us/en/all-jobs",
+          "location": null
+        },
+        {
+          "title": "Corporate",
+          "url": "https://careers.zimmerbiomet.com/us/en/corporate-careers",
+          "location": null
+        },
+        {
+          "title": "Quality and Regulatory",
+          "url": "https://careers.zimmerbiomet.com/us/en/quality-regulatory",
+          "location": null
+        },
+        {
+          "title": "Research & Development",
+          "url": "https://careers.zimmerbiomet.com/us/en/research-development-careers",
+          "location": null
+        },
+        {
+          "title": "Sales Functions",
+          "url": "https://careers.zimmerbiomet.com/us/en/sales-careers",
+          "location": null
+        },
+        {
+          "title": "Supply Chain & Manufacturing",
+          "url": "https://careers.zimmerbiomet.com/us/en/supply-chain-manufacturing-careers",
+          "location": null
+        },
+        {
+          "title": "Early Careers",
+          "url": "https://careers.zimmerbiomet.com/us/en/early-careers",
+          "location": null
+        },
+        {
+          "title": "Join Our Talent Community",
+          "url": "https://careers.zimmerbiomet.com/us/en/join-talent-community",
+          "location": null
+        },
+        {
+          "title": "Company Logo",
+          "url": "https://careers.zimmerbiomet.com/us/en/",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.zimmerbiomet.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Cookie Settings",
+          "url": "https://careers.zimmerbiomet.com/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Sales Representative",
+          "url": "https://careers.zimmerbiomet.com/us/en/job/7050/Sales-Representative",
+          "location": null
+        },
+        {
+          "title": "Medical Education Specialist",
+          "url": "https://careers.zimmerbiomet.com/us/en/job/7426/Medical-Education-Specialist",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://careers.zimmerbiomet.com/us/en/emailpersonalinfo",
+          "location": null
+        },
+        {
+          "title": "Explore Careers",
+          "url": "https://careers.zimmerbiomet.com/us/en/explore-careers",
+          "location": null
+        },
+        {
+          "title": "facebook",
+          "url": "https://careers.zimmerbiomet.com/us/en/home",
+          "location": null
+        },
+        {
+          "title": "Notice to Recruitment Agencies",
+          "url": "https://careers.zimmerbiomet.com/us/en/notice-to-recruitment-agencies",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T01:36:31.042Z",
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Zoom",
+      "careers_url": "https://careers.zoom.us",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Job Search",
+          "url": "https://www.careers.zoom.us/job-results",
+          "location": null
+        },
+        {
+          "title": "Career Paths",
+          "url": "https://www.careers.zoom.us/career-paths",
+          "location": null
+        },
+        {
+          "title": "FortuneWorld's MostAdmired Companies",
+          "url": "https://fortune.com/2024/01/31/apple-microsoft-amazon-fortune-most-admired-companies-2024/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T01:36:40.107Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Quanta Services",
+      "careers_url": "https://careers2-quanta.icims.com/jobs/search",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-13T01:36:47.454Z",
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    {
+      "company": "Casper",
+      "careers_url": "https://casper.com/pages/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Corporate Positions",
+          "url": "https://carpenterco1.rec.pro.ukg.net/CAR1077CARPC/JobBoard/46e84232-5418-4944-beed-09c09ccc0c13/?q=&o=postedDateDesc&w=&wc=&we=&wpst=&f5=crC_qTtCLUis3PBB3b_DoQ+XQOdveflZkehO0mPaYEhXQ+elvN2qm6VkaVX2LDdcXRiQ+RCLorfIw-Umj0QQF9UMipg+xcsJu-XlDEalMd4U0qnv_w+mM1g13dRHk2KwJ0fCRHroA+E8xK3nVFx0aVSC_q1tFc1g+uxCfzXlfn0W0sAM_ZWj8pQ+ENydnymdJ0uBUpwDqyGBEg+NNPGqo9tG0GEr5R6j_Bbkg",
+          "location": null
+        },
+        {
+          "title": "Retail Positions",
+          "url": "https://carpenterco1.rec.pro.ukg.net/CAR1077CARPC/JobBoard/46e84232-5418-4944-beed-09c09ccc0c13/?q=&o=postedDateDesc&w=&wc=&we=&wpst=&f5=UspAe-kZZ0uTq0MOihLIzA",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T01:36:52.752Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Complete Care at Laurelton",
+      "careers_url": "https://cclaurelton.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Licensed Practical Nurse (LPN) Unit Manager",
+          "url": "https://apply-jobs.apploi.com/job/2017287?_=1797125831.8191614",
+          "location": null
+        },
+        {
+          "title": "MDS Coordinator (RN)",
+          "url": "https://apply-jobs.apploi.com/job/1977579?_=1797125831.819307",
+          "location": null
+        },
+        {
+          "title": "ADON",
+          "url": "https://apply-jobs.apploi.com/job/1964340?_=1797125831.819405",
+          "location": null
+        },
+        {
+          "title": "(LPN) Licensed Practical Nurse",
+          "url": "https://apply-jobs.apploi.com/job/1937391?_=1797125831.819497",
+          "location": null
+        },
+        {
+          "title": "(RN) Registered Nurse",
+          "url": "https://apply-jobs.apploi.com/job/1937385?_=1797125831.8195899",
+          "location": null
+        },
+        {
+          "title": "(CNA) Certified Nursing Assistant",
+          "url": "https://apply-jobs.apploi.com/job/1937379?_=1797125831.819681",
+          "location": null
+        },
+        {
+          "title": "Activity Aide",
+          "url": "https://apply-jobs.apploi.com/job/1918026?_=1797125831.8197722",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-13T01:37:07.512Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}
