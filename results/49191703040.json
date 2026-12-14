@@ -1,0 +1,2552 @@
+{
+  "summary": {
+    "run_id": "49191703040",
+    "run_at": "2026-12-14T01:31:16.028Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 21,
+    "needs_review": 4,
+    "failed": 0,
+    "raw_found": 448,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 2113
+  },
+  "results": [
+    {
+      "company": "Iron Mountain (Data Centers & Digital)",
+      "careers_url": "https://ironmountain.jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "French - Française",
+          "url": "https://french.ironmountain.jobs/",
+          "location": null
+        },
+        {
+          "title": "German - Deutsche",
+          "url": "https://german.ironmountain.jobs/",
+          "location": null
+        },
+        {
+          "title": "Polish - Polskie",
+          "url": "https://polish.ironmountain.jobs/",
+          "location": null
+        },
+        {
+          "title": "Portuguese - Português",
+          "url": "https://portuguese.ironmountain.jobs/",
+          "location": null
+        },
+        {
+          "title": "Spanish - Español",
+          "url": "https://spanish.ironmountain.jobs/",
+          "location": null
+        },
+        {
+          "title": "Search by map",
+          "url": "https://ironmountain.jobs/job-map/",
+          "location": null
+        },
+        {
+          "title": "View Transportation opportunities",
+          "url": "https://ironmountain-transportation.jobs/",
+          "location": null
+        },
+        {
+          "title": "View Operations opportunities",
+          "url": "https://ironmountain-operations.jobs/",
+          "location": null
+        },
+        {
+          "title": "View Sales opportunities",
+          "url": "https://ironmountain-sales.jobs/",
+          "location": null
+        },
+        {
+          "title": "View Technology opportunities",
+          "url": "https://ironmountain-technology.jobs/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T01:27:05.640Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Jefferies",
+      "careers_url": "https://jefferies.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Advance Your Career",
+          "url": "https://www.jefferies.com/careers/experienced-professionals/",
+          "location": null
+        },
+        {
+          "title": "Explore Opportunities",
+          "url": "https://careers.jefferies.com/#en/sites/CX_1",
+          "location": null
+        },
+        {
+          "title": "Start Your Future",
+          "url": "https://www.jefferies.com/careers/students-and-graduates/",
+          "location": null
+        },
+        {
+          "title": "Campus Events",
+          "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/xf-016c915b0a67/candidate/jobboard/vacancy/1/adv/",
+          "location": null
+        },
+        {
+          "title": "Benefits & Programs",
+          "url": "https://www.jefferies.com/careers/benefits-programs/",
+          "location": null
+        },
+        {
+          "title": "Intern and Entry-Level Programs",
+          "url": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/xf-016c915b0a67/candidate/jobboard/vacancy/2/adv/",
+          "location": null
+        },
+        {
+          "title": "Board Committees",
+          "url": "https://ir.jefferies.com/governance/committee-composition/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T01:27:12.718Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Jobgether",
+      "careers_url": "https://jobgether.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-14T01:27:19.978Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "American Airlines (Information Technology)",
+      "careers_url": "https://jobs.aa.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-14T01:27:25.094Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Gallagher (Arthur J. Gallagher IT)",
+      "careers_url": "https://jobs.ajg.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 21,
+      "jobs": [
+        {
+          "title": "Employee Stories",
+          "url": "https://jobs.ajg.com/employee-stories",
+          "location": null
+        },
+        {
+          "title": "EXPLORE OUR CULTURE",
+          "url": "https://jobs.ajg.com/ajg-culture",
+          "location": null
+        },
+        {
+          "title": "The Gallagher Way",
+          "url": "https://jobs.ajg.com/blog?search=&tags=the-gallagher-way",
+          "location": null
+        },
+        {
+          "title": "Growth for the Go-Getter",
+          "url": "https://jobs.ajg.com/blog?search=&tags=growth-for-the-go-getter",
+          "location": null
+        },
+        {
+          "title": "Navigating the Future Together",
+          "url": "https://jobs.ajg.com/blog?search=&tags=navigating-the-future-together",
+          "location": null
+        },
+        {
+          "title": "United States",
+          "url": "https://jobs.ajg.com/ajg-us",
+          "location": null
+        },
+        {
+          "title": "UK/EMEA",
+          "url": "https://jobs.ajg.com/ajg-uk",
+          "location": null
+        },
+        {
+          "title": "Canada",
+          "url": "https://jobs.ajg.com/ajg-canada",
+          "location": null
+        },
+        {
+          "title": "Australia",
+          "url": "https://jobs.ajg.com/ajg-australia",
+          "location": null
+        },
+        {
+          "title": "India/APAC",
+          "url": "https://jobs.ajg.com/ajg-india",
+          "location": null
+        },
+        {
+          "title": "Latin America",
+          "url": "https://jobs.ajg.com/ajg-latin-america",
+          "location": null
+        },
+        {
+          "title": "JOIN NOW",
+          "url": "https://jobs.ajg.com/talent/talentcommunity/form",
+          "location": null
+        },
+        {
+          "title": "resources",
+          "url": "https://consumer.ftc.gov/articles/job-scams",
+          "location": null
+        },
+        {
+          "title": "Join our Talent Community",
+          "url": "https://jobs.ajg.com/talent/talentcommunity",
+          "location": null
+        },
+        {
+          "title": "Caribbean & Bermuda",
+          "url": "https://jobs.ajg.com/ajg-cb",
+          "location": null
+        },
+        {
+          "title": "Internships",
+          "url": "https://jobs.ajg.com/ajg-students",
+          "location": null
+        },
+        {
+          "title": "Recent Graduates",
+          "url": "https://jobs.ajg.com/ajg-programs",
+          "location": null
+        },
+        {
+          "title": "Interview Tips",
+          "url": "https://jobs.ajg.com/interview-tips-english",
+          "location": null
+        },
+        {
+          "title": "Recruitment FAQ",
+          "url": "https://jobs.ajg.com/recruitment-faq",
+          "location": null
+        },
+        {
+          "title": "AI Philosophy",
+          "url": "https://jobs.ajg.com/recruitment-faq/how-gallagher-uses-ai-in-the-recruitment-process",
+          "location": null
+        },
+        {
+          "title": "Careers@ajg.com",
+          "url": "mailto:Careers@ajg.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T01:27:30.181Z",
+      "note": "21 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Aon (Technology & Data)",
+      "careers_url": "https://jobs.aon.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Early Careers",
+          "url": "https://www.aon.com/careers/early-careers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T01:27:45.251Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Ascension (Ascension Technologies)",
+      "careers_url": "https://jobs.ascension.org",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 47,
+      "jobs": [
+        {
+          "title": "Current Associates",
+          "url": "https://ibpcjb.fa.ocs.oraclecloud.com/fscmUI/redwood/internalmobility/opportunitymarketplace/search?optyType=JOB",
+          "location": null
+        },
+        {
+          "title": "Check Applications",
+          "url": "https://jobs.ascension.org/us/en/how-we-hire#Applications",
+          "location": null
+        },
+        {
+          "title": "search-results",
+          "url": "https://jobs.ascension.org/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "All jobs",
+          "url": "https://jobs.ascension.org/us/en/all-jobs",
+          "location": null
+        },
+        {
+          "title": "Allied Health",
+          "url": "https://jobs.ascension.org/us/en/allied-health",
+          "location": null
+        },
+        {
+          "title": "Executive Leadership",
+          "url": "https://jobs.ascension.org/us/en/executive-leadership",
+          "location": null
+        },
+        {
+          "title": "Imaging",
+          "url": "https://jobs.ascension.org/us/en/imaging-jobs",
+          "location": null
+        },
+        {
+          "title": "Nursing",
+          "url": "https://jobs.ascension.org/us/en/nursing",
+          "location": null
+        },
+        {
+          "title": "Nursing Support",
+          "url": "https://jobs.ascension.org/us/en/nursing-support",
+          "location": null
+        },
+        {
+          "title": "Physician Support",
+          "url": "https://jobs.ascension.org/us/en/physician-support",
+          "location": null
+        },
+        {
+          "title": "Ascension Medical Group",
+          "url": "https://jobs.ascension.org/us/en/ascension-medical-group",
+          "location": null
+        },
+        {
+          "title": "Ascension Living",
+          "url": "https://jobs.ascension.org/us/en/ascension-living",
+          "location": null
+        },
+        {
+          "title": "Surgical Services",
+          "url": "https://jobs.ascension.org/us/en/surgical-services",
+          "location": null
+        },
+        {
+          "title": "Technology",
+          "url": "https://jobs.ascension.org/us/en/technology",
+          "location": null
+        },
+        {
+          "title": "Travel",
+          "url": "https://jobs.ascension.org/us/en/travel",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://jobs.ascension.org/us/en/benefits",
+          "location": null
+        },
+        {
+          "title": "Grow with Ascension",
+          "url": "https://jobs.ascension.org/us/en/grow-with-ascension",
+          "location": null
+        },
+        {
+          "title": "How we hire",
+          "url": "https://jobs.ascension.org/us/en/how-we-hire",
+          "location": null
+        },
+        {
+          "title": "Life at Ascension",
+          "url": "https://jobs.ascension.org/us/en/life-at-ascension",
+          "location": null
+        },
+        {
+          "title": "Military & Veterans",
+          "url": "https://jobs.ascension.org/us/en/military-veterans",
+          "location": null
+        },
+        {
+          "title": "Students & Graduates",
+          "url": "https://jobs.ascension.org/us/en/students-graduates",
+          "location": null
+        },
+        {
+          "title": "Florida",
+          "url": "https://jobs.ascension.org/us/en/florida",
+          "location": null
+        },
+        {
+          "title": "Illinois",
+          "url": "https://jobs.ascension.org/us/en/illinois",
+          "location": null
+        },
+        {
+          "title": "Indiana",
+          "url": "https://jobs.ascension.org/us/en/indiana",
+          "location": null
+        },
+        {
+          "title": "Kansas",
+          "url": "https://jobs.ascension.org/us/en/kansas",
+          "location": null
+        },
+        {
+          "title": "Maryland",
+          "url": "https://jobs.ascension.org/us/en/maryland",
+          "location": null
+        },
+        {
+          "title": "Oklahoma",
+          "url": "https://jobs.ascension.org/us/en/oklahoma",
+          "location": null
+        },
+        {
+          "title": "Tennessee",
+          "url": "https://jobs.ascension.org/us/en/tennessee",
+          "location": null
+        },
+        {
+          "title": "Texas",
+          "url": "https://jobs.ascension.org/us/en/texas",
+          "location": null
+        },
+        {
+          "title": "Wisconsin",
+          "url": "https://jobs.ascension.org/us/en/wisconsin",
+          "location": null
+        },
+        {
+          "title": "Remote",
+          "url": "https://jobs.ascension.org/us/en/remote",
+          "location": null
+        },
+        {
+          "title": "blog",
+          "url": "https://jobs.ascension.org/us/en/blog",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://jobs.ascension.org/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Cookie Settings",
+          "url": "https://jobs.ascension.org/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Stay in touch Join our Talent Community",
+          "url": "https://jobs-oraclecloud.ascension.org/en/sites/CX_4/join-talent-community",
+          "location": null
+        },
+        {
+          "title": "Nursing",
+          "url": "https://jobs.ascension.org/us/en/c/nursing-jobs",
+          "location": null
+        },
+        {
+          "title": "Surgical Services",
+          "url": "https://jobs.ascension.org/us/en/ascension-surgical-services",
+          "location": null
+        },
+        {
+          "title": "Imaging",
+          "url": "https://jobs.ascension.org/us/en/c/imaging-jobs",
+          "location": null
+        },
+        {
+          "title": "Physician Support",
+          "url": "https://jobs.ascension.org/us/en/c/physician-support-jobs",
+          "location": null
+        },
+        {
+          "title": "Nursing Support",
+          "url": "https://jobs.ascension.org/us/en/c/nursing-support-jobs",
+          "location": null
+        },
+        {
+          "title": "Success after service: 8 tips for transitioning service members",
+          "url": "https://jobs.ascension.org/us/en/blogarticle/success-after-service-8-tips-for-transitioning-service-members",
+          "location": null
+        },
+        {
+          "title": "Care for the Caregiver: Prioritizing Your Well-being at Ascension",
+          "url": "https://jobs.ascension.org/us/en/blogarticle/care-for-the-caregiver-prioritizing-your-wellbeing-at-ascension",
+          "location": null
+        },
+        {
+          "title": "The Pulse of Restoration: Why Rehab Excellence Defines Ascension",
+          "url": "https://jobs.ascension.org/us/en/blogarticle/the-pulse-of-restoration-why-rehab-excellence-defines-ascension",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://jobs.ascension.org/us/en/emailpersonalinfo",
+          "location": null
+        },
+        {
+          "title": "facebook",
+          "url": "https://www.facebook.com/AscensionCareers/",
+          "location": null
+        },
+        {
+          "title": "instagram",
+          "url": "https://www.instagram.com/ascensioncareers/?hl=en",
+          "location": null
+        },
+        {
+          "title": "TikTok",
+          "url": "https://www.tiktok.com/@ascensioncareers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T01:27:53.141Z",
+      "note": "47 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Ascension Care Management",
+      "careers_url": "https://jobs.ascension.org/us/en",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 47,
+      "jobs": [
+        {
+          "title": "Current Associates",
+          "url": "https://ibpcjb.fa.ocs.oraclecloud.com/fscmUI/redwood/internalmobility/opportunitymarketplace/search?optyType=JOB",
+          "location": null
+        },
+        {
+          "title": "Check Applications",
+          "url": "https://jobs.ascension.org/us/en/how-we-hire#Applications",
+          "location": null
+        },
+        {
+          "title": "search-results",
+          "url": "https://jobs.ascension.org/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "All jobs",
+          "url": "https://jobs.ascension.org/us/en/all-jobs",
+          "location": null
+        },
+        {
+          "title": "Allied Health",
+          "url": "https://jobs.ascension.org/us/en/allied-health",
+          "location": null
+        },
+        {
+          "title": "Executive Leadership",
+          "url": "https://jobs.ascension.org/us/en/executive-leadership",
+          "location": null
+        },
+        {
+          "title": "Imaging",
+          "url": "https://jobs.ascension.org/us/en/imaging-jobs",
+          "location": null
+        },
+        {
+          "title": "Nursing",
+          "url": "https://jobs.ascension.org/us/en/nursing",
+          "location": null
+        },
+        {
+          "title": "Nursing Support",
+          "url": "https://jobs.ascension.org/us/en/nursing-support",
+          "location": null
+        },
+        {
+          "title": "Physician Support",
+          "url": "https://jobs.ascension.org/us/en/physician-support",
+          "location": null
+        },
+        {
+          "title": "Ascension Medical Group",
+          "url": "https://jobs.ascension.org/us/en/ascension-medical-group",
+          "location": null
+        },
+        {
+          "title": "Ascension Living",
+          "url": "https://jobs.ascension.org/us/en/ascension-living",
+          "location": null
+        },
+        {
+          "title": "Surgical Services",
+          "url": "https://jobs.ascension.org/us/en/surgical-services",
+          "location": null
+        },
+        {
+          "title": "Technology",
+          "url": "https://jobs.ascension.org/us/en/technology",
+          "location": null
+        },
+        {
+          "title": "Travel",
+          "url": "https://jobs.ascension.org/us/en/travel",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://jobs.ascension.org/us/en/benefits",
+          "location": null
+        },
+        {
+          "title": "Grow with Ascension",
+          "url": "https://jobs.ascension.org/us/en/grow-with-ascension",
+          "location": null
+        },
+        {
+          "title": "How we hire",
+          "url": "https://jobs.ascension.org/us/en/how-we-hire",
+          "location": null
+        },
+        {
+          "title": "Life at Ascension",
+          "url": "https://jobs.ascension.org/us/en/life-at-ascension",
+          "location": null
+        },
+        {
+          "title": "Military & Veterans",
+          "url": "https://jobs.ascension.org/us/en/military-veterans",
+          "location": null
+        },
+        {
+          "title": "Students & Graduates",
+          "url": "https://jobs.ascension.org/us/en/students-graduates",
+          "location": null
+        },
+        {
+          "title": "Florida",
+          "url": "https://jobs.ascension.org/us/en/florida",
+          "location": null
+        },
+        {
+          "title": "Illinois",
+          "url": "https://jobs.ascension.org/us/en/illinois",
+          "location": null
+        },
+        {
+          "title": "Indiana",
+          "url": "https://jobs.ascension.org/us/en/indiana",
+          "location": null
+        },
+        {
+          "title": "Kansas",
+          "url": "https://jobs.ascension.org/us/en/kansas",
+          "location": null
+        },
+        {
+          "title": "Maryland",
+          "url": "https://jobs.ascension.org/us/en/maryland",
+          "location": null
+        },
+        {
+          "title": "Oklahoma",
+          "url": "https://jobs.ascension.org/us/en/oklahoma",
+          "location": null
+        },
+        {
+          "title": "Tennessee",
+          "url": "https://jobs.ascension.org/us/en/tennessee",
+          "location": null
+        },
+        {
+          "title": "Texas",
+          "url": "https://jobs.ascension.org/us/en/texas",
+          "location": null
+        },
+        {
+          "title": "Wisconsin",
+          "url": "https://jobs.ascension.org/us/en/wisconsin",
+          "location": null
+        },
+        {
+          "title": "Remote",
+          "url": "https://jobs.ascension.org/us/en/remote",
+          "location": null
+        },
+        {
+          "title": "blog",
+          "url": "https://jobs.ascension.org/us/en/blog",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://jobs.ascension.org/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Cookie Settings",
+          "url": "https://jobs.ascension.org/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Stay in touch Join our Talent Community",
+          "url": "https://jobs-oraclecloud.ascension.org/en/sites/CX_4/join-talent-community",
+          "location": null
+        },
+        {
+          "title": "Nursing",
+          "url": "https://jobs.ascension.org/us/en/c/nursing-jobs",
+          "location": null
+        },
+        {
+          "title": "Surgical Services",
+          "url": "https://jobs.ascension.org/us/en/ascension-surgical-services",
+          "location": null
+        },
+        {
+          "title": "Imaging",
+          "url": "https://jobs.ascension.org/us/en/c/imaging-jobs",
+          "location": null
+        },
+        {
+          "title": "Physician Support",
+          "url": "https://jobs.ascension.org/us/en/c/physician-support-jobs",
+          "location": null
+        },
+        {
+          "title": "Nursing Support",
+          "url": "https://jobs.ascension.org/us/en/c/nursing-support-jobs",
+          "location": null
+        },
+        {
+          "title": "Success after service: 8 tips for transitioning service members",
+          "url": "https://jobs.ascension.org/us/en/blogarticle/success-after-service-8-tips-for-transitioning-service-members",
+          "location": null
+        },
+        {
+          "title": "Care for the Caregiver: Prioritizing Your Well-being at Ascension",
+          "url": "https://jobs.ascension.org/us/en/blogarticle/care-for-the-caregiver-prioritizing-your-wellbeing-at-ascension",
+          "location": null
+        },
+        {
+          "title": "The Pulse of Restoration: Why Rehab Excellence Defines Ascension",
+          "url": "https://jobs.ascension.org/us/en/blogarticle/the-pulse-of-restoration-why-rehab-excellence-defines-ascension",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://jobs.ascension.org/us/en/emailpersonalinfo",
+          "location": null
+        },
+        {
+          "title": "facebook",
+          "url": "https://www.facebook.com/AscensionCareers/",
+          "location": null
+        },
+        {
+          "title": "instagram",
+          "url": "https://www.instagram.com/ascensioncareers/?hl=en",
+          "location": null
+        },
+        {
+          "title": "TikTok",
+          "url": "https://www.tiktok.com/@ascensioncareers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T01:28:00.413Z",
+      "note": "47 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "ATR International",
+      "careers_url": "https://jobs.atrinternational.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-14T01:28:07.497Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "BAE Systems, Inc. (US Tech)",
+      "careers_url": "https://jobs.baesystems.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 40,
+      "jobs": [
+        {
+          "title": "Cookie Settings",
+          "url": "https://jobs.baesystems.com/global/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Company Logo",
+          "url": "https://jobs.baesystems.com/global/en/home",
+          "location": null
+        },
+        {
+          "title": "Business Development, Strategy & Planning",
+          "url": "https://jobs.baesystems.com/global/en/c/business-development-strategy-planning-jobs",
+          "location": null
+        },
+        {
+          "title": "Engineering & Technology",
+          "url": "https://jobs.baesystems.com/global/en/c/engineering-technology-jobs",
+          "location": null
+        },
+        {
+          "title": "Finance & Accounting",
+          "url": "https://jobs.baesystems.com/global/en/c/finance-accounting-jobs",
+          "location": null
+        },
+        {
+          "title": "Manufacturing & Maintenance",
+          "url": "https://jobs.baesystems.com/global/en/c/manufacturing-maintenance-jobs",
+          "location": null
+        },
+        {
+          "title": "Intelligence",
+          "url": "https://jobs.baesystems.com/global/en/c/intelligence-jobs",
+          "location": null
+        },
+        {
+          "title": "Other Professionals",
+          "url": "https://jobs.baesystems.com/global/en/c/other-professionals-jobs",
+          "location": null
+        },
+        {
+          "title": "Project & Program Management",
+          "url": "https://jobs.baesystems.com/global/en/c/project-program-management-jobs",
+          "location": null
+        },
+        {
+          "title": "Supply Chain & Logistics",
+          "url": "https://jobs.baesystems.com/global/en/c/supply-chain-logistics-jobs",
+          "location": null
+        },
+        {
+          "title": "Internships",
+          "url": "https://jobs.baesystems.com/global/en/leap",
+          "location": null
+        },
+        {
+          "title": "Entry Level",
+          "url": "https://jobs.baesystems.com/global/en/early-career",
+          "location": null
+        },
+        {
+          "title": "Experienced Professionals",
+          "url": "https://jobs.baesystems.com/global/en/experienced-professionals",
+          "location": null
+        },
+        {
+          "title": "On-site roles",
+          "url": "https://jobs.baesystems.com/global/en/on-site",
+          "location": null
+        },
+        {
+          "title": "Part-Time Roles",
+          "url": "https://jobs.baesystems.com/global/en/part-time-jobs",
+          "location": null
+        },
+        {
+          "title": "Remote & Hybrid",
+          "url": "https://jobs.baesystems.com/global/en/remote-hybrid",
+          "location": null
+        },
+        {
+          "title": "By Location",
+          "url": "https://jobs.baesystems.com/global/en/locations",
+          "location": null
+        },
+        {
+          "title": "Search Cleared Roles",
+          "url": "https://jobs.baesystems.com/global/en/clearance-roles",
+          "location": null
+        },
+        {
+          "title": "Search all jobs",
+          "url": "https://jobs.baesystems.com/global/en/search-results",
+          "location": null
+        },
+        {
+          "title": "Accessibility & Accommodations",
+          "url": "https://jobs.baesystems.com/global/en/accessibility-accomodations",
+          "location": null
+        },
+        {
+          "title": "FAQs",
+          "url": "https://jobs.baesystems.com/global/en/faq",
+          "location": null
+        },
+        {
+          "title": "How to Apply",
+          "url": "https://jobs.baesystems.com/global/en/howtoapply",
+          "location": null
+        },
+        {
+          "title": "Recruitment Fraud",
+          "url": "https://jobs.baesystems.com/global/en/job-scam-notice",
+          "location": null
+        },
+        {
+          "title": "Security Clearance Info",
+          "url": "https://jobs.baesystems.com/global/en/security-clearance",
+          "location": null
+        },
+        {
+          "title": "Alumni Resources",
+          "url": "https://jobs.baesystems.com/global/en/alumni",
+          "location": null
+        },
+        {
+          "title": "Careers Blog",
+          "url": "https://jobs.baesystems.com/global/en/blog",
+          "location": null
+        },
+        {
+          "title": "Our Mission & Values",
+          "url": "https://jobs.baesystems.com/global/en/our-mission",
+          "location": null
+        },
+        {
+          "title": "Career Growth",
+          "url": "https://jobs.baesystems.com/global/en/careergrowth",
+          "location": null
+        },
+        {
+          "title": "Join our talent community",
+          "url": "https://jobs.baesystems.com/global/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "Check application status",
+          "url": "https://sjobs.brassring.com/TGnewUI/Search/Home/Home?partnerid=25771&siteid=5403#home",
+          "location": null
+        },
+        {
+          "title": "Explore the Refer Yourself Back Program",
+          "url": "https://jobs.baesystems.com/global/en/ryb",
+          "location": null
+        },
+        {
+          "title": "Early career opportunities",
+          "url": "https://jobs.baesystems.com/global/en/studentsandgraduates",
+          "location": null
+        },
+        {
+          "title": "Military & veteran resources",
+          "url": "https://jobs.baesystems.com/global/en/militaryveterans",
+          "location": null
+        },
+        {
+          "title": "Principal Process Engineer - Wire & Ribbon Bonding(1st shift)",
+          "url": "https://jobs.baesystems.com/global/en/job/133384BR/Principal-Process-Engineer-Wire-Ribbon-Bonding-1st-shift",
+          "location": null
+        },
+        {
+          "title": "Cyber Security, Senior Information Systems Security Officer (ISSO)",
+          "url": "https://jobs.baesystems.com/global/en/job/131118BR/Cyber-Security-Senior-Information-Systems-Security-Officer-ISSO",
+          "location": null
+        },
+        {
+          "title": "Chief Engineer",
+          "url": "https://jobs.baesystems.com/global/en/job/129159BR/Chief-Engineer",
+          "location": null
+        },
+        {
+          "title": "Mid-Level OSINT Training Instructor",
+          "url": "https://jobs.baesystems.com/global/en/job/127124BR/Mid-Level-OSINT-Training-Instructor",
+          "location": null
+        },
+        {
+          "title": "Systems Engineer – Airborne PNT (Hybrid, Sign On Bonus & Relocation Available)",
+          "url": "https://jobs.baesystems.com/global/en/job/129340BR/Systems-Engineer-Airborne-PNT-Hybrid-Sign-On-Bonus-Relocation-Available",
+          "location": null
+        },
+        {
+          "title": "Explore our culture",
+          "url": "https://jobs.baesystems.com/global/en/ourculture",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://jobs.baesystems.com/global/en/emailpersonalinfo",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T01:28:14.364Z",
+      "note": "40 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Battelle Memorial Institute",
+      "careers_url": "https://jobs.battelle.org",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 23,
+      "jobs": [
+        {
+          "title": "Health",
+          "url": "https://jobs.battelle.org/us/en/health",
+          "location": null
+        },
+        {
+          "title": "National Security",
+          "url": "https://jobs.battelle.org/us/en/national-security",
+          "location": null
+        },
+        {
+          "title": "Environment & Infrastructure",
+          "url": "https://jobs.battelle.org/us/en/environment-infrastructure",
+          "location": null
+        },
+        {
+          "title": "Advanced Materials",
+          "url": "https://jobs.battelle.org/us/en/c/advanced-materials-jobs",
+          "location": null
+        },
+        {
+          "title": "Biology",
+          "url": "https://jobs.battelle.org/us/en/c/biology-jobs",
+          "location": null
+        },
+        {
+          "title": "Chemistry",
+          "url": "https://jobs.battelle.org/us/en/c/chemistry-jobs",
+          "location": null
+        },
+        {
+          "title": "Data Science",
+          "url": "https://jobs.battelle.org/us/en/c/data-science-jobs",
+          "location": null
+        },
+        {
+          "title": "Engineering",
+          "url": "https://jobs.battelle.org/us/en/c/engineering-jobs",
+          "location": null
+        },
+        {
+          "title": "Cyber",
+          "url": "https://jobs.battelle.org/us/en/cyber-careers",
+          "location": null
+        },
+        {
+          "title": "Events",
+          "url": "https://jobs.battelle.org/us/en/events",
+          "location": null
+        },
+        {
+          "title": "Learn More About Battelle",
+          "url": "https://jobs.battelle.org/us/en/about-us",
+          "location": null
+        },
+        {
+          "title": "Your Career With Battelle",
+          "url": "https://jobs.battelle.org/us/en/your-career-with-battelle",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://jobs.battelle.org/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Cookie Settings",
+          "url": "https://jobs.battelle.org/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Explore Technical Careers",
+          "url": "https://jobs.battelle.org/us/en/technical-careers",
+          "location": null
+        },
+        {
+          "title": "Explore Professional Careers",
+          "url": "https://jobs.battelle.org/us/en/c/corporate-roles-jobs",
+          "location": null
+        },
+        {
+          "title": "Explore Battelle's Expertise",
+          "url": "https://jobs.battelle.org/us/en/areas-of-expertise",
+          "location": null
+        },
+        {
+          "title": "Search Internships & Co-ops",
+          "url": "https://jobs.battelle.org/us/en/internships-and-co-ops",
+          "location": null
+        },
+        {
+          "title": "Explore Veterans Careers",
+          "url": "https://jobs.battelle.org/us/en/veterans",
+          "location": null
+        },
+        {
+          "title": "View All Clearance Jobs Have Your Security Clearance? Let's Talk.",
+          "url": "https://jobs.battelle.org/us/en/clearance",
+          "location": null
+        },
+        {
+          "title": "Join Our Talent Community",
+          "url": "https://jobs.battelle.org/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "Explore Battelle's Locations",
+          "url": "https://www.battelle.org/careers/best-place-you-didn't-know-you-needed",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://jobs.battelle.org/us/en/emailpersonalinfo",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T01:28:25.275Z",
+      "note": "23 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Baylor University",
+      "careers_url": "https://jobs.baylor.edu/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "I am an employee",
+          "url": "https://ejof.fa.us2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_SEARCH_RESP",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T01:28:33.197Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Becton Dickinson (BD Technology)",
+      "careers_url": "https://jobs.bd.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-14T01:28:41.347Z",
+      "note": "bot-guard: block wording found on page"
+    },
+    {
+      "company": "Bentley Systems",
+      "careers_url": "https://jobs.bentley.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 20,
+      "jobs": [
+        {
+          "title": "Applied AI Engineer - Engineering Simulation & Design Exploration",
+          "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Philadelphia-Pennsylvania-United-States/Applied-AI-Engineer---Engineering-Simulation---Design-Exploration_R249",
+          "location": null
+        },
+        {
+          "title": "Senior Technical Support Engineer",
+          "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Australia-Brisbane-QLD-Office/Senior-Technical-Support-Engineer_R163",
+          "location": null
+        },
+        {
+          "title": "Senior Manager, Marketing Technology",
+          "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Philadelphia-Pennsylvania-United-States/Senior-Manager--Marketing-Technology_R122",
+          "location": null
+        },
+        {
+          "title": "Marketing Growth Analyst",
+          "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Ireland-Dublin-Office/Marketing-Analytics-Specialist_R110",
+          "location": null
+        },
+        {
+          "title": "Accounting Assistant, Experienced",
+          "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Iasi-Romania/Accounting-Assistant--Experienced_R115",
+          "location": null
+        },
+        {
+          "title": "Senior Manager, Event Operations",
+          "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/US-Philadelphia-Old-City-Office/Senior-Manager--Event-Operations_R108",
+          "location": null
+        },
+        {
+          "title": "Senior Product Manager",
+          "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Dublin-Dublin-Ireland/Senior-Product-Manager_R49",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer - Strategic Initiatives (Office of the CTO)",
+          "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Dublin-Dublin-Ireland/Senior-Software-Engineer---Strategic-Initiatives--Office-of-the-CTO-_RC35",
+          "location": null
+        },
+        {
+          "title": "Business Operations Lead",
+          "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Netherlands---Remote/Business-Operations-Lead_RC205",
+          "location": null
+        },
+        {
+          "title": "Software Engineering, Manager",
+          "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Pune-Maharashtra-India/Software-Engineering--Manager_R6",
+          "location": null
+        },
+        {
+          "title": "Software Engineer II",
+          "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Vilnius-Vilniaus-Apskritis-Lithuania/Software-Engineer-II_RC3",
+          "location": null
+        },
+        {
+          "title": "Software Engineer II",
+          "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Dublin-Dublin-Ireland/Software-Engineer-II_R11",
+          "location": null
+        },
+        {
+          "title": "Software Engineer (C++ / C#)",
+          "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Vilnius-Vilniaus-Apskritis-Lithuania/Mid-Backend-Engineer_RC179",
+          "location": null
+        },
+        {
+          "title": "Support Account Manager, Enterprise Accounts",
+          "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Ireland-Dublin-Office/Support-Account-Manager--Enterprise-Accounts_R68",
+          "location": null
+        },
+        {
+          "title": "Senior C++ Engineer (Civil Design Applications)",
+          "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Iasi-Romania/Senior-C---Engineer--Civil-Design-Applications-_R106-1",
+          "location": null
+        },
+        {
+          "title": "C++ Engineer (Mid-level) 4D PRO",
+          "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Vilnius-Vilniaus-Apskritis-Lithuania/C---Engineer--Mid-level--4D-PRO_RC180",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer",
+          "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Dublin-Dublin-Ireland/Senior-Software-Engineer_R27",
+          "location": null
+        },
+        {
+          "title": "Software Engineering Manager",
+          "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Dublin-Dublin-Ireland/Software-Engineering-Manager_R28",
+          "location": null
+        },
+        {
+          "title": "Software Quality Analyst, Intern",
+          "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/Turkiye-Ankara-Office/Software-Quality-Analyst--Intern_R62",
+          "location": null
+        },
+        {
+          "title": "Account Manager, Enterprise",
+          "url": "https://bentleysystems.wd5.myworkdayjobs.com/en-US/bentley/job/So-Paulo-So-Paulo-Brazil/Account-Manager--Enterprise_R85",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T01:28:47.146Z",
+      "note": "20 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "University of California, Berkeley",
+      "careers_url": "https://jobs.berkeley.edu/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 33,
+      "jobs": [
+        {
+          "title": "Job Listings",
+          "url": "https://jobs.berkeley.edu/job-listings",
+          "location": null
+        },
+        {
+          "title": "Background Checks",
+          "url": "https://jobs.berkeley.edu/job-listings/background-checks",
+          "location": null
+        },
+        {
+          "title": "External Applicants",
+          "url": "https://jobs.berkeley.edu/job-listings/external-applicants",
+          "location": null
+        },
+        {
+          "title": "Featured Jobs",
+          "url": "https://jobs.berkeley.edu/job-listings/featured-jobs",
+          "location": null
+        },
+        {
+          "title": "Job Application Assistance",
+          "url": "https://jobs.berkeley.edu/job-listings/job-application-assistance",
+          "location": null
+        },
+        {
+          "title": "Exploring Career Paths",
+          "url": "https://jobs.berkeley.edu/exploring-career-paths",
+          "location": null
+        },
+        {
+          "title": "Communications",
+          "url": "https://jobs.berkeley.edu/exploring-career-paths/communications",
+          "location": null
+        },
+        {
+          "title": "Educational Services",
+          "url": "https://jobs.berkeley.edu/exploring-career-paths/educational-services",
+          "location": null
+        },
+        {
+          "title": "Engineering",
+          "url": "https://jobs.berkeley.edu/exploring-career-paths/engineering",
+          "location": null
+        },
+        {
+          "title": "External Affairs",
+          "url": "https://jobs.berkeley.edu/exploring-career-paths/external-affairs",
+          "location": null
+        },
+        {
+          "title": "Facilities Development/EH&S",
+          "url": "https://jobs.berkeley.edu/exploring-career-paths/facilities-developmentenvironmental-health-safety",
+          "location": null
+        },
+        {
+          "title": "Finance",
+          "url": "https://jobs.berkeley.edu/exploring-career-paths/finance",
+          "location": null
+        },
+        {
+          "title": "General Administration",
+          "url": "https://jobs.berkeley.edu/exploring-career-paths/general-administration",
+          "location": null
+        },
+        {
+          "title": "General Services",
+          "url": "https://jobs.berkeley.edu/exploring-career-paths/general-services",
+          "location": null
+        },
+        {
+          "title": "Health Care",
+          "url": "https://jobs.berkeley.edu/exploring-career-paths/health-care",
+          "location": null
+        },
+        {
+          "title": "Human Resources",
+          "url": "https://jobs.berkeley.edu/exploring-career-paths/human-resources",
+          "location": null
+        },
+        {
+          "title": "Information Technology",
+          "url": "https://jobs.berkeley.edu/exploring-career-paths/information-technology",
+          "location": null
+        },
+        {
+          "title": "Library Services",
+          "url": "https://jobs.berkeley.edu/exploring-career-paths/library-services",
+          "location": null
+        },
+        {
+          "title": "Museum Services",
+          "url": "https://jobs.berkeley.edu/exploring-career-paths/museum-services",
+          "location": null
+        },
+        {
+          "title": "Performing Arts",
+          "url": "https://jobs.berkeley.edu/exploring-career-paths/performing-arts",
+          "location": null
+        },
+        {
+          "title": "Research Administration",
+          "url": "https://jobs.berkeley.edu/exploring-career-paths/research-administration",
+          "location": null
+        },
+        {
+          "title": "Research and Laboratory",
+          "url": "https://jobs.berkeley.edu/exploring-career-paths/research-and-laboratory",
+          "location": null
+        },
+        {
+          "title": "Security and Public Safety",
+          "url": "https://jobs.berkeley.edu/exploring-career-paths/security-and-public-safety",
+          "location": null
+        },
+        {
+          "title": "Skilled Crafts and Trades",
+          "url": "https://jobs.berkeley.edu/exploring-career-paths/skilled-crafts-and-trades",
+          "location": null
+        },
+        {
+          "title": "Sports and Recreation",
+          "url": "https://jobs.berkeley.edu/exploring-career-paths/sports-and-recreation",
+          "location": null
+        },
+        {
+          "title": "Student Services",
+          "url": "https://jobs.berkeley.edu/exploring-career-paths/student-services",
+          "location": null
+        },
+        {
+          "title": "Internal UC Berkeley Applicants (link is external)",
+          "url": "http://ucphrprdpub.universityofcalifornia.edu/psc/ucphrprd_3/EMPLOYEE/HRMS/c/HRS_HRAM_EMP_FL.HRS_CG_SEARCH_FL?Page=HRS_CAREERS_FL&Action=U&FOCUS=Employee&SiteId=22",
+          "location": null
+        },
+        {
+          "title": "Job Applicant FAQs(link is external)",
+          "url": "http://hr.berkeley.edu/faq/job-applicant",
+          "location": null
+        },
+        {
+          "title": "Clery Disclosure",
+          "url": "https://jobs.berkeley.edu/clery-disclosure",
+          "location": null
+        },
+        {
+          "title": "Contact Us(link sends e-mail)",
+          "url": "mailto:careers@berkeley.edu",
+          "location": null
+        },
+        {
+          "title": "Credits",
+          "url": "https://jobs.berkeley.edu/credits",
+          "location": null
+        },
+        {
+          "title": "Browser Compatibility",
+          "url": "https://jobs.berkeley.edu/node/18",
+          "location": null
+        },
+        {
+          "title": "EEO & Labor Notices",
+          "url": "https://jobs.berkeley.edu/eeo-and-labor-notices",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T01:29:01.427Z",
+      "note": "33 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "BMO Financial Group (US Tech)",
+      "careers_url": "https://jobs.bmo.com/us/en",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 21,
+      "jobs": [
+        {
+          "title": "Company Logo",
+          "url": "https://jobs.bmo.com/us/en/home",
+          "location": null
+        },
+        {
+          "title": "Canada",
+          "url": "https://jobs.bmo.com/ca/en/home",
+          "location": null
+        },
+        {
+          "title": "Canada - FR",
+          "url": "https://jobs.bmo.com/ca/fr/home",
+          "location": null
+        },
+        {
+          "title": "Application Process",
+          "url": "https://jobs.bmo.com/us/en/application-process",
+          "location": null
+        },
+        {
+          "title": "Campus",
+          "url": "https://jobs.bmo.com/us/en/campus",
+          "location": null
+        },
+        {
+          "title": "WorkatBMO",
+          "url": "https://jobs.bmo.com/us/en/workatbmo",
+          "location": null
+        },
+        {
+          "title": "Our Teams",
+          "url": "https://jobs.bmo.com/us/en/our-teams",
+          "location": null
+        },
+        {
+          "title": "Benefits and Rewards",
+          "url": "https://jobs.bmo.com/us/en/benefits-and-rewards-US",
+          "location": null
+        },
+        {
+          "title": "Canada",
+          "url": "https://jobs.bmo.com/ca/en/benefits-and-rewards-ca-en",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://jobs.bmo.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Transcript",
+          "url": "https://assets.phenompeople.com/CareerConnectResources/prod/PMCNUS/documents/W3C_INTRO_SFHI1-1688724067716.pdf",
+          "location": null
+        },
+        {
+          "title": "BMO Career Jobs",
+          "url": "https://jobs.bmo.com/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "Talent Community",
+          "url": "https://jobs.bmo.com/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "“Know Your Rights”",
+          "url": "https://cdn.phenompeople.com/CareerConnectResources/BOMOGLOBAL/documents/22-088_EEOC_KnowYourRights6.12-1726584748144-1747079554709.pdf",
+          "location": null
+        },
+        {
+          "title": "Pay Transparency policy",
+          "url": "https://cdn.phenompeople.com/CareerConnectResources/BOMOGLOBAL/documents/pay-transp_English_formattedESQA508c-1726584749397-1747079668765.pdf",
+          "location": null
+        },
+        {
+          "title": "EEO Policy statement",
+          "url": "https://cdn.phenompeople.com/CareerConnectResources/BOMOGLOBAL/documents/DHackettsigned-BMOEEOPolicy_created_2025-1744830264192-1747079864004.pdf",
+          "location": null
+        },
+        {
+          "title": "Affirmative Action statement",
+          "url": "https://cdn.phenompeople.com/CareerConnectResources/BOMOGLOBAL/documents/DHackettSigned-AffirmativeActionStatementofPolicy_revised_2025-1744827260192-1747145278929.pdf",
+          "location": null
+        },
+        {
+          "title": "BMOCareers.Support@bmo.com",
+          "url": "mailto:BMOCareers.Support@bmo.com",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://jobs.bmo.com/us/en/personal-information-us",
+          "location": null
+        },
+        {
+          "title": "Candidate Rights & Privacy",
+          "url": "https://cdn.phenompeople.com/CareerConnectResources/BOMOGLOBAL/documents/CandidateRightsPrivacy-1790097668487.pdf",
+          "location": null
+        },
+        {
+          "title": "Site Map",
+          "url": "https://jobs.bmo.com/us/en/site-map-us",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T01:29:08.609Z",
+      "note": "21 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "BNSF Railway (Technology Services)",
+      "careers_url": "https://jobs.bnsf.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 28,
+      "jobs": [
+        {
+          "title": "Company Logo",
+          "url": "https://jobs.bnsf.com/us/en/home",
+          "location": null
+        },
+        {
+          "title": "Who We Are",
+          "url": "https://jobs.bnsf.com/us/en/who-we-are",
+          "location": null
+        },
+        {
+          "title": "Hiring Process",
+          "url": "https://jobs.bnsf.com/us/en/hiring-process",
+          "location": null
+        },
+        {
+          "title": "FAQs",
+          "url": "https://jobs.bnsf.com/us/en/faqs",
+          "location": null
+        },
+        {
+          "title": "Admin/Other Trades",
+          "url": "https://jobs.bnsf.com/us/en/c/adminother-trades-jobs",
+          "location": null
+        },
+        {
+          "title": "College Recruiting",
+          "url": "https://jobs.bnsf.com/us/en/c/college-recruiting-jobs",
+          "location": null
+        },
+        {
+          "title": "Dispatchers",
+          "url": "https://jobs.bnsf.com/us/en/c/dispatchers-jobs",
+          "location": null
+        },
+        {
+          "title": "Field Operations Leadership",
+          "url": "https://jobs.bnsf.com/us/en/c/field-operations-leadership-jobs",
+          "location": null
+        },
+        {
+          "title": "bnsf | tech",
+          "url": "https://jobs.bnsf.com/us/en/bnsf-tech",
+          "location": null
+        },
+        {
+          "title": "Mechanical & Electrical",
+          "url": "https://jobs.bnsf.com/us/en/c/mechanical-and-electrical-jobs",
+          "location": null
+        },
+        {
+          "title": "Corporate Office",
+          "url": "https://jobs.bnsf.com/us/en/c/corporate-office-jobs",
+          "location": null
+        },
+        {
+          "title": "Track, Structures, & Signal",
+          "url": "https://jobs.bnsf.com/us/en/c/track-structures-signal-jobs",
+          "location": null
+        },
+        {
+          "title": "Train Crew",
+          "url": "https://jobs.bnsf.com/us/en/c/train-crew-jobs",
+          "location": null
+        },
+        {
+          "title": "BNSF Police",
+          "url": "https://jobs.bnsf.com/us/en/c/bnsf-police-jobs",
+          "location": null
+        },
+        {
+          "title": "Events",
+          "url": "https://jobs.bnsf.com/us/en/events",
+          "location": null
+        },
+        {
+          "title": "Transitioning Military",
+          "url": "https://jobs.bnsf.com/us/en/c/transitioning-military-jobs",
+          "location": null
+        },
+        {
+          "title": "High School Graduates",
+          "url": "https://jobs.bnsf.com/us/en/high%20school",
+          "location": null
+        },
+        {
+          "title": "Inclusion",
+          "url": "https://jobs.bnsf.com/us/en/diversity-inclusion",
+          "location": null
+        },
+        {
+          "title": "My Profile",
+          "url": "https://career8.successfactors.com/career?company=BNSF&rcm_site_locale=en_US&&navBarLevel=MY_PROFILE",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://jobs.bnsf.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Cookie Settings",
+          "url": "https://jobs.bnsf.com/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "View All Jobs",
+          "url": "https://jobs.bnsf.com/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "Join Our Talent Community",
+          "url": "https://jobs.bnsf.com/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://jobs.bnsf.com/us/en/emailpersonalinfo",
+          "location": null
+        },
+        {
+          "title": "Accessibility",
+          "url": "https://jobs.bnsf.com/us/en/accessibility",
+          "location": null
+        },
+        {
+          "title": "facebook",
+          "url": "https://jobs.bnsf.com/us/en/",
+          "location": null
+        },
+        {
+          "title": "Privacy Policy",
+          "url": "https://cdn.phenompeople.com/CareerConnectResources/BRSBRWUS/documents/EmployeePrivacyStatement2023-1673040572528.pdf",
+          "location": null
+        },
+        {
+          "title": "Notice at Collection",
+          "url": "https://cdn.phenompeople.com/CareerConnectResources/BRSBRWUS/documents/NoticeatCollection2023-1673480314100.pdf",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T01:29:16.070Z",
+      "note": "28 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Bridgewater State University",
+      "careers_url": "https://jobs.bridgew.edu",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Search Jobs",
+          "url": "https://jobs.bridgew.edu/postings/search",
+          "location": null
+        },
+        {
+          "title": "STAFF",
+          "url": "https://jobs.bridgew.edu/postings/search?utf8=%E2%9C%93&query=&query_v0_posted_at_date=&query_position_type_id=1&435=&query_organizational_tier_3_id=any&1426=&commit=Search",
+          "location": null
+        },
+        {
+          "title": "STUDENT",
+          "url": "https://jobs.bridgew.edu/postings/search?utf8=%E2%9C%93&query=&query_v0_posted_at_date=&query_position_type_id=5&435=&query_organizational_tier_3_id=any&1426=&commit=Search",
+          "location": null
+        },
+        {
+          "title": "FACULTY",
+          "url": "https://jobs.bridgew.edu/postings/search?&query=&query_v0_posted_at_date=&query_position_type_id=&435=&query_organizational_tier_3_id=any&1426=3&commit=Search",
+          "location": null
+        },
+        {
+          "title": "PART-TIME FACULTY",
+          "url": "https://jobs.bridgew.edu/postings/search?&query=&query_v0_posted_at_date=&query_position_type_id=&435=&query_organizational_tier_3_id=any&1426=4&commit=Search",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T01:29:23.132Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Baylor Scott & White Health (IT)",
+      "careers_url": "https://jobs.bswhealth.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 73,
+      "jobs": [
+        {
+          "title": "here",
+          "url": "https://jobs.bswhealth.com/us/en/featured-jobs",
+          "location": null
+        },
+        {
+          "title": "Company Logo",
+          "url": "https://jobs.bswhealth.com/us/en/",
+          "location": null
+        },
+        {
+          "title": "Nursing Careers",
+          "url": "https://jobs.bswhealth.com/us/en/nursing-careers",
+          "location": null
+        },
+        {
+          "title": "Physician Careers",
+          "url": "https://jobs.bswhealth.com/us/en/physician",
+          "location": null
+        },
+        {
+          "title": "Patient & Clinical Support Careers | Baylor Scott & White Health",
+          "url": "https://jobs.bswhealth.com/us/en/patient-clinical-support",
+          "location": null
+        },
+        {
+          "title": "Advanced Practice Providers | Baylor Scott & White Health",
+          "url": "https://jobs.bswhealth.com/us/en/app",
+          "location": null
+        },
+        {
+          "title": "Allied Health | Baylor Scott & White Health",
+          "url": "https://jobs.bswhealth.com/us/en/allied",
+          "location": null
+        },
+        {
+          "title": "Shared Services Careers",
+          "url": "https://jobs.bswhealth.com/us/en/shared-services",
+          "location": null
+        },
+        {
+          "title": "Leadership Career",
+          "url": "https://jobs.bswhealth.com/us/en/leadership",
+          "location": null
+        },
+        {
+          "title": "Technology Careers",
+          "url": "https://jobs.bswhealth.com/us/en/technology",
+          "location": null
+        },
+        {
+          "title": "Quality & Health Plan Careers",
+          "url": "https://jobs.bswhealth.com/us/en/quality-health-plan",
+          "location": null
+        },
+        {
+          "title": "Students & Graduates Careers | Baylor Scott & White Health",
+          "url": "https://jobs.bswhealth.com/us/en/students-graduates",
+          "location": null
+        },
+        {
+          "title": "Regional Locations",
+          "url": "https://jobs.bswhealth.com/us/en/locations",
+          "location": null
+        },
+        {
+          "title": "Working Here",
+          "url": "https://jobs.bswhealth.com/us/en/working-here",
+          "location": null
+        },
+        {
+          "title": "Power of Belonging",
+          "url": "https://jobs.bswhealth.com/us/en/belonging",
+          "location": null
+        },
+        {
+          "title": "Supporting All Abilities",
+          "url": "https://jobs.bswhealth.com/us/en/all-abilities",
+          "location": null
+        },
+        {
+          "title": "Military",
+          "url": "https://jobs.bswhealth.com/us/en/military",
+          "location": null
+        },
+        {
+          "title": "women in leadership",
+          "url": "https://jobs.bswhealth.com/us/en/women-in-leadership",
+          "location": null
+        },
+        {
+          "title": "Jobs @ Select Medical",
+          "url": "https://careers.selectmedical.com/discover-our-brands/outpatient-rehabilitation/baylor-scott-and-white-institute-for-rehabilitation/",
+          "location": null
+        },
+        {
+          "title": "Jobs @ Aramark",
+          "url": "https://careers.aramark.com/search/?keyword=baylor+scott&distance=25&category=&type=&sub_category=&industry=hospitals+++healthcare+facilities",
+          "location": null
+        },
+        {
+          "title": "Click here to view our upcoming events.",
+          "url": "https://jobs.bswhealth.com/us/en/events",
+          "location": null
+        },
+        {
+          "title": "Join Talent Community",
+          "url": "https://jobs.bswhealth.com/us/en/jointalentcommunity?applyType=JTC",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://jobs.bswhealth.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Meet Carlos Reyes",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/meet-carlos-reyes",
+          "location": null
+        },
+        {
+          "title": "Meet Heather Svitak",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/meet-heather-svitak",
+          "location": null
+        },
+        {
+          "title": "Meet Andrew Garcia",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/meet-andrew-garcia",
+          "location": null
+        },
+        {
+          "title": "The Future of Heart Care Is Coming to Frisco",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/the-future-of-heart-care-is-coming-to-frisco",
+          "location": null
+        },
+        {
+          "title": "Meet Tierra Poole Davis",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/meet-tierra-poole-davis",
+          "location": null
+        },
+        {
+          "title": "Start your nursing career with our Graduate Nurse Residency program",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/start-your-nursing-career-with-our-graduate-nurse-residency-program",
+          "location": null
+        },
+        {
+          "title": "Ali Coombs Career Journey",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/ali-coombs-career-journey",
+          "location": null
+        },
+        {
+          "title": "Thank you! Thank you! Thank you!",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/thank-you!-thank-you!-thank-you!",
+          "location": null
+        },
+        {
+          "title": "Colbie Knipstein Career Journey",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/colbie-knipstein-career-journey",
+          "location": null
+        },
+        {
+          "title": "Behind the Scenes of Healthcare",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/behind-the-scenes-of-healthcare",
+          "location": null
+        },
+        {
+          "title": "Ariel Horn Career Journey",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/ariel-horn-career-journey",
+          "location": null
+        },
+        {
+          "title": "Adriana Munoz’s Career Journey",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/adriana-munoz%E2%80%99s-career-journey",
+          "location": null
+        },
+        {
+          "title": "Crystal Monio’s Career Journey",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/crystal-monio%E2%80%99s-career-journey",
+          "location": null
+        },
+        {
+          "title": "Amber Langford’s Career Journey",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/amber-langford%E2%80%99s-career-journey",
+          "location": null
+        },
+        {
+          "title": "Miles that matter: Supporting health and each other",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/miles-that-matter-supporting-health-and-each-other",
+          "location": null
+        },
+        {
+          "title": "Tips for a Successful Virtual Interview",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/tips-for-a-successful-virtual-interview",
+          "location": null
+        },
+        {
+          "title": "Resume tips to help you find your dream job",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/new-resume!-new-opportunity",
+          "location": null
+        },
+        {
+          "title": "Manie DelReal Career Journey",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/manie-delreal-career-journey",
+          "location": null
+        },
+        {
+          "title": "Sourcing Secrets: What to Ask to Stand Out",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/sourcing-secrets-questions-to-stand-out",
+          "location": null
+        },
+        {
+          "title": "Shaina Smith's Career Journey",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/shaina-smith-s-career-journey",
+          "location": null
+        },
+        {
+          "title": "Tips on Updating Your LinkedIn Profile",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/tips-on-updating-your-linkedin-profile%C2%A0%C2%A0",
+          "location": null
+        },
+        {
+          "title": "Stephanie Washington's Career Journey",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/stephanie-washington-s-career-journey",
+          "location": null
+        },
+        {
+          "title": "Jessica Nolte's Career Journey",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/jessica-nolte-s-career-journey",
+          "location": null
+        },
+        {
+          "title": "Sourcing Secrets: Steps to Success",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/sourcing-secrets-steps-to-success",
+          "location": null
+        },
+        {
+          "title": "Meet Heather Worsham",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/meet-heather-worsham",
+          "location": null
+        },
+        {
+          "title": "Meet Donald Steplight",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/meet-donald-steplight",
+          "location": null
+        },
+        {
+          "title": "Meet Aja Gibson",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/meet-aja-gibson",
+          "location": null
+        },
+        {
+          "title": "Sourcing Secrets: Social profile red flags",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/sourcing-secrets-social-profile-red-flags",
+          "location": null
+        },
+        {
+          "title": "Meet Johanna Swank",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/meet-johanna-swank",
+          "location": null
+        },
+        {
+          "title": "Meet Nicole Hester",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/meet-nicole-hester",
+          "location": null
+        },
+        {
+          "title": "Meet Sajni",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/meet-sajni",
+          "location": null
+        },
+        {
+          "title": "Meet Kim English",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/meet-kim-english",
+          "location": null
+        },
+        {
+          "title": "Sourcing Secrets: Getting on the Shortlist",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/sourcing-secrets-getting-on-shortlist",
+          "location": null
+        },
+        {
+          "title": "Meet Sarah H. Owens",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/meet-sarah-h-owens",
+          "location": null
+        },
+        {
+          "title": "Beyond Baylor Scott & White",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/beyond-baylor-scott-white",
+          "location": null
+        },
+        {
+          "title": "Meet Mallory Piaschyk",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/meet-mallory-piaschyk",
+          "location": null
+        },
+        {
+          "title": "The Temple occupational med team",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/the-temple-occupational-med-team",
+          "location": null
+        },
+        {
+          "title": "Meet Lauren Break",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/meet-lauren-break",
+          "location": null
+        },
+        {
+          "title": "Sourcing secrets",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/What-are-the-top-3-things-in-a-candidate%E2%80%99s-LinkedIn-profile-that-makes-you-want-to-contact-them-and-put-them-in-your-talent-pipeline",
+          "location": null
+        },
+        {
+          "title": "Meet Ashley Gonzales",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/meet-ashley-gonzales",
+          "location": null
+        },
+        {
+          "title": "Meet Natalia De Villa Pulido",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/meet-natalia-de-villa-pulido",
+          "location": null
+        },
+        {
+          "title": "Sourcing Secrets",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/sourcing-secrets-what-qualities-in-a-candidates-linkedin-profile-immediately-catch-your-attention",
+          "location": null
+        },
+        {
+          "title": "Meet Mike Vogel",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/meet-mike-vogel",
+          "location": null
+        },
+        {
+          "title": "Meet Rebecca Parker",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/meet-rebecca-parker",
+          "location": null
+        },
+        {
+          "title": "Meet Joni Milliron, Impact winner",
+          "url": "https://jobs.bswhealth.com/us/en/blogarticle/meet-joni-milliron-impact-winner",
+          "location": null
+        },
+        {
+          "title": "Career Site Cookie Settings",
+          "url": "https://jobs.bswhealth.com/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "facebook",
+          "url": "https://www.facebook.com/BaylorHealthCareers",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://jobs.bswhealth.com/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "EEO Law Poster",
+          "url": "https://jobs.bswhealth.com/us/en/equal-employment-opportunity",
+          "location": null
+        },
+        {
+          "title": "Fraud Alert",
+          "url": "https://jobs.bswhealth.com/us/en/fraud-alert",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T01:29:30.329Z",
+      "note": "73 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Bunge Global",
+      "careers_url": "https://jobs.bunge.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 23,
+      "jobs": [
+        {
+          "title": "Bunge Data Privacy Notice",
+          "url": "https://performancemanager5.successfactors.eu/Bunge/Bunge_DPN_Job_Applicants.pdf",
+          "location": null
+        },
+        {
+          "title": "Bahasa Melayu (Malaysia)",
+          "url": "https://jobs.bunge.com/?locale=bs_BS",
+          "location": null
+        },
+        {
+          "title": "Deutsch (Deutschland)",
+          "url": "https://jobs.bunge.com/?locale=de_DE",
+          "location": null
+        },
+        {
+          "title": "English (United States)",
+          "url": "https://jobs.bunge.com/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Español (España)",
+          "url": "https://jobs.bunge.com/?locale=es_ES",
+          "location": null
+        },
+        {
+          "title": "Suomi (Suomen tasavalta)",
+          "url": "https://jobs.bunge.com/?locale=fi_FI",
+          "location": null
+        },
+        {
+          "title": "Français (France)",
+          "url": "https://jobs.bunge.com/?locale=fr_FR",
+          "location": null
+        },
+        {
+          "title": "Magyar (Magyarország)",
+          "url": "https://jobs.bunge.com/?locale=hu_HU",
+          "location": null
+        },
+        {
+          "title": "Italiano (Italia)",
+          "url": "https://jobs.bunge.com/?locale=it_IT",
+          "location": null
+        },
+        {
+          "title": "Nederlands (Nederland)",
+          "url": "https://jobs.bunge.com/?locale=nl_NL",
+          "location": null
+        },
+        {
+          "title": "Polski",
+          "url": "https://jobs.bunge.com/?locale=pl_PL",
+          "location": null
+        },
+        {
+          "title": "Português (Brasil)",
+          "url": "https://jobs.bunge.com/?locale=pt_BR",
+          "location": null
+        },
+        {
+          "title": "Limba Română (România)",
+          "url": "https://jobs.bunge.com/?locale=ro_RO",
+          "location": null
+        },
+        {
+          "title": "Русский язык (Россия)",
+          "url": "https://jobs.bunge.com/?locale=ru_RU",
+          "location": null
+        },
+        {
+          "title": "Türkçe (Türkiye)",
+          "url": "https://jobs.bunge.com/?locale=tr_TR",
+          "location": null
+        },
+        {
+          "title": "Українська мова (Україна)",
+          "url": "https://jobs.bunge.com/?locale=uk_UA",
+          "location": null
+        },
+        {
+          "title": "简体中文 (中国大陆)",
+          "url": "https://jobs.bunge.com/?locale=zh_CN",
+          "location": null
+        },
+        {
+          "title": "Meet our People",
+          "url": "https://www.bunge.com/careers/meet-our-people/",
+          "location": null
+        },
+        {
+          "title": "Visit Viterra.com/Find jobs",
+          "url": "https://www.viterra.com/job-search",
+          "location": null
+        },
+        {
+          "title": "Current open positions",
+          "url": "https://jobs.bunge.com/search/?createNewAlert=false&q=&locationsearch=&optionsFacetsDD_country=",
+          "location": null
+        },
+        {
+          "title": "#ProudtobeBunge",
+          "url": "https://www.bunge.com/careers/culture-and-values/",
+          "location": null
+        },
+        {
+          "title": "Top Jobs",
+          "url": "https://jobs.bunge.com/topjobs/",
+          "location": null
+        },
+        {
+          "title": "View All Jobs",
+          "url": "https://jobs.bunge.com/viewalljobs/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T01:29:56.448Z",
+      "note": "23 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Carrier Global (Digital & Tech)",
+      "careers_url": "https://jobs.carrier.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 14,
+      "jobs": [
+        {
+          "title": "[0] Saved Jobs",
+          "url": "https://jobs.carrier.com/saved-jobs",
+          "location": null
+        },
+        {
+          "title": "EMEA & APAC",
+          "url": "https://job.carrier.com/flows/talent-community-en",
+          "location": null
+        },
+        {
+          "title": "Chinese",
+          "url": "http://www.carrierjobs.cn/",
+          "location": null
+        },
+        {
+          "title": "jobs.carrier.com",
+          "url": "https://jobs.carrier.com/jobs.carrier.com",
+          "location": null
+        },
+        {
+          "title": "Corporate",
+          "url": "https://jobs.carrier.com/corporatejobs",
+          "location": null
+        },
+        {
+          "title": "Digital",
+          "url": "https://jobs.carrier.com/DigitalJobs",
+          "location": null
+        },
+        {
+          "title": "Early Careers",
+          "url": "https://jobs.carrier.com/earlycareerjobs",
+          "location": null
+        },
+        {
+          "title": "Engineering",
+          "url": "https://jobs.carrier.com/engineeringjobs",
+          "location": null
+        },
+        {
+          "title": "Sales",
+          "url": "https://jobs.carrier.com/salesjobs",
+          "location": null
+        },
+        {
+          "title": "Supply Chain & Operations",
+          "url": "https://jobs.carrier.com/supplychainjobs",
+          "location": null
+        },
+        {
+          "title": "Events",
+          "url": "https://jobs.carrier.com/en/EVENTS",
+          "location": null
+        },
+        {
+          "title": "Carrier Careers",
+          "url": "https://jobs.carrier.com/",
+          "location": null
+        },
+        {
+          "title": "China Carrier Careers",
+          "url": "https://www.carrierjobs.cn/",
+          "location": null
+        },
+        {
+          "title": "Job Applicant Privacy Notice",
+          "url": "https://www.carrier.com/us/en/privacy-notice-job-applicant/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T01:30:08.337Z",
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Capital Fund Management",
+      "careers_url": "https://jobs.cfm.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "English (United Kingdom)",
+          "url": "https://jobs.cfm.com/?locale=en_GB",
+          "location": null
+        },
+        {
+          "title": "English (United States)",
+          "url": "https://jobs.cfm.com/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Français (France)",
+          "url": "https://jobs.cfm.com/?locale=fr_FR",
+          "location": null
+        },
+        {
+          "title": "View All Jobs",
+          "url": "https://jobs.cfm.com/viewalljobs/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T01:30:24.871Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Chegg",
+      "careers_url": "https://jobs.chegg.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-14T01:30:36.800Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Chico's FAS",
+      "careers_url": "https://jobs.chicos.com/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 11,
+      "jobs": [
+        {
+          "title": "Saved Jobs",
+          "url": "https://jobs.knitwellgroup.com/saved-jobs",
+          "location": null
+        },
+        {
+          "title": "Canada Jobs",
+          "url": "https://jobs.knitwellgroup.com/canada-jobs",
+          "location": null
+        },
+        {
+          "title": "Search by Map",
+          "url": "https://jobs.knitwellgroup.com/search-jobs-by-map",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://jobs.knitwellgroup.com/chicos-fas-all-jobs",
+          "location": null
+        },
+        {
+          "title": "Soma Sales Associate, The Village at Meridian Meridian, Idaho",
+          "url": "https://jobs.knitwellgroup.com/job/meridian/sales-associate-the-village-at-meridian/42850/104573548272",
+          "location": null
+        },
+        {
+          "title": "Soma Assistant Manager, The Village at Meridian Meridian, Idaho",
+          "url": "https://jobs.knitwellgroup.com/job/meridian/assistant-manager-the-village-at-meridian/42850/104573548224",
+          "location": null
+        },
+        {
+          "title": "WHBM Assistant Manager. Burr Ridge Village Center Burr Ridge, Illinois",
+          "url": "https://jobs.knitwellgroup.com/job/burr-ridge/assistant-manager-burr-ridge-village-center/42850/104573548016",
+          "location": null
+        },
+        {
+          "title": "Soma Sales Associate, Woodbury Lakes Woodbury, Minnesota",
+          "url": "https://jobs.knitwellgroup.com/job/woodbury/sales-associate-woodbury-lakes/42850/104492078768",
+          "location": null
+        },
+        {
+          "title": "Job Search",
+          "url": "https://jobs.knitwellgroup.com/search-jobs",
+          "location": null
+        },
+        {
+          "title": "Corporate",
+          "url": "https://jobs.knitwellgroup.com/corporate-jobs",
+          "location": null
+        },
+        {
+          "title": "Distribution",
+          "url": "https://jobs.knitwellgroup.com/search-jobs?acm=8610288,8668848,8610240",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T01:30:42.087Z",
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Chipotle Mexican Grill (Tech)",
+      "careers_url": "https://jobs.chipotle.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 19,
+      "jobs": [
+        {
+          "title": "Español",
+          "url": "https://jobs-es.chipotle.com/",
+          "location": null
+        },
+        {
+          "title": "German German (opens in new window)",
+          "url": "https://jobs.chipotle.de/",
+          "location": null
+        },
+        {
+          "title": "French French (opens in new window)",
+          "url": "https://jobs.chipotle.fr/",
+          "location": null
+        },
+        {
+          "title": "United Kingdom United Kingdom (opens in new window)",
+          "url": "https://jobs.chipotle.co.uk/",
+          "location": null
+        },
+        {
+          "title": "Canada Canada (opens in new window)",
+          "url": "https://jobs.chipotle.ca/",
+          "location": null
+        },
+        {
+          "title": "Crew Member",
+          "url": "https://jobs.chipotle.com/search-jobs/Crew%20Member?orgIds=282&kt=1&acm=8584192",
+          "location": null
+        },
+        {
+          "title": "See All",
+          "url": "https://jobs.chipotle.com/search-jobs?ac=3341",
+          "location": null
+        },
+        {
+          "title": "Accounting & Finance",
+          "url": "https://jobs.chipotle.com/accounting-finance-jobs",
+          "location": null
+        },
+        {
+          "title": "Corporate Affairs & Food Safety",
+          "url": "https://jobs.chipotle.com/corporate-affairs-food-safety-jobs",
+          "location": null
+        },
+        {
+          "title": "Facilities",
+          "url": "https://jobs.chipotle.com/facilities-jobs",
+          "location": null
+        },
+        {
+          "title": "Human Resources",
+          "url": "https://jobs.chipotle.com/human-resources-jobs",
+          "location": null
+        },
+        {
+          "title": "Information Technology",
+          "url": "https://jobs.chipotle.com/information-technology-jobs",
+          "location": null
+        },
+        {
+          "title": "Legal",
+          "url": "https://jobs.chipotle.com/legal-jobs",
+          "location": null
+        },
+        {
+          "title": "Marketing and Culinary",
+          "url": "https://jobs.chipotle.com/marketing-jobs",
+          "location": null
+        },
+        {
+          "title": "Operations Services",
+          "url": "https://jobs.chipotle.com/operation-services-jobs",
+          "location": null
+        },
+        {
+          "title": "Restaurant Design & Development",
+          "url": "https://jobs.chipotle.com/restaurant-design-development-jobs",
+          "location": null
+        },
+        {
+          "title": "Supply Chain",
+          "url": "https://jobs.chipotle.com/supply-chain-jobs",
+          "location": null
+        },
+        {
+          "title": "See All",
+          "url": "https://jobs.chipotle.com/see-all-corporate-jobs",
+          "location": null
+        },
+        {
+          "title": "See All",
+          "url": "https://jobs.chipotle.com/see-all-facilities-job",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T01:30:58.829Z",
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}

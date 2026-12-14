@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 480,
-    "needs_review": 55,
+    "done": 501,
+    "needs_review": 59,
     "failed": 2
   },
-  "last_run_id": "49150592528",
-  "run_count": 19,
+  "last_run_id": "49191703040",
+  "run_count": 20,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -3765,8 +3765,183 @@
       "fetched_at": "2026-12-13T19:06:28.013Z",
       "jobs_found": 1,
       "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Iron Mountain (Data Centers & Digital)": {
+      "status": "done",
+      "run_id": "49191703040",
+      "fetched_at": "2026-12-14T01:27:05.640Z",
+      "jobs_found": 10,
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Jefferies": {
+      "status": "done",
+      "run_id": "49191703040",
+      "fetched_at": "2026-12-14T01:27:12.718Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Jobgether": {
+      "status": "needs-review",
+      "run_id": "49191703040",
+      "fetched_at": "2026-12-14T01:27:19.978Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "American Airlines (Information Technology)": {
+      "status": "needs-review",
+      "run_id": "49191703040",
+      "fetched_at": "2026-12-14T01:27:25.094Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Gallagher (Arthur J. Gallagher IT)": {
+      "status": "done",
+      "run_id": "49191703040",
+      "fetched_at": "2026-12-14T01:27:30.181Z",
+      "jobs_found": 21,
+      "note": "21 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Aon (Technology & Data)": {
+      "status": "done",
+      "run_id": "49191703040",
+      "fetched_at": "2026-12-14T01:27:45.251Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Ascension (Ascension Technologies)": {
+      "status": "done",
+      "run_id": "49191703040",
+      "fetched_at": "2026-12-14T01:27:53.141Z",
+      "jobs_found": 47,
+      "note": "47 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Ascension Care Management": {
+      "status": "done",
+      "run_id": "49191703040",
+      "fetched_at": "2026-12-14T01:28:00.413Z",
+      "jobs_found": 47,
+      "note": "47 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "ATR International": {
+      "status": "done",
+      "run_id": "49191703040",
+      "fetched_at": "2026-12-14T01:28:07.497Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "BAE Systems, Inc. (US Tech)": {
+      "status": "done",
+      "run_id": "49191703040",
+      "fetched_at": "2026-12-14T01:28:14.364Z",
+      "jobs_found": 40,
+      "note": "40 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Battelle Memorial Institute": {
+      "status": "done",
+      "run_id": "49191703040",
+      "fetched_at": "2026-12-14T01:28:25.275Z",
+      "jobs_found": 23,
+      "note": "23 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Baylor University": {
+      "status": "done",
+      "run_id": "49191703040",
+      "fetched_at": "2026-12-14T01:28:33.197Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Becton Dickinson (BD Technology)": {
+      "status": "needs-review",
+      "run_id": "49191703040",
+      "fetched_at": "2026-12-14T01:28:41.347Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block wording found on page"
+    },
+    "Bentley Systems": {
+      "status": "done",
+      "run_id": "49191703040",
+      "fetched_at": "2026-12-14T01:28:47.146Z",
+      "jobs_found": 20,
+      "note": "20 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "University of California, Berkeley": {
+      "status": "done",
+      "run_id": "49191703040",
+      "fetched_at": "2026-12-14T01:29:01.427Z",
+      "jobs_found": 33,
+      "note": "33 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "BMO Financial Group (US Tech)": {
+      "status": "done",
+      "run_id": "49191703040",
+      "fetched_at": "2026-12-14T01:29:08.609Z",
+      "jobs_found": 21,
+      "note": "21 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "BNSF Railway (Technology Services)": {
+      "status": "done",
+      "run_id": "49191703040",
+      "fetched_at": "2026-12-14T01:29:16.070Z",
+      "jobs_found": 28,
+      "note": "28 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Bridgewater State University": {
+      "status": "done",
+      "run_id": "49191703040",
+      "fetched_at": "2026-12-14T01:29:23.132Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Baylor Scott & White Health (IT)": {
+      "status": "done",
+      "run_id": "49191703040",
+      "fetched_at": "2026-12-14T01:29:30.329Z",
+      "jobs_found": 73,
+      "note": "73 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Bunge Global": {
+      "status": "done",
+      "run_id": "49191703040",
+      "fetched_at": "2026-12-14T01:29:56.448Z",
+      "jobs_found": 23,
+      "note": "23 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Carrier Global (Digital & Tech)": {
+      "status": "done",
+      "run_id": "49191703040",
+      "fetched_at": "2026-12-14T01:30:08.337Z",
+      "jobs_found": 14,
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Capital Fund Management": {
+      "status": "done",
+      "run_id": "49191703040",
+      "fetched_at": "2026-12-14T01:30:24.871Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Chegg": {
+      "status": "needs-review",
+      "run_id": "49191703040",
+      "fetched_at": "2026-12-14T01:30:36.800Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Chico's FAS": {
+      "status": "done",
+      "run_id": "49191703040",
+      "fetched_at": "2026-12-14T01:30:42.087Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Chipotle Mexican Grill (Tech)": {
+      "status": "done",
+      "run_id": "49191703040",
+      "fetched_at": "2026-12-14T01:30:58.829Z",
+      "jobs_found": 19,
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-13T19:06:35.039Z",
+  "updated_at": "2026-12-14T01:31:16.028Z",
   "version": 1
 }
