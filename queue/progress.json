@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 526,
-    "needs_review": 59,
+    "done": 548,
+    "needs_review": 62,
     "failed": 2
   },
-  "last_run_id": "49241481579",
-  "run_count": 21,
+  "last_run_id": "49301250220",
+  "run_count": 22,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -4115,8 +4115,183 @@
       "fetched_at": "2026-12-14T08:14:37.670Z",
       "jobs_found": 8,
       "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "First Citizens BancShares": {
+      "status": "done",
+      "run_id": "49301250220",
+      "fetched_at": "2026-12-14T13:49:36.793Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Foodtown": {
+      "status": "done",
+      "run_id": "49301250220",
+      "fetched_at": "2026-12-14T13:49:46.065Z",
+      "jobs_found": 13,
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Gainwell Technologies LLC": {
+      "status": "done",
+      "run_id": "49301250220",
+      "fetched_at": "2026-12-14T13:49:53.537Z",
+      "jobs_found": 10,
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "ECAM Technologies / GardaWorld": {
+      "status": "done",
+      "run_id": "49301250220",
+      "fetched_at": "2026-12-14T13:50:01.732Z",
+      "jobs_found": 17,
+      "note": "17 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Gartner": {
+      "status": "done",
+      "run_id": "49301250220",
+      "fetched_at": "2026-12-14T13:50:12.735Z",
+      "jobs_found": 10,
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Genuine Parts Company": {
+      "status": "done",
+      "run_id": "49301250220",
+      "fetched_at": "2026-12-14T13:50:19.538Z",
+      "jobs_found": 33,
+      "note": "33 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Global Payments": {
+      "status": "needs-review",
+      "run_id": "49301250220",
+      "fetched_at": "2026-12-14T13:50:26.540Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "W.W. Grainger": {
+      "status": "done",
+      "run_id": "49301250220",
+      "fetched_at": "2026-12-14T13:50:31.680Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "GXO Logistics": {
+      "status": "done",
+      "run_id": "49301250220",
+      "fetched_at": "2026-12-14T13:50:39.060Z",
+      "jobs_found": 20,
+      "note": "20 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Hackensack Meridian Health": {
+      "status": "done",
+      "run_id": "49301250220",
+      "fetched_at": "2026-12-14T13:50:50.027Z",
+      "jobs_found": 18,
+      "note": "18 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Halliburton (Landmark Software & IT)": {
+      "status": "done",
+      "run_id": "49301250220",
+      "fetched_at": "2026-12-14T13:51:06.345Z",
+      "jobs_found": 15,
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Havertys": {
+      "status": "done",
+      "run_id": "49301250220",
+      "fetched_at": "2026-12-14T13:51:13.562Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Hexaware Technologies Inc.": {
+      "status": "done",
+      "run_id": "49301250220",
+      "fetched_at": "2026-12-14T13:51:24.376Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Hilton (Information Technology)": {
+      "status": "done",
+      "run_id": "49301250220",
+      "fetched_at": "2026-12-14T13:51:31.066Z",
+      "jobs_found": 25,
+      "note": "25 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Johns Hopkins Medicine (IT)": {
+      "status": "done",
+      "run_id": "49301250220",
+      "fetched_at": "2026-12-14T13:51:39.651Z",
+      "jobs_found": 13,
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "HP Inc.": {
+      "status": "done",
+      "run_id": "49301250220",
+      "fetched_at": "2026-12-14T13:51:53.720Z",
+      "jobs_found": 9,
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Cornell University": {
+      "status": "done",
+      "run_id": "49301250220",
+      "fetched_at": "2026-12-14T13:52:01.588Z",
+      "jobs_found": 44,
+      "note": "44 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Insight Enterprises": {
+      "status": "needs-review",
+      "run_id": "49301250220",
+      "fetched_at": "2026-12-14T13:52:12.843Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://jobs.insight.com/)"
+    },
+    "Intel Corporation": {
+      "status": "done",
+      "run_id": "49301250220",
+      "fetched_at": "2026-12-14T13:52:14.160Z",
+      "jobs_found": 13,
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Intuit": {
+      "status": "done",
+      "run_id": "49301250220",
+      "fetched_at": "2026-12-14T13:52:21.940Z",
+      "jobs_found": 54,
+      "note": "54 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "IQVIA (Technology Solutions)": {
+      "status": "needs-review",
+      "run_id": "49301250220",
+      "fetched_at": "2026-12-14T13:52:49.140Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "J C Penney": {
+      "status": "done",
+      "run_id": "49301250220",
+      "fetched_at": "2026-12-14T13:52:54.535Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Logitech (US Engineering)": {
+      "status": "done",
+      "run_id": "49301250220",
+      "fetched_at": "2026-12-14T13:53:02.079Z",
+      "jobs_found": 12,
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Keysight Technologies": {
+      "status": "done",
+      "run_id": "49301250220",
+      "fetched_at": "2026-12-14T13:53:08.986Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Fred Meyer": {
+      "status": "done",
+      "run_id": "49301250220",
+      "fetched_at": "2026-12-14T13:53:16.669Z",
+      "jobs_found": 38,
+      "note": "38 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-14T08:14:45.504Z",
+  "updated_at": "2026-12-14T13:53:27.043Z",
   "version": 1
 }

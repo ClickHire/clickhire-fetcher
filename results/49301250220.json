@@ -1,0 +1,2163 @@
+{
+  "summary": {
+    "run_id": "49301250220",
+    "run_at": "2026-12-14T13:53:27.043Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 22,
+    "needs_review": 3,
+    "failed": 0,
+    "raw_found": 370,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 2063
+  },
+  "results": [
+    {
+      "company": "First Citizens BancShares",
+      "careers_url": "https://jobs.firstcitizens.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Early Careers",
+          "url": "https://jobs.firstcitizens.com/early-careers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T13:49:36.793Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Foodtown",
+      "careers_url": "https://jobs.foodtown.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 13,
+      "jobs": [
+        {
+          "title": "Customer Service Representative",
+          "url": "https://jobs.foodtown.com/job/qvexdr",
+          "location": null
+        },
+        {
+          "title": "Foodtown Of East Stroudsburg",
+          "url": "https://jobs.foodtown.com/employerjobs/ejv9/foodtown-of-east-stroudsburg",
+          "location": null
+        },
+        {
+          "title": "Deli Manager",
+          "url": "https://jobs.foodtown.com/job/klbuxy",
+          "location": null
+        },
+        {
+          "title": "Deli Clerk",
+          "url": "https://jobs.foodtown.com/job/2ujuu8",
+          "location": null
+        },
+        {
+          "title": "Foodtown Of Lake Hiawatha",
+          "url": "https://jobs.foodtown.com/employerjobs/qz5r/foodtown-of-lake-hiawatha",
+          "location": null
+        },
+        {
+          "title": "Deli Clerk-Prepared Food",
+          "url": "https://jobs.foodtown.com/job/twcyy3",
+          "location": null
+        },
+        {
+          "title": "Deli Clerk-Prepared Food",
+          "url": "https://jobs.foodtown.com/job/nc4tm4",
+          "location": null
+        },
+        {
+          "title": "Produce Clerk",
+          "url": "https://jobs.foodtown.com/job/dr6r3q",
+          "location": null
+        },
+        {
+          "title": "Bakery Manager",
+          "url": "https://jobs.foodtown.com/job/z68uxq",
+          "location": null
+        },
+        {
+          "title": "Deli Manager",
+          "url": "https://jobs.foodtown.com/job/peb4mk",
+          "location": null
+        },
+        {
+          "title": "Deli Manager",
+          "url": "https://jobs.foodtown.com/job/ctlhxt",
+          "location": null
+        },
+        {
+          "title": "Foodtown Of Bay Ridge",
+          "url": "https://jobs.foodtown.com/employerjobs/z44m/foodtown-of-bay-ridge",
+          "location": null
+        },
+        {
+          "title": "Deli Manager",
+          "url": "https://jobs.foodtown.com/job/3hk6mb",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T13:49:46.065Z",
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Gainwell Technologies LLC",
+      "careers_url": "https://jobs.gainwelltechnologies.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "India Careers",
+          "url": "https://www.gainwelltechnologies.com/india-careers/",
+          "location": null
+        },
+        {
+          "title": "Explore Jobs",
+          "url": "https://jobs.gainwelltechnologies.com/go/View-All-Jobs/8808000/",
+          "location": null
+        },
+        {
+          "title": "Opens new tab",
+          "url": "https://jobs.gainwelltechnologies.com/go/Business-Operations/8808500/",
+          "location": null
+        },
+        {
+          "title": "Opens new tab",
+          "url": "https://jobs.gainwelltechnologies.com/go/Corporate-Functions/8808100/",
+          "location": null
+        },
+        {
+          "title": "Opens new tab",
+          "url": "https://jobs.gainwelltechnologies.com/go/InternsEarly-Career/8808700/",
+          "location": null
+        },
+        {
+          "title": "Opens new tab",
+          "url": "https://jobs.gainwelltechnologies.com/go/Medical-Professionals/8808600/",
+          "location": null
+        },
+        {
+          "title": "Opens new tab",
+          "url": "https://jobs.gainwelltechnologies.com/go/Product-Development/8808300/",
+          "location": null
+        },
+        {
+          "title": "Opens new tab",
+          "url": "https://jobs.gainwelltechnologies.com/go/Sales-&-Sales-Support/8808200/",
+          "location": null
+        },
+        {
+          "title": "Opens new tab",
+          "url": "https://jobs.gainwelltechnologies.com/go/Technical-Applications/8808400/",
+          "location": null
+        },
+        {
+          "title": "Opens new tab",
+          "url": "https://jobs.gainwelltechnologies.com/go/Veteran-Opportunities/8808800/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T13:49:53.537Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "ECAM Technologies / GardaWorld",
+      "careers_url": "https://jobs.garda.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 17,
+      "jobs": [
+        {
+          "title": "Military and veterans",
+          "url": "https://www.garda.com/careers/military-and-veterans",
+          "location": null
+        },
+        {
+          "title": "Security Guard Jobs",
+          "url": "https://jobs.garda.com/go/Security-Guard-Jobs/7695400/",
+          "location": null
+        },
+        {
+          "title": "Airport Security Screening Jobs",
+          "url": "https://jobs.garda.com/go/Airport-Security-Screening-Jobs/7695500/",
+          "location": null
+        },
+        {
+          "title": "Cash Services",
+          "url": "https://jobs.garda.com/go/Armed-Guard-Jobs/7695600/",
+          "location": null
+        },
+        {
+          "title": "Operations & Administration Jobs",
+          "url": "https://jobs.garda.com/go/Operations-and-Administration-Jobs/7695700/",
+          "location": null
+        },
+        {
+          "title": "Road Flagging Jobs",
+          "url": "https://jobs.garda.com/go/Road-Flagging-Jobs/7695800/",
+          "location": null
+        },
+        {
+          "title": "International Jobs",
+          "url": "https://jobs.garda.com/go/International-Jobs/7695900/",
+          "location": null
+        },
+        {
+          "title": "U.S. Jobs",
+          "url": "https://securityjobsus.garda.com/",
+          "location": null
+        },
+        {
+          "title": "English",
+          "url": "https://jobs.garda.com/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Français",
+          "url": "https://jobs.garda.com/?locale=fr_CA",
+          "location": null
+        },
+        {
+          "title": "Find out more >",
+          "url": "https://www.talentworld.com/job-listings",
+          "location": null
+        },
+        {
+          "title": "Why work at GardaWorld",
+          "url": "https://jobs.garda.com/content/Why-work-at-GardaWorld/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Diversity and Inclusion",
+          "url": "https://jobs.garda.com/content/Diversity-at-GardaWorld/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Top Jobs",
+          "url": "https://jobs.garda.com/topjobs/",
+          "location": null
+        },
+        {
+          "title": "View All Jobs",
+          "url": "https://jobs.garda.com/viewalljobs/",
+          "location": null
+        },
+        {
+          "title": "Visit our Facebook page",
+          "url": "https://www.facebook.com/EmploisGardaWorldJobs",
+          "location": null
+        },
+        {
+          "title": "Follow us on X",
+          "url": "https://twitter.com/GardaWorld_Jobs",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T13:50:01.732Z",
+      "note": "17 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Gartner",
+      "careers_url": "https://jobs.gartner.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "Early Careers",
+          "url": "https://jobs.gartner.com/early-careers/",
+          "location": null
+        },
+        {
+          "title": "Internships",
+          "url": "https://jobs.gartner.com/early-careers/internships/",
+          "location": null
+        },
+        {
+          "title": "Entry-Level Opportunities",
+          "url": "https://jobs.gartner.com/early-careers/entry-level-opportunities/",
+          "location": null
+        },
+        {
+          "title": "Saved Jobs 0",
+          "url": "https://jobs.gartner.com/jobs/saved-jobs/",
+          "location": null
+        },
+        {
+          "title": "Senior Consultant: Technology Enabled Transformation",
+          "url": "https://jobs.gartner.com/jobs/job/100469-senior-consultant-technology-enabled-transformation/",
+          "location": null
+        },
+        {
+          "title": "AI Executive Advisory - Executive Partner",
+          "url": "https://jobs.gartner.com/jobs/job/110549-ai-executive-advisory-executive-partner/",
+          "location": null
+        },
+        {
+          "title": "Business Development Executive",
+          "url": "https://jobs.gartner.com/jobs/job/105016-business-development-executive/",
+          "location": null
+        },
+        {
+          "title": "Our Application Process",
+          "url": "https://jobs.gartner.com/life-at-gartner/your-career/our-application-process/",
+          "location": null
+        },
+        {
+          "title": "Recruiting Scams and Fraud",
+          "url": "https://jobs.gartner.com/life-at-gartner/your-career/staying-safe-in-your-job-search-tips-for-spotting-recruitment-scams/",
+          "location": null
+        },
+        {
+          "title": "Instagram page (Opens in new window)",
+          "url": "https://www.instagram.com/gartnercareers/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T13:50:12.735Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Genuine Parts Company",
+      "careers_url": "https://jobs.genpt.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 33,
+      "jobs": [
+        {
+          "title": "APAC (English)",
+          "url": "https://careers.gpcasiapac.com/",
+          "location": null
+        },
+        {
+          "title": "Canada (French)",
+          "url": "https://jobs.genpt.ca/",
+          "location": null
+        },
+        {
+          "title": "Mexico (Spanish)",
+          "url": "https://jobs.genpt.mx/",
+          "location": null
+        },
+        {
+          "title": "UK & Ireland (English)",
+          "url": "https://careers.allianceautomotive.co.uk/",
+          "location": null
+        },
+        {
+          "title": "Saved Jobs (0)",
+          "url": "https://jobs.genpt.com/saved-jobs/",
+          "location": null
+        },
+        {
+          "title": "Overview",
+          "url": "https://jobs.genpt.com/career-areas",
+          "location": null
+        },
+        {
+          "title": "Corporate",
+          "url": "https://jobs.genpt.com/corporate-jobs",
+          "location": null
+        },
+        {
+          "title": "Customer Service",
+          "url": "https://jobs.genpt.com/customer-service-jobs",
+          "location": null
+        },
+        {
+          "title": "Drivers",
+          "url": "https://jobs.genpt.com/driver-jobs",
+          "location": null
+        },
+        {
+          "title": "Stores",
+          "url": "https://jobs.genpt.com/retail-job",
+          "location": null
+        },
+        {
+          "title": "Sales",
+          "url": "https://jobs.genpt.com/sales-jobs",
+          "location": null
+        },
+        {
+          "title": "Warehouse & Distribution Centers",
+          "url": "https://jobs.genpt.com/warehouse-jobs",
+          "location": null
+        },
+        {
+          "title": "Australia",
+          "url": "https://jobs.genpt.com/australia-jobs",
+          "location": null
+        },
+        {
+          "title": "Indonesia",
+          "url": "https://jobs.genpt.com/indonesia-jobs",
+          "location": null
+        },
+        {
+          "title": "New Zealand",
+          "url": "https://jobs.genpt.com/new-zealand-jobs",
+          "location": null
+        },
+        {
+          "title": "Canada",
+          "url": "https://jobs.genpt.com/canada-jobs",
+          "location": null
+        },
+        {
+          "title": "Mexico",
+          "url": "https://jobs.genpt.mx/buscar-trabajo",
+          "location": null
+        },
+        {
+          "title": "United States of America",
+          "url": "https://jobs.genpt.com/us-jobs",
+          "location": null
+        },
+        {
+          "title": "Belgium",
+          "url": "https://jobs.genpt.com/belgium-jobs",
+          "location": null
+        },
+        {
+          "title": "France",
+          "url": "https://jobs.genpt.com/france-jobs",
+          "location": null
+        },
+        {
+          "title": "Germany",
+          "url": "https://jobs.genpt.com/germany-jobs",
+          "location": null
+        },
+        {
+          "title": "Ireland",
+          "url": "https://jobs.genpt.com/ireland-jobs",
+          "location": null
+        },
+        {
+          "title": "Netherlands",
+          "url": "https://jobs.genpt.com/netherland-jobs",
+          "location": null
+        },
+        {
+          "title": "Poland",
+          "url": "https://jobs.genpt.com/poland-jobs",
+          "location": null
+        },
+        {
+          "title": "Portugal",
+          "url": "https://jobs.genpt.com/portugal-jobs",
+          "location": null
+        },
+        {
+          "title": "Spain",
+          "url": "https://jobs.genpt.com/spain-jobs",
+          "location": null
+        },
+        {
+          "title": "United Kingdom",
+          "url": "https://jobs.genpt.com/united-kingdom-jobs",
+          "location": null
+        },
+        {
+          "title": "Find a Job",
+          "url": "https://jobs.genpt.com/search-jobs",
+          "location": null
+        },
+        {
+          "title": "Oproepkracht Chauffeur Hellevoetsluis, Netherlands | Variable time |",
+          "url": "https://jobs.genpt.com/job/hellevoetsluis/oproepkracht-chauffeur/505/104586143056",
+          "location": null
+        },
+        {
+          "title": "Kundenberatung Außendienst (m/w/d) für Horb Villingen-Schwenningen, Germany | Full time |",
+          "url": "https://jobs.genpt.com/job/villingen-schwenningen/kundenberatung-au%c3%9fendienst-m-w-d-fur-horb/505/104586100256",
+          "location": null
+        },
+        {
+          "title": "Counter Service Aurora, Illinois | Full time |",
+          "url": "https://jobs.genpt.com/job/aurora/counter-service/505/102258340112",
+          "location": null
+        },
+        {
+          "title": "ASE Certified Automotive Technician Newberg, Oregon | Full Time |",
+          "url": "https://jobs.genpt.com/job/newberg/ase-certified-automotive-technician/39539/99813555920",
+          "location": null
+        },
+        {
+          "title": "View all of our available opportunities!",
+          "url": "https://jobs.genpt.com/search-jobs/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T13:50:19.538Z",
+      "note": "33 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Global Payments",
+      "careers_url": "https://jobs.globalpayments.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-14T13:50:26.540Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "W.W. Grainger",
+      "careers_url": "https://jobs.grainger.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Early Career Programs",
+          "url": "https://jobs.grainger.com/content/Entry-Level-Jobs/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Part-Time Jobs",
+          "url": "https://jobs.grainger.com/go/Part-Time-Jobs/4313300/",
+          "location": null
+        },
+        {
+          "title": "View All Jobs",
+          "url": "https://jobs.grainger.com/go/View-All-Jobs/8082000/",
+          "location": null
+        },
+        {
+          "title": "Monotaro",
+          "url": "https://recruit.monotaro.com/career/",
+          "location": null
+        },
+        {
+          "title": "Visit our Facebook page",
+          "url": "https://www.facebook.com/graingercareers",
+          "location": null
+        },
+        {
+          "title": "Follow us on Instagram",
+          "url": "https://www.instagram.com/graingercareers/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T13:50:31.680Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "GXO Logistics",
+      "careers_url": "https://jobs.gxo.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 20,
+      "jobs": [
+        {
+          "title": "Corporate Careers",
+          "url": "https://jobs.gxo.com/go/Corporate-Careers/8882200/",
+          "location": null
+        },
+        {
+          "title": "Driver Careers",
+          "url": "https://jobs.gxo.com/go/Driver-Careers/8882600/",
+          "location": null
+        },
+        {
+          "title": "Early Career Opportunities",
+          "url": "https://jobs.gxo.com/lp/Early%20Career%20Opportunities/ae469703ace5a24f/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Finance Careers",
+          "url": "https://jobs.gxo.com/go/Finance-Careers/9826300/",
+          "location": null
+        },
+        {
+          "title": "Operations Careers",
+          "url": "https://jobs.gxo.com/go/Operations-Careers/8882700/",
+          "location": null
+        },
+        {
+          "title": "Sales Careers",
+          "url": "https://jobs.gxo.com/go/Sales-Careers/9555100/",
+          "location": null
+        },
+        {
+          "title": "Technology Careers",
+          "url": "https://jobs.gxo.com/go/Technology-Careers/8882400/",
+          "location": null
+        },
+        {
+          "title": "Ceština (Ceská republika)",
+          "url": "https://jobs.gxo.com/?locale=cs_CZ",
+          "location": null
+        },
+        {
+          "title": "Deutsch (Deutschland)",
+          "url": "https://jobs.gxo.com/?locale=de_DE",
+          "location": null
+        },
+        {
+          "title": "English (United Kingdom)",
+          "url": "https://jobs.gxo.com/?locale=en_GB",
+          "location": null
+        },
+        {
+          "title": "English (United States)",
+          "url": "https://jobs.gxo.com/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Español (España)",
+          "url": "https://jobs.gxo.com/?locale=es_ES",
+          "location": null
+        },
+        {
+          "title": "Français (France)",
+          "url": "https://jobs.gxo.com/?locale=fr_FR",
+          "location": null
+        },
+        {
+          "title": "Italiano (Italia)",
+          "url": "https://jobs.gxo.com/?locale=it_IT",
+          "location": null
+        },
+        {
+          "title": "Nederlands (Nederland)",
+          "url": "https://jobs.gxo.com/?locale=nl_NL",
+          "location": null
+        },
+        {
+          "title": "Polski",
+          "url": "https://jobs.gxo.com/?locale=pl_PL",
+          "location": null
+        },
+        {
+          "title": "Limba Română (România)",
+          "url": "https://jobs.gxo.com/?locale=ro_RO",
+          "location": null
+        },
+        {
+          "title": "Equal Employment Opportunity Employer",
+          "url": "https://jobs.gxo.com/content/EEO/",
+          "location": null
+        },
+        {
+          "title": "hiring scams",
+          "url": "https://jobs.gxo.com/content/Hiring-Scam-Warning/",
+          "location": null
+        },
+        {
+          "title": "Employee Job Hub",
+          "url": "https://hcm41.sapsf.com/sf/careers/jobsearch?bplte_company=xpologisti",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T13:50:39.060Z",
+      "note": "20 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Hackensack Meridian Health",
+      "careers_url": "https://jobs.hackensackmeridianhealth.org",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 18,
+      "jobs": [
+        {
+          "title": "Early Careers",
+          "url": "https://jobs.hackensackmeridianhealth.org/early-careers",
+          "location": null
+        },
+        {
+          "title": "View All Jobs",
+          "url": "https://jobs.hackensackmeridianhealth.org/search-jobs",
+          "location": null
+        },
+        {
+          "title": "Join Our Talent Community",
+          "url": "https://careers-hackensackmeridianhealth.icims.com/connect?back=intro&hashed=-435623455&mobile=false&width=1110&height=500&bga=true&needsRedirect=false&jan1offset=-360&jun1offset=-300",
+          "location": null
+        },
+        {
+          "title": "Saved Jobs",
+          "url": "https://jobs.hackensackmeridianhealth.org/saved-jobs",
+          "location": null
+        },
+        {
+          "title": "Early Careers/Students",
+          "url": "https://jobs.hackensackmeridianhealth.org/category/early-career-jobs/748/8686640/1",
+          "location": null
+        },
+        {
+          "title": "Hospitality",
+          "url": "https://jobs.hackensackmeridianhealth.org/hospitality-jobs",
+          "location": null
+        },
+        {
+          "title": "Home Care & Hospice",
+          "url": "https://jobs.hackensackmeridianhealth.org/home-care-jobs",
+          "location": null
+        },
+        {
+          "title": "Advanced Practice Providers",
+          "url": "https://jobs.hackensackmeridianhealth.org/category/advanced-practice-providers-jobs/748/8857904/1",
+          "location": null
+        },
+        {
+          "title": "Physicians",
+          "url": "https://jobs.hackensackmeridianhealth.org/physician-jobs",
+          "location": null
+        },
+        {
+          "title": "Physician Practices/Urgent Care",
+          "url": "https://jobs.hackensackmeridianhealth.org/category/physician-practices-urgent-care-jobs/748/8686656/1",
+          "location": null
+        },
+        {
+          "title": "Research",
+          "url": "https://jobs.hackensackmeridianhealth.org/research-jobs",
+          "location": null
+        },
+        {
+          "title": "Pediatric Dermatologist HMHMG SPECIALTY CARE 570 Hackensack, New Jersey",
+          "url": "https://jobs.hackensackmeridianhealth.org/job/hackensack/pediatric-dermatologist/19511/92916418656",
+          "location": null
+        },
+        {
+          "title": "Pediatric Cardiologist HACKENSACK UNIV. MEDICAL GROUP Hackensack, New Jersey",
+          "url": "https://jobs.hackensackmeridianhealth.org/job/hackensack/pediatric-cardiologist/19511/95014821952",
+          "location": null
+        },
+        {
+          "title": "Physician MPI HMHMG SPECIALTY CARE 570 Asbury Park, New Jersey",
+          "url": "https://jobs.hackensackmeridianhealth.org/job/asbury-park/physician-mpi/19511/104315142208",
+          "location": null
+        },
+        {
+          "title": "Licensed Group Counselor - Full Time - Behavioral Health HMH CARRIER CLINIC INC Belle Mead, New Jersey",
+          "url": "https://jobs.hackensackmeridianhealth.org/job/belle-mead/licensed-group-counselor-full-time-behavioral-health/19511/99973360704",
+          "location": null
+        },
+        {
+          "title": "Group Counselor - Full Time - Behavioral Health HMH CARRIER CLINIC INC Belle Mead, New Jersey",
+          "url": "https://jobs.hackensackmeridianhealth.org/job/belle-mead/group-counselor-full-time-behavioral-health/19511/99973351184",
+          "location": null
+        },
+        {
+          "title": "Assistant Nurse Manager- Behavioral Health- P/T with Benefits - Evenings HMH CARRIER CLINIC INC Belle Mead, New Jersey",
+          "url": "https://jobs.hackensackmeridianhealth.org/job/belle-mead/assistant-nurse-manager-behavioral-health-p-t-with-benefits-evenings/19511/99166815008",
+          "location": null
+        },
+        {
+          "title": "SIGN UP",
+          "url": "https://careers-hackensackmeridianhealth.icims.com/connect?back=intro&hashed=-435623455&mobile=false&width=1110&height=500&bga=true&needsRedirect=false&jan1offset=-300&jun1offset=-240",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T13:50:50.027Z",
+      "note": "18 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Halliburton (Landmark Software & IT)",
+      "careers_url": "https://jobs.halliburton.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 15,
+      "jobs": [
+        {
+          "title": "CAREER DEVELOPMENT",
+          "url": "https://jobs.halliburton.com/content/career-development/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "English (United States)",
+          "url": "https://jobs.halliburton.com/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Español (México)",
+          "url": "https://jobs.halliburton.com/?locale=es_MX",
+          "location": null
+        },
+        {
+          "title": "Norsk bokmål ‎(Norwegian Bokmål)",
+          "url": "https://jobs.halliburton.com/?locale=no_NO",
+          "location": null
+        },
+        {
+          "title": "Português (Brasil)",
+          "url": "https://jobs.halliburton.com/?locale=pt_BR",
+          "location": null
+        },
+        {
+          "title": "FUNCTION",
+          "url": "https://jobs.halliburton.com/jobs.halliburton.com#carop",
+          "location": null
+        },
+        {
+          "title": "View All Jobs",
+          "url": "https://jobs.halliburton.com/search/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Students & Recent Graduates",
+          "url": "https://jobs.halliburton.com/content/students-and-recent-graduates/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Professional",
+          "url": "https://jobs.halliburton.com/go/Professional/8410100/",
+          "location": null
+        },
+        {
+          "title": "Field Operations",
+          "url": "https://jobs.halliburton.com/go/Field-Operations/8412100/",
+          "location": null
+        },
+        {
+          "title": "Manufacturing",
+          "url": "https://jobs.halliburton.com/go/Manufacturing/8412400/",
+          "location": null
+        },
+        {
+          "title": "EXPLORE >",
+          "url": "https://jobs.halliburton.com/go/Professional/8410100//",
+          "location": null
+        },
+        {
+          "title": "Haliburton 100 Years",
+          "url": "https://hal100.com/?xtor=cs1-2[HAL100]-[facebook_careers]&xts=598462",
+          "location": null
+        },
+        {
+          "title": "Halliburton 100 Year Mobile Logo",
+          "url": "https://hal100.com/?xtor=cs1-2%5BHAL100%5D-%5Bfacebook_careers%5D&xts=598462",
+          "location": null
+        },
+        {
+          "title": "E-Verify",
+          "url": "https://jobs.halliburton.com/content/e-verify/?locale=en_US&previewLink=true&referrerSave=false",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T13:51:06.345Z",
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Havertys",
+      "careers_url": "https://jobs.havertys.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-14T13:51:13.562Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Hexaware Technologies Inc.",
+      "careers_url": "https://jobs.hexaware.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "BEWARE OF FAKE JOB OFFER",
+          "url": "https://hexaware.com/beware-of-fake-job-offers/",
+          "location": null
+        },
+        {
+          "title": "I am an employee",
+          "url": "https://fa-etqo-saasfaprod1.fa.ocs.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_SEARCH_RESP",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T13:51:24.376Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Hilton (Information Technology)",
+      "careers_url": "https://jobs.hilton.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 25,
+      "jobs": [
+        {
+          "title": "Current Team Member",
+          "url": "https://efet.fa.us2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_SEARCH_RESP",
+          "location": null
+        },
+        {
+          "title": "Switch to Arabic",
+          "url": "https://jobs.hilton.com/ar/",
+          "location": null
+        },
+        {
+          "title": "Switch to Chinese (Traditional)",
+          "url": "https://jobs.hilton.com/zh-hant/",
+          "location": null
+        },
+        {
+          "title": "Switch to French",
+          "url": "https://jobs.hilton.com/fr/",
+          "location": null
+        },
+        {
+          "title": "Switch to German",
+          "url": "https://jobs.hilton.com/de/",
+          "location": null
+        },
+        {
+          "title": "Switch to Italian",
+          "url": "https://jobs.hilton.com/it/",
+          "location": null
+        },
+        {
+          "title": "Switch to Japanese",
+          "url": "https://jobs.hilton.com/ja/",
+          "location": null
+        },
+        {
+          "title": "Switch to Portuguese (Brazil)",
+          "url": "https://jobs.hilton.com/pt-br/",
+          "location": null
+        },
+        {
+          "title": "Switch to Spanish",
+          "url": "https://jobs.hilton.com/es/",
+          "location": null
+        },
+        {
+          "title": "Switch to Thai",
+          "url": "https://jobs.hilton.com/th/",
+          "location": null
+        },
+        {
+          "title": "Switch to Turkish",
+          "url": "https://jobs.hilton.com/tr/",
+          "location": null
+        },
+        {
+          "title": "Switch to Vietnamese",
+          "url": "https://jobs.hilton.com/vi/",
+          "location": null
+        },
+        {
+          "title": "Career paths",
+          "url": "https://jobs.hilton.com/career-paths",
+          "location": null
+        },
+        {
+          "title": "Hotel career paths",
+          "url": "https://jobs.hilton.com/hotel-career-paths",
+          "location": null
+        },
+        {
+          "title": "Corporate career paths",
+          "url": "https://jobs.hilton.com/corporate-career-paths",
+          "location": null
+        },
+        {
+          "title": "Student & early career paths",
+          "url": "https://jobs.hilton.com/early-career-paths",
+          "location": null
+        },
+        {
+          "title": "Explore our culture",
+          "url": "https://jobs.hilton.com/life-at-hilton/",
+          "location": null
+        },
+        {
+          "title": "Learn more about working at Hilton",
+          "url": "https://jobs.hilton.com/life-at-hilton",
+          "location": null
+        },
+        {
+          "title": "United States, Canada, Caribbean, Latin America",
+          "url": "https://jobs.hilton.com/united-states-canada-caribbean-latin-america/",
+          "location": null
+        },
+        {
+          "title": "Europe, Middle East, Africa",
+          "url": "https://jobs.hilton.com/europe-middle-east-africa/",
+          "location": null
+        },
+        {
+          "title": "Asia Pacific",
+          "url": "https://jobs.hilton.com/asia-pacific/",
+          "location": null
+        },
+        {
+          "title": "Explore hotel career paths",
+          "url": "https://jobs.hilton.com/hotel-career-paths/",
+          "location": null
+        },
+        {
+          "title": "Explore corporate career paths",
+          "url": "https://jobs.hilton.com/corporate-career-paths/",
+          "location": null
+        },
+        {
+          "title": "Explore early career paths",
+          "url": "https://jobs.hilton.com/early-career-paths/",
+          "location": null
+        },
+        {
+          "title": "Learn more about benefits",
+          "url": "https://jobs.hilton.com/benefits/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T13:51:31.066Z",
+      "note": "25 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Johns Hopkins Medicine (IT)",
+      "careers_url": "https://jobs.hopkinsmedicine.org",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 13,
+      "jobs": [
+        {
+          "title": "School of Medicine Careers (link opens in a new window)",
+          "url": "https://jobs.jhu.edu/go/Health-Care-Services/3641000/",
+          "location": null
+        },
+        {
+          "title": "Career Areas",
+          "url": "https://jobs.hopkinsmedicine.org/career-areas.html",
+          "location": null
+        },
+        {
+          "title": "Nursing",
+          "url": "https://jobs.hopkinsmedicine.org/jobs/nursing/",
+          "location": null
+        },
+        {
+          "title": "Allied Health",
+          "url": "https://jobs.hopkinsmedicine.org/jobs/radiology-imaging/laboratory-pathology/rehab/pharmacy/dietitian",
+          "location": null
+        },
+        {
+          "title": "Leadership",
+          "url": "https://jobs.hopkinsmedicine.org/jobs/leadership/",
+          "location": null
+        },
+        {
+          "title": "Support Services",
+          "url": "https://jobs.hopkinsmedicine.org/jobs/support-services-services-trades/",
+          "location": null
+        },
+        {
+          "title": "Nurse Navigator/Specialty Nurse - Thoracic Oncology",
+          "url": "https://jobs.hopkinsmedicine.org/job/105429/nurse-navigator-specialty-nurse-thoracic-oncology-nursing-us-dc-washington-sibley-memorial-hospital/",
+          "location": null
+        },
+        {
+          "title": "Behavioral Health Therapist II",
+          "url": "https://jobs.hopkinsmedicine.org/job/105428/behavioral-health-therapist-ii-social-work-mental-health-us-md-baltimore-johns-hopkins-bayview-medical-center/",
+          "location": null
+        },
+        {
+          "title": "Behavioral Health Therapist",
+          "url": "https://jobs.hopkinsmedicine.org/job/105427/behavioral-health-therapist-social-work-mental-health-us-md-baltimore-johns-hopkins-bayview-medical-center/",
+          "location": null
+        },
+        {
+          "title": "Share on Facebook",
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https://jobs.hopkinsmedicine.org/",
+          "location": null
+        },
+        {
+          "title": "Share on Twitter",
+          "url": "https://twitter.com/intent/tweet?url=https://jobs.hopkinsmedicine.org/",
+          "location": null
+        },
+        {
+          "title": "Share on LinkedIn",
+          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://jobs.hopkinsmedicine.org/",
+          "location": null
+        },
+        {
+          "title": "Share via Email",
+          "url": "mailto:?body=https://jobs.hopkinsmedicine.org/&subject=",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T13:51:39.651Z",
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "HP Inc.",
+      "careers_url": "https://jobs.hp.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 9,
+      "jobs": [
+        {
+          "title": "Recruitment and Safety Fraud",
+          "url": "https://jobs.hp.com/recruitment-safety-fraud/",
+          "location": null
+        },
+        {
+          "title": "Job Applicant Privacy Notice",
+          "url": "https://www.hp.com/us-en/privacy/job-applicant-privacy-notice.html",
+          "location": null
+        },
+        {
+          "title": "Join Talent Community",
+          "url": "https://apply.hp.com/careers/join?domain=hp.com",
+          "location": null
+        },
+        {
+          "title": "Business Planning",
+          "url": "https://jobs.hp.com/front-page-3/",
+          "location": null
+        },
+        {
+          "title": "Chinese",
+          "url": "https://jobs.hp.com/zh-hans/",
+          "location": null
+        },
+        {
+          "title": "Korean",
+          "url": "https://jobs.hp.com/ko/",
+          "location": null
+        },
+        {
+          "title": "French (Canada)",
+          "url": "https://jobs.hp.com/fr_ca/",
+          "location": null
+        },
+        {
+          "title": "French (France)",
+          "url": "https://jobs.hp.com/fr/",
+          "location": null
+        },
+        {
+          "title": "Japanese",
+          "url": "https://jobs.hp.com/ja/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T13:51:53.720Z",
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Cornell University",
+      "careers_url": "https://jobs.hr.cornell.edu/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 44,
+      "jobs": [
+        {
+          "title": "Cookie Settings",
+          "url": "https://jobs.hr.cornell.edu/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Connect With Us",
+          "url": "https://jobs.hr.cornell.edu/us/en/connect-with-us",
+          "location": null
+        },
+        {
+          "title": "Join Our Talent Community",
+          "url": "https://jobs.hr.cornell.edu/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "events",
+          "url": "https://jobs.hr.cornell.edu/us/en/events",
+          "location": null
+        },
+        {
+          "title": "How To Apply",
+          "url": "https://jobs.hr.cornell.edu/us/en/how-to-apply",
+          "location": null
+        },
+        {
+          "title": "Notice to Applicants",
+          "url": "https://jobs.hr.cornell.edu/us/en/notice-to-applicants",
+          "location": null
+        },
+        {
+          "title": "Current Cornell Employees",
+          "url": "https://jobs.hr.cornell.edu/i/us/en/home",
+          "location": null
+        },
+        {
+          "title": "blog",
+          "url": "https://jobs.hr.cornell.edu/us/en/blog",
+          "location": null
+        },
+        {
+          "title": "veterans",
+          "url": "https://jobs.hr.cornell.edu/us/en/veterans",
+          "location": null
+        },
+        {
+          "title": "Why Cornell",
+          "url": "https://jobs.hr.cornell.edu/us/en/why-cornell",
+          "location": null
+        },
+        {
+          "title": "Total Rewards",
+          "url": "https://jobs.hr.cornell.edu/us/en/total-rewards",
+          "location": null
+        },
+        {
+          "title": "Relocating",
+          "url": "https://jobs.hr.cornell.edu/us/en/relocating",
+          "location": null
+        },
+        {
+          "title": "Careers at Cornell",
+          "url": "https://jobs.hr.cornell.edu/us/en/careers-at-cornell",
+          "location": null
+        },
+        {
+          "title": "Academic Careers Content",
+          "url": "https://jobs.hr.cornell.edu/us/en/academic-careers",
+          "location": null
+        },
+        {
+          "title": "Administration",
+          "url": "https://jobs.hr.cornell.edu/us/en/administration",
+          "location": null
+        },
+        {
+          "title": "Administrative Support",
+          "url": "https://jobs.hr.cornell.edu/us/en/administrative-support",
+          "location": null
+        },
+        {
+          "title": "Agricultural Workers",
+          "url": "https://jobs.hr.cornell.edu/us/en/agricultural-workers",
+          "location": null
+        },
+        {
+          "title": "Alumni Affairs & Development",
+          "url": "https://jobs.hr.cornell.edu/us/en/alumni-affairs-development",
+          "location": null
+        },
+        {
+          "title": "Athletics & Physical Education",
+          "url": "https://jobs.hr.cornell.edu/us/en/athletics-and-physical-education",
+          "location": null
+        },
+        {
+          "title": "Communications & Marketing",
+          "url": "https://jobs.hr.cornell.edu/us/en/communications-and-marketing",
+          "location": null
+        },
+        {
+          "title": "Dining & Hospitality",
+          "url": "https://jobs.hr.cornell.edu/us/en/dining-hospitality-retail",
+          "location": null
+        },
+        {
+          "title": "Facilities & Safety Services",
+          "url": "https://jobs.hr.cornell.edu/us/en/facilities-safety-services",
+          "location": null
+        },
+        {
+          "title": "Finance, Budget & Planning",
+          "url": "https://jobs.hr.cornell.edu/us/en/finance-budget-planning",
+          "location": null
+        },
+        {
+          "title": "Human & Animal Health",
+          "url": "https://jobs.hr.cornell.edu/us/en/human-animal-health",
+          "location": null
+        },
+        {
+          "title": "Human Resources",
+          "url": "https://jobs.hr.cornell.edu/us/en/human-resources",
+          "location": null
+        },
+        {
+          "title": "Inclusion & Belonging",
+          "url": "https://jobs.hr.cornell.edu/us/en/inclusion-belonging",
+          "location": null
+        },
+        {
+          "title": "Information Technology",
+          "url": "https://jobs.hr.cornell.edu/us/en/information%20technology",
+          "location": null
+        },
+        {
+          "title": "Internships",
+          "url": "https://jobs.hr.cornell.edu/us/en/c/internships-jobs",
+          "location": null
+        },
+        {
+          "title": "Library & Museum",
+          "url": "https://jobs.hr.cornell.edu/us/en/library-museum",
+          "location": null
+        },
+        {
+          "title": "Research & Instructional Support",
+          "url": "https://jobs.hr.cornell.edu/us/en/research-instructional-support",
+          "location": null
+        },
+        {
+          "title": "Service Operations",
+          "url": "https://jobs.hr.cornell.edu/us/en/service-operations",
+          "location": null
+        },
+        {
+          "title": "Student Services",
+          "url": "https://jobs.hr.cornell.edu/us/en/student-services",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://jobs.hr.cornell.edu/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Temporary PE Instructor",
+          "url": "https://jobs.hr.cornell.edu/us/en/job/WDR-00056361/Temporary-PE-Instructor",
+          "location": null
+        },
+        {
+          "title": "Apply Now Temporary PE Instructor",
+          "url": "https://jobs.hr.cornell.edu/us/en/apply?jobSeqNo=CUICUGUSWDR00056361EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Temporary Catering & Events Assistant, Cornell Catering",
+          "url": "https://jobs.hr.cornell.edu/us/en/job/WDR-00056873/Temporary-Catering-Events-Assistant-Cornell-Catering",
+          "location": null
+        },
+        {
+          "title": "Apply Now Temporary Catering & Events Assistant, Cornell Catering",
+          "url": "https://jobs.hr.cornell.edu/us/en/apply?jobSeqNo=CUICUGUSWDR00056873EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Equine Clinical Veterinarian (Elmont, New York)",
+          "url": "https://jobs.hr.cornell.edu/us/en/job/WDR-00058477/Equine-Clinical-Veterinarian-Elmont-New-York",
+          "location": null
+        },
+        {
+          "title": "Apply Now Equine Clinical Veterinarian (Elmont, New York)",
+          "url": "https://jobs.hr.cornell.edu/us/en/apply?jobSeqNo=CUICUGUSWDR00058477EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Chef, Cornell Dining",
+          "url": "https://jobs.hr.cornell.edu/us/en/job/WDR-00058392/Chef-Cornell-Dining",
+          "location": null
+        },
+        {
+          "title": "Apply Now Chef, Cornell Dining",
+          "url": "https://jobs.hr.cornell.edu/us/en/apply?jobSeqNo=CUICUGUSWDR00058392EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Henry E. Bartels ‘48 Head Coach of Men's Lightweight Rowing",
+          "url": "https://jobs.hr.cornell.edu/us/en/job/WDR-00060006/Henry-E-Bartels-%E2%80%9848-Head-Coach-of-Men's-Lightweight-Rowing",
+          "location": null
+        },
+        {
+          "title": "Apply Now Henry E. Bartels ‘48 Head Coach of Men's Lightweight Rowing",
+          "url": "https://jobs.hr.cornell.edu/us/en/apply?jobSeqNo=CUICUGUSWDR00060006EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "ite Map",
+          "url": "https://jobs.hr.cornell.edu/us/en/sitemap.xml",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T13:52:01.588Z",
+      "note": "44 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Insight Enterprises",
+      "careers_url": "https://jobs.insight.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-14T13:52:12.843Z",
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://jobs.insight.com/)"
+    },
+    {
+      "company": "Intel Corporation",
+      "careers_url": "https://jobs.intel.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 13,
+      "jobs": [
+        {
+          "title": "Benefits",
+          "url": "https://intel.wd1.myworkdayjobs.com/External/page/1025c144664a100150b4b1665c750003",
+          "location": null
+        },
+        {
+          "title": "Our Teams",
+          "url": "https://intel.wd1.myworkdayjobs.com/External/page/033470ac0e841001f06b485dc6130000",
+          "location": null
+        },
+        {
+          "title": "Interns and Grads",
+          "url": "https://intel.wd1.myworkdayjobs.com/External/page/f7af6f4ab7131001ecc380a588ca0000",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://intel.wd1.myworkdayjobs.com/External/page/6c3f41ef6b4f1000ad687b2597d20000",
+          "location": null
+        },
+        {
+          "title": "Hiring Process",
+          "url": "https://intel.wd1.myworkdayjobs.com/External/page/03febd61d61810018e4f0aa38fd10003",
+          "location": null
+        },
+        {
+          "title": "Search jobs",
+          "url": "https://intel.wd1.myworkdayjobs.com/External",
+          "location": null
+        },
+        {
+          "title": "Senior Memory Design Engineer",
+          "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Texas-Austin/Senior-Memory-Design-Engineer_JR0289870?shared_id=NTA3OGJmNzQtNjNiOS00MWYyLWJlNDItYjdhMDAyM2I2OWVh",
+          "location": null
+        },
+        {
+          "title": "Senior Memory Design Engineer",
+          "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Texas-Austin/Senior-Memory-Design-Engineer_JR0288996?shared_id=NTA3OGJmNzQtNjNiOS00MWYyLWJlNDItYjdhMDAyM2I2OWVh",
+          "location": null
+        },
+        {
+          "title": "Senior IP Design Verification Engineer",
+          "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Texas-Austin/Senior-IP-Design-Verification-Engineer_JR0289882?shared_id=NTA3OGJmNzQtNjNiOS00MWYyLWJlNDItYjdhMDAyM2I2OWVh",
+          "location": null
+        },
+        {
+          "title": "Construction Project Engineer (Civil, Structural, Architectural)",
+          "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Construction-Project-Engineer--Civil--Structural--Architectural-_JR0287556?shared_id=NTA3OGJmNzQtNjNiOS00MWYyLWJlNDItYjdhMDAyM2I2OWVh",
+          "location": null
+        },
+        {
+          "title": "Senior Staff Foundry Customer Engineer",
+          "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/Senior-Staff-Foundry-Customer-Engineer_JR0289642?shared_id=NTA3OGJmNzQtNjNiOS00MWYyLWJlNDItYjdhMDAyM2I2OWVh",
+          "location": null
+        },
+        {
+          "title": "View All Job Postings",
+          "url": "https://intel.wd1.myworkdayjobs.com/en-US/External?shared_id=NTA3OGJmNzQtNjNiOS00MWYyLWJlNDItYjdhMDAyM2I2OWVh",
+          "location": null
+        },
+        {
+          "title": "Intel Privacy Notice & Legal Statements",
+          "url": "https://intel.wd1.myworkdayjobs.com/External/page/4dedd87578ee1001e7387a43f2e80000",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T13:52:14.160Z",
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Intuit",
+      "careers_url": "https://jobs.intuit.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 54,
+      "jobs": [
+        {
+          "title": "0 Saved Jobs",
+          "url": "https://jobs.intuit.com/saved-jobs",
+          "location": null
+        },
+        {
+          "title": "Customer Experience",
+          "url": "https://www.intuit.com/careers/teams/customer-experience",
+          "location": null
+        },
+        {
+          "title": "Data",
+          "url": "https://www.intuit.com/careers/teams/data-science/",
+          "location": null
+        },
+        {
+          "title": "Marketing",
+          "url": "https://www.intuit.com/careers/teams/marketing-communications/",
+          "location": null
+        },
+        {
+          "title": "Product Management",
+          "url": "https://www.intuit.com/careers/teams/product-management/",
+          "location": null
+        },
+        {
+          "title": "Sales",
+          "url": "https://www.intuit.com/careers/teams/sales/",
+          "location": null
+        },
+        {
+          "title": "Software Engineering",
+          "url": "https://www.intuit.com/careers/teams/software-engineering/",
+          "location": null
+        },
+        {
+          "title": "Tax & Bookkeeping",
+          "url": "https://www.intuit.com/expert-careers/",
+          "location": null
+        },
+        {
+          "title": "Hiring Process",
+          "url": "https://www.intuit.com/careers/hiring-process/",
+          "location": null
+        },
+        {
+          "title": "Administration",
+          "url": "https://jobs.intuit.com/category/administration-jobs/27595/68333/1",
+          "location": null
+        },
+        {
+          "title": "Communications",
+          "url": "https://jobs.intuit.com/category/communications-jobs/27595/8698672/1",
+          "location": null
+        },
+        {
+          "title": "Corporate Strategy & Development",
+          "url": "https://jobs.intuit.com/category/corporate-strategy-and-development-jobs/27595/68335/1",
+          "location": null
+        },
+        {
+          "title": "Customer Success",
+          "url": "https://jobs.intuit.com/category/customer-success-jobs/27595/8821216/1",
+          "location": null
+        },
+        {
+          "title": "Design & User Experience",
+          "url": "https://jobs.intuit.com/category/design-and-user-experience-jobs/27595/68340/1",
+          "location": null
+        },
+        {
+          "title": "Executive",
+          "url": "https://jobs.intuit.com/category/executive-jobs/27595/68342/1",
+          "location": null
+        },
+        {
+          "title": "Finance",
+          "url": "https://jobs.intuit.com/category/finance-jobs/27595/8698496/1",
+          "location": null
+        },
+        {
+          "title": "Human Resources",
+          "url": "https://jobs.intuit.com/category/human-resources-jobs/27595/68345/1",
+          "location": null
+        },
+        {
+          "title": "Information Technology",
+          "url": "https://jobs.intuit.com/category/information-technology-jobs/27595/68347/1",
+          "location": null
+        },
+        {
+          "title": "Legal, Compliance, & Policy",
+          "url": "https://jobs.intuit.com/category/legal-compliance-and-policy-jobs/27595/8698688/1",
+          "location": null
+        },
+        {
+          "title": "Program Management & Business Operations",
+          "url": "https://jobs.intuit.com/category/program-management-and-business-operations-jobs/27595/8698480/1",
+          "location": null
+        },
+        {
+          "title": "Real Estate & Workplace Services",
+          "url": "https://jobs.intuit.com/category/real-estate-and-workplace-services-jobs/27595/68354/1",
+          "location": null
+        },
+        {
+          "title": "Security, Risk & Fraud",
+          "url": "https://jobs.intuit.com/category/security-risk-and-fraud-jobs/27595/8698560/1",
+          "location": null
+        },
+        {
+          "title": "Tax & Bookkeeping",
+          "url": "https://jobs.intuit.com/category/tax-and-bookkeeping-experts-jobs/27595/9211424/1",
+          "location": null
+        },
+        {
+          "title": "Internships",
+          "url": "https://www.intuit.com/careers/programs/internships/",
+          "location": null
+        },
+        {
+          "title": "Entry-Level Careers",
+          "url": "https://www.intuit.com/careers/programs/entry-level-careers/",
+          "location": null
+        },
+        {
+          "title": "Intuit Careers Pathways",
+          "url": "https://www.intuit.com/careers/programs/career-pathways/",
+          "location": null
+        },
+        {
+          "title": "Atlanta",
+          "url": "https://www.intuit.com/careers/locations/united-states/atlanta/",
+          "location": null
+        },
+        {
+          "title": "New York",
+          "url": "https://www.intuit.com/careers/locations/united-states/new-york/",
+          "location": null
+        },
+        {
+          "title": "Australia",
+          "url": "https://www.intuit.com/careers/locations/australia",
+          "location": null
+        },
+        {
+          "title": "India",
+          "url": "https://www.intuit.com/careers/locations/india",
+          "location": null
+        },
+        {
+          "title": "Israel",
+          "url": "https://www.intuit.com/careers/locations/israel",
+          "location": null
+        },
+        {
+          "title": "United Kingdom",
+          "url": "https://www.intuit.com/careers/locations/united-kingdom",
+          "location": null
+        },
+        {
+          "title": "Working at Intuit",
+          "url": "https://www.intuit.com/careers/working-at-intuit/",
+          "location": null
+        },
+        {
+          "title": "Hybrid Work",
+          "url": "https://www.intuit.com/careers/return-to-work-plan/",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://jobs.intuit.com/search-jobs",
+          "location": null
+        },
+        {
+          "title": "Talent Community",
+          "url": "https://www.intuit.com/careers/talent-community/",
+          "location": null
+        },
+        {
+          "title": "See Software Engineering Jobs",
+          "url": "https://jobs.intuit.com/engineering-jobs",
+          "location": null
+        },
+        {
+          "title": "View all of our available opportunities",
+          "url": "https://jobs.intuit.com/search-jobs?cid=directBookmarked_directBookmarked",
+          "location": null
+        },
+        {
+          "title": "Group Manager -Payments Business Development & Partnerships - QB Payments Multiple Locations",
+          "url": "https://jobs.intuit.com/job/sacramento/group-manager-payments-business-development-and-partnerships-qb-payments/27595/98886629520?cid=directBookmarked_directBookmarked",
+          "location": null
+        },
+        {
+          "title": "Mid-Market Account Executive Multiple Locations",
+          "url": "https://jobs.intuit.com/job/atlanta/mid-market-account-executive/27595/94746781728?cid=directBookmarked_directBookmarked",
+          "location": null
+        },
+        {
+          "title": "Partner Development Manager – Workforce Solutions Multiple Locations",
+          "url": "https://jobs.intuit.com/job/mountain-view/partner-development-manager-workforce-solutions/27595/104354834688?cid=directBookmarked_directBookmarked",
+          "location": null
+        },
+        {
+          "title": "Leader experience: How to ace your software engineer interview at Intuit",
+          "url": "https://www.intuit.com/blog/social-responsibility/job-readiness/how-to-ace-your-software-engineer-interview-at-intuit/?s=Intuit+India+",
+          "location": null
+        },
+        {
+          "title": "How to Write Software Engineer Cover Letters That Stand Out (With Examples)",
+          "url": "https://www.intuit.com/blog/social-responsibility/job-readiness/software-engineer-cover-letter-examples/",
+          "location": null
+        },
+        {
+          "title": "Velocity Hacks",
+          "url": "https://www.intuit.com/blog/job-readiness/velocity-hacks-how-to-work-smarter-not-harder/",
+          "location": null
+        },
+        {
+          "title": "Starting a Successful Tax Career",
+          "url": "https://www.intuit.com/blog/life-at-intuit/4-ways-intuit-helped-me-start-a-successful-tax-career/",
+          "location": null
+        },
+        {
+          "title": "AI skills to boost your tech career",
+          "url": "https://www.intuit.com/blog/innovative-thinking/ai-skills-to-boost-your-tech-career/",
+          "location": null
+        },
+        {
+          "title": "4 Reasons to Make an Intuit Sales Career Your New Year’s Resolution",
+          "url": "https://www.intuit.com/blog/global-stories/4-reasons-to-make-an-intuit-sales-career-your-new-years-resolution/",
+          "location": null
+        },
+        {
+          "title": "From Super Nintendo to Silicon Valley",
+          "url": "https://www.intuit.com/blog/life-at-intuit/people-culture/petagae-butcher-on-paving-a-career-in-tech/",
+          "location": null
+        },
+        {
+          "title": "4 Things I’ve Learned about Growing My Career as a Working Parent",
+          "url": "https://www.intuit.com/blog/life-at-intuit/people-culture/4-things-ive-learned-about-growing-my-career-as-a-working-parent/",
+          "location": null
+        },
+        {
+          "title": "Career Path",
+          "url": "https://www.intuit.com/blog/life-at-intuit/people-culture/accelerate-your-career-path-inside-intuit/?s=mobility",
+          "location": null
+        },
+        {
+          "title": "Maximizing Your Sales Interview Success: Key Insights from Intuit Mailchimp’s Head of Sales",
+          "url": "https://www.intuit.com/blog/social-responsibility/job-readiness/maximizing-your-interview-success-key-insights-from-intuit-mailchimps-head-of-sales/",
+          "location": null
+        },
+        {
+          "title": "EEO policy",
+          "url": "https://www.intuit.com/careers/legal/",
+          "location": null
+        },
+        {
+          "title": "Legal",
+          "url": "https://www.intuit.com/careers/legal",
+          "location": null
+        },
+        {
+          "title": "Recruitment Fraud",
+          "url": "https://www.intuit.com/careers/recruitment-fraud/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T13:52:21.940Z",
+      "note": "54 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "IQVIA (Technology Solutions)",
+      "careers_url": "https://jobs.iqvia.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-14T13:52:49.140Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "J C Penney",
+      "careers_url": "https://jobs.jcp.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Corporate",
+          "url": "https://jobs.jcp.com/corporate",
+          "location": null
+        },
+        {
+          "title": "Distribution/Supply Chain",
+          "url": "https://jobs.jcp.com/supply-chain",
+          "location": null
+        },
+        {
+          "title": "Salon/Beauty",
+          "url": "https://jobs.jcp.com/salon-beauty",
+          "location": null
+        },
+        {
+          "title": "Customer Care/Call Center",
+          "url": "https://jobs.jcp.com/customer-care",
+          "location": null
+        },
+        {
+          "title": "International",
+          "url": "https://jobs.jcp.com/international",
+          "location": null
+        },
+        {
+          "title": "Store",
+          "url": "https://jobs.jcp.com/stores",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T13:52:54.535Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Logitech (US Engineering)",
+      "careers_url": "https://jobs.jobvite.com/logitech",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 12,
+      "jobs": [
+        {
+          "title": "Login",
+          "url": "https://id.jobvite.com/",
+          "location": null
+        },
+        {
+          "title": "open positions",
+          "url": "https://careers.employinc.com/",
+          "location": null
+        },
+        {
+          "title": "Career Sites",
+          "url": "https://www.jobvite.com/products/career-sites",
+          "location": null
+        },
+        {
+          "title": "Job Broadcast",
+          "url": "https://www.jobvite.com/products/job-broadcast",
+          "location": null
+        },
+        {
+          "title": "Jobvite vs Greenhouse",
+          "url": "https://www.jobvite.com/alternative/jobvite-vs-greenhouse",
+          "location": null
+        },
+        {
+          "title": "Jobvite vs iCIMS",
+          "url": "https://www.jobvite.com/alternative/jobvite-vs-icims",
+          "location": null
+        },
+        {
+          "title": "Jobvite vs SmartRecruiters",
+          "url": "https://www.jobvite.com/alternative/jobvite-vs-smartrecruiters",
+          "location": null
+        },
+        {
+          "title": "Job Seeker Support",
+          "url": "https://www.jobvite.com/support/job-seeker-support",
+          "location": null
+        },
+        {
+          "title": "Software Status",
+          "url": "https://status.jobvite.com/",
+          "location": null
+        },
+        {
+          "title": "Facebook",
+          "url": "https://www.facebook.com/Jobvite/",
+          "location": null
+        },
+        {
+          "title": "LinkedIn",
+          "url": "https://www.linkedin.com/company/jobvite",
+          "location": null
+        },
+        {
+          "title": "Instagram",
+          "url": "https://www.instagram.com/jobvite/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T13:53:02.079Z",
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Keysight Technologies",
+      "careers_url": "https://jobs.keysight.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 11,
+      "jobs": [
+        {
+          "title": "Our Culture",
+          "url": "https://jobs.keysight.com/culture",
+          "location": null
+        },
+        {
+          "title": "Our Benefits",
+          "url": "https://jobs.keysight.com/benefits",
+          "location": null
+        },
+        {
+          "title": "Employer Awards",
+          "url": "https://jobs.keysight.com/awards",
+          "location": null
+        },
+        {
+          "title": "Manage Job Alerts",
+          "url": "https://jobs.keysight.com/candidate-portal",
+          "location": null
+        },
+        {
+          "title": "Students & Graduates",
+          "url": "https://jobs.keysight.com/students-and-graduates",
+          "location": null
+        },
+        {
+          "title": "https://jobs.keysight.com/talent/talentcommunity/form",
+          "url": "https://jobs.keysight.com/talent/talentcommunity/form",
+          "location": null
+        },
+        {
+          "title": "US Notices",
+          "url": "https://jobs.keysight.com/location-united-states",
+          "location": null
+        },
+        {
+          "title": "Keysight Careers on Instagram",
+          "url": "https://www.instagram.com/keysightcareers",
+          "location": null
+        },
+        {
+          "title": "Keysight Careers on LinkedIn",
+          "url": "https://www.linkedin.com/showcase/keysight-careers/",
+          "location": null
+        },
+        {
+          "title": "Keysight Careers on Facebook",
+          "url": "https://www.facebook.com/CareersAtKeysight/",
+          "location": null
+        },
+        {
+          "title": "Keysight Careers on YouTube",
+          "url": "https://www.youtube.com/@KeysightCareers/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T13:53:08.986Z",
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Fred Meyer",
+      "careers_url": "https://jobs.kroger.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 38,
+      "jobs": [
+        {
+          "title": "Go to Home Page",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/",
+          "location": null
+        },
+        {
+          "title": "sitemap",
+          "url": "https://www.krogerfamilycareers.com/sitemaps/sitemapIndex",
+          "location": null
+        },
+        {
+          "title": "All Events 16",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/events",
+          "location": null
+        },
+        {
+          "title": "Grocery Retail",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/pages/5002",
+          "location": null
+        },
+        {
+          "title": "Manufacturing",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/pages/5018",
+          "location": null
+        },
+        {
+          "title": "Supply Chain & Delivery",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/pages/5019",
+          "location": null
+        },
+        {
+          "title": "Health & Wellness",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/pages/5020",
+          "location": null
+        },
+        {
+          "title": "Corporate",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/pages/5021",
+          "location": null
+        },
+        {
+          "title": "Technology & Digital",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/pages/5016",
+          "location": null
+        },
+        {
+          "title": "Internships",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/pages/5015",
+          "location": null
+        },
+        {
+          "title": "Kroger Delivery",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/pages/5017",
+          "location": null
+        },
+        {
+          "title": "Already part of the team? See career advancement opportunities for current associates.",
+          "url": "https://eluq.fa.us2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_SEARCH_RESP",
+          "location": null
+        },
+        {
+          "title": "Baker's",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/requisitions?lastSelectedFacet=AttributeChar1&mode=location&selectedFlexFieldsFacets=%22AttributeChar1%7CBaker%27s%22",
+          "location": null
+        },
+        {
+          "title": "City Market",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/requisitions?lastSelectedFacet=AttributeChar1&selectedFlexFieldsFacets=%22AttributeChar1%7CCity+Market%22",
+          "location": null
+        },
+        {
+          "title": "Dillons",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/requisitions?lastSelectedFacet=AttributeChar1&mode=location&selectedFlexFieldsFacets=%22AttributeChar1%7CDillons%22",
+          "location": null
+        },
+        {
+          "title": "Food 4 Less",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/requisitions?lastSelectedFacet=AttributeChar1&selectedFlexFieldsFacets=%22AttributeChar1%7CFood+4+Less%22",
+          "location": null
+        },
+        {
+          "title": "Foods Co.",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/requisitions?lastSelectedFacet=AttributeChar1&selectedFlexFieldsFacets=%22AttributeChar1%7CFoods+Co.%22",
+          "location": null
+        },
+        {
+          "title": "Fred Meyer",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/requisitions?lastSelectedFacet=AttributeChar1&mode=location&selectedFlexFieldsFacets=%22AttributeChar1%7CFred+Meyer%22",
+          "location": null
+        },
+        {
+          "title": "Fry's Food Stores",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/requisitions?lastSelectedFacet=AttributeChar1&selectedFlexFieldsFacets=%22AttributeChar1%7CFry%27s+Food+Stores%22",
+          "location": null
+        },
+        {
+          "title": "Gerbes Super Markets",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/requisitions?lastSelectedFacet=AttributeChar1&mode=location&selectedFlexFieldsFacets=%22AttributeChar1%7CGerbes%22",
+          "location": null
+        },
+        {
+          "title": "JayC Food Stores",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/requisitions?lastSelectedFacet=AttributeChar1&selectedFlexFieldsFacets=%22AttributeChar1%7CJay+C+Stores%22",
+          "location": null
+        },
+        {
+          "title": "King Soopers",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/requisitions?lastSelectedFacet=AttributeChar1&mode=location&selectedFlexFieldsFacets=%22AttributeChar1%7CKing+Soopers%22",
+          "location": null
+        },
+        {
+          "title": "Kroger",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/requisitions?lastSelectedFacet=AttributeChar1&mode=location&selectedFlexFieldsFacets=%22AttributeChar1%7CKroger%22",
+          "location": null
+        },
+        {
+          "title": "Mariano's",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/requisitions?lastSelectedFacet=AttributeChar1&selectedFlexFieldsFacets=%22AttributeChar1%7CMariano%27s%22",
+          "location": null
+        },
+        {
+          "title": "Metro Market",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/requisitions?lastSelectedFacet=AttributeChar1&selectedFlexFieldsFacets=%22AttributeChar1%7CMetro+Market%22",
+          "location": null
+        },
+        {
+          "title": "Pay Less Super Markets",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/requisitions?lastSelectedFacet=AttributeChar1&selectedFlexFieldsFacets=%22AttributeChar1%7CPay+Less%22",
+          "location": null
+        },
+        {
+          "title": "Pick n Save",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/requisitions?lastSelectedFacet=AttributeChar1&selectedFlexFieldsFacets=%22AttributeChar1%7CPick+%27n+Save%22",
+          "location": null
+        },
+        {
+          "title": "QFC",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/requisitions?lastSelectedFacet=AttributeChar1&selectedFlexFieldsFacets=%22AttributeChar1%7CQuality+Food+Centers%22",
+          "location": null
+        },
+        {
+          "title": "Ralphs",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/requisitions?lastSelectedFacet=AttributeChar1&mode=location&selectedFlexFieldsFacets=%22AttributeChar1%7CRalphs%22",
+          "location": null
+        },
+        {
+          "title": "Roundy's",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/requisitions?lastSelectedFacet=AttributeChar1&mode=location&selectedFlexFieldsFacets=%22AttributeChar1%7CRoundy%27s%22",
+          "location": null
+        },
+        {
+          "title": "Ruler Foods",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/requisitions?lastSelectedFacet=AttributeChar1&selectedFlexFieldsFacets=%22AttributeChar1%7CRuler+Foods%22",
+          "location": null
+        },
+        {
+          "title": "Smiths",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/requisitions?lastSelectedFacet=AttributeChar1&selectedFlexFieldsFacets=%22AttributeChar1%7CSmith%27s+Food+and+Drug%22",
+          "location": null
+        },
+        {
+          "title": "Fred Meyer Jewelers",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/requisitions?lastSelectedFacet=AttributeChar1&selectedFlexFieldsFacets=%22AttributeChar1%7CFred+Meyer+Jewelers%22",
+          "location": null
+        },
+        {
+          "title": "The Little Clinic",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/requisitions?lastSelectedFacet=AttributeChar1&mode=location&selectedFlexFieldsFacets=%22AttributeChar1%7CThe+Little+Clinic%22",
+          "location": null
+        },
+        {
+          "title": "And that's not all! Use our Search & Filter to find the right job for you.",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/requisitions?mode=location",
+          "location": null
+        },
+        {
+          "title": "Sign Up For Job Alerts",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/tc-join",
+          "location": null
+        },
+        {
+          "title": "CA Privacy Notice",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/pages/40006",
+          "location": null
+        },
+        {
+          "title": "Why Join Our Team?",
+          "url": "https://www.krogerfamilycareers.com/en/sites/CX_2001/pages/5022",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-14T13:53:16.669Z",
+      "note": "38 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}
