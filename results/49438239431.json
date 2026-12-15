@@ -1,0 +1,2047 @@
+{
+  "summary": {
+    "run_id": "49438239431",
+    "run_at": "2026-12-15T01:31:28.867Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 23,
+    "needs_review": 2,
+    "failed": 0,
+    "raw_found": 347,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 2013
+  },
+  "results": [
+    {
+      "company": "Sephora (US)",
+      "careers_url": "https://jobs.sephora.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-15T01:26:53.154Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Shamrock Food Service",
+      "careers_url": "https://jobs.shamrockfoods.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 16,
+      "jobs": [
+        {
+          "title": "Company Logo",
+          "url": "https://jobs.shamrockfoods.com/us/en/",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://jobs.shamrockfoods.com/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "Other",
+          "url": "https://jobs.shamrockfoods.com/us/en/life-at-shamrock",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://jobs.shamrockfoods.com/us/en/urstudent",
+          "location": null
+        },
+        {
+          "title": "INTERNAL CAREERS",
+          "url": "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/?q=&o=postedDateDesc&w=&wc=&we=&wpst=",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://jobs.shamrockfoods.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Click here to change your Cookie Settings",
+          "url": "https://jobs.shamrockfoods.com/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Join",
+          "url": "https://jobs.shamrockfoods.com/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "Summer 2027 - Sales and Use Tax Intern",
+          "url": "https://jobs.shamrockfoods.com/us/en/job/SUMME012058/Summer-2027-Sales-and-Use-Tax-Intern",
+          "location": null
+        },
+        {
+          "title": "Summer 2027 - Automation Engineering Intern",
+          "url": "https://jobs.shamrockfoods.com/us/en/job/SUMME012059/Summer-2027-Automation-Engineering-Intern",
+          "location": null
+        },
+        {
+          "title": "Summer 2027 - Automation Engineering Intern",
+          "url": "https://jobs.shamrockfoods.com/us/en/job/SUMME012060/Summer-2027-Automation-Engineering-Intern",
+          "location": null
+        },
+        {
+          "title": "Summer 2027 - Dairy Engineering Intern",
+          "url": "https://jobs.shamrockfoods.com/us/en/job/SUMME012061/Summer-2027-Dairy-Engineering-Intern",
+          "location": null
+        },
+        {
+          "title": "Summer 2027 - Sales Analytics Intern",
+          "url": "https://jobs.shamrockfoods.com/us/en/job/SUMME012062/Summer-2027-Sales-Analytics-Intern",
+          "location": null
+        },
+        {
+          "title": "California Applicant Policy",
+          "url": "https://cdn.phenompeople.com/CareerConnectResources/SHFOUS/documents/ShamrockFoodsCPRAApplicantNoticeAndPrivacyPolicy7.20251-1754061208819.pdf",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://jobs.shamrockfoods.com/us/en/emailpersonalinfo",
+          "location": null
+        },
+        {
+          "title": "facebook",
+          "url": "https://jobs.shamrockfoods.com/us/en/home",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T01:27:02.769Z",
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Castaway Bay",
+      "careers_url": "https://jobs.sixflags.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 15,
+      "jobs": [
+        {
+          "title": "Saved Jobs",
+          "url": "https://jobs.sixflags.com/saved-jobs",
+          "location": null
+        },
+        {
+          "title": "Our Jobs",
+          "url": "https://jobs.sixflags.com/search-jobs",
+          "location": null
+        },
+        {
+          "title": "Recruitment Fraud Alert",
+          "url": "https://jobs.sixflags.com/fraud-alert",
+          "location": null
+        },
+        {
+          "title": "Aquatics Jobs",
+          "url": "https://jobs.sixflags.com/aquatics-jobs",
+          "location": null
+        },
+        {
+          "title": "Food and Beverage Jobs",
+          "url": "https://jobs.sixflags.com/category/food-and-beverage-jobs/42509/8562352/1",
+          "location": null
+        },
+        {
+          "title": "Resort/Hotel Jobs",
+          "url": "https://jobs.sixflags.com/hotel-jobs",
+          "location": null
+        },
+        {
+          "title": "Maintenance Jobs",
+          "url": "https://jobs.sixflags.com/maintenance-jobs",
+          "location": null
+        },
+        {
+          "title": "Rides Jobs",
+          "url": "https://jobs.sixflags.com/ride-jobs",
+          "location": null
+        },
+        {
+          "title": "Security Jobs",
+          "url": "https://jobs.sixflags.com/security-jobs",
+          "location": null
+        },
+        {
+          "title": "Foreperson, Ride Maintenance",
+          "url": "https://jobs.sixflags.com/job/santa-clara/foreperson-ride-maintenance/42509/104617978976",
+          "location": null
+        },
+        {
+          "title": "Carpenter",
+          "url": "https://jobs.sixflags.com/job/santa-clara/carpenter/42509/104617978944",
+          "location": null
+        },
+        {
+          "title": "Welder",
+          "url": "https://jobs.sixflags.com/job/san-antonio/welder/42509/104137906912",
+          "location": null
+        },
+        {
+          "title": "Kitchen Mechanic",
+          "url": "https://jobs.sixflags.com/job/buena-park/kitchen-mechanic/42509/104617967184",
+          "location": null
+        },
+        {
+          "title": "Plumber- Full Time",
+          "url": "https://jobs.sixflags.com/job/arlington/plumber-full-time/42509/104038413168",
+          "location": null
+        },
+        {
+          "title": "jobs@sixflags.com",
+          "url": "mailto:jobs@sixflags.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T01:27:22.026Z",
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Charter Communications (Spectrum Tech)",
+      "careers_url": "https://jobs.spectrum.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 54,
+      "jobs": [
+        {
+          "title": "University & Early Career",
+          "url": "https://jobs.spectrum.com/university-and-early-career",
+          "location": null
+        },
+        {
+          "title": "Account Management",
+          "url": "https://jobs.spectrum.com/category/account-management-jobs/4673/68047/1",
+          "location": null
+        },
+        {
+          "title": "Advertising Sales",
+          "url": "https://jobs.spectrum.com/category/advertising-sales-jobs/4673/21640/1",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales",
+          "url": "https://jobs.spectrum.com/category/enterprise-sales-jobs/4673/68062/1",
+          "location": null
+        },
+        {
+          "title": "Inside Sales",
+          "url": "https://jobs.spectrum.com/category/inside-sales-jobs/4673/68063/1",
+          "location": null
+        },
+        {
+          "title": "Multi-Tenant Sales",
+          "url": "https://jobs.spectrum.com/category/multi-tenant-sales-jobs/4673/68019/1",
+          "location": null
+        },
+        {
+          "title": "Outside Sales",
+          "url": "https://jobs.spectrum.com/category/outside-sales-jobs/4673/68005/1",
+          "location": null
+        },
+        {
+          "title": "Retail",
+          "url": "https://jobs.spectrum.com/category/retail-jobs/4673/21675/1",
+          "location": null
+        },
+        {
+          "title": "Telemarketing",
+          "url": "https://jobs.spectrum.com/category/telemarketing-jobs/4673/68479/1",
+          "location": null
+        },
+        {
+          "title": "See all sales jobs",
+          "url": "https://jobs.spectrum.com/sales-jobs",
+          "location": null
+        },
+        {
+          "title": "Call Center",
+          "url": "https://jobs.spectrum.com/category/call-center-jobs/4673/81264/1",
+          "location": null
+        },
+        {
+          "title": "Credit Services",
+          "url": "https://jobs.spectrum.com/category/credit-services-jobs/4673/81766/1",
+          "location": null
+        },
+        {
+          "title": "Customer Operations",
+          "url": "https://jobs.spectrum.com/category/customer-operations-jobs/4673/46882/1",
+          "location": null
+        },
+        {
+          "title": "Customer Service",
+          "url": "https://jobs.spectrum.com/category/customer-service-jobs/4673/21648/1",
+          "location": null
+        },
+        {
+          "title": "See all customer service jobs",
+          "url": "https://jobs.spectrum.com/customer-service-jobs",
+          "location": null
+        },
+        {
+          "title": "Field Technician",
+          "url": "https://jobs.spectrum.com/category/field-technician-jobs/4673/26211/1",
+          "location": null
+        },
+        {
+          "title": "Maintenance",
+          "url": "https://jobs.spectrum.com/category/maintenance-jobs/4673/81266/1",
+          "location": null
+        },
+        {
+          "title": "See all technician jobs",
+          "url": "https://jobs.spectrum.com/technician-jobs",
+          "location": null
+        },
+        {
+          "title": "Administrative",
+          "url": "https://jobs.spectrum.com/category/administrative-jobs/4673/68002/1",
+          "location": null
+        },
+        {
+          "title": "Business Analysis",
+          "url": "https://jobs.spectrum.com/category/business-analysis-jobs/4673/81593/1",
+          "location": null
+        },
+        {
+          "title": "Business Planning",
+          "url": "https://jobs.spectrum.com/category/business-planning-jobs/4673/81594/1",
+          "location": null
+        },
+        {
+          "title": "Human Resources",
+          "url": "https://jobs.spectrum.com/category/human-resources-jobs/4673/21656/1",
+          "location": null
+        },
+        {
+          "title": "Procurement",
+          "url": "https://jobs.spectrum.com/category/procurement-jobs/4673/49870/1",
+          "location": null
+        },
+        {
+          "title": "See all corporate jobs",
+          "url": "https://jobs.spectrum.com/all-corporate-jobs",
+          "location": null
+        },
+        {
+          "title": "Network Operations",
+          "url": "https://jobs.spectrum.com/category/network-operations-jobs/4673/26212/1",
+          "location": null
+        },
+        {
+          "title": "Software Engineering",
+          "url": "https://jobs.spectrum.com/category/software-engineering-jobs/4673/68006/1",
+          "location": null
+        },
+        {
+          "title": "See all technology & engineering jobs",
+          "url": "https://jobs.spectrum.com/technology-and-engineering-jobs",
+          "location": null
+        },
+        {
+          "title": "Content Development",
+          "url": "https://jobs.spectrum.com/category/content-development-jobs/4673/49859/1",
+          "location": null
+        },
+        {
+          "title": "Creative",
+          "url": "https://jobs.spectrum.com/category/creative-jobs/4673/21647/1",
+          "location": null
+        },
+        {
+          "title": "Digital",
+          "url": "https://jobs.spectrum.com/category/digital-jobs/4673/63602/1",
+          "location": null
+        },
+        {
+          "title": "Editorial",
+          "url": "https://jobs.spectrum.com/category/editorial-jobs/4673/21650/1",
+          "location": null
+        },
+        {
+          "title": "Marketing",
+          "url": "https://jobs.spectrum.com/category/marketing-jobs/4673/21663/1",
+          "location": null
+        },
+        {
+          "title": "Media",
+          "url": "https://jobs.spectrum.com/category/media-jobs/4673/81819/1",
+          "location": null
+        },
+        {
+          "title": "News",
+          "url": "https://jobs.spectrum.com/category/news-jobs/4673/21665/1",
+          "location": null
+        },
+        {
+          "title": "Production",
+          "url": "https://jobs.spectrum.com/category/production-jobs/4673/21670/1",
+          "location": null
+        },
+        {
+          "title": "See all content, media & news jobs",
+          "url": "https://jobs.spectrum.com/content-media-and-news-jobs",
+          "location": null
+        },
+        {
+          "title": "facebook",
+          "url": "https://www.facebook.com/JobsAtSpectrum/",
+          "location": null
+        },
+        {
+          "title": "youtube",
+          "url": "https://www.youtube.com/@spectrumcareers",
+          "location": null
+        },
+        {
+          "title": "Job Search",
+          "url": "https://jobs.spectrum.com/search-jobs",
+          "location": null
+        },
+        {
+          "title": "University",
+          "url": "https://jobs.spectrum.com/university-and-early-career/",
+          "location": null
+        },
+        {
+          "title": "Corporate",
+          "url": "https://jobs.spectrum.com/browse-corporate-jobs",
+          "location": null
+        },
+        {
+          "title": "Community Solutions",
+          "url": "https://jobs.spectrum.com/browse-community-solutions-jobs",
+          "location": null
+        },
+        {
+          "title": "Customer Operations",
+          "url": "https://jobs.spectrum.com/browse-customer-operations-jobs",
+          "location": null
+        },
+        {
+          "title": "Field Operations",
+          "url": "https://jobs.spectrum.com/browse-field-operations-jobs",
+          "location": null
+        },
+        {
+          "title": "Product & Technology",
+          "url": "https://jobs.spectrum.com/browse-product-jobs",
+          "location": null
+        },
+        {
+          "title": "Sales & Marketing",
+          "url": "https://jobs.spectrum.com/browse-sales-and-marketing-jobs",
+          "location": null
+        },
+        {
+          "title": "Spectrum Business",
+          "url": "https://jobs.spectrum.com/browse-spectrum-enterprise-jobs",
+          "location": null
+        },
+        {
+          "title": "Spectrum Networks",
+          "url": "https://jobs.spectrum.com/browse-spectrum-networks-jobs",
+          "location": null
+        },
+        {
+          "title": "Spectrum Reach",
+          "url": "https://jobs.spectrum.com/browse-spectrum-reach-jobs",
+          "location": null
+        },
+        {
+          "title": "FCC Notices",
+          "url": "https://jobs.spectrum.com/fcc-notices",
+          "location": null
+        },
+        {
+          "title": "Avoid Job Scams",
+          "url": "https://jobs.spectrum.com/job-scams",
+          "location": null
+        },
+        {
+          "title": "Jobs By Category",
+          "url": "https://jobs.spectrum.com/sitemap/#jobs-by-category",
+          "location": null
+        },
+        {
+          "title": "Jobs By Location",
+          "url": "https://jobs.spectrum.com/sitemap/#jobs-by-location",
+          "location": null
+        },
+        {
+          "title": "Jobs By Business Unit",
+          "url": "https://jobs.spectrum.com/sitemap/#jobs-by-business-unit",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T01:27:31.561Z",
+      "note": "54 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Spring Health",
+      "careers_url": "https://jobs.springhealth.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-15T01:27:42.211Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Supermicro (Super Micro Computer)",
+      "careers_url": "https://jobs.supermicro.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "View All Jobs",
+          "url": "https://jobs.supermicro.com/search",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T01:27:51.142Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Takeda Pharmaceutical (US)",
+      "careers_url": "https://jobs.takeda.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Jobs",
+          "url": "https://jobs.takeda.com/search-jobs",
+          "location": null
+        },
+        {
+          "title": "Career Growth",
+          "url": "https://jobs.takeda.com/career-growth",
+          "location": null
+        },
+        {
+          "title": "Career Areas",
+          "url": "https://jobs.takeda.com/career-areas",
+          "location": null
+        },
+        {
+          "title": "(opens in new tab)",
+          "url": "https://jobs.biolifeplasma.com/",
+          "location": null
+        },
+        {
+          "title": "Saved Jobs",
+          "url": "https://jobs.takeda.com/saved-jobs",
+          "location": null
+        },
+        {
+          "title": "Early Career",
+          "url": "https://jobs.takeda.com/early-career-path",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://jobs.takeda.com/benefits",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T01:28:02.649Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "TD Bank US (Technology)",
+      "careers_url": "https://jobs.td.com/en-US/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 30,
+      "jobs": [
+        {
+          "title": "See all openings Opens in new tab",
+          "url": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers",
+          "location": null
+        },
+        {
+          "title": "Sustainability",
+          "url": "https://careers.td.com/life-at-td/people/sustainability/",
+          "location": null
+        },
+        {
+          "title": "Programs in USA",
+          "url": "https://careers.td.com/student-new-grads/career-development-programs/#usa",
+          "location": null
+        },
+        {
+          "title": "Programs in Europe",
+          "url": "https://careers.td.com/student-new-grads/career-development-programs/#europe",
+          "location": null
+        },
+        {
+          "title": "Programs in Singapore",
+          "url": "https://careers.td.com/student-new-grads/career-development-programs/#singapore",
+          "location": null
+        },
+        {
+          "title": "Programs in Canada",
+          "url": "https://careers.td.com/student-new-grads/career-development-programs/#canada",
+          "location": null
+        },
+        {
+          "title": "A broad range of roles",
+          "url": "https://careers.td.com/finding-a-team/job-categories/",
+          "location": null
+        },
+        {
+          "title": "Agile",
+          "url": "https://careers.td.com/finding-a-team/job-categories/#agile",
+          "location": null
+        },
+        {
+          "title": "Audit",
+          "url": "https://careers.td.com/finding-a-team/job-categories/#audit",
+          "location": null
+        },
+        {
+          "title": "Communications | Public Affairs",
+          "url": "https://careers.td.com/finding-a-team/job-categories/#communication",
+          "location": null
+        },
+        {
+          "title": "Compliance Risk",
+          "url": "https://careers.td.com/finding-a-team/job-categories/#risk",
+          "location": null
+        },
+        {
+          "title": "Customer Advice | Sales",
+          "url": "https://careers.td.com/finding-a-team/job-categories/#customeradvice",
+          "location": null
+        },
+        {
+          "title": "Customer Service | Contact Centre",
+          "url": "https://careers.td.com/finding-a-team/job-categories/#customerservice",
+          "location": null
+        },
+        {
+          "title": "Data & Analytics",
+          "url": "https://careers.td.com/finding-a-team/job-categories/#data",
+          "location": null
+        },
+        {
+          "title": "Enterprise Real Estate",
+          "url": "https://careers.td.com/finding-a-team/job-categories/#enterprise",
+          "location": null
+        },
+        {
+          "title": "Finance | Accounting",
+          "url": "https://careers.td.com/finding-a-team/job-categories/#finance",
+          "location": null
+        },
+        {
+          "title": "Human Resources",
+          "url": "https://careers.td.com/finding-a-team/job-categories/#hr",
+          "location": null
+        },
+        {
+          "title": "Internship/Co-op | Undergraduate/Graduate",
+          "url": "https://careers.td.com/finding-a-team/job-categories/#internship",
+          "location": null
+        },
+        {
+          "title": "Legal",
+          "url": "https://careers.td.com/finding-a-team/job-categories/#legal",
+          "location": null
+        },
+        {
+          "title": "Marketing",
+          "url": "https://careers.td.com/finding-a-team/job-categories/#marketing",
+          "location": null
+        },
+        {
+          "title": "Operations",
+          "url": "https://careers.td.com/finding-a-team/job-categories/#operations",
+          "location": null
+        },
+        {
+          "title": "Platforms & Technology",
+          "url": "https://careers.td.com/finding-a-team/job-categories/#platforms",
+          "location": null
+        },
+        {
+          "title": "Program Management",
+          "url": "https://careers.td.com/finding-a-team/job-categories/#program",
+          "location": null
+        },
+        {
+          "title": "Strategy | Product Management",
+          "url": "https://careers.td.com/finding-a-team/job-categories/#strategy",
+          "location": null
+        },
+        {
+          "title": "Strategic Sourcing",
+          "url": "https://careers.td.com/finding-a-team/job-categories/#strategic",
+          "location": null
+        },
+        {
+          "title": "Sustainability & Corporate Citizenship",
+          "url": "https://careers.td.com/finding-a-team/job-categories/#sustain",
+          "location": null
+        },
+        {
+          "title": "Sitemap",
+          "url": "https://careers.td.com/sitemap/",
+          "location": null
+        },
+        {
+          "title": "pavithramurugan",
+          "url": "https://careers.td.com/author/pavithramurgan/",
+          "location": null
+        },
+        {
+          "title": "Instagram Opens in new tab",
+          "url": "https://www.instagram.com/tdcareers",
+          "location": null
+        },
+        {
+          "title": "French",
+          "url": "https://careers.td.com/fr-ca/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T01:28:10.969Z",
+      "note": "30 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "TELUS Digital (US)",
+      "careers_url": "https://jobs.telusdigital.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-15T01:28:18.274Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Tenet Healthcare",
+      "careers_url": "https://jobs.tenethealth.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 16,
+      "jobs": [
+        {
+          "title": "Nursing",
+          "url": "https://jobs.tenethealth.com/nursing-jobs",
+          "location": null
+        },
+        {
+          "title": "Imaging Services",
+          "url": "https://jobs.tenethealth.com/imaging-jobs",
+          "location": null
+        },
+        {
+          "title": "Therapy & Rehabilitation",
+          "url": "https://jobs.tenethealth.com/therapy-rehab-jobs",
+          "location": null
+        },
+        {
+          "title": "Allied Health",
+          "url": "https://jobs.tenethealth.com/allied-health-jobs",
+          "location": null
+        },
+        {
+          "title": "Professional & Support Services",
+          "url": "https://jobs.tenethealth.com/professional-support-service-jobs",
+          "location": null
+        },
+        {
+          "title": "Leadership",
+          "url": "https://jobs.tenethealth.com/leadership-jobs",
+          "location": null
+        },
+        {
+          "title": "Corporate",
+          "url": "https://jobs.tenethealth.com/corporate-jobs",
+          "location": null
+        },
+        {
+          "title": "Saved Jobs",
+          "url": "https://jobs.tenethealth.com/saved-jobs",
+          "location": null
+        },
+        {
+          "title": "Current Employees",
+          "url": "https://eodr.fa.us2.oraclecloud.com/fscmUI/redwood/internalmobility/opportunitymarketplace/search?optyType=JOB",
+          "location": null
+        },
+        {
+          "title": "Nursing Manager (RN) Perioperative Care Registered Nurses, Leadership San Antonio, Texas",
+          "url": "https://jobs.tenethealth.com/job/san-antonio/nursing-manager-rn-perioperative-care/1127/104602202480",
+          "location": null
+        },
+        {
+          "title": "Security Supervisor Engineering, Maintenance & Security San Antonio, Texas",
+          "url": "https://jobs.tenethealth.com/job/san-antonio/security-supervisor/1127/104389494128",
+          "location": null
+        },
+        {
+          "title": "CV Tech Technicians & Technologists Worcester, Massachusetts",
+          "url": "https://jobs.tenethealth.com/job/worcester/cv-tech/1127/104602201376",
+          "location": null
+        },
+        {
+          "title": "Pharmacy Tech Pharmacy San Antonio, Texas",
+          "url": "https://jobs.tenethealth.com/job/san-antonio/pharmacy-tech/1127/104602200688",
+          "location": null
+        },
+        {
+          "title": "Tenet Physician Resources",
+          "url": "https://jobs.tenethealth.com/TPR",
+          "location": null
+        },
+        {
+          "title": "Conifer Health Revenue Management",
+          "url": "https://jobs.tenethealth.com/conifer",
+          "location": null
+        },
+        {
+          "title": "USPI Ambulatory Surgical Centers",
+          "url": "https://careers.uspi.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T01:28:23.536Z",
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Teradyne",
+      "careers_url": "https://jobs.teradyne.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "English (United States)",
+          "url": "https://jobs.teradyne.com/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "日本語 (日本)",
+          "url": "https://jobs.teradyne.com/?locale=ja_JP",
+          "location": null
+        },
+        {
+          "title": "한국어 (대한민국)",
+          "url": "https://jobs.teradyne.com/?locale=ko_KR",
+          "location": null
+        },
+        {
+          "title": "简体中文 (中国大陆)",
+          "url": "https://jobs.teradyne.com/?locale=zh_CN",
+          "location": null
+        },
+        {
+          "title": "繁體中文(台灣)",
+          "url": "https://jobs.teradyne.com/?locale=zh_TW",
+          "location": null
+        },
+        {
+          "title": "Teradyne",
+          "url": "https://jobs.teradyne.com/Teradyne/",
+          "location": null
+        },
+        {
+          "title": "MiR",
+          "url": "https://jobs.teradyne.com/MiR",
+          "location": null
+        },
+        {
+          "title": "UniversalRobots",
+          "url": "https://jobs.teradyne.com/Universal-Robots/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T01:28:32.719Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Texas Health Resources (IT)",
+      "careers_url": "https://jobs.texashealth.org",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 25,
+      "jobs": [
+        {
+          "title": "Life at Texas Health",
+          "url": "https://jobs.texashealth.org/why-texas-health/",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://jobs.texashealth.org/benefits/",
+          "location": null
+        },
+        {
+          "title": "Search All Jobs",
+          "url": "https://jobs.texashealth.org/listjobs/",
+          "location": null
+        },
+        {
+          "title": "Search Jobs by MOS",
+          "url": "https://veterans.texashealth.jobs/",
+          "location": null
+        },
+        {
+          "title": "Jobs by Category",
+          "url": "https://jobs.texashealth.org/professions/",
+          "location": null
+        },
+        {
+          "title": "Jobs by Location",
+          "url": "https://jobs.texashealth.org/locations/",
+          "location": null
+        },
+        {
+          "title": "Imaging Careers",
+          "url": "https://jobs.texashealth.org/professions/imaging/",
+          "location": null
+        },
+        {
+          "title": "Seasonal Positions",
+          "url": "https://jobs.texashealth.org/seasonal-nursing-allied-health-program/",
+          "location": null
+        },
+        {
+          "title": "Residencies & Apprenticeships",
+          "url": "https://jobs.texashealth.org/residency-and-apprenticeship-programs/",
+          "location": null
+        },
+        {
+          "title": "Candidate FAQ",
+          "url": "https://jobs.texashealth.org/candidate-faq/",
+          "location": null
+        },
+        {
+          "title": "Where We’re Growing",
+          "url": "https://jobs.texashealth.org/texas-health-expansion/",
+          "location": null
+        },
+        {
+          "title": "bsimonton",
+          "url": "https://jobs.texashealth.org/author/bsimonton/",
+          "location": null
+        },
+        {
+          "title": "Cardiovascular Special Procedures Techs",
+          "url": "https://jobs.texashealth.org/listjobs/?keyword=Special%20Procedures%20Tech&category=Allied%20Health",
+          "location": null
+        },
+        {
+          "title": "CT Techs",
+          "url": "https://jobs.texashealth.org/listjobs/?keyword=CT%20Tech&category=Allied%20Health",
+          "location": null
+        },
+        {
+          "title": "Occupational Therapists",
+          "url": "https://jobs.texashealth.org/listjobs/?category=Occupational%20Therapy",
+          "location": null
+        },
+        {
+          "title": "Texas Health Forney Jobs",
+          "url": "https://jobs.texashealth.org/texas-health-expansion/texas-health-forney-expansion/",
+          "location": null
+        },
+        {
+          "title": "Radiographers",
+          "url": "https://jobs.texashealth.org/listjobs/?keyword=Radiographer&category=Allied%20Health",
+          "location": null
+        },
+        {
+          "title": "Certified Medical Assistants",
+          "url": "https://jobs.texashealth.org/listjobs/?category=Certified%20Medical%20Assistant",
+          "location": null
+        },
+        {
+          "title": "Police and Security Officers",
+          "url": "https://jobs.texashealth.org/listjobs/?category=Public%20Safety",
+          "location": null
+        },
+        {
+          "title": "Certified Surgical Techs",
+          "url": "https://jobs.texashealth.org/listjobs/?keyword=CST%20OR%20Surgical%20Tech",
+          "location": null
+        },
+        {
+          "title": "Laboratory Professionals",
+          "url": "https://jobs.texashealth.org/listjobs/?category=Laboratory",
+          "location": null
+        },
+        {
+          "title": "Physical Therapists",
+          "url": "https://jobs.texashealth.org/listjobs/?category=Physical%20Therapy",
+          "location": null
+        },
+        {
+          "title": "Seasonal Opportunities",
+          "url": "https://jobs.texashealth.org/listjobs/?keyword=Seasonal",
+          "location": null
+        },
+        {
+          "title": "Facebook - opens in a new tab",
+          "url": "https://www.facebook.com/Careers-with-Texas-Health-Resources-452983385653/",
+          "location": null
+        },
+        {
+          "title": "Instagram - opens in a new tab",
+          "url": "https://www.instagram.com/texashealthcareers/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T01:28:46.839Z",
+      "note": "25 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Thermo Fisher Scientific",
+      "careers_url": "https://jobs.thermofisher.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 41,
+      "jobs": [
+        {
+          "title": "Company Logo",
+          "url": "https://jobs.thermofisher.com/global/en/",
+          "location": null
+        },
+        {
+          "title": "Life at Thermo Fisher",
+          "url": "https://jobs.thermofisher.com/global/en/our-culture",
+          "location": null
+        },
+        {
+          "title": "Culture & Inclusion",
+          "url": "https://jobs.thermofisher.com/global/en/diversity-and-inclusion",
+          "location": null
+        },
+        {
+          "title": "Total Rewards",
+          "url": "https://jobs.thermofisher.com/global/en/total-rewards",
+          "location": null
+        },
+        {
+          "title": "Blog",
+          "url": "https://jobs.thermofisher.com/global/en/blog",
+          "location": null
+        },
+        {
+          "title": "Clinical Research",
+          "url": "https://jobs.thermofisher.com/global/en/clinical-research",
+          "location": null
+        },
+        {
+          "title": "Corporate",
+          "url": "https://jobs.thermofisher.com/global/en/c/corporate-jobs",
+          "location": null
+        },
+        {
+          "title": "Customer Service",
+          "url": "https://jobs.thermofisher.com/global/en/customer-technical-support",
+          "location": null
+        },
+        {
+          "title": "Finance",
+          "url": "https://jobs.thermofisher.com/global/en/c/finance-jobs",
+          "location": null
+        },
+        {
+          "title": "Human Resources",
+          "url": "https://jobs.thermofisher.com/global/en/c/human-resources-jobs",
+          "location": null
+        },
+        {
+          "title": "Laboratory Services",
+          "url": "https://jobs.thermofisher.com/global/en/clinical-research-lab-services",
+          "location": null
+        },
+        {
+          "title": "Marketing & Communications",
+          "url": "https://jobs.thermofisher.com/global/en/c/marketing-communications-jobs",
+          "location": null
+        },
+        {
+          "title": "Operations",
+          "url": "https://jobs.thermofisher.com/global/en/manufacturing-production",
+          "location": null
+        },
+        {
+          "title": "Quality & Regulatory",
+          "url": "https://jobs.thermofisher.com/global/en/quality-regulatory",
+          "location": null
+        },
+        {
+          "title": "R&D",
+          "url": "https://jobs.thermofisher.com/global/en/research-and-development",
+          "location": null
+        },
+        {
+          "title": "Sales",
+          "url": "https://jobs.thermofisher.com/global/en/sales",
+          "location": null
+        },
+        {
+          "title": "Other Areas",
+          "url": "https://jobs.thermofisher.com/global/en/c/other-jobs",
+          "location": null
+        },
+        {
+          "title": "Students & New Grads",
+          "url": "https://jobs.thermofisher.com/global/en/students-new-grads",
+          "location": null
+        },
+        {
+          "title": "Science of Hiring",
+          "url": "https://jobs.thermofisher.com/global/en/science-of-hiring",
+          "location": null
+        },
+        {
+          "title": "Interview Resources",
+          "url": "https://jobs.thermofisher.com/global/en/interview-resources",
+          "location": null
+        },
+        {
+          "title": "Job Scams",
+          "url": "https://jobs.thermofisher.com/global/en/job-scams",
+          "location": null
+        },
+        {
+          "title": "Candidate AI Guidance",
+          "url": "https://jobs.thermofisher.com/global/en/candidate-ai-guidance",
+          "location": null
+        },
+        {
+          "title": "AI Transparency",
+          "url": "https://jobs.thermofisher.com/global/en/ai-transparency",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://jobs.thermofisher.com/global/en/locations",
+          "location": null
+        },
+        {
+          "title": "Events",
+          "url": "https://jobs.thermofisher.com/global/en/events",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://jobs.thermofisher.com/global/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Click here to change your Cookie Settings",
+          "url": "https://jobs.thermofisher.com/global/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Clinical Research",
+          "url": "https://jobs.thermofisher.com/global/en/c/clinical-research-jobs",
+          "location": null
+        },
+        {
+          "title": "Customer & Tech Support",
+          "url": "https://jobs.thermofisher.com/global/en/c/customer-technical-support-jobs",
+          "location": null
+        },
+        {
+          "title": "IT, Data & Tech",
+          "url": "https://jobs.thermofisher.com/global/en/c/it-data-tech-jobs",
+          "location": null
+        },
+        {
+          "title": "Laboratory Services",
+          "url": "https://jobs.thermofisher.com/global/en/c/laboratory-services-jobs",
+          "location": null
+        },
+        {
+          "title": "Operations",
+          "url": "https://jobs.thermofisher.com/global/en/c/operations-jobs",
+          "location": null
+        },
+        {
+          "title": "Quality & Regulatory",
+          "url": "https://jobs.thermofisher.com/global/en/quality-regulatory-jobs",
+          "location": null
+        },
+        {
+          "title": "Research & Development",
+          "url": "https://jobs.thermofisher.com/global/en/c/research-development-jobs",
+          "location": null
+        },
+        {
+          "title": "Sales & Business Development",
+          "url": "https://jobs.thermofisher.com/global/en/c/sales-business-development-jobs",
+          "location": null
+        },
+        {
+          "title": "Students & New Grads",
+          "url": "https://jobs.thermofisher.com/global/en/c/students-internships-jobs",
+          "location": null
+        },
+        {
+          "title": "Total Rewards - learn more button",
+          "url": "https://jobs.thermofisher.com/global/en/what-we-do",
+          "location": null
+        },
+        {
+          "title": "discover our stories",
+          "url": "https://jobs.thermofisher.com/global/en/discover-our-stories",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://jobs.thermofisher.com/global/en/emailpersonalinfo",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://jobs.thermofisher.com/global/en/ai-privacy-in-hiring",
+          "location": null
+        },
+        {
+          "title": "facebook",
+          "url": "https://www.facebook.com/ThermoFisherJobs/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T01:28:54.260Z",
+      "note": "41 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "TJX Companies (IT)",
+      "careers_url": "https://jobs.tjx.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 23,
+      "jobs": [
+        {
+          "title": "Company Logo",
+          "url": "https://jobs.tjx.com/global/en/",
+          "location": null
+        },
+        {
+          "title": "Who is TJX",
+          "url": "https://jobs.tjx.com/global/en/whoistjx",
+          "location": null
+        },
+        {
+          "title": "Why TJX",
+          "url": "https://jobs.tjx.com/global/en/benefits",
+          "location": null
+        },
+        {
+          "title": "Career Areas",
+          "url": "https://jobs.tjx.com/global/en/career-areas",
+          "location": null
+        },
+        {
+          "title": "EARLY CAREER",
+          "url": "https://jobs.tjx.com/global/en/earlycareer",
+          "location": null
+        },
+        {
+          "title": "LOCATIONS",
+          "url": "https://jobs.tjx.com/global/en/locations-landing-page",
+          "location": null
+        },
+        {
+          "title": "Job Search",
+          "url": "https://jobs.tjx.com/global/en/search-results",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://jobs.tjx.com/global/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Click here to change your Cookie Settings",
+          "url": "https://jobs.tjx.com/global/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "OUR STORY",
+          "url": "https://jobs.tjx.com/global/en/whoistjx#our_story",
+          "location": null
+        },
+        {
+          "title": "OUR BRANDS",
+          "url": "https://jobs.tjx.com/global/en/whoistjx#our_brands",
+          "location": null
+        },
+        {
+          "title": "CORPORATE RESPONSIBILITY",
+          "url": "https://jobs.tjx.com/global/en/whoistjx#corporate_responsibility",
+          "location": null
+        },
+        {
+          "title": "OUR CULTURE",
+          "url": "https://jobs.tjx.com/global/en/benefits#our_culture",
+          "location": null
+        },
+        {
+          "title": "LEARNING & DEVELOPMENT",
+          "url": "https://jobs.tjx.com/global/en/benefits#learning_&_development",
+          "location": null
+        },
+        {
+          "title": "COMPETITIVE BENEFITS",
+          "url": "https://jobs.tjx.com/global/en/benefits#competitive_benefits",
+          "location": null
+        },
+        {
+          "title": "JOIN TALENT COMMUNITY",
+          "url": "https://jobs.tjx.com/global/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://jobs.tjx.com/global/en/emailpersonalinfo",
+          "location": null
+        },
+        {
+          "title": "facebook",
+          "url": "https://www.facebook.com/TJXCareers/",
+          "location": null
+        },
+        {
+          "title": "twitter",
+          "url": "https://twitter.com/tjxcareers",
+          "location": null
+        },
+        {
+          "title": "instagram",
+          "url": "https://www.instagram.com/tjxcareers/",
+          "location": null
+        },
+        {
+          "title": "Career Areas",
+          "url": "https://jobs.tjx.com/global/career-areas",
+          "location": null
+        },
+        {
+          "title": "Early Careers",
+          "url": "https://jobs.tjx.com/global/earlycareer",
+          "location": null
+        },
+        {
+          "title": "Privacy Statement",
+          "url": "https://pp-cdn.phenompeople.com/CareerConnectResources/prod/TJCOGLOBAL/documents/2025-10-14cTJXnon-USandCaliApplicantStatement-Final-1760627344483.pdf",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T01:29:01.803Z",
+      "note": "23 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Trinity Health (Information Services)",
+      "careers_url": "https://jobs.trinity-health.org",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 22,
+      "jobs": [
+        {
+          "title": "FIND A JOB",
+          "url": "https://jobs.trinity-health.org/search-results",
+          "location": null
+        },
+        {
+          "title": "FIND A LOCATION",
+          "url": "https://jobs.trinity-health.org/our-communities",
+          "location": null
+        },
+        {
+          "title": "NURSING JOBS",
+          "url": "https://jobs.trinity-health.org/nursing-jobs",
+          "location": null
+        },
+        {
+          "title": "WHY TRINITY HEALTH",
+          "url": "https://jobs.trinity-health.org/why-trinity-health",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://jobs.trinity-health.org/jobcart",
+          "location": null
+        },
+        {
+          "title": "Click here to change your Cookie Settings",
+          "url": "https://jobs.trinity-health.org/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Nursing",
+          "url": "https://jobs.trinity-health.org/c/nursing-jobs",
+          "location": null
+        },
+        {
+          "title": "Clinical Support",
+          "url": "https://jobs.trinity-health.org/c/clinical-support-jobs",
+          "location": null
+        },
+        {
+          "title": "Nursing Support",
+          "url": "https://jobs.trinity-health.org/c/nursing-support-jobs",
+          "location": null
+        },
+        {
+          "title": "Non-Clinical Support",
+          "url": "https://jobs.trinity-health.org/c/nonclinical-support-jobs",
+          "location": null
+        },
+        {
+          "title": "Rehabilitative Services",
+          "url": "https://jobs.trinity-health.org/c/rehabilitative-services-jobs",
+          "location": null
+        },
+        {
+          "title": "Pharmacy Services",
+          "url": "https://jobs.trinity-health.org/c/pharmacy-services-jobs",
+          "location": null
+        },
+        {
+          "title": "Finance & Revenue Management",
+          "url": "https://jobs.trinity-health.org/c/finance-revenue-management-jobs",
+          "location": null
+        },
+        {
+          "title": "Social Services",
+          "url": "https://jobs.trinity-health.org/c/social-services-jobs",
+          "location": null
+        },
+        {
+          "title": "Business Administration",
+          "url": "https://jobs.trinity-health.org/c/business-administration-jobs",
+          "location": null
+        },
+        {
+          "title": "Live Your Whole Life",
+          "url": "https://jobs.trinity-health.org/benefits",
+          "location": null
+        },
+        {
+          "title": "Explore Corporate Careers Embrace Your Potential In Corporate Careers",
+          "url": "https://jobs.trinity-health.org/firstchoice/home",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://jobs.trinity-health.org/emailpersonalinfo",
+          "location": null
+        },
+        {
+          "title": "Browse Categories",
+          "url": "https://jobs.trinity-health.org/home#JobCategories",
+          "location": null
+        },
+        {
+          "title": "Billing Jobs",
+          "url": "https://jobs.trinity-health.org/billing-jobs",
+          "location": null
+        },
+        {
+          "title": "How We Hire",
+          "url": "https://jobs.trinity-health.org/how-we-hire",
+          "location": null
+        },
+        {
+          "title": "Site Map",
+          "url": "https://jobs.trinity-health.org/sitemap.xml",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T01:29:09.984Z",
+      "note": "22 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "University of California, Irvine",
+      "careers_url": "https://jobs.uci.edu/careers-home",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "ALREADY WORKING AT UCI? APPLY HERE.",
+          "url": "https://internal.jobs.uci.edu/internal-home/",
+          "location": null
+        },
+        {
+          "title": "OUR ORGANIZATION",
+          "url": "https://jobs.uci.edu/careers-our-organization",
+          "location": null
+        },
+        {
+          "title": "WHY JOIN",
+          "url": "https://jobs.uci.edu/careers-why-join",
+          "location": null
+        },
+        {
+          "title": "Nursing",
+          "url": "https://jobs.uci.edu/careers-nursing",
+          "location": null
+        },
+        {
+          "title": "Temporary Employment",
+          "url": "https://jobs.uci.edu/careers-temporary-services",
+          "location": null
+        },
+        {
+          "title": "CAREER RESOURCES",
+          "url": "https://jobs.uci.edu/careers-resources",
+          "location": null
+        },
+        {
+          "title": "HIRING EVENTS",
+          "url": "https://career.uci.edu/career-fairs/",
+          "location": null
+        },
+        {
+          "title": "Jobs at Other UC’s",
+          "url": "https://jobs.universityofcalifornia.edu/?action=search",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T01:29:18.215Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "University of California, Los Angeles (UCLA)",
+      "careers_url": "https://jobs.ucla.edu",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "Instructions",
+          "url": "https://chr.ucla.edu/career-opportunities/how-to-apply",
+          "location": null
+        },
+        {
+          "title": "Applicant Assistance for Persons with Disabilities",
+          "url": "https://chr.ucla.edu/career-opportunities/request-reasonable-accommodations",
+          "location": null
+        },
+        {
+          "title": "Application Tips",
+          "url": "https://chr.ucla.edu/career-opportunities/application-tips",
+          "location": null
+        },
+        {
+          "title": "Working at UCLA",
+          "url": "https://chr.ucla.edu/career-opportunities/working-at-ucla-total-benefits-and-rewards",
+          "location": null
+        },
+        {
+          "title": "UCLA Health Jobs",
+          "url": "https://www.uclahealthcareers.org/",
+          "location": null
+        },
+        {
+          "title": "UC Systemwide Jobs",
+          "url": "https://jobs.universityofcalifornia.edu/",
+          "location": null
+        },
+        {
+          "title": "View Career Events & Job Fairs",
+          "url": "https://chr.ucla.edu/career-opportunities/career-events-and-job-fairs",
+          "location": null
+        },
+        {
+          "title": "Categories",
+          "url": "https://jobs.ucla.edu/careers-home/categories",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://jobs.ucla.edu/careers-home/locations",
+          "location": null
+        },
+        {
+          "title": "UCLA Conditions of Employment External Link",
+          "url": "https://chr.ucla.edu/career-opportunities/ucla-conditions-employment",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T01:29:26.385Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "University of California Health",
+      "careers_url": "https://jobs.ucop.edu",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "Job search",
+          "url": "https://jobs.ucop.edu/job-search.html",
+          "location": null
+        },
+        {
+          "title": "External Applicant",
+          "url": "https://ucop.careers.universityofcalifornia.edu/",
+          "location": null
+        },
+        {
+          "title": "Internal UCOP Applicant",
+          "url": "https://ucphrprdpub.universityofcalifornia.edu/psc/ucphrprd/EMPLOYEE/HRMS/c/HRS_HRAM_EMP_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_SCHJOB_FL&Action=U&FOCUS=Employee&SiteId=20",
+          "location": null
+        },
+        {
+          "title": "Labor Relations Manager",
+          "url": "https://careerspub.universityofcalifornia.edu/psp/ucop/EMPLOYEE/HRMS/c/HRS_HRAM.HRS_APP_SCHJOB.GBL?Page=HRS_APP_JBPST&Action=U&FOCUS=Applicant&SiteId=19&JobOpeningId=16805&PostingSeq=1",
+          "location": null
+        },
+        {
+          "title": "Retirement Customer Service Rep 1",
+          "url": "https://careerspub.universityofcalifornia.edu/psp/ucop/EMPLOYEE/HRMS/c/HRS_HRAM.HRS_APP_SCHJOB.GBL?Page=HRS_APP_JBPST&Action=U&FOCUS=Applicant&SiteId=19&JobOpeningId=7988&PostingSeq=1",
+          "location": null
+        },
+        {
+          "title": "Temporary Opportunity Program (TOPS)",
+          "url": "https://careerspub.universityofcalifornia.edu/psp/ucop/EMPLOYEE/HRMS/c/HRS_HRAM.HRS_APP_SCHJOB.GBL?Page=HRS_APP_JBPST&Action=U&SiteId=19&FOCUS=Applicant&JobOpeningId=8378&PostingSeq=1",
+          "location": null
+        },
+        {
+          "title": "Explore UCPath Center careers.",
+          "url": "https://www.ucpathjobs.org/",
+          "location": null
+        },
+        {
+          "title": "Explore ITS careers.",
+          "url": "https://careerspub.universityofcalifornia.edu/psp/ucop/EMPLOYEE/HRMS/c/HRS_HRAM.HRS_APP_SCHJOB.GBL?Page=HRS_APP_SCHJOB&Action=U&FOCUS=Applicant&SiteId=19",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T01:29:41.878Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Universal Health Services",
+      "careers_url": "https://jobs.uhs.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "Corporate Locations",
+          "url": "https://jobs.uhs.com/careers/corporate/locations",
+          "location": null
+        },
+        {
+          "title": "Culture",
+          "url": "https://jobs.uhs.com/careers/corporate/culture",
+          "location": null
+        },
+        {
+          "title": "Hospital & Facilities",
+          "url": "https://jobs.uhs.com/careers/corporate/hospitals-facilities",
+          "location": null
+        },
+        {
+          "title": "Nurses",
+          "url": "https://jobs.uhs.com/careers/corporate/nurses",
+          "location": null
+        },
+        {
+          "title": "Search",
+          "url": "https://jobs.uhs.com/careers/corporate/search/map",
+          "location": null
+        },
+        {
+          "title": "Search",
+          "url": "https://jobs.uhs.com/careers/corporate/search/list",
+          "location": null
+        },
+        {
+          "title": "Categories",
+          "url": "https://jobs.uhs.com/careers/categories",
+          "location": null
+        },
+        {
+          "title": "Facility Name",
+          "url": "https://jobs.uhs.com/careers/brands",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://jobs.uhs.com/careers/locations",
+          "location": null
+        },
+        {
+          "title": "Login ❯❯",
+          "url": "https://jobs.uhs.com/careers/candidate-portal/personal-information",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T01:29:49.276Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "University of Utah",
+      "careers_url": "https://jobs.utah.edu/staff-jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Visit Site Homepage",
+          "url": "https://jobs.utah.edu/",
+          "location": null
+        },
+        {
+          "title": "Student Jobs",
+          "url": "https://jobs.utah.edu/student-jobs/",
+          "location": null
+        },
+        {
+          "title": "Job Seeking Resources",
+          "url": "https://jobs.utah.edu/job-seeking-resources/",
+          "location": null
+        },
+        {
+          "title": "Jobs for External Applicants",
+          "url": "https://utah.peopleadmin.com/postings/search",
+          "location": null
+        },
+        {
+          "title": "here",
+          "url": "https://careers-uuhc.icims.com/jobs/intro?mobile=false&width=850&height=500&bga=true&needsRedirect=false&jan1offset=-420&jun1offset=-360",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T01:30:22.282Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "UT Southwestern Medical Center (IR)",
+      "careers_url": "https://jobs.utsouthwestern.edu",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 31,
+      "jobs": [
+        {
+          "title": "Why Work Here",
+          "url": "https://jobs.utsouthwestern.edu/why-work-here/",
+          "location": null
+        },
+        {
+          "title": "Military & Veterans",
+          "url": "https://jobs.utsouthwestern.edu/why-work-here/military-veterans/",
+          "location": null
+        },
+        {
+          "title": "Culture & Values",
+          "url": "https://jobs.utsouthwestern.edu/why-work-here/culture-values/",
+          "location": null
+        },
+        {
+          "title": "Life in Dallas",
+          "url": "https://jobs.utsouthwestern.edu/why-work-here/life-in-dallas/",
+          "location": null
+        },
+        {
+          "title": "Frisco",
+          "url": "https://jobs.utsouthwestern.edu/locations/frisco/",
+          "location": null
+        },
+        {
+          "title": "Texas Behavioral Health Center",
+          "url": "https://jobs.utsouthwestern.edu/locations/texas-behavioral-health-center/",
+          "location": null
+        },
+        {
+          "title": "Adult",
+          "url": "https://jobs.utsouthwestern.edu/home/home-advanced-practice-providers/adult/",
+          "location": null
+        },
+        {
+          "title": "Pediatrics",
+          "url": "https://jobs.utsouthwestern.edu/home/home-advanced-practice-providers/pediatrics/",
+          "location": null
+        },
+        {
+          "title": "Faculty",
+          "url": "https://jobs.utsouthwestern.edu/home/faculty/",
+          "location": null
+        },
+        {
+          "title": "Imaging Services",
+          "url": "https://jobs.utsouthwestern.edu/home/imaging-services/",
+          "location": null
+        },
+        {
+          "title": "Pharmacy",
+          "url": "https://jobs.utsouthwestern.edu/home/pharmacy/",
+          "location": null
+        },
+        {
+          "title": "Postdoctoral Training Program",
+          "url": "https://jobs.utsouthwestern.edu/home/home-research/postdoctoralprogram/",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://jobs.utsouthwestern.edu/benefits/",
+          "location": null
+        },
+        {
+          "title": "Job Search",
+          "url": "https://jobs.utsouthwestern.edu/job-search-results/",
+          "location": null
+        },
+        {
+          "title": "Current Employees",
+          "url": "https://utsw.taleo.net/careersection/1/jobsearch.ftl",
+          "location": null
+        },
+        {
+          "title": "Search Faculty Jobs",
+          "url": "https://jobs.utsouthwestern.edu/job-search-results/?category=Faculty%20and%20Physicians",
+          "location": null
+        },
+        {
+          "title": "Search Nursing Jobs",
+          "url": "https://jobs.utsouthwestern.edu/job-search-results/?category=Nursing",
+          "location": null
+        },
+        {
+          "title": "Search Allied Health Jobs",
+          "url": "https://jobs.utsouthwestern.edu/job-search-results/?category=Allied%20Health",
+          "location": null
+        },
+        {
+          "title": "Search Research Jobs",
+          "url": "https://jobs.utsouthwestern.edu/job-search-results/?category=Research%20%26%20Laboratory",
+          "location": null
+        },
+        {
+          "title": "Search Professional Services Jobs",
+          "url": "https://jobs.utsouthwestern.edu/job-search-results/?category=Professional%20%26%20Executive",
+          "location": null
+        },
+        {
+          "title": "Search Support Services jobs",
+          "url": "https://jobs.utsouthwestern.edu/job-search-results/?category=Skilled%20Trade%2FFacilities%20Mgmt.",
+          "location": null
+        },
+        {
+          "title": "Search Leadership Jobs",
+          "url": "https://jobs.utsouthwestern.edu/job-search-results/?keyword=sterile%20processing&category=Professional%20%26%20Executive",
+          "location": null
+        },
+        {
+          "title": "Radiologic/X-Ray Technologist, Outpatient, 10K Bonus",
+          "url": "https://jobs.utsouthwestern.edu/job/24317071/radiologic-x-ray-technologist-outpatient-10k-bonus/",
+          "location": null
+        },
+        {
+          "title": "Regulatory Analyst, IACUC",
+          "url": "https://jobs.utsouthwestern.edu/job/24305945/regulatory-analyst-iacuc/",
+          "location": null
+        },
+        {
+          "title": "Research Technician II, Internal Medicine",
+          "url": "https://jobs.utsouthwestern.edu/job/24315276/research-technician-ii-internal-medicine/",
+          "location": null
+        },
+        {
+          "title": "Sr Administrative Assistant II, PD Hematology and Oncology",
+          "url": "https://jobs.utsouthwestern.edu/job/24305935/sr-administrative-assistant-ii-pd-hematology-and-oncology/",
+          "location": null
+        },
+        {
+          "title": "(Opens in a new window)",
+          "url": "https://www.facebook.com/UTSWjobs",
+          "location": null
+        },
+        {
+          "title": "twitter open in new window",
+          "url": "https://twitter.com/UTSWCareers",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://jobs.utsouthwestern.edu/locations/",
+          "location": null
+        },
+        {
+          "title": "Sitemap",
+          "url": "https://jobs.utsouthwestern.edu/sitemap/",
+          "location": null
+        },
+        {
+          "title": "Residencies & Fellowships",
+          "url": "https://jobs.utsouthwestern.edu/nursing-residency/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T01:30:37.241Z",
+      "note": "31 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Northern Virginia Community College",
+      "careers_url": "https://jobs.vccs.edu/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 9,
+      "jobs": [
+        {
+          "title": "Search Jobs",
+          "url": "https://jobs.vccs.edu/postings/search",
+          "location": null
+        },
+        {
+          "title": "Danville Community College",
+          "url": "https://danville.edu/careers-dcc",
+          "location": null
+        },
+        {
+          "title": "Patrick & Henry Community College",
+          "url": "https://jobs.vccs.edu/postings/search?query=&query_organizational_tier_2_id%5B%5D=6188&commit=Search",
+          "location": null
+        },
+        {
+          "title": "Paul D. Camp Community College",
+          "url": "https://www.pdc.edu/about/human-resources/jobs-at-camp/",
+          "location": null
+        },
+        {
+          "title": "Rappahannock Community College",
+          "url": "https://www.rappahannock.edu/jobs/index.html",
+          "location": null
+        },
+        {
+          "title": "Virginia Highlands Community College",
+          "url": "https://www.vhcc.edu/faculty-staff/human-resources/positions-currently-available",
+          "location": null
+        },
+        {
+          "title": "Virginia Western Community College",
+          "url": "https://www.virginiawestern.edu/human-resources/career-openings/",
+          "location": null
+        },
+        {
+          "title": "Employee LogIn to Apply",
+          "url": "https://jobs.vccs.edu/employee_sso",
+          "location": null
+        },
+        {
+          "title": "\"Your Applications\"",
+          "url": "https://jobs.vccs.edu/job_applications",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T01:30:45.166Z",
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Vistar",
+      "careers_url": "https://jobs.vistar.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-15T01:30:52.577Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Volkswagen Group of America",
+      "careers_url": "https://jobs.volkswagen-group.com/content/Brands-and-Legal-Entities/?locale=en_GB",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-15T01:30:59.704Z",
+      "note": "page load timed out (page.goto: Timeout 20000ms exceeded.)"
+    },
+    {
+      "company": "Walgreens Boots Alliance (Tech)",
+      "careers_url": "https://jobs.walgreens.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "Walgreens Applicants",
+          "url": "https://sjobs.brassring.com/TGnewUI/Search/Home/Home?partnerid=26336&siteid=5014#home",
+          "location": null
+        },
+        {
+          "title": "Duane Reade Applicants",
+          "url": "https://sjobs.brassring.com/TGnewUI/Search/Home/Home?partnerid=26336&siteid=5019#home",
+          "location": null
+        },
+        {
+          "title": "All Career Areas",
+          "url": "https://jobs.walgreens.com/career-areas",
+          "location": null
+        },
+        {
+          "title": "Career Development",
+          "url": "https://jobs.walgreens.com/career-development",
+          "location": null
+        },
+        {
+          "title": "Pharmacy Intern",
+          "url": "https://jobs.walgreens.com/en/job/des-moines/pharmacy-intern/1242/99400267424",
+          "location": null
+        },
+        {
+          "title": "Emerging Store Manager",
+          "url": "https://jobs.walgreens.com/en/job/des-moines/emerging-store-manager/1242/98888779264",
+          "location": null
+        },
+        {
+          "title": "Pharmacy Operations Manager",
+          "url": "https://jobs.walgreens.com/en/job/des-moines/pharmacy-operations-manager/1242/97884371376",
+          "location": null
+        },
+        {
+          "title": "View all jobs",
+          "url": "https://jobs.walgreens.com/search-jobs",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T01:31:20.753Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}
