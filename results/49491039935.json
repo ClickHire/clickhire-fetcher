@@ -1,0 +1,1167 @@
+{
+  "summary": {
+    "run_id": "49491039935",
+    "run_at": "2026-12-15T07:50:55.109Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 23,
+    "needs_review": 2,
+    "failed": 0,
+    "raw_found": 171,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1988
+  },
+  "results": [
+    {
+      "company": "Wegmans",
+      "careers_url": "https://jobs.wegmans.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 20,
+      "jobs": [
+        {
+          "title": "0 Saved Jobs",
+          "url": "https://jobs.wegmans.com/en/saved-jobs",
+          "location": null
+        },
+        {
+          "title": "My Account",
+          "url": "https://wegmans.wd1.myworkdayjobs.com/en-US/Wegmans",
+          "location": null
+        },
+        {
+          "title": "Part-Time Opportunities",
+          "url": "https://jobs.wegmans.com/en/Part-Time-Jobs2",
+          "location": null
+        },
+        {
+          "title": "Job Seeker Resources",
+          "url": "https://jobs.wegmans.com/en/job-seeker-resources",
+          "location": null
+        },
+        {
+          "title": "View All Jobs",
+          "url": "https://jobs.wegmans.com/search-jobs",
+          "location": null
+        },
+        {
+          "title": "Part-Time Opportunities",
+          "url": "https://jobs.wegmans.com/part-time-jobs/",
+          "location": null
+        },
+        {
+          "title": "Culinary",
+          "url": "https://jobs.wegmans.com/culinary-jobs/",
+          "location": null
+        },
+        {
+          "title": "Food Manufacturing",
+          "url": "https://jobs.wegmans.com/food-manufacturing-jobs/",
+          "location": null
+        },
+        {
+          "title": "Distribution",
+          "url": "https://jobs.wegmans.com/distribution-jobs/",
+          "location": null
+        },
+        {
+          "title": "Store Operations",
+          "url": "https://jobs.wegmans.com/store-operations-jobs/",
+          "location": null
+        },
+        {
+          "title": "Asset Protection",
+          "url": "https://jobs.wegmans.com/asset-protection-jobs/",
+          "location": null
+        },
+        {
+          "title": "Corporate",
+          "url": "https://jobs.wegmans.com/corporate-jobs/",
+          "location": null
+        },
+        {
+          "title": "Food Service Worker",
+          "url": "https://jobs.wegmans.com/en/job/mechanicsburg/food-service-worker/1839/104618795024",
+          "location": null
+        },
+        {
+          "title": "Dairy Stocker",
+          "url": "https://jobs.wegmans.com/en/job/collegeville/dairy-stocker/1839/104529679488",
+          "location": null
+        },
+        {
+          "title": "Dishwasher",
+          "url": "https://jobs.wegmans.com/en/job/mechanicsburg/dishwasher/1839/104618787312",
+          "location": null
+        },
+        {
+          "title": "here",
+          "url": "https://jobs.wegmans.com/en/RecruitmentFraud",
+          "location": null
+        },
+        {
+          "title": "Job Search",
+          "url": "https://jobs.wegmans.com/search-jobs/",
+          "location": null
+        },
+        {
+          "title": "Saved Jobs",
+          "url": "https://jobs.wegmans.com/saved-jobs/",
+          "location": null
+        },
+        {
+          "title": "Visit us Instagram",
+          "url": "https://www.instagram.com/wegmanscareers/",
+          "location": null
+        },
+        {
+          "title": "Visit us on Facebook",
+          "url": "https://www.facebook.com/wegmanscareers/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T07:47:13.711Z",
+      "note": "20 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Western Digital",
+      "careers_url": "https://jobs.westerndigital.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 9,
+      "jobs": [
+        {
+          "title": "Meet WD",
+          "url": "https://www.westerndigital.com/careers/meet-western-digital",
+          "location": null
+        },
+        {
+          "title": "Students & Grads",
+          "url": "https://www.westerndigital.com/careers/students-and-grads",
+          "location": null
+        },
+        {
+          "title": "Total Rewards",
+          "url": "https://www.westerndigital.com/careers/total-rewards",
+          "location": null
+        },
+        {
+          "title": "Salute to Service",
+          "url": "https://www.westerndigital.com/careers/salute-to-service",
+          "location": null
+        },
+        {
+          "title": "Explore Open Roles",
+          "url": "https://careers.smartrecruiters.com/WesternDigital",
+          "location": null
+        },
+        {
+          "title": "Professional Talent Community",
+          "url": "https://join.smartrecruiters.com/WesternDigital/e0f2e65f-7b19-4cd5-b1dd-9b677ec5b7ef-global-professional-talent-community-career-site",
+          "location": null
+        },
+        {
+          "title": "click here",
+          "url": "https://jobs.westerndigital.com/applicant-policies-and-disclaimers",
+          "location": null
+        },
+        {
+          "title": "jobs.accomodations@wdc.com",
+          "url": "mailto:jobs.accommodations@wdc.com",
+          "location": null
+        },
+        {
+          "title": "Diversity & Inclusion",
+          "url": "https://www.westerndigital.com/careers/applicant-policies-and-disclaimers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T07:47:23.703Z",
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Worldwide Flight Services",
+      "careers_url": "https://jobs.wfs.aero",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Administrative",
+          "url": "https://jobs.wfs.aero/go/Administrative-Jobs/8923000/",
+          "location": null
+        },
+        {
+          "title": "View All Jobs",
+          "url": "https://jobs.wfs.aero/viewalljobs/",
+          "location": null
+        },
+        {
+          "title": "Top Jobs",
+          "url": "https://jobs.wfs.aero/topjobs/",
+          "location": null
+        },
+        {
+          "title": "View All Jobs",
+          "url": "https://jobs.wfs.aero/search/",
+          "location": null
+        },
+        {
+          "title": "Visit our Facebook page",
+          "url": "https://www.facebook.com/wfscareer",
+          "location": null
+        },
+        {
+          "title": "Follow us on X",
+          "url": "https://twitter.com/WFSCareer",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T07:47:31.772Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "University of Wisconsin-Madison",
+      "careers_url": "https://jobs.wisc.edu/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 12,
+      "jobs": [
+        {
+          "title": "Browse All Jobs",
+          "url": "https://jobs.wisc.edu/jobs/search",
+          "location": null
+        },
+        {
+          "title": "Job Alerts",
+          "url": "https://jobs.wisc.edu/job-alerts",
+          "location": null
+        },
+        {
+          "title": "Applicant Resources Hub",
+          "url": "https://jobs.wisc.edu/applicant-resource-hub-1",
+          "location": null
+        },
+        {
+          "title": "Faculty Jobs",
+          "url": "https://jobs.wisc.edu/jobs/search?category=Faculty",
+          "location": null
+        },
+        {
+          "title": "Postdoc and Research Interns",
+          "url": "https://hr.wisc.edu/postdoc-and-research-intern-vacancies/",
+          "location": null
+        },
+        {
+          "title": "Student Jobs",
+          "url": "https://studentjobs.hr.wisc.edu/en-us/listing/",
+          "location": null
+        },
+        {
+          "title": "Blue Collar Multi-Shift",
+          "url": "https://jobs.wisc.edu/bcms",
+          "location": null
+        },
+        {
+          "title": "Wisconsin RISE Initiative",
+          "url": "https://jobs.wisc.edu/wisconsin-rise-initiative",
+          "location": null
+        },
+        {
+          "title": "Health and Wellness",
+          "url": "https://jobs.wisc.edu/health-and-wellness",
+          "location": null
+        },
+        {
+          "title": "Work With Bucky",
+          "url": "https://jobs.wisc.edu/workwithbucky",
+          "location": null
+        },
+        {
+          "title": "facebook icon",
+          "url": "https://facebook.com/JobsAtUW/",
+          "location": null
+        },
+        {
+          "title": "twitter icon",
+          "url": "https://twitter.com/JobsAtUW",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T07:47:43.679Z",
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Prestage Farms",
+      "careers_url": "https://jobs.workable.com/company/hsvq3PevJeQM9RuuB7WmXh/jobs-at-prestage",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Need Help?",
+          "url": "https://jobseekers.workable.com/hc/en-us/categories/360002069553-Your-Application-Profile",
+          "location": null
+        },
+        {
+          "title": "Production Team Member (Knife Jobs) at Prestage",
+          "url": "https://jobs.workable.com/view/tDScPsDtDqvhJShdN4U8ig/production-team-member-(knife-jobs)-in-eagle-grove-at-prestage",
+          "location": null
+        },
+        {
+          "title": "2 Truck Driver Positions - Feed Delivery at Prestage",
+          "url": "https://jobs.workable.com/view/rXbXj4JxxvCEGScU3Hfypk/2-truck-driver-positions---feed-delivery-in-cassatt-at-prestage",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T07:47:51.102Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Yale New Haven Health",
+      "careers_url": "https://jobs.ynhhs.org",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 13,
+      "jobs": [
+        {
+          "title": "YNHHS Building Systems Engineer Program Manager",
+          "url": "https://jobs.ynhhs.org/jobs/88555?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Night Respiratory Therapist Every 3rd Weekend $20k Sign on bonus",
+          "url": "https://jobs.ynhhs.org/jobs/94520?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "RN New Grad Residency- 2026-Neuroscience & Epilepsy",
+          "url": "https://jobs.ynhhs.org/jobs/83174?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "SRC Environmental Aide - Part time/Evenings",
+          "url": "https://jobs.ynhhs.org/jobs/93778?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "SRC Environmental Aide - Part time/Days",
+          "url": "https://jobs.ynhhs.org/jobs/93695?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "SRC Environmental Aide - Part time/Days",
+          "url": "https://jobs.ynhhs.org/jobs/93771?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Per Diem Patient Access Apprentice",
+          "url": "https://jobs.ynhhs.org/jobs/94866?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Operating Room Associate",
+          "url": "https://jobs.ynhhs.org/jobs/94844?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "SRC O.R Assistant I",
+          "url": "https://jobs.ynhhs.org/jobs/94861?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "ANESTHESIA TECH",
+          "url": "https://jobs.ynhhs.org/jobs/94857?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Bedside Patient Meal Ordering Ambassador",
+          "url": "https://jobs.ynhhs.org/jobs/94842?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Bedside Patient Meal Ordering Ambassador",
+          "url": "https://jobs.ynhhs.org/jobs/94814?lang=en-us",
+          "location": null
+        },
+        {
+          "title": "Patient Support Service Assistant",
+          "url": "https://jobs.ynhhs.org/jobs/94836?lang=en-us",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T07:48:00.032Z",
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Yoh (A Day & Zimmermann Company)",
+      "careers_url": "https://jobs.yoh.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 41,
+      "jobs": [
+        {
+          "title": "| Search Jobs",
+          "url": "http://jobs.yoh.com/",
+          "location": null
+        },
+        {
+          "title": "Identity & Access Engineer",
+          "url": "https://jobs.yoh.com/job-details/identity-access-engineer-in-information-technology-jobs-1758112",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.yoh.com/job-application?jobID=efc35658-c422-4f6b-a7a4-1059c2df49c2",
+          "location": null
+        },
+        {
+          "title": "Payroll Compliance Analyst",
+          "url": "https://jobs.yoh.com/job-details/payroll-compliance-analyst-in-adminhraccountingfinance-jobs-1833140",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.yoh.com/job-application?jobID=0633d48e-61fe-42eb-95be-9f0b859f4083",
+          "location": null
+        },
+        {
+          "title": "Cisco Webex AV Collaboration Specialist",
+          "url": "https://jobs.yoh.com/job-details/cisco-webex-av-collaboration-specialist-in-information-technology-jobs-1833129",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.yoh.com/job-application?jobID=5d8b1f2e-9fda-4bc2-af0d-2fbd1b3a973e",
+          "location": null
+        },
+        {
+          "title": "Citrix Webex AV Collaboration Specialist",
+          "url": "https://jobs.yoh.com/job-details/citrix-webex-av-collaboration-specialist-in-information-technology-jobs-1833118",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.yoh.com/job-application?jobID=17f571be-230e-418c-9deb-2e9a131594a5",
+          "location": null
+        },
+        {
+          "title": "Construction Manager",
+          "url": "https://jobs.yoh.com/job-details/construction-manager-in-life-science-jobs-1832997",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.yoh.com/job-application?jobID=fb63d2ff-57be-426d-acfd-62efabcc1975",
+          "location": null
+        },
+        {
+          "title": "Advanced Semiconductor Mechanical Engineer",
+          "url": "https://jobs.yoh.com/job-details/advanced-semiconductor-mechanical-engineer-in-manufacturing-production-jobs-1832993",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.yoh.com/job-application?jobID=ba1fa517-125d-4dd4-bbba-310bda5aee3e",
+          "location": null
+        },
+        {
+          "title": "Semiconductor Manufacturing Technician-Gloucester,MA",
+          "url": "https://jobs.yoh.com/job-details/semiconductor-manufacturing-technician-gloucesterma-in-manufacturing-production-jobs-1832992",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.yoh.com/job-application?jobID=0e712b9c-85f4-448f-b157-1191b26b0901",
+          "location": null
+        },
+        {
+          "title": "Material Handlers",
+          "url": "https://jobs.yoh.com/job-details/material-handlers-in-manufacturing-production-jobs-1832983",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.yoh.com/job-application?jobID=6c677fd1-22f6-4bdf-aab8-a13cded2b0f9",
+          "location": null
+        },
+        {
+          "title": "Semiconductor Engineering Technician-Gloucester, MA",
+          "url": "https://jobs.yoh.com/job-details/semiconductor-engineering-technician-gloucester-ma-in-manufacturing-production-jobs-1832982",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.yoh.com/job-application?jobID=12a57b74-0bea-4f93-8a3e-85ebbcb60277",
+          "location": null
+        },
+        {
+          "title": "Semiconductor Manufacturing Technician-sign on bonus",
+          "url": "https://jobs.yoh.com/job-details/semiconductor-manufacturing-technician-sign-on-bonus-in-manufacturing-production-jobs-1832979",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.yoh.com/job-application?jobID=e99fab47-2b40-4bba-a048-e0b9583c897d",
+          "location": null
+        },
+        {
+          "title": "Semiconductor Engineering Technician-sign on bonus",
+          "url": "https://jobs.yoh.com/job-details/semiconductor-engineering-technician-sign-on-bonus-in-manufacturing-production-jobs-1832972",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.yoh.com/job-application?jobID=5d7e9ceb-4e85-4822-b8a9-2ec4f414838c",
+          "location": null
+        },
+        {
+          "title": "Principal Physical Design Engineer",
+          "url": "https://jobs.yoh.com/job-details/principal-physical-design-engineer-in-engineering-jobs-1832888",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.yoh.com/job-application?jobID=49825078-f679-4159-9dc5-147a9051d71f",
+          "location": null
+        },
+        {
+          "title": "High Voltage Systems Integration Engineer",
+          "url": "https://jobs.yoh.com/job-details/high-voltage-systems-integration-engineer-in-engineering-jobs-1832854",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.yoh.com/job-application?jobID=199b9c28-1ae9-4d39-a1ae-4965eb6ef622",
+          "location": null
+        },
+        {
+          "title": "Test Automation Engineer – In-Vehicle-Infotainment",
+          "url": "https://jobs.yoh.com/job-details/test-automation-engineer-%E2%80%93-in-vehicle-infotainment-in-engineering-jobs-1832804",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.yoh.com/job-application?jobID=a8c7c7d9-f64c-4e12-8d26-1546d5c331df",
+          "location": null
+        },
+        {
+          "title": "Manufacturing Technician/Electro Mechanical Assembler for Newburyport, MA",
+          "url": "https://jobs.yoh.com/job-details/manufacturing-technicianelectro-mechanical-assembler-for-newburyport-ma-in-manufacturing-production-jobs-1807067",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.yoh.com/job-application?jobID=ca952a67-5b41-4c9f-b682-43fa357b67a0",
+          "location": null
+        },
+        {
+          "title": "Engineering Test Technician (DAY SHIFT)",
+          "url": "https://jobs.yoh.com/job-details/engineering-test-technician-day-shift-in-engineering-jobs-1832759",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.yoh.com/job-application?jobID=6ac6de3e-4d3b-49be-a88d-37bdf00c0d29",
+          "location": null
+        },
+        {
+          "title": "Analytical Scientist (OSD)",
+          "url": "https://jobs.yoh.com/job-details/analytical-scientist-osd-in-life-science-jobs-1817313",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.yoh.com/job-application?jobID=a78f67ad-49eb-48f3-b7b0-0a717b1566ae",
+          "location": null
+        },
+        {
+          "title": "Analytical Scientist (Stability/HPLC)",
+          "url": "https://jobs.yoh.com/job-details/analytical-scientist-stabilityhplc-in-life-science-jobs-1818753",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.yoh.com/job-application?jobID=394e91f8-d50e-4515-927f-7ff9b604befb",
+          "location": null
+        },
+        {
+          "title": "Analytical Scientist (OSD)",
+          "url": "https://jobs.yoh.com/job-details/analytical-scientist-osd-in-life-science-jobs-1810715",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.yoh.com/job-application?jobID=d226bdb8-a6fc-4167-ace1-d297f5ecfef8",
+          "location": null
+        },
+        {
+          "title": "Administrative Support Specialist- Excel & Data Entry",
+          "url": "https://jobs.yoh.com/job-details/administrative-support-specialist-excel-data-entry-in-administration-office-support-jobs-1832637",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.yoh.com/job-application?jobID=117208e2-0802-4a06-8299-4245fee72e7a",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T07:48:09.074Z",
+      "note": "41 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Yum! Brands (Byte by Yum! Tech)",
+      "careers_url": "https://jobs.yum.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-15T07:48:20.788Z",
+      "note": "bot-guard: block wording found on page"
+    },
+    {
+      "company": "Zendesk",
+      "careers_url": "https://jobs.zendesk.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 13,
+      "jobs": [
+        {
+          "title": "See open roles",
+          "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk",
+          "location": null
+        },
+        {
+          "title": "Explore careers",
+          "url": "https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk",
+          "location": null
+        },
+        {
+          "title": "Explore careers",
+          "url": "https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk/?jobFamilyGroup=7ed80e27b9951001b0c724f848aa0000&jobFamilyGroup=5c7e2781e58b013cfae0600047618a63",
+          "location": null
+        },
+        {
+          "title": "Explore careers",
+          "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk?jobFamilyGroup=1815d3ad6904104bcf0cc573687a6a3f&jobFamilyGroup=5c7e2781e58b01ba2956560047618763&jobFamilyGroup=1815d3ad6904104bcf0ccab4cf7a6a43&jobFamilyGroup=5c7e2781e58b012bcadb650047618c63&jobFamilyGroup=abec733f3be101c000cd32241801cd5d&workerSubType=1815d3ad6904104ae6ca2ddb0e45d401&workerSubType=1815d3ad6904104ae6ca32b61278d403",
+          "location": null
+        },
+        {
+          "title": "Explore careers",
+          "url": "https://zendesk.wd1.myworkdayjobs.com/en-US/zendesk/?jobFamilyGroup=abec733f3be101a80d7ef31c1801c55d&jobFamilyGroup=7ed80e27b9951001b0a1cb93d15b0000&jobFamilyGroup=1815d3ad6904104bcf0cc0ab3f006a3b&jobFamilyGroup=e6d626275d3101267029eaf81701cf5a",
+          "location": null
+        },
+        {
+          "title": "Explore careers",
+          "url": "https://www.linkedin.com/jobs/search/?currentJobId=4411198685&f_C=418095&f_E=2&geoId=92000000&origin=JOB_SEARCH_PAGE_JOB_FILTER",
+          "location": null
+        },
+        {
+          "title": "Join Talent Community",
+          "url": "https://www.gem.com/form?formID=5b3ad766-4b4a-4153-ab26-6cc62a765744",
+          "location": null
+        },
+        {
+          "title": "View roles in Austin",
+          "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk?locations=d65f6db4409e1001f8eaa553f78f0000",
+          "location": null
+        },
+        {
+          "title": "View roles in Pune",
+          "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk?locations=2d0cca3c2fb81001f81d53b68aaf0000",
+          "location": null
+        },
+        {
+          "title": "View roles in Poland",
+          "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk?locationCountry=131d5ac7e3ee4d7b962bdc96e498e412",
+          "location": null
+        },
+        {
+          "title": "View roles in San Francisco",
+          "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk?locations=19c912aa3a0601d226e599ecbf01d220",
+          "location": null
+        },
+        {
+          "title": "View roles in Singapore",
+          "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk?locationCountry=80938777cac5440fab50d729f9634969",
+          "location": null
+        },
+        {
+          "title": "View roles in Lisbon",
+          "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk?locations=d6b22d59ebc21001b511682fdeb60000",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T07:48:26.965Z",
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "AgileEngine",
+      "careers_url": "https://join.agileengine.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Open Positions Explore exciting opportunities to advance your tech career",
+          "url": "https://join.agileengine.com/open-positions/",
+          "location": null
+        },
+        {
+          "title": "Senior Data Analyst",
+          "url": "https://join.agileengine.com/open-positions/senior-data-analyst-indeed-id102546/",
+          "location": null
+        },
+        {
+          "title": "Database Administrator",
+          "url": "https://join.agileengine.com/open-positions/database-administrator-indeed-id99042/",
+          "location": null
+        },
+        {
+          "title": "Backend Developer",
+          "url": "https://join.agileengine.com/open-positions/backend-developer-indeed-id89121/",
+          "location": null
+        },
+        {
+          "title": "Lead Artificial Intelligence Engineer",
+          "url": "https://join.agileengine.com/open-positions/lead-artificial-intelligence-engineer-morgan-stanley-id87377/",
+          "location": null
+        },
+        {
+          "title": "Discover more positions",
+          "url": "https://join.agileengine.com/open-positions",
+          "location": null
+        },
+        {
+          "title": "Get alerts",
+          "url": "https://launchpod.agileengine.com/position-subscription",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T07:48:34.187Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Callbox",
+      "careers_url": "https://join.callboxinc.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-15T07:48:42.649Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "JFrog",
+      "careers_url": "https://join.jfrog.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-15T07:48:50.810Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "ByteDance",
+      "careers_url": "https://joinbytedance.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 9,
+      "jobs": [
+        {
+          "title": "Early Careers at ByteDance",
+          "url": "https://joinbytedance.com/earlycareers",
+          "location": null
+        },
+        {
+          "title": "Americas",
+          "url": "https://joinbytedance.com/earlycareers/ams",
+          "location": null
+        },
+        {
+          "title": "Asia Pacific",
+          "url": "https://joinbytedance.com/earlycareers/apac",
+          "location": null
+        },
+        {
+          "title": "Europe, the UK and the Middle East",
+          "url": "https://joinbytedance.com/earlycareers/emea",
+          "location": null
+        },
+        {
+          "title": "Global Frontier Tech Recruitment Program",
+          "url": "https://joinbytedance.com/earlycareers/frontiertechprogram",
+          "location": null
+        },
+        {
+          "title": "PhD Opportunities",
+          "url": "https://joinbytedance.com/earlycareers/phd",
+          "location": null
+        },
+        {
+          "title": "FAQs",
+          "url": "https://joinbytedance.com/earlycareers/faq",
+          "location": null
+        },
+        {
+          "title": "Cookie Policy",
+          "url": "https://sf16-sg.tiktokcdn.com/obj/eden-sg/shayvw_ezah/ljhwZthlaukjlkulzlp/ByteDance%20Careers%20Web%20Cookies%20Policy.pdf",
+          "location": null
+        },
+        {
+          "title": "Careers in China",
+          "url": "https://jobs.bytedance.com/experienced",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T07:48:58.007Z",
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Handshake",
+      "careers_url": "https://joinhandshake.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Career centers",
+          "url": "https://joinhandshake.com/career-centers/",
+          "location": null
+        },
+        {
+          "title": "Marketing toolkit",
+          "url": "https://joinhandshake.com/career-centers/marketing-toolkit/",
+          "location": null
+        },
+        {
+          "title": "Request demo",
+          "url": "https://joinhandshake.com/career-centers/contact/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T07:49:06.974Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Noon",
+      "careers_url": "https://joinnoon.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-15T07:49:22.234Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "JPMorganChase (Technology)",
+      "careers_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 11,
+      "jobs": [
+        {
+          "title": "Equal Opportunities",
+          "url": "https://careers.jpmorgan.com/us/en/equal-opportunities",
+          "location": null
+        },
+        {
+          "title": "Recruitment Scams Warning",
+          "url": "https://careers.jpmorgan.com/us/en/recruitment-scams-warning",
+          "location": null
+        },
+        {
+          "title": "Careers at Chase",
+          "url": "https://www.careersatchase.com/content/index",
+          "location": null
+        },
+        {
+          "title": "Careers in the Philippines",
+          "url": "https://careers.jpmorgan.com/global/en/about-us/locations/manila",
+          "location": null
+        },
+        {
+          "title": "GLOBAL",
+          "url": "https://careers.jpmorgan.com/",
+          "location": null
+        },
+        {
+          "title": "日本語",
+          "url": "https://careers.jpmorgan.com/jp/ja/home",
+          "location": null
+        },
+        {
+          "title": "Students",
+          "url": "https://careers.jpmorgan.com/us/en/students/programs",
+          "location": null
+        },
+        {
+          "title": "How we hire",
+          "url": "https://www.jpmorganchase.com/careers/how-we-hire",
+          "location": null
+        },
+        {
+          "title": "Work with us",
+          "url": "https://www.jpmorganchase.com/careers/work-with-us",
+          "location": null
+        },
+        {
+          "title": "Grow with us",
+          "url": "https://www.jpmorganchase.com/careers/grow-with-us",
+          "location": null
+        },
+        {
+          "title": "I am an employee",
+          "url": "https://jpmc.fa.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_SEARCH_RESP",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T07:49:31.360Z",
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Juvenile Justice Center of Philadelphia",
+      "careers_url": "https://juvenilejustice.org/employment",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-15T07:49:39.342Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Kalitta Air",
+      "careers_url": "https://kalittaair.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Apply Now",
+          "url": "https://www.airlineapps.com/jobs/details.aspx?emp=Kalitta-Air&job=First-Officer",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?ccId=19000101_000001&cid=17b87f3e-11d6-434a-b3df-0d83d72f832b&lang=en_US&selectedMenuKey=CareerCenter&type=MP",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?ccId=19000101_000001&cid=17b87f3e-11d6-434a-b3df-0d83d72f832b&lang=en_US&type=MP&jobId=537391",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T07:49:44.664Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Koch Foods",
+      "careers_url": "https://kochfoods.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Search Available PositionsClick Here",
+          "url": "https://myjobs.adp.com/kochfoods",
+          "location": null
+        },
+        {
+          "title": "jobs@kochfoods.com",
+          "url": "mailto:jobs@kochfoods.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T07:49:51.890Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Konecranes",
+      "careers_url": "https://konecranes.careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Crane Service Technician",
+          "url": "https://konecranes.careers/job/crane-service-technician-in-aylesford-united-kingdom-jid-3662",
+          "location": null
+        },
+        {
+          "title": "Scheduler",
+          "url": "https://konecranes.careers/job/scheduler-in-aylesford-united-kingdom-jid-3661",
+          "location": null
+        },
+        {
+          "title": "Industrial Technician - Evansville, IN",
+          "url": "https://konecranes.careers/job/industrial-technician-evansville-in-in-evansville-in-united-states-jid-3358",
+          "location": null
+        },
+        {
+          "title": "More information about your privacy, opens in a new tab",
+          "url": "https://konecranes.careers/data-protection-cookie-statement",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T07:49:59.946Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "King & Prince Seafood",
+      "careers_url": "https://kpseafood.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "View Career Opportunities",
+          "url": "https://recruiting.paylocity.com/recruiting/jobs/All/74f91e59-91f8-4374-96d1-1f7751e59247/King-Prince-Seafood-Corp",
+          "location": null
+        },
+        {
+          "title": "Privacy Notice",
+          "url": "https://kpseafood.com/job-applicant-privacy-policy-notice-of-collection/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T07:50:09.398Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Keller Williams",
+      "careers_url": "https://kwri.kw.com/why-kw/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "View Open Positions",
+          "url": "https://myjobs.adp.com/kellerwilliamscareers/cx?__tx_annotation=false&c=2187407&d=KWMyJobs&sor=adprm",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T07:50:25.811Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Labelbox",
+      "careers_url": "https://labelbox.com/company/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Apply now",
+          "url": "https://job-boards.greenhouse.io/labelbox/jobs/5301037007",
+          "location": null
+        },
+        {
+          "title": "Apply now",
+          "url": "https://job-boards.greenhouse.io/labelbox/jobs/5294769007",
+          "location": null
+        },
+        {
+          "title": "Apply now",
+          "url": "https://job-boards.greenhouse.io/labelbox/jobs/5158989007",
+          "location": null
+        },
+        {
+          "title": "Apply now",
+          "url": "https://job-boards.greenhouse.io/labelbox/jobs/5101187007",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T07:50:33.893Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Los Angeles Community College District",
+      "careers_url": "https://laccd.csod.com/ats/careersite/search.aspx?site=6&c=laccd",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Create a Profile",
+          "url": "https://laccd.csod.com/ats/careersite/createprofile.aspx?returnurl=%2fats%2fcareersite%2fsearch.aspx%3fsite%3d6%26c%3dlaccd",
+          "location": null
+        },
+        {
+          "title": "Yes",
+          "url": "javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(\"ctl00$careerSiteHeader$dlgChangeLanguage$btnConfirmChangeLanguage\", \"\", true, \"\", \"\", false, true))",
+          "location": null
+        },
+        {
+          "title": "click here",
+          "url": "https://laccd.csod.com/ats/careersite/createprofile.aspx?returnurl=%2fats%2fcareersite%2fsearch.aspx%3fsite%3d1%26c%3dlaccd",
+          "location": null
+        },
+        {
+          "title": "Create",
+          "url": "javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(\"ctl00$siteContent$widgetLayout$rptWidgets$ctl02$widgetContainer$ctl00$ucJobAlertPopup$dlgMain$btnSubmit\", \"\", true, \"JobAlertValidation_ctl00_siteContent_widgetLayout_rptWidgets_ctl02_widgetContainer_ctl00_ucJobAlertPopup\", \"\", false, true))",
+          "location": null
+        },
+        {
+          "title": "academicjobs@email.laccd.edu",
+          "url": "mailto:academicjobs@email.laccd.edu",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T07:50:41.007Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Lucid Motors (Software & IT)",
+      "careers_url": "https://lucidmotors.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Life at Lucid",
+          "url": "https://lucidmotors.com/careers/life-at-lucid",
+          "location": null
+        },
+        {
+          "title": "Early Talent",
+          "url": "https://lucidmotors.com/careers/early-talent",
+          "location": null
+        },
+        {
+          "title": "Open Roles",
+          "url": "https://lucidmotors.com/careers/search",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T07:50:48.205Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}

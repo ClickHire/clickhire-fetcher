@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 596,
-    "needs_review": 64,
+    "done": 619,
+    "needs_review": 66,
     "failed": 2
   },
-  "last_run_id": "49438239431",
-  "run_count": 24,
+  "last_run_id": "49491039935",
+  "run_count": 25,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -4640,8 +4640,183 @@
       "fetched_at": "2026-12-15T01:31:20.753Z",
       "jobs_found": 8,
       "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Wegmans": {
+      "status": "done",
+      "run_id": "49491039935",
+      "fetched_at": "2026-12-15T07:47:13.711Z",
+      "jobs_found": 20,
+      "note": "20 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Western Digital": {
+      "status": "done",
+      "run_id": "49491039935",
+      "fetched_at": "2026-12-15T07:47:23.703Z",
+      "jobs_found": 9,
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Worldwide Flight Services": {
+      "status": "done",
+      "run_id": "49491039935",
+      "fetched_at": "2026-12-15T07:47:31.772Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "University of Wisconsin-Madison": {
+      "status": "done",
+      "run_id": "49491039935",
+      "fetched_at": "2026-12-15T07:47:43.679Z",
+      "jobs_found": 12,
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Prestage Farms": {
+      "status": "done",
+      "run_id": "49491039935",
+      "fetched_at": "2026-12-15T07:47:51.102Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Yale New Haven Health": {
+      "status": "done",
+      "run_id": "49491039935",
+      "fetched_at": "2026-12-15T07:48:00.032Z",
+      "jobs_found": 13,
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Yoh (A Day & Zimmermann Company)": {
+      "status": "done",
+      "run_id": "49491039935",
+      "fetched_at": "2026-12-15T07:48:09.074Z",
+      "jobs_found": 41,
+      "note": "41 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Yum! Brands (Byte by Yum! Tech)": {
+      "status": "needs-review",
+      "run_id": "49491039935",
+      "fetched_at": "2026-12-15T07:48:20.788Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block wording found on page"
+    },
+    "Zendesk": {
+      "status": "done",
+      "run_id": "49491039935",
+      "fetched_at": "2026-12-15T07:48:26.965Z",
+      "jobs_found": 13,
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "AgileEngine": {
+      "status": "done",
+      "run_id": "49491039935",
+      "fetched_at": "2026-12-15T07:48:34.187Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Callbox": {
+      "status": "done",
+      "run_id": "49491039935",
+      "fetched_at": "2026-12-15T07:48:42.649Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "JFrog": {
+      "status": "done",
+      "run_id": "49491039935",
+      "fetched_at": "2026-12-15T07:48:50.810Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "ByteDance": {
+      "status": "done",
+      "run_id": "49491039935",
+      "fetched_at": "2026-12-15T07:48:58.007Z",
+      "jobs_found": 9,
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Handshake": {
+      "status": "done",
+      "run_id": "49491039935",
+      "fetched_at": "2026-12-15T07:49:06.974Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Noon": {
+      "status": "done",
+      "run_id": "49491039935",
+      "fetched_at": "2026-12-15T07:49:22.234Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "JPMorganChase (Technology)": {
+      "status": "done",
+      "run_id": "49491039935",
+      "fetched_at": "2026-12-15T07:49:31.360Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Juvenile Justice Center of Philadelphia": {
+      "status": "needs-review",
+      "run_id": "49491039935",
+      "fetched_at": "2026-12-15T07:49:39.342Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Kalitta Air": {
+      "status": "done",
+      "run_id": "49491039935",
+      "fetched_at": "2026-12-15T07:49:44.664Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Koch Foods": {
+      "status": "done",
+      "run_id": "49491039935",
+      "fetched_at": "2026-12-15T07:49:51.890Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Konecranes": {
+      "status": "done",
+      "run_id": "49491039935",
+      "fetched_at": "2026-12-15T07:49:59.946Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "King & Prince Seafood": {
+      "status": "done",
+      "run_id": "49491039935",
+      "fetched_at": "2026-12-15T07:50:09.398Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Keller Williams": {
+      "status": "done",
+      "run_id": "49491039935",
+      "fetched_at": "2026-12-15T07:50:25.811Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Labelbox": {
+      "status": "done",
+      "run_id": "49491039935",
+      "fetched_at": "2026-12-15T07:50:33.893Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Los Angeles Community College District": {
+      "status": "done",
+      "run_id": "49491039935",
+      "fetched_at": "2026-12-15T07:50:41.007Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Lucid Motors (Software & IT)": {
+      "status": "done",
+      "run_id": "49491039935",
+      "fetched_at": "2026-12-15T07:50:48.205Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-15T01:31:28.867Z",
+  "updated_at": "2026-12-15T07:50:55.109Z",
   "version": 1
 }
