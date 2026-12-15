@@ -1,0 +1,2059 @@
+{
+  "summary": {
+    "run_id": "49625214602",
+    "run_at": "2026-12-15T19:21:03.218Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 24,
+    "needs_review": 1,
+    "failed": 0,
+    "raw_found": 350,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1938
+  },
+  "results": [
+    {
+      "company": "Old Republic General Insurance Corporation",
+      "careers_url": "https://oldrepublic.com/about/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-15T19:17:19.923Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Ollie's Bargain Outlet",
+      "careers_url": "https://ollies.us/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-15T19:17:28.034Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "OpenAI",
+      "careers_url": "https://openai.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "View open roles",
+          "url": "https://openai.com/careers/search/",
+          "location": null
+        },
+        {
+          "title": "Research EngineerResearchSan Francisco",
+          "url": "https://openai.com/careers/research-engineer-san-francisco/",
+          "location": null
+        },
+        {
+          "title": "Apply now(opens in a new window)",
+          "url": "https://jobs.ashbyhq.com/openai/240d459b-696d-43eb-8497-fab3e56ecd9b/application",
+          "location": null
+        },
+        {
+          "title": "Research ScientistResearchSan Francisco",
+          "url": "https://openai.com/careers/research-scientist-san-francisco/",
+          "location": null
+        },
+        {
+          "title": "Apply now(opens in a new window)",
+          "url": "https://jobs.ashbyhq.com/openai/5f0c6579-0bfb-4a06-8a43-1dd371499e10/application",
+          "location": null
+        },
+        {
+          "title": "Find out more",
+          "url": "https://openai.com/careers/emerging-talent/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T19:17:47.299Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "The Orthopedic Institute of New Jersey",
+      "careers_url": "https://orthopedicnj.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Apply for this position",
+          "url": "mailto:careers@orthopedicnj.com?subject=Job%20application%3A%20Call%20Center%20Associate%20%28Sparta%29",
+          "location": null
+        },
+        {
+          "title": "Apply for this position",
+          "url": "mailto:careers@orthopedicnj.com?subject=Job%20application%3A%20Medical%20Office%20Receptionist",
+          "location": null
+        },
+        {
+          "title": "Apply for this position",
+          "url": "mailto:careers@orthopedicnj.com?subject=Job%20application%3A%20Certified%20Medical%20Assistant%20%28CMA%29",
+          "location": null
+        },
+        {
+          "title": "Apply for this position",
+          "url": "mailto:careers@orthopedicnj.com?subject=Job%20application%3A%20Medical%20Payment%20Analyst%20%28Posting%29%20%28Sparta%29",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T19:17:54.745Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Old Sturbridge Inc",
+      "careers_url": "https://osv.org/working-at-the-village/jobs-at-the-village/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-15T19:18:02.196Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Overstock.com",
+      "careers_url": "https://overstock.wd5.myworkdayjobs.com",
+      "ats_hint": "workday",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-15T19:18:09.334Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Owens & Minor",
+      "careers_url": "https://owens-minor.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Apply Today",
+          "url": "https://owensminor.wd1.myworkdayjobs.com/OMCareers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T19:18:15.397Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Pearson",
+      "careers_url": "https://pearson.jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Jobs Map",
+          "url": "https://pearson.jobs/jobs-map/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T19:18:24.018Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Penske Logistics",
+      "careers_url": "https://penske.jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 13,
+      "jobs": [
+        {
+          "title": "Emplois Canadiens en Français",
+          "url": "https://quebec.penske.jobs/",
+          "location": null
+        },
+        {
+          "title": "Careers FAQs",
+          "url": "https://penske.jobs/careers-faq/",
+          "location": null
+        },
+        {
+          "title": "Job Map",
+          "url": "https://penske.jobs/jobmap/",
+          "location": null
+        },
+        {
+          "title": "Technician Jobs",
+          "url": "https://technician.penske.jobs/",
+          "location": null
+        },
+        {
+          "title": "Driver Jobs",
+          "url": "https://driver.penske.jobs/",
+          "location": null
+        },
+        {
+          "title": "Warehouse Jobs",
+          "url": "https://warehouse.penske.jobs/",
+          "location": null
+        },
+        {
+          "title": "Management Trainee Program",
+          "url": "https://moveforward.penske.jobs/",
+          "location": null
+        },
+        {
+          "title": "Supply Chain Operations",
+          "url": "https://supply-chain-operations.penske.jobs/",
+          "location": null
+        },
+        {
+          "title": "Military Hiring",
+          "url": "https://veterans.penske.jobs/",
+          "location": null
+        },
+        {
+          "title": "Twitter",
+          "url": "https://twitter.com/GoPenskeCareers",
+          "location": null
+        },
+        {
+          "title": "Move Ahead Blog - opens in a new tab",
+          "url": "https://www.gopenske.com/blog/penske-careers/",
+          "location": null
+        },
+        {
+          "title": "English",
+          "url": "https://www.gopenske.com/privacy/job-applicant-privacy-notice",
+          "location": null
+        },
+        {
+          "title": "English",
+          "url": "https://www.gopenske.com/privacy/ca-job-applicant-privacy-notice",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T19:18:31.199Z",
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "People's Trust Insurance",
+      "careers_url": "https://peoplestrustinsurance.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "view our open positions today",
+          "url": "https://peoplestrustinsurance.com/careers/open-positions-at-peoples-trust-insurance/",
+          "location": null
+        },
+        {
+          "title": "People’s Trust Recruiting Portal",
+          "url": "https://peoplestrustinsurance.com/careers/open-positions-at-peoples-trust-insurance",
+          "location": null
+        },
+        {
+          "title": "the Benefits of Choosing People’s Trust",
+          "url": "https://peoplestrustinsurance.com/careers/benefits-of-choosing-people's-trust",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T19:18:38.668Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Petro's Mechanical",
+      "careers_url": "https://petroms.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "SUBMIT APPLICATION",
+          "url": "https://petroms.com/job-application/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T19:18:46.176Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Agios Pharmaceuticals",
+      "careers_url": "https://phe.tbe.taleo.net/phe03/ats/careers/v2/searchResults?org=AGIOS&cws=37",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 11,
+      "jobs": [
+        {
+          "title": "New Search",
+          "url": "https://phe.tbe.taleo.net/phe03/ats/careers/v2/jobSearch?org=AGIOS&cws=37",
+          "location": null
+        },
+        {
+          "title": "AD, Field Access Management (West)",
+          "url": "https://phe.tbe.taleo.net/phe03/ats/careers/v2/viewRequisition?org=AGIOS&cws=37&rid=2459",
+          "location": null
+        },
+        {
+          "title": "Director, IT – Enterprise Veeva Vault Strategy & Enablement",
+          "url": "https://phe.tbe.taleo.net/phe03/ats/careers/v2/viewRequisition?org=AGIOS&cws=37&rid=2526",
+          "location": null
+        },
+        {
+          "title": "Director, National Accounts, Market Access",
+          "url": "https://phe.tbe.taleo.net/phe03/ats/careers/v2/viewRequisition?org=AGIOS&cws=37&rid=2486",
+          "location": null
+        },
+        {
+          "title": "Director, US Commercial Risk Evaluation and Mitigation Strategies (REMS) Lead",
+          "url": "https://phe.tbe.taleo.net/phe03/ats/careers/v2/viewRequisition?org=AGIOS&cws=37&rid=2464",
+          "location": null
+        },
+        {
+          "title": "Hemolytic Anemia Sales Specialist / Senior Hemolytic Anemia Sales Specialist (National)",
+          "url": "https://phe.tbe.taleo.net/phe03/ats/careers/v2/viewRequisition?org=AGIOS&cws=37&rid=2487",
+          "location": null
+        },
+        {
+          "title": "Hemolytic Anemia Sales Specialist (Chicago)",
+          "url": "https://phe.tbe.taleo.net/phe03/ats/careers/v2/viewRequisition?org=AGIOS&cws=37&rid=2525",
+          "location": null
+        },
+        {
+          "title": "Hemolytic Anemia Sales Specialist (Cincinnati)",
+          "url": "https://phe.tbe.taleo.net/phe03/ats/careers/v2/viewRequisition?org=AGIOS&cws=37&rid=2508",
+          "location": null
+        },
+        {
+          "title": "Hemolytic Anemia Sales Specialist (Pittsburgh)",
+          "url": "https://phe.tbe.taleo.net/phe03/ats/careers/v2/viewRequisition?org=AGIOS&cws=37&rid=2520",
+          "location": null
+        },
+        {
+          "title": "Intellectual Property Paralegal",
+          "url": "https://phe.tbe.taleo.net/phe03/ats/careers/v2/viewRequisition?org=AGIOS&cws=37&rid=2527",
+          "location": null
+        },
+        {
+          "title": "Senior Director, Chemical Development & Manufacturing, CMC",
+          "url": "https://phe.tbe.taleo.net/phe03/ats/careers/v2/viewRequisition?org=AGIOS&cws=37&rid=2521",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T19:18:58.436Z",
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Piedmont Healthcare",
+      "careers_url": "https://piedmontcareers.org",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 32,
+      "jobs": [
+        {
+          "title": "Learn more about Allied & Clinical",
+          "url": "https://piedmontcareers.org/allied-clinical",
+          "location": null
+        },
+        {
+          "title": "Learn more about Clinical Support",
+          "url": "https://piedmontcareers.org/clinical-support",
+          "location": null
+        },
+        {
+          "title": "Learn more about Graduate Medical Education",
+          "url": "https://piedmontcareers.org/gme",
+          "location": null
+        },
+        {
+          "title": "Learn more about Internal Agency",
+          "url": "https://piedmontcareers.org/careers/first-call-staffing",
+          "location": null
+        },
+        {
+          "title": "Learn more about Nursing",
+          "url": "https://piedmontcareers.org/nursing",
+          "location": null
+        },
+        {
+          "title": "Learn more about Nursing Residency",
+          "url": "https://piedmontcareers.org/nursing-residency",
+          "location": null
+        },
+        {
+          "title": "Learn more about Physician Practices Support",
+          "url": "https://piedmontcareers.org/physicians-practices-support",
+          "location": null
+        },
+        {
+          "title": "Learn more about System Support & Professional",
+          "url": "https://piedmontcareers.org/system-support-professional",
+          "location": null
+        },
+        {
+          "title": "Culture & Growth",
+          "url": "https://piedmontcareers.org/our-culture",
+          "location": null
+        },
+        {
+          "title": "Total Rewards",
+          "url": "https://piedmontcareers.org/rewards",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://piedmontcareers.org/locations",
+          "location": null
+        },
+        {
+          "title": "See All Open Positions",
+          "url": "https://piedmontcareers.org/search",
+          "location": null
+        },
+        {
+          "title": "Reset",
+          "url": "https://piedmontcareers.org/search/",
+          "location": null
+        },
+        {
+          "title": "See Open Positions (opens in a new window)",
+          "url": "https://www.piedmont.org/physician-recruitment/job-postings-list",
+          "location": null
+        },
+        {
+          "title": "Nursing Fast Apply (opens in a new window)",
+          "url": "https://piedmontcareers.org/careers/nursing/#fastapply",
+          "location": null
+        },
+        {
+          "title": "Nursing Residency Fast Apply",
+          "url": "https://piedmontcareers.org/careers/nursing-residency/#fastapply",
+          "location": null
+        },
+        {
+          "title": "https://piedmontcareers.org/locations/athens-regional/",
+          "url": "https://piedmontcareers.org/locations/athens-regional/",
+          "location": null
+        },
+        {
+          "title": "https://piedmontcareers.org/locations/cartersville-medical-center/",
+          "url": "https://piedmontcareers.org/locations/cartersville-medical-center/",
+          "location": null
+        },
+        {
+          "title": "https://piedmontcareers.org/locations/macon-north-hospital/",
+          "url": "https://piedmontcareers.org/locations/macon-north-hospital/",
+          "location": null
+        },
+        {
+          "title": "https://piedmontcareers.org/locations/macon-medical-center/",
+          "url": "https://piedmontcareers.org/locations/macon-medical-center/",
+          "location": null
+        },
+        {
+          "title": "https://piedmontcareers.org/locations/newnan/",
+          "url": "https://piedmontcareers.org/locations/newnan/",
+          "location": null
+        },
+        {
+          "title": "https://piedmontcareers.org/locations/fayette/",
+          "url": "https://piedmontcareers.org/locations/fayette/",
+          "location": null
+        },
+        {
+          "title": "https://piedmontcareers.org/locations/atlanta/",
+          "url": "https://piedmontcareers.org/locations/atlanta/",
+          "location": null
+        },
+        {
+          "title": "https://piedmontcareers.org/locations/eastside-medical-center/",
+          "url": "https://piedmontcareers.org/locations/eastside-medical-center/",
+          "location": null
+        },
+        {
+          "title": "https://piedmontcareers.org/locations/henry/",
+          "url": "https://piedmontcareers.org/locations/henry/",
+          "location": null
+        },
+        {
+          "title": "https://piedmontcareers.org/locations/columbus-regional-northside-campus/",
+          "url": "https://piedmontcareers.org/locations/columbus-regional-northside-campus/",
+          "location": null
+        },
+        {
+          "title": "https://piedmontcareers.org/locations/columbus-regional-midtown-campus/",
+          "url": "https://piedmontcareers.org/locations/columbus-regional-midtown-campus/",
+          "location": null
+        },
+        {
+          "title": "https://piedmontcareers.org/locations/newton/",
+          "url": "https://piedmontcareers.org/locations/newton/",
+          "location": null
+        },
+        {
+          "title": "https://piedmontcareers.org/locations/mountainside/",
+          "url": "https://piedmontcareers.org/locations/mountainside/",
+          "location": null
+        },
+        {
+          "title": "https://piedmontcareers.org/locations/augusta/",
+          "url": "https://piedmontcareers.org/locations/augusta/",
+          "location": null
+        },
+        {
+          "title": "https://piedmontcareers.org/locations/rockdale/",
+          "url": "https://piedmontcareers.org/locations/rockdale/",
+          "location": null
+        },
+        {
+          "title": "https://piedmontcareers.org/locations/walton/",
+          "url": "https://piedmontcareers.org/locations/walton/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T19:19:06.368Z",
+      "note": "32 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Plaid",
+      "careers_url": "https://plaid.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 134,
+      "jobs": [
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/brand-marketing/san-francisco-hq/content-producer/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/business-operations/london-office/business-operations/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/business-operations/new-york-city-office/business-operations-2/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/business-operations/san-francisco-hq/strategic-initiatives/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/commercial/commercial-lead-banking-and-wealth/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/commercial/commercial-lead-enterprise/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/communications/internal-communications/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/communications/new-york-city-office/product-communications-manager/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/creative/senior-art-director-campaigns/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/creative/senior-brand-designer-systems/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/customer-engineering-solutions/sales-engineer-banking-and-wealth/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/customer-engineering-solutions/sales-engineer-enterprise/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/customer-engineering-solutions/sales-engineer-public-sector/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/customer-engineering-solutions/sales-engineer-regulated-industries/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/customer-engineering-solutions/technical-account-manager-enterprise/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/data/data-science-manager-fraud/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/data/economist-macro-economic-insights/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/data/new-york-city-office/data-scientist-credit-retros/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/data/new-york-city-office/machine-learning-engineer-income-insights/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/data/new-york-city-office/manager-machine-learning-engineer-credit/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/data/san-francisco-hq/senior-analytics-engineer/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/data/senior-data-scientist-embedded-insights/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/data/senior-machine-learning-engineer-embedded-insights/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/data/senior-machine-learning-engineer-fraud/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/data/staff-data-scientist-fraud/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/data/staff-machine-learning-engineer-fraud/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/data/staff-machine-learning-engineer-research-scientist-fraud/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/engineering/engineering-manager-dashboard-foundations/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/engineering/experienced-engineering-manager-payments/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/engineering/integrations-operations-engineer/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/engineering/new-york-city-office/engineering-manager-supply-traffic/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/engineering/new-york-city-office/senior-infrastructure-engineer-network-infrastructure/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/engineering/new-york-city-office/senior-software-engineer-backend-2/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/engineering/new-york-city-office/senior-software-engineer-full-stack-2/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/engineering/new-york-city-office/software-engineer-backend-2/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/engineering/new-york-city-office/software-engineer-full-stack/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/engineering/san-francisco-hq/engineering-manager-ai-applications/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/engineering/san-francisco-hq/engineering-manager-consumer/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/engineering/san-francisco-hq/engineering-manager-experience/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/engineering/san-francisco-hq/senior-software-engineer-backend/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/engineering/san-francisco-hq/senior-software-engineer-full-stack/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/engineering/san-francisco-hq/software-engineer-backend/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/engineering/san-francisco-hq/software-engineer-full-stack-2/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/engineering/san-francisco-hq/tech-lead-software-engineer-unified-link/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/engineering/seattle-office/senior-software-engineer-backend-3/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/engineering/seattle-office/senior-software-engineer-full-stack-3/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/engineering/seattle-office/software-engineer-backend-3/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/engineering/seattle-office/software-engineer-full-stack-3/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/engineering/senior-data-engineer/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/engineering/senior-site-reliability-engineer/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/engineering/staff-site-reliability-engineer-release-engineering/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/engineering/staff-software-engineer-ai-intelligent-tooling/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/engineering/staff-software-engineer-alternative-access/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/engineering/staff-software-engineer-data-governance/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/engineering/staff-software-engineer-data-infrastructure/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/engineering/staff-software-engineer-device-fingerprinting/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/engineering/staff-software-engineer-kya-agent-intelligence/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/europe-gtm/london-office/enterprise-account-executive/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/europe-gtm/london-office/implementation-engineer/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/europe-gtm/london-office/sales-engineer/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/executive/san-francisco-hq/executive-assistant-cto-ea-manager/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/executive/san-francisco-hq/executive-assistant-team-lead/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/executive/san-francisco-hq/executive-operations-leader/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/finance/gtm-strategic-finance/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/finance/remote-united-states/income-tax-manager/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/finance/san-francisco-hq/head-of-corporate-development/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/finance/san-francisco-hq/senior-financial-analyst-fp-a/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/finance/senior-financial-analyst-corporate-finance-strategy/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/finance/strategic-finance-gtm-revenue/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/finance/strategic-finance-lead-product-engineering/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/growth-marketing/lifecycle-marketing-manager-consumer/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/growth-marketing/lifecycle-marketing-specialist/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/growth-marketing/virtual-event-manager/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/gtm-operations/new-york-city-office/gtm-technology-engineer/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/legal/commercial-counsel/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/legal/london-office/legal-counsel-europe/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/network-partnerships/new-york-city-office/business-development-data-access/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/new-business/new-york-city-office/new-business-leader/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/partnerships/strategic-partner-manager-banking-and-wealth/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/people/san-francisco-hq/executive-assistant-office-of-the-ceo/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/people/san-francisco-hq/people-operations-manager/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/policy/london-office/policy-manager/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/product-design/product-designer-dashboard/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/product-marketing/product-marketing-manager-credit/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/product-marketing/product-marketing-manager-onboarding/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/product-marketing/product-marketing-manager-payments/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/product-marketing/san-francisco-hq/fraud-product-marketing-lead/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/product-support-prof-services/implementation-specialist-enterprise/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/product-support/london-office/technical-support-engineer-2/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/product-support/product-operations-specialist/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/product-support/technical-support-engineer/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/product/fraud-intelligence-analyst/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/product/new-york-city-office/product-manager-agent-trust/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/product/new-york-city-office/product-manager-connectivity-platform/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/product/new-york-city-office/product-manager-data-supply-health-and-traffic/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/product/new-york-city-office/product-manager-growth/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/product/product-manager-account-verification/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/product/product-manager-financial-management/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/product/san-francisco-hq/product-manager-privacy-data-governance/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/product/san-francisco-hq/staff-product-manager-data-supply-expansion/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/product/staff-product-manager-agent-trust/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/product/staff-product-manager-ai-data-foundations/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/revenue-specialists/account-executive-credit-2/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/revenue-specialists/account-executive-fraud/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/revenue-specialists/account-executive-manager-credit/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/revenue-specialists/raleigh-office/account-executive-credit/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/revenue-specialists/raleigh-office/account-executive-fraud-2/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/sales-account-management/account-executive-banking-and-wealth-territory-accounts/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/sales-account-management/account-executive-fintech-named/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/sales-account-management/account-executive-insurance-named/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/sales-account-management/account-executive-smb/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/sales-account-management/named-enterprise-account-executive-gaming/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/sales-account-management/named-enterprise-account-executive-marketplaces/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/sales-account-management/named-enterprise-account-executive-mortgage/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/sales-account-management/new-york-city-office/sales-manager-fintech/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/sales-account-management/raleigh-office/account-executive-manager-smb/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/sales-account-management/san-francisco-hq/account-management-lead-smb/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/sales-account-management/san-francisco-hq/enterprise-account-management-leader/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/sales-account-management/territory-account-executive-fintech/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/security/ai-security-engineer/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/security/security-analyst-third-party-ecosystem-risk-management/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/security/senior-product-security-engineer/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/security/senior-security-analyst-security-risk-management/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/security/senior-software-engineer-product-security/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/security/software-engineer-security-engineering/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/talent/remote-united-states/contract-gtm-recruiter/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/talent/remote-united-states/contract-recruiter/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/talent/remote-united-states/contract-sourcer-gtm/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/talent/remote-united-states/senior-product-recruiter/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/talent/remote-united-states/technical-recruiter-specialized-eng/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/talent/remote-united-states/technical-sourcer-data-science-machine-learning/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/talent/technical-sourcer/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/twif/new-york-city-office/account-executive-the-finnancial-news-network/",
+          "location": null
+        },
+        {
+          "title": "See role",
+          "url": "https://plaid.com/careers/openings/workplace-experience/san-francisco-hq/workplace-operations-manager/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T19:19:13.928Z",
+      "note": "134 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Poshmark",
+      "careers_url": "https://poshmark.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 28,
+      "jobs": [
+        {
+          "title": "Authentication Associate",
+          "url": "https://jobs.ashbyhq.com/poshmark/33ccf65f-8b3a-4c9a-b7fa-b7cf7a943209",
+          "location": null
+        },
+        {
+          "title": "Console Coordinator - Live E-Commerce",
+          "url": "https://jobs.ashbyhq.com/poshmark/da7b41b5-c116-4187-b51a-10c676afb053",
+          "location": null
+        },
+        {
+          "title": "Director, Financial Crimes Compliance - AML Officer",
+          "url": "https://jobs.ashbyhq.com/poshmark/8a05e792-ee3f-45a6-ae3b-591809faf18a",
+          "location": null
+        },
+        {
+          "title": "Director, Inventory Management & Planning",
+          "url": "https://jobs.ashbyhq.com/poshmark/edec37aa-e736-46f1-94ae-67dda542c8ea",
+          "location": null
+        },
+        {
+          "title": "Director of Product Design",
+          "url": "https://jobs.ashbyhq.com/poshmark/c058d95f-99d3-4998-abc8-3e656a7c328b",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager",
+          "url": "https://jobs.ashbyhq.com/poshmark/3e602276-4dd2-4511-9dcf-601c6d009f42",
+          "location": null
+        },
+        {
+          "title": "Listing Specialist",
+          "url": "https://jobs.ashbyhq.com/poshmark/b0d65559-3991-4f20-9f01-dfb001aa6799",
+          "location": null
+        },
+        {
+          "title": "Live E-Commerce Digital Host",
+          "url": "https://jobs.ashbyhq.com/poshmark/016b4d63-97b3-4ba4-8555-b4565f1bb157",
+          "location": null
+        },
+        {
+          "title": "Product Photographer",
+          "url": "https://jobs.ashbyhq.com/poshmark/31b3fa44-6f92-438c-a323-0b086aeca688",
+          "location": null
+        },
+        {
+          "title": "Senior Community Associate - Live Chat",
+          "url": "https://jobs.ashbyhq.com/poshmark/4f5618e2-7921-4ab4-9eb4-c255d60009e8",
+          "location": null
+        },
+        {
+          "title": "Senior HRBP",
+          "url": "https://jobs.ashbyhq.com/poshmark/6f44f619-b357-408c-a8c8-b733fb6abfbf",
+          "location": null
+        },
+        {
+          "title": "Senior Manager, Brand & Integrated Marketing",
+          "url": "https://jobs.ashbyhq.com/poshmark/a9078d0f-6d63-42c9-b5d0-f1d6f9c1ab5e",
+          "location": null
+        },
+        {
+          "title": "Senior Manager, Marketing Operations",
+          "url": "https://jobs.ashbyhq.com/poshmark/269acf15-39a4-4836-9f20-d69be3ccec32",
+          "location": null
+        },
+        {
+          "title": "Senior Product Marketing Manager",
+          "url": "https://jobs.ashbyhq.com/poshmark/e0557a25-dde6-4b98-88cd-bc185f703452",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer II, Machine Learning",
+          "url": "https://jobs.ashbyhq.com/poshmark/461a37db-d133-4947-a17d-8afd2092a6fc",
+          "location": null
+        },
+        {
+          "title": "Senior Staff Software Engineer, Core Infrastructure",
+          "url": "https://jobs.ashbyhq.com/poshmark/9cb9725d-790e-4b6e-9837-9099af0ca8d1",
+          "location": null
+        },
+        {
+          "title": "Software Engineer II, Cloud Platform",
+          "url": "https://jobs.ashbyhq.com/poshmark/22fe890a-5c2c-4133-a91c-2e82348bc5d8",
+          "location": null
+        },
+        {
+          "title": "Sr. Director of Engineering, Growth",
+          "url": "https://jobs.ashbyhq.com/poshmark/1fbae967-70ba-4139-853b-e5ca749c7aac",
+          "location": null
+        },
+        {
+          "title": "Sr. Director, Product Data Science",
+          "url": "https://jobs.ashbyhq.com/poshmark/24d26351-0a85-476c-acca-ea0c651d8d64",
+          "location": null
+        },
+        {
+          "title": "Sr. Manager, Enterprise Development",
+          "url": "https://jobs.ashbyhq.com/poshmark/1e779262-dc7d-423f-9aae-a31ab923167c",
+          "location": null
+        },
+        {
+          "title": "Sr. Manager, Lifecycle Marketing",
+          "url": "https://jobs.ashbyhq.com/poshmark/8ac2e615-cabd-4c13-91f5-cf2cd2bd0c4d",
+          "location": null
+        },
+        {
+          "title": "Sr. Software Engineer, Data Engineering",
+          "url": "https://jobs.ashbyhq.com/poshmark/b71bc1f1-00ad-4b56-9640-555ba550e315",
+          "location": null
+        },
+        {
+          "title": "Sr. Software Engineer II, Web",
+          "url": "https://jobs.ashbyhq.com/poshmark/62cbe59f-9ef5-454f-9987-4c537a050984",
+          "location": null
+        },
+        {
+          "title": "Staff, Applied AI Scientist",
+          "url": "https://jobs.ashbyhq.com/poshmark/cf124dba-3990-4b1b-bdd3-f7db31b1a011",
+          "location": null
+        },
+        {
+          "title": "Staff Engineer, Machine Learning",
+          "url": "https://jobs.ashbyhq.com/poshmark/b13d536d-bb05-4173-a17d-6ed55a2991c7",
+          "location": null
+        },
+        {
+          "title": "Staff Growth Product Manager",
+          "url": "https://jobs.ashbyhq.com/poshmark/58c2af50-fb51-4c76-80fd-67d0c5b489b3",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Web",
+          "url": "https://jobs.ashbyhq.com/poshmark/b85cce7a-9349-46e2-954f-710db8ac0eb9",
+          "location": null
+        },
+        {
+          "title": "Staff Training Analyst",
+          "url": "https://jobs.ashbyhq.com/poshmark/7d5e3f3c-4ef2-4d4f-8d2f-e0112ccc1b61",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T19:19:22.790Z",
+      "note": "28 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "PostHog",
+      "careers_url": "https://posthog.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-15T19:19:30.190Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Powerus",
+      "careers_url": "https://power.us/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 79,
+      "jobs": [
+        {
+          "title": "FinanceFinancial Planning and Analysis ManagerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4454051747",
+          "location": null
+        },
+        {
+          "title": "MfgMotor Manufacturing EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4484733810",
+          "location": null
+        },
+        {
+          "title": "EngineeringPrincipal PCB Design EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4468666625",
+          "location": null
+        },
+        {
+          "title": "EngineeringGuidance, Navigation and Control EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4479537937",
+          "location": null
+        },
+        {
+          "title": "EngineeringRF Hardware Design EngineerCharlotte, NCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4462089690",
+          "location": null
+        },
+        {
+          "title": "MfgManufacturing Systems Engineer (MES)Rock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4484734873",
+          "location": null
+        },
+        {
+          "title": "LegalGovernance ManagerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4487767794",
+          "location": null
+        },
+        {
+          "title": "EngineeringMechanisms EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4455773199",
+          "location": null
+        },
+        {
+          "title": "EngineeringReliability EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4484741322",
+          "location": null
+        },
+        {
+          "title": "EngineeringAntenna Design EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4487790559",
+          "location": null
+        },
+        {
+          "title": "EngineeringElectrical Design Assurance EngineerCharlotte, NCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4484727906",
+          "location": null
+        },
+        {
+          "title": "EngineeringRF EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4487798039",
+          "location": null
+        },
+        {
+          "title": "EngineeringHardware Engineer, ElectronicsRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4454082142",
+          "location": null
+        },
+        {
+          "title": "MfgProduction And Quality ManagerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4486887427",
+          "location": null
+        },
+        {
+          "title": "SalesSales EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4454075070",
+          "location": null
+        },
+        {
+          "title": "OperationsPlanning and S&OP ManagerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4480914743",
+          "location": null
+        },
+        {
+          "title": "DesignIndustrial DesignerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4488036351",
+          "location": null
+        },
+        {
+          "title": "MfgVice President of ManufacturingRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4484705342",
+          "location": null
+        },
+        {
+          "title": "EngineeringDevOps EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4484747207",
+          "location": null
+        },
+        {
+          "title": "EngineeringMechanical EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4488043029",
+          "location": null
+        },
+        {
+          "title": "EngineeringProduct Compliance EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4488040239",
+          "location": null
+        },
+        {
+          "title": "MfgHead of QualityRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4484706444",
+          "location": null
+        },
+        {
+          "title": "MfgSMT Process EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4484736651",
+          "location": null
+        },
+        {
+          "title": "EngineeringSenior Mechanical EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4479561051",
+          "location": null
+        },
+        {
+          "title": "OperationsCommodity ManagerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4480919522",
+          "location": null
+        },
+        {
+          "title": "OperationsOffice ManagerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4482762860",
+          "location": null
+        },
+        {
+          "title": "MfgManufacturing Automation EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4484733804",
+          "location": null
+        },
+        {
+          "title": "OperationsIT ManagerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4485364008",
+          "location": null
+        },
+        {
+          "title": "EngineeringFPGA EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4488000041",
+          "location": null
+        },
+        {
+          "title": "EngineeringElectrical EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4458792892",
+          "location": null
+        },
+        {
+          "title": "ExecutiveExecutive Assistant to Chief Executive OfficerNew York, United StatesFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4488035638",
+          "location": null
+        },
+        {
+          "title": "MfgPrototype Shop LeadRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4484731962",
+          "location": null
+        },
+        {
+          "title": "MfgProduction SupervisorRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4484744285",
+          "location": null
+        },
+        {
+          "title": "OperationsStrategic Sourcing ManagerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4484737639",
+          "location": null
+        },
+        {
+          "title": "OperationsProcurement SpecialistRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4480916630",
+          "location": null
+        },
+        {
+          "title": "EngineeringHardware EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4488037203",
+          "location": null
+        },
+        {
+          "title": "EngineeringData EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4488002219",
+          "location": null
+        },
+        {
+          "title": "EngineeringFlight Software EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4484736682",
+          "location": null
+        },
+        {
+          "title": "LegalGovernance, Risk, and Compliance ManagerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4485345949",
+          "location": null
+        },
+        {
+          "title": "SalesInside Sales RepresentativeRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4454062451",
+          "location": null
+        },
+        {
+          "title": "OperationsMaterial PlannerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4484742283",
+          "location": null
+        },
+        {
+          "title": "EngineeringElectronic Warfare EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4462083983",
+          "location": null
+        },
+        {
+          "title": "OperationsSourcing ManagerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4480515195",
+          "location": null
+        },
+        {
+          "title": "EngineeringRF and Communications EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4479553540",
+          "location": null
+        },
+        {
+          "title": "EngineeringC++ Software EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4487786828",
+          "location": null
+        },
+        {
+          "title": "EngineeringFull Stack Software EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4487793572",
+          "location": null
+        },
+        {
+          "title": "EngineeringTest Automation EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4487798526",
+          "location": null
+        },
+        {
+          "title": "OperationsSupplier Development EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4484745190",
+          "location": null
+        },
+        {
+          "title": "LegalFacility Security OfficerCharlotte, NCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4484744338",
+          "location": null
+        },
+        {
+          "title": "FinanceInternal Controls ManagerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4484733906",
+          "location": null
+        },
+        {
+          "title": "OperationsSupplier Quality EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4484750079",
+          "location": null
+        },
+        {
+          "title": "EngineeringRF Test and Integration EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4462090794",
+          "location": null
+        },
+        {
+          "title": "EngineeringHardware-in-the-Loop Test EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4484741367",
+          "location": null
+        },
+        {
+          "title": "MfgManufacturing Training LeadRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4463380925",
+          "location": null
+        },
+        {
+          "title": "EngineeringRobotics Software EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4487790561",
+          "location": null
+        },
+        {
+          "title": "EngineeringProduct Security EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4487798688",
+          "location": null
+        },
+        {
+          "title": "EngineeringAutonomy Test and Evaluation EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4484746173",
+          "location": null
+        },
+        {
+          "title": "EngineeringComputer Vision EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4487792524",
+          "location": null
+        },
+        {
+          "title": "EngineeringRadio Systems EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4487788718",
+          "location": null
+        },
+        {
+          "title": "DesignUX DesignerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4488037351",
+          "location": null
+        },
+        {
+          "title": "LegalExport Control ManagerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4454081925",
+          "location": null
+        },
+        {
+          "title": "EngineeringAndroid DeveloperRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4487784992",
+          "location": null
+        },
+        {
+          "title": "EngineeringAutonomy and Perception EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4479561113",
+          "location": null
+        },
+        {
+          "title": "EngineeringEmbedded Software EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4487778941",
+          "location": null
+        },
+        {
+          "title": "OperationsLogistics ManagerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4484737661",
+          "location": null
+        },
+        {
+          "title": "EngineeringSystems EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4454070324",
+          "location": null
+        },
+        {
+          "title": "OperationsSupplier Quality ManagerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4480909990",
+          "location": null
+        },
+        {
+          "title": "EngineeringMachine Learning EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4487795321",
+          "location": null
+        },
+        {
+          "title": "EngineeringRadio Firmware EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4487780874",
+          "location": null
+        },
+        {
+          "title": "EngineeringSoftware EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4479554491",
+          "location": null
+        },
+        {
+          "title": "EngineeringEdge AI EngineerCharlotte, NCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4482878795",
+          "location": null
+        },
+        {
+          "title": "EngineeringVideo Systems EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4484743278",
+          "location": null
+        },
+        {
+          "title": "EngineeringGround Control Software EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4454071306",
+          "location": null
+        },
+        {
+          "title": "EngineeringEmbedded Linux EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4484741384",
+          "location": null
+        },
+        {
+          "title": "EngineeringSenior PCB Design EngineerUnited StatesFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4488041465",
+          "location": null
+        },
+        {
+          "title": "EngineeringPCB Layout Engineer IRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4483116203",
+          "location": null
+        },
+        {
+          "title": "OperationsDrone SpecialistUnited StatesFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4480526838",
+          "location": null
+        },
+        {
+          "title": "People & TalentBenefits AdministratorUnited StatesFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4479533702",
+          "location": null
+        },
+        {
+          "title": "EngineeringElectronic Components EngineerRock Hill, SCFull-time · Apply →",
+          "url": "https://www.linkedin.com/jobs/view/4484728863",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T19:19:37.854Z",
+      "note": "79 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "O.F. Mossberg & Sons Inc",
+      "careers_url": "https://pre-prod.mossberg.com/corporate/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-15T19:19:45.290Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Raymour & Flanigan",
+      "careers_url": "https://prod.raymourflanigan.com/work-at-raymour",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 23,
+      "jobs": [
+        {
+          "title": "Shop",
+          "url": "https://myjobs.adp.com/raymourotp/cx/job-listing?FIELD5=Retail%20Sales%20or%20Design",
+          "location": null
+        },
+        {
+          "title": "Shop",
+          "url": "https://myjobs.adp.com/raymourotp/cx/job-listing?FIELD5=Delivery%20%2F%20Trans%20%2F%20Fleet",
+          "location": null
+        },
+        {
+          "title": "Shop",
+          "url": "https://myjobs.adp.com/raymourotp/cx/job-listing?FIELD5=Customer%20Care",
+          "location": null
+        },
+        {
+          "title": "Shop",
+          "url": "https://myjobs.adp.com/raymourotp/cx/job-listing?FIELD5=Distribution%20%2F%20Ops",
+          "location": null
+        },
+        {
+          "title": "Shop",
+          "url": "https://myjobs.adp.com/raymourotp/cx/job-listing?FIELD5=Field%20Support",
+          "location": null
+        },
+        {
+          "title": "Accounting",
+          "url": "https://myjobs.adp.com/raymourotp/cx/job-listing?keyword=accounting",
+          "location": null
+        },
+        {
+          "title": "Customer Care",
+          "url": "https://myjobs.adp.com/raymourotp/cx/job-listing?FIELD3=Customer%20Care",
+          "location": null
+        },
+        {
+          "title": "Distribution/Operations",
+          "url": "https://myjobs.adp.com/raymourotp/cx/job-listing?FIELD3=Operations%2FDistribution",
+          "location": null
+        },
+        {
+          "title": "Human Resources",
+          "url": "https://myjobs.adp.com/raymourotp/cx/job-listing?FIELD3=Human%20Resources",
+          "location": null
+        },
+        {
+          "title": "Information Technology",
+          "url": "https://myjobs.adp.com/raymourotp/cx/job-listing?FIELD3=Information%20Technology",
+          "location": null
+        },
+        {
+          "title": "Marketing",
+          "url": "https://myjobs.adp.com/raymourotp/cx/job-listing?FIELD3=Marketing",
+          "location": null
+        },
+        {
+          "title": "Merchandising",
+          "url": "https://myjobs.adp.com/raymourotp/cx/job-listing?FIELD3=Merchandising",
+          "location": null
+        },
+        {
+          "title": "Real Estate",
+          "url": "https://myjobs.adp.com/raymourotp/cx/job-listing?FIELD3=Real%20Estate",
+          "location": null
+        },
+        {
+          "title": "Retail Sales/Design",
+          "url": "https://myjobs.adp.com/raymourotp/cx/job-listing?FIELD3=Sales",
+          "location": null
+        },
+        {
+          "title": "Supply Chain",
+          "url": "https://myjobs.adp.com/raymourotp/cx/job-listing?FIELD3=Supply%20Chain",
+          "location": null
+        },
+        {
+          "title": "Connecticut (CT)",
+          "url": "https://myjobs.adp.com/raymourotp/cx/job-listing?state=Connecticut",
+          "location": null
+        },
+        {
+          "title": "Delaware (DE)",
+          "url": "https://myjobs.adp.com/raymourotp/cx/job-listing?state=Delaware",
+          "location": null
+        },
+        {
+          "title": "Maryland (MD)",
+          "url": "https://myjobs.adp.com/raymourotp/cx/job-listing?state=Maryland",
+          "location": null
+        },
+        {
+          "title": "Massachusetts (MA)",
+          "url": "https://myjobs.adp.com/raymourotp/cx/job-listing?state=Massachusetts",
+          "location": null
+        },
+        {
+          "title": "New Jersey (NJ)",
+          "url": "https://myjobs.adp.com/raymourotp/cx/job-listing?state=New%20Jersey",
+          "location": null
+        },
+        {
+          "title": "New York (NY)",
+          "url": "https://myjobs.adp.com/raymourotp/cx/job-listing?state=New%20York",
+          "location": null
+        },
+        {
+          "title": "Pennsylvania (PA)",
+          "url": "https://myjobs.adp.com/raymourotp/cx/job-listing?state=Pennsylvania",
+          "location": null
+        },
+        {
+          "title": "Rhode Island (RI)",
+          "url": "https://myjobs.adp.com/raymourotp/cx/job-listing?state=Rhode%20Island",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T19:19:52.691Z",
+      "note": "23 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Newegg",
+      "careers_url": "https://promotions.newegg.com/Careers/tab_index.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Careers Home",
+          "url": "http://www.newegg.com/Careers/TabIndex.aspx",
+          "location": null
+        },
+        {
+          "title": "Why Newegg?",
+          "url": "http://www.newegg.com/Careers/TabTop10.aspx",
+          "location": null
+        },
+        {
+          "title": "Find A Career",
+          "url": "https://careers-newegg.icims.com/",
+          "location": null
+        },
+        {
+          "title": "James from Marketing",
+          "url": "http://www.newegg.com/Careers/TabTestimonials2.aspx",
+          "location": null
+        },
+        {
+          "title": "Vincent from Customer Service",
+          "url": "http://www.newegg.com/Careers/TabTestimonials.aspx",
+          "location": null
+        },
+        {
+          "title": "and more...",
+          "url": "http://www.newegg.com/Careers/TabBenefits.aspx",
+          "location": null
+        },
+        {
+          "title": "Career Advancement And its role in your success",
+          "url": "http://www.newegg.com/Careers/TabCareer.aspx",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T19:20:01.025Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Providence",
+      "careers_url": "https://providence.jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Join Our Talent Networkopens in a new tab",
+          "url": "https://providence.avature.net/providencetalentnetwork?jobId=12086&source=Providence.jobs&tags=2020-06-12086",
+          "location": null
+        },
+        {
+          "title": "Current Caregivers/Employeesopens in a new tab",
+          "url": "https://evac.fa.us2.oraclecloud.com/fscmUI/redwood/internalmobility/opportunitymarketplace/search?optyType=JOB",
+          "location": null
+        },
+        {
+          "title": "Blog",
+          "url": "https://blog.providence.jobs/",
+          "location": null
+        },
+        {
+          "title": "Provider",
+          "url": "https://psdconnect.org/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T19:20:08.270Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "PSA Airlines",
+      "careers_url": "https://psaairlines.com/more-airline-careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-15T19:20:15.397Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Prince Edward County Public Schools",
+      "careers_url": "https://psdschools.schoolspring.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "View Job Description Here",
+          "url": "https://www.psdschools.org/sites/default/files/PSD/human_resources/Job%20Descriptions/Job%20Descriptions%20Teacher/Job%20Descriptions%20CN/Job%20Descriptions%20Custodial/Job%20Descriptions%20Instruct%20Support/Paraprofessional%20Integrated%20Services%20II%20-%2041625.pdf",
+          "location": null
+        },
+        {
+          "title": "hr@psdschools.org",
+          "url": "mailto:hr@psdschools.org?subject=SchoolSpring%20Job%20Seeker%20Inquiry",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T19:20:20.657Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Purple",
+      "careers_url": "https://purple.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Browse open roles",
+          "url": "https://purple.wd1.myworkdayjobs.com/purplecareers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T19:20:38.837Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Quantium",
+      "careers_url": "https://quantium.elmotalent.com.au/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-15T19:20:54.335Z",
+      "note": "board read, no job links found"
+    }
+  ]
+}
