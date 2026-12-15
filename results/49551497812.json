@@ -1,0 +1,1212 @@
+{
+  "summary": {
+    "run_id": "49551497812",
+    "run_at": "2026-12-15T13:34:58.787Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 20,
+    "needs_review": 5,
+    "failed": 0,
+    "raw_found": 181,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1963
+  },
+  "results": [
+    {
+      "company": "The Madrona",
+      "careers_url": "https://madronagroupoffice.johnlscott.com/real-estate-career",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Read broker experiences ?",
+          "url": "https://www.themadronagroup.com/real-estate-careers/#tmg-testimonials-title",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T13:30:45.716Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Lemonade",
+      "careers_url": "https://makers.lemonade.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-15T13:30:57.912Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "The Management Trust",
+      "careers_url": "https://managementtrust.com/join-our-team/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Join The Team",
+          "url": "https://trust.rec.pro.ukg.net/MAN1022MTAI/JobBoard/7508d4a2-b8fd-40ee-9aae-d6f03c2984bf/?q=&o=postedDateDesc",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T13:31:05.474Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Maximus (Technology & Consulting)",
+      "careers_url": "https://maximus.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "United Kingdom Careers",
+          "url": "https://jobs.maximusuk.co.uk/",
+          "location": null
+        },
+        {
+          "title": "Explore Jobs",
+          "url": "https://maximus.avature.net/careers/Job-Search_US",
+          "location": null
+        },
+        {
+          "title": "Customer Service & Call Center Careers",
+          "url": "https://maximus.avature.net/careers/Job-Search_US?listFilterMode=true&11760%5B0%5D=27877242",
+          "location": null
+        },
+        {
+          "title": "Corporate & Administrative Opportunities",
+          "url": "https://maximus.avature.net/careers/Job-Search_US?listFilterMode=true&11760%5B0%5D=27877241",
+          "location": null
+        },
+        {
+          "title": "Healthcare & Clinical Roles",
+          "url": "https://maximus.avature.net/careers/Job-Search_US?listFilterMode=true&11760%5B0%5D=27877243",
+          "location": null
+        },
+        {
+          "title": "Tech, IT & Digital Careers",
+          "url": "https://maximus.avature.net/careers/Job-Search_US?listFilterMode=true&11760%5B0%5D=27877244",
+          "location": null
+        },
+        {
+          "title": "Business & Project Operations Roles",
+          "url": "https://maximus.avature.net/careers/Job-Search_US?listFilterMode=true&11760%5B0%5D=27877240",
+          "location": null
+        },
+        {
+          "title": "Military.com Top Veteran Employer",
+          "url": "https://www.military.com/veteran-jobs/2024-top-veteran-employers.html",
+          "location": null
+        },
+        {
+          "title": "applicantaccom@maximus.com",
+          "url": "mailto:%20applicantaccom@maximus.com?subject=Accommodation%20request%20from%20career%20site",
+          "location": null
+        },
+        {
+          "title": "Instagram",
+          "url": "https://www.instagram.com/maximuscareers/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T13:31:12.734Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Medline Industries",
+      "careers_url": "https://medline.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-15T13:31:21.937Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Medical Mutual of Ohio",
+      "careers_url": "https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-15T13:31:27.427Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Mercury Financial / Mercury Bank",
+      "careers_url": "https://mercury.com/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "AI Guidelines",
+          "url": "https://mercury.com/jobs/ai-usage-guidelines",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T13:31:40.156Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Middlesex Health",
+      "careers_url": "https://middlesexhealth.org/careers-at-middlesex-health",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-15T13:31:47.113Z",
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    {
+      "company": "Miro (US)",
+      "careers_url": "https://miro.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 33,
+      "jobs": [
+        {
+          "title": "Our Story",
+          "url": "https://miro.com/careers/our-story/",
+          "location": null
+        },
+        {
+          "title": "People",
+          "url": "https://miro.com/careers/people/",
+          "location": null
+        },
+        {
+          "title": "How we hire",
+          "url": "https://miro.com/careers/how-we-hire/",
+          "location": null
+        },
+        {
+          "title": "Teams",
+          "url": "https://miro.com/careers/teams/",
+          "location": null
+        },
+        {
+          "title": "Engineering team",
+          "url": "https://miro.com/careers/teams/engineering/",
+          "location": null
+        },
+        {
+          "title": "Design team",
+          "url": "https://miro.com/careers/teams/design/",
+          "location": null
+        },
+        {
+          "title": "Product team",
+          "url": "https://miro.com/careers/teams/product/",
+          "location": null
+        },
+        {
+          "title": "Customer experience team",
+          "url": "https://miro.com/careers/teams/customer-experience/",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://miro.com/careers/locations/",
+          "location": null
+        },
+        {
+          "title": "Life at Miro",
+          "url": "https://miro.com/careers/life-at-miro/all/",
+          "location": null
+        },
+        {
+          "title": "Open positions",
+          "url": "https://miro.com/careers/open-positions/",
+          "location": null
+        },
+        {
+          "title": "Read our blog",
+          "url": "https://miro.com/careers/life-at-miro/",
+          "location": null
+        },
+        {
+          "title": "Insights",
+          "url": "https://miro.com/careers/life-at-miro/insights/",
+          "location": null
+        },
+        {
+          "title": "Tech",
+          "url": "https://miro.com/careers/life-at-miro/tech/",
+          "location": null
+        },
+        {
+          "title": "People",
+          "url": "https://miro.com/careers/life-at-miro/people/",
+          "location": null
+        },
+        {
+          "title": "Open positions",
+          "url": "https://miro.com/careers/open-positions/?department=4099198002",
+          "location": null
+        },
+        {
+          "title": "Open positions",
+          "url": "https://miro.com/careers/open-positions/?department=4045420002",
+          "location": null
+        },
+        {
+          "title": "Open positions",
+          "url": "https://miro.com/careers/open-positions/?department=4005600002",
+          "location": null
+        },
+        {
+          "title": "Open positions",
+          "url": "https://miro.com/careers/open-positions/?department=4099217002",
+          "location": null
+        },
+        {
+          "title": "Open positions",
+          "url": "https://miro.com/careers/open-positions/?department=4065199002",
+          "location": null
+        },
+        {
+          "title": "Open positions",
+          "url": "https://miro.com/careers/open-positions/?department=4099226002",
+          "location": null
+        },
+        {
+          "title": "Open positions",
+          "url": "https://miro.com/careers/open-positions/?department=4099224002",
+          "location": null
+        },
+        {
+          "title": "Open positions",
+          "url": "https://miro.com/careers/open-positions/?department=4099227002",
+          "location": null
+        },
+        {
+          "title": "Open positions",
+          "url": "https://miro.com/careers/open-positions/?department=4099272002",
+          "location": null
+        },
+        {
+          "title": "Open positions",
+          "url": "https://miro.com/careers/open-positions/?department=4099160002",
+          "location": null
+        },
+        {
+          "title": "Open positions",
+          "url": "https://miro.com/careers/open-positions/?department=4011909002",
+          "location": null
+        },
+        {
+          "title": "Open positions",
+          "url": "https://miro.com/careers/open-positions/?department=4099161002",
+          "location": null
+        },
+        {
+          "title": "How we work",
+          "url": "https://miro.com/careers/people/#how-we-work",
+          "location": null
+        },
+        {
+          "title": "3 open positions",
+          "url": "https://miro.com/careers/open-positions/?office=austin",
+          "location": null
+        },
+        {
+          "title": "1 open position",
+          "url": "https://miro.com/careers/open-positions/?office=sydney",
+          "location": null
+        },
+        {
+          "title": "5 open positions",
+          "url": "https://miro.com/careers/open-positions/?office=tokyo",
+          "location": null
+        },
+        {
+          "title": "blog post",
+          "url": "https://miro.com/careers/life-at-miro/hiring-101/amsterdam-is-calling-join-miros-graduate-program-and-kickstart-your-career/",
+          "location": null
+        },
+        {
+          "title": "Miro's equity scheme",
+          "url": "https://miro.com/careers/life-at-miro/hiring-101/understanding-miros-equity-scheme/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T13:31:53.151Z",
+      "note": "33 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Mixpanel",
+      "careers_url": "https://mixpanel.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "See Open Roles",
+          "url": "https://job-boards.greenhouse.io/mixpanel",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T13:32:02.010Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Monday.com",
+      "careers_url": "https://monday.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 11,
+      "jobs": [
+        {
+          "title": "Account Executive Enterprise Consulting (Sales)Remote, US",
+          "url": "https://monday.com/careers/56b5fd35-0d96-4c15-8f47-e7570beed51b",
+          "location": null
+        },
+        {
+          "title": "Account Executive Mid-MarketConsulting (Sales)New York, US",
+          "url": "https://monday.com/careers/bdabf31a-f5d2-47f3-91d2-7f5dafb1b389",
+          "location": null
+        },
+        {
+          "title": "Account Executive Mid-MarketConsulting (Sales)Denver, US",
+          "url": "https://monday.com/careers/3414a8d2-d3a3-4aed-ad97-cf7f24e9f41f",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Mid-MarketConsulting (Sales)Munich, DE",
+          "url": "https://monday.com/careers/434d0329-e424-4c42-a1cd-99a865b1d607",
+          "location": null
+        },
+        {
+          "title": "Account Manager - Mid MarketConsulting (Sales)London, UK",
+          "url": "https://monday.com/careers/24cf371a-6a42-4f91-9804-0567a88b8da0",
+          "location": null
+        },
+        {
+          "title": "Agent Engineer, LunaTel-Aviv, IL",
+          "url": "https://monday.com/careers/0b0b653c-2d75-4bbb-aea1-1a805620b740",
+          "location": null
+        },
+        {
+          "title": "AI and Product Legal Counsel ProductTel-Aviv, IL",
+          "url": "https://monday.com/careers/db8fac75-7d90-4a2a-82af-db7cca37b0fc",
+          "location": null
+        },
+        {
+          "title": "AI Context & Data Engineering Manager, BigBrainTel-Aviv, IL",
+          "url": "https://monday.com/careers/07fdf8f9-6bf4-4718-a6ec-b728364210b6",
+          "location": null
+        },
+        {
+          "title": "AI Enablement & Sales Solutions ArchitectOperationsTel-Aviv, IL",
+          "url": "https://monday.com/careers/1f7fb90d-036a-4cd0-bb85-4b4db66f912e",
+          "location": null
+        },
+        {
+          "title": "AI Engineer - Agentic Solutions (CCO)Tel-Aviv, IL",
+          "url": "https://monday.com/careers/6707c169-a14d-4179-8bd0-736af4cced47",
+          "location": null
+        },
+        {
+          "title": "Read the blog",
+          "url": "https://www.startupforstartup.com/ww/blog/a-guide-to-job-interviews/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T13:32:09.291Z",
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Mondo",
+      "careers_url": "https://mondo.com/jobs/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-15T13:32:24.914Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Motion Recruitment",
+      "careers_url": "https://motionrecruitment.com/tech-jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 53,
+      "jobs": [
+        {
+          "title": "jobs.softworldinc.com - opens in a new window",
+          "url": "https://jobs.softworldinc.com/?__hstc=63520880.973942ed3081a56157ad45986001d90c.1797341551742.1797341551742.1797341551742.1&__hssc=63520880.1.1797341551742&__hsfp=6baf45bd6a62d348e9855cddd35e2b28",
+          "location": null
+        },
+        {
+          "title": "jobs.vitaglobalsciences.com - opens in a new window",
+          "url": "https://jobs.vitaglobalsciences.com/?__hstc=63520880.973942ed3081a56157ad45986001d90c.1797341551742.1797341551742.1797341551742.1&__hssc=63520880.1.1797341551742&__hsfp=6baf45bd6a62d348e9855cddd35e2b28",
+          "location": null
+        },
+        {
+          "title": "jobs.kellytelecom.com - opens in a new window",
+          "url": "https://jobs.kellytelecom.com/?__hstc=63520880.973942ed3081a56157ad45986001d90c.1797341551742.1797341551742.1797341551742.1&__hssc=63520880.1.1797341551742&__hsfp=6baf45bd6a62d348e9855cddd35e2b28",
+          "location": null
+        },
+        {
+          "title": "jobs.tgfederal.com - opens in a new window",
+          "url": "https://jobs.tgfederal.com/?__hstc=63520880.973942ed3081a56157ad45986001d90c.1797341551742.1797341551742.1797341551742.1&__hssc=63520880.1.1797341551742&__hsfp=6baf45bd6a62d348e9855cddd35e2b28",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://motionrecruitment.com/tech-jobs",
+          "location": null
+        },
+        {
+          "title": "Contract Jobs",
+          "url": "https://motionrecruitment.com/tech-jobs/contract",
+          "location": null
+        },
+        {
+          "title": "Cybersecurity",
+          "url": "https://motionrecruitment.com/tech-jobs/cybersecurity",
+          "location": null
+        },
+        {
+          "title": "Network Security",
+          "url": "https://motionrecruitment.com/tech-jobs/network-security",
+          "location": null
+        },
+        {
+          "title": "Security Operations",
+          "url": "https://motionrecruitment.com/tech-jobs/security-operations",
+          "location": null
+        },
+        {
+          "title": "Cloud Security",
+          "url": "https://motionrecruitment.com/tech-jobs/cloud-security",
+          "location": null
+        },
+        {
+          "title": "GRC – Governance, Risk, and Compliance",
+          "url": "https://motionrecruitment.com/tech-jobs/grc-%E2%80%93-governance-risk-and-compliance",
+          "location": null
+        },
+        {
+          "title": "Red Team",
+          "url": "https://motionrecruitment.com/tech-jobs/red-team",
+          "location": null
+        },
+        {
+          "title": "Data Engineering",
+          "url": "https://motionrecruitment.com/tech-jobs/data-engineering",
+          "location": null
+        },
+        {
+          "title": "Data Analyst",
+          "url": "https://motionrecruitment.com/tech-jobs/data-analyst",
+          "location": null
+        },
+        {
+          "title": "Machine Learning/Data Science",
+          "url": "https://motionrecruitment.com/tech-jobs/machine-learning-data-science",
+          "location": null
+        },
+        {
+          "title": "Business Intelligence",
+          "url": "https://motionrecruitment.com/tech-jobs/business-intelligence",
+          "location": null
+        },
+        {
+          "title": "Computer Vision",
+          "url": "https://motionrecruitment.com/tech-jobs/computer-vision",
+          "location": null
+        },
+        {
+          "title": "Data Warehouse/DBA",
+          "url": "https://motionrecruitment.com/tech-jobs/data-warehouse-dba",
+          "location": null
+        },
+        {
+          "title": "Embedded",
+          "url": "https://motionrecruitment.com/tech-jobs/embedded",
+          "location": null
+        },
+        {
+          "title": "Robotics",
+          "url": "https://motionrecruitment.com/tech-jobs/robotics",
+          "location": null
+        },
+        {
+          "title": "C++",
+          "url": "https://motionrecruitment.com/tech-jobs/c-plus-plus",
+          "location": null
+        },
+        {
+          "title": "Mechanical Engineering",
+          "url": "https://motionrecruitment.com/tech-jobs/mechanical-engineering",
+          "location": null
+        },
+        {
+          "title": "RPA/IoT/Automation",
+          "url": "https://motionrecruitment.com/tech-jobs/rpa-iot-automation",
+          "location": null
+        },
+        {
+          "title": "Business Analyst",
+          "url": "https://motionrecruitment.com/tech-jobs/business-analyst",
+          "location": null
+        },
+        {
+          "title": "Project / Program Management",
+          "url": "https://motionrecruitment.com/tech-jobs/project-program-management",
+          "location": null
+        },
+        {
+          "title": "Agile Coach/Scrum Master",
+          "url": "https://motionrecruitment.com/tech-jobs/agile-coach-scrum-master",
+          "location": null
+        },
+        {
+          "title": "Technical Writing/Training",
+          "url": "https://motionrecruitment.com/tech-jobs/technical-writing-training",
+          "location": null
+        },
+        {
+          "title": "DevOps",
+          "url": "https://motionrecruitment.com/tech-jobs/devops",
+          "location": null
+        },
+        {
+          "title": "Technical Support",
+          "url": "https://motionrecruitment.com/tech-jobs/technical-support",
+          "location": null
+        },
+        {
+          "title": "Cloud Engineer",
+          "url": "https://motionrecruitment.com/tech-jobs/cloud-engineer",
+          "location": null
+        },
+        {
+          "title": "System Administration",
+          "url": "https://motionrecruitment.com/tech-jobs/system-administration",
+          "location": null
+        },
+        {
+          "title": "Network Engineering",
+          "url": "https://motionrecruitment.com/tech-jobs/network-engineering",
+          "location": null
+        },
+        {
+          "title": "Linux / Unix",
+          "url": "https://motionrecruitment.com/tech-jobs/linux-unix",
+          "location": null
+        },
+        {
+          "title": "Windows",
+          "url": "https://motionrecruitment.com/tech-jobs/windows",
+          "location": null
+        },
+        {
+          "title": "Product Management",
+          "url": "https://motionrecruitment.com/tech-jobs/product-management",
+          "location": null
+        },
+        {
+          "title": "UX/UI Design",
+          "url": "https://motionrecruitment.com/tech-jobs/ux-ui-design",
+          "location": null
+        },
+        {
+          "title": "UX/UI Engineer",
+          "url": "https://motionrecruitment.com/tech-jobs/ux-ui-engineer",
+          "location": null
+        },
+        {
+          "title": "Java",
+          "url": "https://motionrecruitment.com/tech-jobs/java",
+          "location": null
+        },
+        {
+          "title": ".Net",
+          "url": "https://motionrecruitment.com/tech-jobs/dot-net",
+          "location": null
+        },
+        {
+          "title": "Front End",
+          "url": "https://motionrecruitment.com/tech-jobs/front-end",
+          "location": null
+        },
+        {
+          "title": "JavaScript",
+          "url": "https://motionrecruitment.com/tech-jobs/javascript",
+          "location": null
+        },
+        {
+          "title": "Python",
+          "url": "https://motionrecruitment.com/tech-jobs/python",
+          "location": null
+        },
+        {
+          "title": "Software Engineering",
+          "url": "https://motionrecruitment.com/tech-jobs/software-engineering",
+          "location": null
+        },
+        {
+          "title": "QA/SDET",
+          "url": "https://motionrecruitment.com/tech-jobs/qa-sdet",
+          "location": null
+        },
+        {
+          "title": ".Net Developer",
+          "url": "https://motionrecruitment.com/tech-jobs/contract?specialties=dot-net",
+          "location": null
+        },
+        {
+          "title": "Java Developer",
+          "url": "https://motionrecruitment.com/tech-jobs/contract?specialties=java",
+          "location": null
+        },
+        {
+          "title": "Project / Program Management",
+          "url": "https://motionrecruitment.com/tech-jobs/contract?specialties=project-program-management",
+          "location": null
+        },
+        {
+          "title": "Data Engineer",
+          "url": "https://motionrecruitment.com/tech-jobs/contract?specialties=data-engineering",
+          "location": null
+        },
+        {
+          "title": "Data Analyst",
+          "url": "https://motionrecruitment.com/tech-jobs/contract?specialties=data-analyst",
+          "location": null
+        },
+        {
+          "title": "Devops",
+          "url": "https://motionrecruitment.com/tech-jobs/contract?specialties=devops",
+          "location": null
+        },
+        {
+          "title": "Network Engineer",
+          "url": "https://motionrecruitment.com/tech-jobs/contract?specialties=network-engineering",
+          "location": null
+        },
+        {
+          "title": "Business Analyst",
+          "url": "https://motionrecruitment.com/tech-jobs/contract?specialties=business-analyst",
+          "location": null
+        },
+        {
+          "title": "Software Engineer",
+          "url": "https://motionrecruitment.com/tech-jobs/contract?specialties=software-engineering",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T13:32:30.365Z",
+      "note": "53 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Moxi The Wolf Museum of Exploration",
+      "careers_url": "https://moxi.org/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-15T13:32:44.962Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Mueller Systems",
+      "careers_url": "https://muellersystems.com/company/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-15T13:32:54.173Z",
+      "note": "page load timed out (page.goto: Timeout 20000ms exceeded.)"
+    },
+    {
+      "company": "Bluepeak",
+      "careers_url": "https://mybluepeak.com/bluepeak-careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-15T13:33:15.218Z",
+      "note": "bot-guard: block wording found on page"
+    },
+    {
+      "company": "Harris Teeter",
+      "careers_url": "https://myhtcareers.referrals.selectminds.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Settings",
+          "url": "https://myhtcareers.referrals.selectminds.com/user/settings",
+          "location": null
+        },
+        {
+          "title": "Click here",
+          "url": "https://www.harristeeter.com/i/careers/harris-teeter-career-opportunities",
+          "location": null
+        },
+        {
+          "title": "Learn more about working at ht",
+          "url": "https://www.harristeeter.com/i/careers/harris-teeter-careers-you-at-harris-teeter",
+          "location": null
+        },
+        {
+          "title": "health care",
+          "url": "https://www.harristeeter.com/i/careers/harris-teeter-career-benefits",
+          "location": null
+        },
+        {
+          "title": "Help",
+          "url": "https://myhtcareers.referrals.selectminds.com/info/help",
+          "location": null
+        },
+        {
+          "title": "Site Map",
+          "url": "https://myhtcareers.referrals.selectminds.com/sitemap",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T13:33:20.855Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Nearpod",
+      "careers_url": "https://nearpod.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Request a quote",
+          "url": "https://nearpod.com/request-quote?int=careers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T13:33:28.082Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Neo4j",
+      "careers_url": "https://neo4j.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 57,
+      "jobs": [
+        {
+          "title": "Senior Enterprise Account Executive, Financial ServicesField OperationsRemote: New York City→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4726451006?gh_jid=4726451006",
+          "location": null
+        },
+        {
+          "title": "Cloud Operations EngineerField OperationsRemote: India→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4662175006?gh_jid=4662175006",
+          "location": null
+        },
+        {
+          "title": "Consulting EngineerField OperationsRemote: San Mateo area→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4703011006?gh_jid=4703011006",
+          "location": null
+        },
+        {
+          "title": "Corporate Account ExecutiveField OperationsAustin, Texas; Dallas, Texas→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4735780006?gh_jid=4735780006",
+          "location": null
+        },
+        {
+          "title": "Corporate Account ExecutiveField OperationsChicago, Illinois→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4735782006?gh_jid=4735782006",
+          "location": null
+        },
+        {
+          "title": "Corporate Account ExecutiveField OperationsRemote: New York City→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4734714006?gh_jid=4734714006",
+          "location": null
+        },
+        {
+          "title": "Director GraphAware Solutions Americas Field OperationsWashington, D.C.→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4735438006?gh_jid=4735438006",
+          "location": null
+        },
+        {
+          "title": "Director, GraphAware solutions US Public sectorField OperationsWashington, D.C.→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4735446006?gh_jid=4735446006",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive, ANZ Field OperationsMelbourne, Australia→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4692406006?gh_jid=4692406006",
+          "location": null
+        },
+        {
+          "title": "Full-Stack Software Engineer - Aura, InstancesEngineeringMalmö→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4711176006?gh_jid=4711176006",
+          "location": null
+        },
+        {
+          "title": "Outbound Business Development Representative - Enterprise Customers (India)Field OperationsBangalore, India→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4714409006?gh_jid=4714409006",
+          "location": null
+        },
+        {
+          "title": "Principal AI Solutions ArchitectField OperationsRemote: United States→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4725721006?gh_jid=4725721006",
+          "location": null
+        },
+        {
+          "title": "Research EngineerSystem ResearchLondon→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4708465006?gh_jid=4708465006",
+          "location": null
+        },
+        {
+          "title": "Senior Account Executive – Federal CivilianField OperationsWashington, D.C.→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4735374006?gh_jid=4735374006",
+          "location": null
+        },
+        {
+          "title": "Senior Account Executive – US State & Local (SLED)Field OperationsRemote: West Coast US→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4735312006?gh_jid=4735312006",
+          "location": null
+        },
+        {
+          "title": "Senior Account Executive, Digital Natives - India (Bangalore)Field OperationsBangalore, India→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4718294006?gh_jid=4718294006",
+          "location": null
+        },
+        {
+          "title": "Senior AI Solutions Architect - London Field OperationsLondon→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4556627006?gh_jid=4556627006",
+          "location": null
+        },
+        {
+          "title": "Senior Cloud Operations EngineerEngineeringMelbourne, Australia; Sydney, Australia→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4733061006?gh_jid=4733061006",
+          "location": null
+        },
+        {
+          "title": "Senior Partner Architect, AWSField OperationsRemote: United States→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4734253006?gh_jid=4734253006",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer - GraphAware HumeEngineeringRemote: EMEA→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4707650006?gh_jid=4707650006",
+          "location": null
+        },
+        {
+          "title": "Senior Solutions Engineer - BFSIField OperationsRemote: India→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4724599006?gh_jid=4724599006",
+          "location": null
+        },
+        {
+          "title": "Senior Solutions Engineer EMEA, GraphAwareField OperationsPrague, Czechia→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4734655006?gh_jid=4734655006",
+          "location": null
+        },
+        {
+          "title": "Senior Solutions Engineer for Financial Services - London Field OperationsLondon→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4712272006?gh_jid=4712272006",
+          "location": null
+        },
+        {
+          "title": "Software Engineer - Aura DevRelEngineeringLondon→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4711507006?gh_jid=4711507006",
+          "location": null
+        },
+        {
+          "title": "Software Engineer - ConnectorsEngineeringMalmö→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4711499006?gh_jid=4711499006",
+          "location": null
+        },
+        {
+          "title": "Software Engineer - ConnectorsEngineeringLondon→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4711501006?gh_jid=4711501006",
+          "location": null
+        },
+        {
+          "title": "Software Engineer - Core NetworkingEngineeringLondon→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4699949006?gh_jid=4699949006",
+          "location": null
+        },
+        {
+          "title": "Software Engineer - Core NetworkingEngineeringMalmö→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4699951006?gh_jid=4699951006",
+          "location": null
+        },
+        {
+          "title": "Software Engineer - Cypher PlannerEngineeringMalmö→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4722190006?gh_jid=4722190006",
+          "location": null
+        },
+        {
+          "title": "Software Engineer - Cypher PlannerEngineeringLondon→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4722193006?gh_jid=4722193006",
+          "location": null
+        },
+        {
+          "title": "Software Engineer - Developer ExperienceEngineeringMalmö→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4711510006?gh_jid=4711510006",
+          "location": null
+        },
+        {
+          "title": "Software Engineer - Go/Kubernetes, Sharding teamEngineeringLondon; Malmö→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4715846006?gh_jid=4715846006",
+          "location": null
+        },
+        {
+          "title": "Software Engineer - Graph AnalyticsEngineeringMalmö→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4721380006?gh_jid=4721380006",
+          "location": null
+        },
+        {
+          "title": "Software Engineer - IAM, AuraEngineeringLondon→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4687944006?gh_jid=4687944006",
+          "location": null
+        },
+        {
+          "title": "Software Engineer - IAM, AuraEngineeringMalmö→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4687946006?gh_jid=4687946006",
+          "location": null
+        },
+        {
+          "title": "Software Engineer - Platform SecurityEngineeringLondon→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4687941006?gh_jid=4687941006",
+          "location": null
+        },
+        {
+          "title": "Software Engineer - Platform SecurityEngineeringMalmö→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4687943006?gh_jid=4687943006",
+          "location": null
+        },
+        {
+          "title": "Software Engineer – Database KernelEngineeringLondon→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4727060006?gh_jid=4727060006",
+          "location": null
+        },
+        {
+          "title": "Software Engineer – Database KernelEngineeringMalmö→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4727062006?gh_jid=4727062006",
+          "location": null
+        },
+        {
+          "title": "Software Engineering - Clustering & Distributed SystemsEngineeringMalmö→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4660592006?gh_jid=4660592006",
+          "location": null
+        },
+        {
+          "title": "Software Engineering - Clustering & Distributed SystemsEngineeringLondon→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4714099006?gh_jid=4714099006",
+          "location": null
+        },
+        {
+          "title": "Solutions Engineer Field OperationsRemote: New York City→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4734063006?gh_jid=4734063006",
+          "location": null
+        },
+        {
+          "title": "Solutions Engineer - CentralField OperationsRemote: Midwest US→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4727928006?gh_jid=4727928006",
+          "location": null
+        },
+        {
+          "title": "Sr. AI Solutions ArchitectField OperationsRemote: United States→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4714244006?gh_jid=4714244006",
+          "location": null
+        },
+        {
+          "title": "Sr. Consulting Engineer (Federal - TS/SCI and FSP required)Field OperationsWashington, D.C.→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4729436006?gh_jid=4729436006",
+          "location": null
+        },
+        {
+          "title": "Sr. Enterprise Account ExecutiveField OperationsRemote: Northeast US→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4726071006?gh_jid=4726071006",
+          "location": null
+        },
+        {
+          "title": "Sr. Enterprise Account ExecutiveField OperationsSão Paulo, Brazil→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4736157006?gh_jid=4736157006",
+          "location": null
+        },
+        {
+          "title": "Sr. Enterprise Account ExecutiveField OperationsBogota, Colombia→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4736173006?gh_jid=4736173006",
+          "location": null
+        },
+        {
+          "title": "Sr. Enterprise Account ExecutiveField OperationsRemote: West Coast US→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4729463006?gh_jid=4729463006",
+          "location": null
+        },
+        {
+          "title": "Sr. Enterprise Account ExecutiveField OperationsChicago, Illinois; Remote: Midwest US→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4731320006?gh_jid=4731320006",
+          "location": null
+        },
+        {
+          "title": "Sr. Pre-Sales EngineerField OperationsRemote: Canada→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4734782006?gh_jid=4734782006",
+          "location": null
+        },
+        {
+          "title": "Sr. Pre-Sales Engineer (Financial Services & Insurance)Field OperationsRemote: New York City→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4723646006?gh_jid=4723646006",
+          "location": null
+        },
+        {
+          "title": "Summer Internship - Customer Support Operations & SupportabilityField OperationsMalmö→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4729795006?gh_jid=4729795006",
+          "location": null
+        },
+        {
+          "title": "Tech Lead, Backend - GraphAware HumeEngineeringMalmö→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4708467006?gh_jid=4708467006",
+          "location": null
+        },
+        {
+          "title": "Tech Lead, Backend - GraphAware HumeEngineeringLecce, Italy; Remote: Italy→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4730834006?gh_jid=4730834006",
+          "location": null
+        },
+        {
+          "title": "Tech Lead, Backend - GraphAware HumeEngineeringPrague, Czechia→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4730835006?gh_jid=4730835006",
+          "location": null
+        },
+        {
+          "title": "Tech Lead, Backend - GraphAware HumeEngineeringLondon→",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4730836006?gh_jid=4730836006",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T13:33:36.320Z",
+      "note": "57 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Newpark Resources",
+      "careers_url": "https://newpark.com/about/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-15T13:33:43.452Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "New Relic",
+      "careers_url": "https://newrelic.com/about/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Software Engineer Manager (Database Observability) position in Hyderabad, India. Hybrid position",
+          "url": "https://job-boards.greenhouse.io/newrelic/jobs/5368437008",
+          "location": null
+        },
+        {
+          "title": "Solutions Consultant II (Japan) position in Tokyo, Japan. Hybrid position",
+          "url": "https://job-boards.greenhouse.io/newrelic/jobs/5178523008",
+          "location": null
+        },
+        {
+          "title": "Technical Success Manager position in Tokyo, Japan. Hybrid position",
+          "url": "https://job-boards.greenhouse.io/newrelic/jobs/5448914008",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T13:33:50.569Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "NexTurn Inc.",
+      "careers_url": "https://nexturn.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "careers@nexturn.com",
+          "url": "mailto:careers@nexturn.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T13:34:04.993Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "North Haven Public Schools",
+      "careers_url": "https://northhavenschools.schoolspring.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "hr@northhavenschools.org",
+          "url": "mailto:hr@northhavenschools.org?subject=SchoolSpring%20Job%20Seeker%20Inquiry",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T13:34:26.447Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "OBSS",
+      "careers_url": "https://obss.tech/en/career-development/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-15T13:34:33.688Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "OEC Group",
+      "careers_url": "https://oecgroup.theresumator.com/apply",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Powered by",
+          "url": "https://info.jazzhr.com/job-seekers.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-15T13:34:50.910Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}
