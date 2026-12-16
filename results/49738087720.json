@@ -1,0 +1,2576 @@
+{
+  "summary": {
+    "run_id": "49738087720",
+    "run_at": "2026-12-16T06:52:29.832Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 23,
+    "needs_review": 2,
+    "failed": 0,
+    "raw_found": 454,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1888
+  },
+  "results": [
+    {
+      "company": "Sinclair Inc.",
+      "careers_url": "https://sbgi.net/join-amp/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-16T06:49:14.060Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Santa Barbara Zoo",
+      "careers_url": "https://sbzoo.careerplug.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Powered by",
+          "url": "https://www.careerplug.com/",
+          "location": null
+        },
+        {
+          "title": "Privacy Policy",
+          "url": "https://www.careerplug.com/privacy/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-16T06:49:21.074Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Scale AI",
+      "careers_url": "https://scale.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 166,
+      "jobs": [
+        {
+          "title": "Vice President, Chief of Staff to the CEO — San Francisco, CA",
+          "url": "https://scale.com/careers/4759798005",
+          "location": null
+        },
+        {
+          "title": "Finance Systems Integration Lead — San Francisco, CA",
+          "url": "https://scale.com/careers/4688021005",
+          "location": null
+        },
+        {
+          "title": "Senior Data Analyst, Public Sector — Washington, DC",
+          "url": "https://scale.com/careers/4729899005",
+          "location": null
+        },
+        {
+          "title": "Applied AI Engineer — Kuwait City, Kuwait",
+          "url": "https://scale.com/careers/4751059005",
+          "location": null
+        },
+        {
+          "title": "DevOps Engineer, GPS — Doha, Qatar",
+          "url": "https://scale.com/careers/4613839005",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager, Customer Platform (GenAI) — New York, NY",
+          "url": "https://scale.com/careers/4733702005",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager, Saudi Arabia — Riyadh, Saudi Arabia",
+          "url": "https://scale.com/careers/4709132005",
+          "location": null
+        },
+        {
+          "title": "Frontier Agent Engineering Manager, Enterprise — New York, NY",
+          "url": "https://scale.com/careers/4747506005",
+          "location": null
+        },
+        {
+          "title": "Frontier Agent Engineering Manager, Enterprise — London, UK",
+          "url": "https://scale.com/careers/4743438005",
+          "location": null
+        },
+        {
+          "title": "Frontier Agent Engineering Manager, Enterprise — San Francisco, CA",
+          "url": "https://scale.com/careers/4602177005",
+          "location": null
+        },
+        {
+          "title": "Frontier Agents Engineer (Applied AI) — San Francisco, CA",
+          "url": "https://scale.com/careers/4720573005",
+          "location": null
+        },
+        {
+          "title": "Frontier Agents Engineer (Forward Deployed Engineering) — San Francisco, CA",
+          "url": "https://scale.com/careers/4694861005",
+          "location": null
+        },
+        {
+          "title": "Full-Stack Software Engineer, (Forward Deployed), GPS — Kuwait City, Kuwait",
+          "url": "https://scale.com/careers/4751645005",
+          "location": null
+        },
+        {
+          "title": "Infrastructure Software Engineer, Apps Platform — London, UK",
+          "url": "https://scale.com/careers/4745021005",
+          "location": null
+        },
+        {
+          "title": "Infrastructure Software Engineer, Enterprise GenAI — San Francisco, CA",
+          "url": "https://scale.com/careers/4665557005",
+          "location": null
+        },
+        {
+          "title": "Principal Software Engineer, GPS — London, UK",
+          "url": "https://scale.com/careers/4751159005",
+          "location": null
+        },
+        {
+          "title": "Security Engineer, Infrastructure — New York, NY",
+          "url": "https://scale.com/careers/4646888005",
+          "location": null
+        },
+        {
+          "title": "Security Engineer, Product Security — New York, NY",
+          "url": "https://scale.com/careers/4643029005",
+          "location": null
+        },
+        {
+          "title": "Senior Applied AI Engineer — London, UK",
+          "url": "https://scale.com/careers/4751081005",
+          "location": null
+        },
+        {
+          "title": "Senior Applied AI Engineer — Kuwait City, Kuwait",
+          "url": "https://scale.com/careers/4751149005",
+          "location": null
+        },
+        {
+          "title": "Senior Engineering Manager, Kuwait — Kuwait City, Kuwait",
+          "url": "https://scale.com/careers/4753437005",
+          "location": null
+        },
+        {
+          "title": "Senior Engineering Manager, Security Foundations — San Francisco, CA",
+          "url": "https://scale.com/careers/4764248005",
+          "location": null
+        },
+        {
+          "title": "Senior Frontier Agents Engineer (Applied AI) — San Francisco, CA",
+          "url": "https://scale.com/careers/4720478005",
+          "location": null
+        },
+        {
+          "title": "Senior Frontier Agents Engineer (Forward Deployed Engineering) — San Francisco, CA",
+          "url": "https://scale.com/careers/4694863005",
+          "location": null
+        },
+        {
+          "title": "Senior Full-Stack Software Engineer (Defense), GPS — Doha, Qatar",
+          "url": "https://scale.com/careers/4764342005",
+          "location": null
+        },
+        {
+          "title": "Senior Full-Stack Software Engineer, (Forward deployed), GPS — Kuwait City, Kuwait",
+          "url": "https://scale.com/careers/4751635005",
+          "location": null
+        },
+        {
+          "title": "Senior Full-Stack Software Engineer, (Forward Deployed), GPS — London, UK",
+          "url": "https://scale.com/careers/4673310005",
+          "location": null
+        },
+        {
+          "title": "Senior Infrastructure Software Engineer, Apps Platform — London, UK",
+          "url": "https://scale.com/careers/4729979005",
+          "location": null
+        },
+        {
+          "title": "Senior Infrastructure Software Engineer, Enterprise AI — New York, NY",
+          "url": "https://scale.com/careers/4599700005",
+          "location": null
+        },
+        {
+          "title": "Senior Quality Software Engineer, Agentic Applications — San Francisco, CA",
+          "url": "https://scale.com/careers/4758377005",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, Agent Oversight — San Francisco, CA",
+          "url": "https://scale.com/careers/4714509005",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, Orchestration Platform — San Francisco, CA",
+          "url": "https://scale.com/careers/4739920005",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, Platform — San Francisco, CA",
+          "url": "https://scale.com/careers/4730512005",
+          "location": null
+        },
+        {
+          "title": "Senior Staff Frontier Agents Engineer — San Francisco, CA",
+          "url": "https://scale.com/careers/4694869005",
+          "location": null
+        },
+        {
+          "title": "Site Reliability Engineer, AI Systems — Doha, Qatar",
+          "url": "https://scale.com/careers/4725133005",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Enterprise AI — New York, NY",
+          "url": "https://scale.com/careers/4513943005",
+          "location": null
+        },
+        {
+          "title": "Staff Applied AI Engineer — London, UK",
+          "url": "https://scale.com/careers/4720050005",
+          "location": null
+        },
+        {
+          "title": "Staff Frontier Agents Engineer (Applied AI) — San Francisco, CA",
+          "url": "https://scale.com/careers/4720487005",
+          "location": null
+        },
+        {
+          "title": "Staff Frontier Agents Engineer (Forward Deployed Engineering) — San Francisco, CA",
+          "url": "https://scale.com/careers/4694865005",
+          "location": null
+        },
+        {
+          "title": "Staff FullStack Software Engineer, (Forward Deployed), GPS — Doha, Qatar",
+          "url": "https://scale.com/careers/4673314005",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, AI Developer Tooling — San Francisco, CA",
+          "url": "https://scale.com/careers/4750028005",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Data Platform — San Francisco, CA",
+          "url": "https://scale.com/careers/4649903005",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Enterprise GenAI — San Francisco, CA",
+          "url": "https://scale.com/careers/4569678005",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Full Stack - Gen AI — New York, NY",
+          "url": "https://scale.com/careers/4713608005",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Public Sector — San Francisco, CA",
+          "url": "https://scale.com/careers/4674913005",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, RL Environments — San Francisco, CA",
+          "url": "https://scale.com/careers/4729820005",
+          "location": null
+        },
+        {
+          "title": "Staff/Senior Machine Learning Research Engineer, Intelligent Systems — San Francisco, CA",
+          "url": "https://scale.com/careers/4714527005",
+          "location": null
+        },
+        {
+          "title": "Head of Corporate Accounting — San Francisco, CA",
+          "url": "https://scale.com/careers/4748981005",
+          "location": null
+        },
+        {
+          "title": "Senior Cost Accountant — San Francisco, CA",
+          "url": "https://scale.com/careers/4764483005",
+          "location": null
+        },
+        {
+          "title": "Strategic Finance Manager, BU Partnership — San Francisco, CA",
+          "url": "https://scale.com/careers/4748953005",
+          "location": null
+        },
+        {
+          "title": "Strategic Finance Manager, Corporate — San Francisco, CA",
+          "url": "https://scale.com/careers/4757373005",
+          "location": null
+        },
+        {
+          "title": "Technical Revenue Accounting Manager — San Francisco, CA",
+          "url": "https://scale.com/careers/4751693005",
+          "location": null
+        },
+        {
+          "title": "US Payroll Senior Specialist — New York, NY",
+          "url": "https://scale.com/careers/4734728005",
+          "location": null
+        },
+        {
+          "title": "Product Manager, AI Applications — Kuwait City, Kuwait",
+          "url": "https://scale.com/careers/4751108005",
+          "location": null
+        },
+        {
+          "title": "Head of Solutions Engineering, EMEA — Doha, Qatar",
+          "url": "https://scale.com/careers/4713429005",
+          "location": null
+        },
+        {
+          "title": "AI Safety Residency — Scale Labs Preparedness & Policy (SLPreP) — United States",
+          "url": "https://scale.com/careers/4744402005",
+          "location": null
+        },
+        {
+          "title": "Creative Advisor - Human Frontier Collective — United States",
+          "url": "https://scale.com/careers/4747295005",
+          "location": null
+        },
+        {
+          "title": "Finance Fellow - Human Frontier Collective — Canada",
+          "url": "https://scale.com/careers/4565836005",
+          "location": null
+        },
+        {
+          "title": "Legal Fellow - Human Frontier Collective — Canada",
+          "url": "https://scale.com/careers/4565834005",
+          "location": null
+        },
+        {
+          "title": "Machine Learning Fellow - Human Frontier Collective — Canada",
+          "url": "https://scale.com/careers/4660340005",
+          "location": null
+        },
+        {
+          "title": "Medical Fellow - Human Frontier Collective — Canada",
+          "url": "https://scale.com/careers/4591782005",
+          "location": null
+        },
+        {
+          "title": "Research Advisor - Human Frontier Collective — United States",
+          "url": "https://scale.com/careers/4693078005",
+          "location": null
+        },
+        {
+          "title": "STEM Fellow - Human Frontier Collective — Canada",
+          "url": "https://scale.com/careers/4574113005",
+          "location": null
+        },
+        {
+          "title": "SWE Fellow - Human Frontier Collective — Canada",
+          "url": "https://scale.com/careers/4689947005",
+          "location": null
+        },
+        {
+          "title": "IT Systems Engineer — Washington, DC",
+          "url": "https://scale.com/careers/4704551005",
+          "location": null
+        },
+        {
+          "title": "Director & AGC, U.S. Public Sector — Washington, DC",
+          "url": "https://scale.com/careers/4757137005",
+          "location": null
+        },
+        {
+          "title": "Program Manager, Ethics & Compliance — San Francisco, CA",
+          "url": "https://scale.com/careers/4761121005",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Based Marketing Lead — San Francisco, CA",
+          "url": "https://scale.com/careers/4739727005",
+          "location": null
+        },
+        {
+          "title": "Field Marketing & Events Manager — San Francisco, CA",
+          "url": "https://scale.com/careers/4741462005",
+          "location": null
+        },
+        {
+          "title": "Product Marketing Lead, Enterprise — San Francisco, CA",
+          "url": "https://scale.com/careers/4748328005",
+          "location": null
+        },
+        {
+          "title": "Web Designer, Brand Web Experience — New York, NY",
+          "url": "https://scale.com/careers/4743989005",
+          "location": null
+        },
+        {
+          "title": "Data Acquisition Lead, Frontier Environments — San Francisco, CA",
+          "url": "https://scale.com/careers/4725509005",
+          "location": null
+        },
+        {
+          "title": "Data Quality & Operations Lead, Gen AI — San Francisco, CA",
+          "url": "https://scale.com/careers/4750929005",
+          "location": null
+        },
+        {
+          "title": "Frontier Data Strategist — San Francisco, CA",
+          "url": "https://scale.com/careers/4687052005",
+          "location": null
+        },
+        {
+          "title": "GenAI Compliance Operations & Programs Associate — Mexico City, MX",
+          "url": "https://scale.com/careers/4730306005",
+          "location": null
+        },
+        {
+          "title": "Growth Program Manager — San Francisco, CA",
+          "url": "https://scale.com/careers/4749989005",
+          "location": null
+        },
+        {
+          "title": "Growth Recruiter, High Volume - Contract — San Francisco, CA",
+          "url": "https://scale.com/careers/4720975005",
+          "location": null
+        },
+        {
+          "title": "Growth Strategy & Operations Lead — San Francisco, CA",
+          "url": "https://scale.com/careers/4701543005",
+          "location": null
+        },
+        {
+          "title": "Growth Strategy & Operations Manager — San Francisco, CA",
+          "url": "https://scale.com/careers/4761957005",
+          "location": null
+        },
+        {
+          "title": "Product Operations Lead — San Francisco, CA",
+          "url": "https://scale.com/careers/4759780005",
+          "location": null
+        },
+        {
+          "title": "Program Manager - Growth Operations, Contract — San Francisco, CA",
+          "url": "https://scale.com/careers/4720969005",
+          "location": null
+        },
+        {
+          "title": "Strategic Projects Lead, Cyber — San Francisco, CA",
+          "url": "https://scale.com/careers/4757966005",
+          "location": null
+        },
+        {
+          "title": "Strategic Projects Lead, Generative AI — San Francisco, CA",
+          "url": "https://scale.com/careers/4282118005",
+          "location": null
+        },
+        {
+          "title": "Support Systems Specialist (Zendesk, Routing & Analytics) — India",
+          "url": "https://scale.com/careers/4684808005",
+          "location": null
+        },
+        {
+          "title": "Executive Assistant, Enterprise — San Francisco, CA",
+          "url": "https://scale.com/careers/4760224005",
+          "location": null
+        },
+        {
+          "title": "Global Head of Workplace — San Francisco, CA",
+          "url": "https://scale.com/careers/4738221005",
+          "location": null
+        },
+        {
+          "title": "HR Generalist — Dubai, UAE",
+          "url": "https://scale.com/careers/4758824005",
+          "location": null
+        },
+        {
+          "title": "HR Ops Generalist — Dubai, UAE",
+          "url": "https://scale.com/careers/4759479005",
+          "location": null
+        },
+        {
+          "title": "AI Policy Lead — New York, NY",
+          "url": "https://scale.com/careers/4752554005",
+          "location": null
+        },
+        {
+          "title": "Head of EMEA Policy — London, UK",
+          "url": "https://scale.com/careers/4755784005",
+          "location": null
+        },
+        {
+          "title": "US Policy and International Engagement Lead — Washington, DC",
+          "url": "https://scale.com/careers/4752556005",
+          "location": null
+        },
+        {
+          "title": "Staff Product Designer, Global Public Sector — London, UK",
+          "url": "https://scale.com/careers/4565769005",
+          "location": null
+        },
+        {
+          "title": "Forward Deployed Product Manager, Enterprise — New York, NY",
+          "url": "https://scale.com/careers/4673051005",
+          "location": null
+        },
+        {
+          "title": "Forward Deployed Product Manager, Enterprise — London, UK",
+          "url": "https://scale.com/careers/4644742005",
+          "location": null
+        },
+        {
+          "title": "Product Manager of AI Applications, Global Public Sector — Riyadh, Saudi Arabia",
+          "url": "https://scale.com/careers/4650514005",
+          "location": null
+        },
+        {
+          "title": "Product Manager of AI Applications, Global Public Sector — Doha, Qatar",
+          "url": "https://scale.com/careers/4589749005",
+          "location": null
+        },
+        {
+          "title": "Product Manager, Core Platform — New York, NY",
+          "url": "https://scale.com/careers/4699779005",
+          "location": null
+        },
+        {
+          "title": "Senior Product Design Manager, Enterprise — London, UK",
+          "url": "https://scale.com/careers/4729620005",
+          "location": null
+        },
+        {
+          "title": "Senior Product Design Manager, Enterprise — New York, NY",
+          "url": "https://scale.com/careers/4721008005",
+          "location": null
+        },
+        {
+          "title": "Staff Product Designer — New York, NY",
+          "url": "https://scale.com/careers/4724276005",
+          "location": null
+        },
+        {
+          "title": "Staff Product Designer, Enterprise — New York, NY",
+          "url": "https://scale.com/careers/4718917005",
+          "location": null
+        },
+        {
+          "title": "Staff Product Designer, Enterprise — London, UK",
+          "url": "https://scale.com/careers/4735360005",
+          "location": null
+        },
+        {
+          "title": "Staff Product Designer, Global Public Sector — Doha, Qatar",
+          "url": "https://scale.com/careers/4565768005",
+          "location": null
+        },
+        {
+          "title": "Staff Product Manager, Agentic Platform — New York, NY",
+          "url": "https://scale.com/careers/4612403005",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Air Force — Colorado Springs, CO",
+          "url": "https://scale.com/careers/4753839005",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Army — Detroit, MI",
+          "url": "https://scale.com/careers/4753822005",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Federal Civilian — Washington, DC",
+          "url": "https://scale.com/careers/4761519005",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Navy — San Diego, CA",
+          "url": "https://scale.com/careers/4753798005",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Space Force — Colorado Springs, CO",
+          "url": "https://scale.com/careers/4713532005",
+          "location": null
+        },
+        {
+          "title": "DevOps Engineer, Infrastructure & Security — Washington, DC",
+          "url": "https://scale.com/careers/4674863005",
+          "location": null
+        },
+        {
+          "title": "Engagement Manager (Hawaii), Public Sector — Honolulu, HI",
+          "url": "https://scale.com/careers/4687384005",
+          "location": null
+        },
+        {
+          "title": "Engagement Manager (Homeland Layered Defense), Public Sector — Washington, DC",
+          "url": "https://scale.com/careers/4726264005",
+          "location": null
+        },
+        {
+          "title": "Engagement Manager, Public Sector — Washington, DC",
+          "url": "https://scale.com/careers/4692188005",
+          "location": null
+        },
+        {
+          "title": "Engagement Manager, Public Sector (CO Springs) — Colorado Springs, CO",
+          "url": "https://scale.com/careers/4721010005",
+          "location": null
+        },
+        {
+          "title": "Engagement Manager, Public Sector (Miami, FL) — Miami, FL",
+          "url": "https://scale.com/careers/4742967005",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager, Frontier AI Infrastructure - Public Sector — Washington, DC",
+          "url": "https://scale.com/careers/4732365005",
+          "location": null
+        },
+        {
+          "title": "Field Engineer, Public Sector — Honolulu, HI",
+          "url": "https://scale.com/careers/4717648005",
+          "location": null
+        },
+        {
+          "title": "Forward Deployed Product Manager, Public Sector — New York, NY",
+          "url": "https://scale.com/careers/4713648005",
+          "location": null
+        },
+        {
+          "title": "Forward Deployed Software Engineer, Public Sector — Austin, TX",
+          "url": "https://scale.com/careers/4481921005",
+          "location": null
+        },
+        {
+          "title": "Machine Learning Engineer, Public Sector — Denver, CO",
+          "url": "https://scale.com/careers/4631848005",
+          "location": null
+        },
+        {
+          "title": "Principal Architect — Washington, DC",
+          "url": "https://scale.com/careers/4599202005",
+          "location": null
+        },
+        {
+          "title": "Senior Data Engineer, Public Sector — Washington, DC",
+          "url": "https://scale.com/careers/4713597005",
+          "location": null
+        },
+        {
+          "title": "Senior Machine Learning Engineer, Public Sector — Denver, CO",
+          "url": "https://scale.com/careers/4732798005",
+          "location": null
+        },
+        {
+          "title": "Senior Mission Software Engineer, Public Sector — Austin, TX",
+          "url": "https://scale.com/careers/4720422005",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, ARC Team — San Francisco, CA",
+          "url": "https://scale.com/careers/4673771005",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Frontier AI Infrastructure — San Francisco, CA",
+          "url": "https://scale.com/careers/4363623005",
+          "location": null
+        },
+        {
+          "title": "Solutions Engineer (Clearance Required) — Washington, DC",
+          "url": "https://scale.com/careers/4663481005",
+          "location": null
+        },
+        {
+          "title": "Staff Machine Learning Engineer, Public Sector — Denver, CO",
+          "url": "https://scale.com/careers/4654382005",
+          "location": null
+        },
+        {
+          "title": "Subcontracts Manager, Public Sector — Washington, DC",
+          "url": "https://scale.com/careers/4727162005",
+          "location": null
+        },
+        {
+          "title": "Systems Engineering Integration & Test Lead, Public Sector — Washington, DC",
+          "url": "https://scale.com/careers/4742042005",
+          "location": null
+        },
+        {
+          "title": "Team Lead, ARC Software Engineering Team — Washington, DC",
+          "url": "https://scale.com/careers/4717701005",
+          "location": null
+        },
+        {
+          "title": "Technical Program Lead, Public Sector — Washington, DC",
+          "url": "https://scale.com/careers/4735208005",
+          "location": null
+        },
+        {
+          "title": "Technical Program Manager (Homeland Layered Defense), Public Sector — Washington, DC",
+          "url": "https://scale.com/careers/4726268005",
+          "location": null
+        },
+        {
+          "title": "Technical Program Manager, Public Sector — Washington, DC",
+          "url": "https://scale.com/careers/4633072005",
+          "location": null
+        },
+        {
+          "title": "Machine Learning Research Scientist, Evaluations — San Francisco, CA",
+          "url": "https://scale.com/careers/4728014005",
+          "location": null
+        },
+        {
+          "title": "Machine Learning Research Scientist, Post-Training — San Francisco, CA",
+          "url": "https://scale.com/careers/4528009005",
+          "location": null
+        },
+        {
+          "title": "ML Research Engineer, ML Systems — San Francisco, CA",
+          "url": "https://scale.com/careers/4534631005",
+          "location": null
+        },
+        {
+          "title": "NeurIPS 2026 - Job Application — San Francisco, CA",
+          "url": "https://scale.com/careers/4760481005",
+          "location": null
+        },
+        {
+          "title": "Research Scientist, AI Safety and Alignment — San Francisco, CA",
+          "url": "https://scale.com/careers/4675684005",
+          "location": null
+        },
+        {
+          "title": "Senior / Staff Machine Learning Research Scientist, Agents — San Francisco, CA",
+          "url": "https://scale.com/careers/4488520005",
+          "location": null
+        },
+        {
+          "title": "Senior Manager, Research Scientist — San Francisco, CA",
+          "url": "https://scale.com/careers/4718431005",
+          "location": null
+        },
+        {
+          "title": "Senior/Staff Machine Learning Research Engineer, General Agents, Enterprise GenAI — San Francisco, CA",
+          "url": "https://scale.com/careers/4658162005",
+          "location": null
+        },
+        {
+          "title": "Tech Lead Manager- MLRE, ML Systems — San Francisco, CA",
+          "url": "https://scale.com/careers/4618046005",
+          "location": null
+        },
+        {
+          "title": "VP, Research — San Francisco, CA",
+          "url": "https://scale.com/careers/4611448005",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Defense Intelligence Agency (DIA) — Washington, DC",
+          "url": "https://scale.com/careers/4756303005",
+          "location": null
+        },
+        {
+          "title": "Engagement Manager — Kuwait City, Kuwait",
+          "url": "https://scale.com/careers/4751057005",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive — San Francisco, CA",
+          "url": "https://scale.com/careers/4646946005",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive (Financial Services) — New York, NY",
+          "url": "https://scale.com/careers/4689917005",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive (Healthcare & Life Sciences) — New York, NY",
+          "url": "https://scale.com/careers/4689919005",
+          "location": null
+        },
+        {
+          "title": "Enterprise AI Development Strategist — New York, NY",
+          "url": "https://scale.com/careers/4741087005",
+          "location": null
+        },
+        {
+          "title": "Head of Strategic Partnerships, Global Systems Integrators — San Francisco, CA",
+          "url": "https://scale.com/careers/4743368005",
+          "location": null
+        },
+        {
+          "title": "Head of Strategic Partnerships, Labs — San Francisco, CA",
+          "url": "https://scale.com/careers/4743370005",
+          "location": null
+        },
+        {
+          "title": "Public Sector Lead, Central & Local Government — London, UK",
+          "url": "https://scale.com/careers/4740975005",
+          "location": null
+        },
+        {
+          "title": "Revenue Operations Manager — San Francisco, CA",
+          "url": "https://scale.com/careers/4740043005",
+          "location": null
+        },
+        {
+          "title": "Senior Director, Solutions Architecture & Advisory, Enterprise GTM — San Francisco, CA",
+          "url": "https://scale.com/careers/4758383005",
+          "location": null
+        },
+        {
+          "title": "Solutions Architect, Enterprise — San Francisco, CA",
+          "url": "https://scale.com/careers/4554440005",
+          "location": null
+        },
+        {
+          "title": "Staff Solutions Architect, Enterprise — New York, NY",
+          "url": "https://scale.com/careers/4689909005",
+          "location": null
+        },
+        {
+          "title": "Strategist — Kuwait City, Kuwait",
+          "url": "https://scale.com/careers/4751098005",
+          "location": null
+        },
+        {
+          "title": "Strategist, Qatar — Doha, Qatar",
+          "url": "https://scale.com/careers/4607930005",
+          "location": null
+        },
+        {
+          "title": "Machine Learning Research Intern (Summer 2027) — New York, NY",
+          "url": "https://scale.com/careers/4735665005",
+          "location": null
+        },
+        {
+          "title": "Software Engineer - New Grad — San Francisco, CA",
+          "url": "https://scale.com/careers/4730836005",
+          "location": null
+        },
+        {
+          "title": "Software Engineer - New Grad — Doha, Qatar",
+          "url": "https://scale.com/careers/4730851005",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Public Sector - New Grad — San Francisco, CA",
+          "url": "https://scale.com/careers/4736426005",
+          "location": null
+        },
+        {
+          "title": "Software Engineering Intern (Summer 2027) — Doha, Qatar",
+          "url": "https://scale.com/careers/4730834005",
+          "location": null
+        },
+        {
+          "title": "Software Engineering Intern (Summer 2027) — San Francisco, CA",
+          "url": "https://scale.com/careers/4730845005",
+          "location": null
+        },
+        {
+          "title": "Explore Opportunities",
+          "url": "https://scale.com/careers/university",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-16T06:49:28.758Z",
+      "note": "166 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Schell Games",
+      "careers_url": "https://schellgames.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Federal Trade Commission website.",
+          "url": "https://consumer.ftc.gov/articles/job-scams",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-16T06:49:35.664Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Schneider National",
+      "careers_url": "https://schneiderjobs.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 49,
+      "jobs": [
+        {
+          "title": "Truck Driver",
+          "url": "https://schneiderjobs.com/truck-driving-jobs",
+          "location": null
+        },
+        {
+          "title": "Find a job",
+          "url": "https://schneiderjobs.com/search-driving-jobs",
+          "location": null
+        },
+        {
+          "title": "Opportunities",
+          "url": "https://schneiderjobs.com/truck-driving-jobs/driving-opportunities",
+          "location": null
+        },
+        {
+          "title": "Dry Van",
+          "url": "https://schneiderjobs.com/truck-driving-jobs/driving-opportunities/van-truckload",
+          "location": null
+        },
+        {
+          "title": "Dedicated",
+          "url": "https://schneiderjobs.com/truck-driving-jobs/driving-opportunities/dedicated",
+          "location": null
+        },
+        {
+          "title": "Intermodal",
+          "url": "https://schneiderjobs.com/truck-driving-jobs/driving-opportunities/intermodal",
+          "location": null
+        },
+        {
+          "title": "Tanker",
+          "url": "https://schneiderjobs.com/truck-driving-jobs/driving-opportunities/tanker",
+          "location": null
+        },
+        {
+          "title": "Team",
+          "url": "https://schneiderjobs.com/truck-driving-jobs/driving-opportunities/team",
+          "location": null
+        },
+        {
+          "title": "Solo",
+          "url": "https://schneiderjobs.com/truck-driving-jobs/driving-opportunities/solo",
+          "location": null
+        },
+        {
+          "title": "Over-the-Road",
+          "url": "https://schneiderjobs.com/truck-driving-jobs/driving-opportunities/otr",
+          "location": null
+        },
+        {
+          "title": "Regional",
+          "url": "https://schneiderjobs.com/truck-driving-jobs/driving-opportunities/regional",
+          "location": null
+        },
+        {
+          "title": "Local",
+          "url": "https://schneiderjobs.com/truck-driving-jobs/driving-opportunities/local",
+          "location": null
+        },
+        {
+          "title": "Part-time",
+          "url": "https://schneiderjobs.com/truck-driving-jobs/driving-opportunities/part-time",
+          "location": null
+        },
+        {
+          "title": "Need training",
+          "url": "https://schneiderjobs.com/truck-driving-jobs/inexperienced",
+          "location": null
+        },
+        {
+          "title": "Benefits of becoming a truck driver",
+          "url": "https://schneiderjobs.com/truck-driving-jobs/inexperienced/benefits",
+          "location": null
+        },
+        {
+          "title": "How to become a Schneider driver",
+          "url": "https://schneiderjobs.com/truck-driving-jobs/inexperienced/driver-requirements",
+          "location": null
+        },
+        {
+          "title": "Paid CDL training",
+          "url": "https://schneiderjobs.com/truck-driving-jobs/inexperienced/paid-cdl-training",
+          "location": null
+        },
+        {
+          "title": "Find a truck driving school",
+          "url": "https://schneiderjobs.com/truck-driving-jobs/inexperienced/find-truck-driving-school",
+          "location": null
+        },
+        {
+          "title": "First year as a truck driver",
+          "url": "https://schneiderjobs.com/truck-driving-jobs/inexperienced/first-year-truck-driver",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://schneiderjobs.com/truck-driving-jobs/benefits",
+          "location": null
+        },
+        {
+          "title": "Driver pay",
+          "url": "https://schneiderjobs.com/truck-driving-jobs/benefits/truck-driver-pay",
+          "location": null
+        },
+        {
+          "title": "Equipment & technology",
+          "url": "https://schneiderjobs.com/truck-driving-jobs/benefits/equipment-technology",
+          "location": null
+        },
+        {
+          "title": "Career paths",
+          "url": "https://schneiderjobs.com/truck-driving-jobs/benefits/career-paths",
+          "location": null
+        },
+        {
+          "title": "Facility locations",
+          "url": "https://schneiderjobs.com/truck-driving-jobs/benefits/facility-locations",
+          "location": null
+        },
+        {
+          "title": "Military veterans",
+          "url": "https://schneiderjobs.com/truck-driving-jobs/benefits/military",
+          "location": null
+        },
+        {
+          "title": "Driver referral program",
+          "url": "https://schneiderjobs.com/truck-driving-jobs/benefits/truck-driver-referral-program",
+          "location": null
+        },
+        {
+          "title": "Driver loyalty program",
+          "url": "https://schneiderjobs.com/truck-driving-jobs/benefits/truck-driver-loyalty-program",
+          "location": null
+        },
+        {
+          "title": "Orientation",
+          "url": "https://schneiderjobs.com/truck-driving-jobs/truck-driver-orientation",
+          "location": null
+        },
+        {
+          "title": "Women in truck driving",
+          "url": "https://schneiderjobs.com/truck-driving-jobs/women-in-trucking",
+          "location": null
+        },
+        {
+          "title": "Recruiting events",
+          "url": "https://schneiderjobs.com/truck-driving-jobs/recruiting-events",
+          "location": null
+        },
+        {
+          "title": "Field recruiting team",
+          "url": "https://schneiderjobs.com/truck-driving-jobs/recruiting-events/team",
+          "location": null
+        },
+        {
+          "title": "Office",
+          "url": "https://schneiderjobs.com/office-careers",
+          "location": null
+        },
+        {
+          "title": "Find a job",
+          "url": "https://schneiderjobs.com/search-office-jobs",
+          "location": null
+        },
+        {
+          "title": "Internships",
+          "url": "https://schneiderjobs.com/office-careers/internships",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://schneiderjobs.com/office-careers/benefits",
+          "location": null
+        },
+        {
+          "title": "Mexico careers",
+          "url": "https://schneiderjobs.com/office-careers/mexico",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://schneiderjobs.com/office-careers/locations",
+          "location": null
+        },
+        {
+          "title": "Diesel Technician",
+          "url": "https://schneiderjobs.com/diesel-technician-jobs",
+          "location": null
+        },
+        {
+          "title": "Find a job",
+          "url": "https://schneiderjobs.com/search-diesel-jobs",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://schneiderjobs.com/diesel-technician-jobs/benefits",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://schneiderjobs.com/diesel-technician-jobs/locations",
+          "location": null
+        },
+        {
+          "title": "Warehouse",
+          "url": "https://schneiderjobs.com/warehouse-jobs",
+          "location": null
+        },
+        {
+          "title": "Find a job",
+          "url": "https://schneiderjobs.com/search-warehouse-jobs",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://schneiderjobs.com/warehouse-jobs/benefits",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://schneiderjobs.com/warehouse-jobs/locations",
+          "location": null
+        },
+        {
+          "title": "Schneider Company Drivers on Facebook",
+          "url": "https://www.facebook.com/jobsatschneider",
+          "location": null
+        },
+        {
+          "title": "Schneider Company Drivers on Instagram",
+          "url": "https://instagram.com/schneiderjobs",
+          "location": null
+        },
+        {
+          "title": "Brand YouTube",
+          "url": "https://www.youtube.com/schneiderjobs",
+          "location": null
+        },
+        {
+          "title": "Agency login",
+          "url": "http://schneider.taleo.net/careersection/8/jobsearch.ftl",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-16T06:49:42.843Z",
+      "note": "49 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Schnucks",
+      "careers_url": "https://schnucks.wd5.myworkdayjobs.com",
+      "ats_hint": "workday",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-16T06:49:50.277Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "ScienceLogic",
+      "careers_url": "https://sciencelogic.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "See Open Opportunities",
+          "url": "https://sciencelogic.com/about/career-opportunities",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-16T06:49:56.363Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "SciTec",
+      "careers_url": "https://scitec.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-16T06:50:04.004Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Scopic",
+      "careers_url": "https://scopicsoftware.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 12,
+      "jobs": [
+        {
+          "title": "jobs@scopicsoftware.com.",
+          "url": "mailto:jobs@scopicsoftware.com",
+          "location": null
+        },
+        {
+          "title": "Remote Machine Learning Engineer",
+          "url": "https://scopicsoftware.zohorecruit.com/jobs/Careers/741923000046035040/Remote-Machine-Learning-Engineer?source=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Remote Growth Marketing Specialist",
+          "url": "https://scopicsoftware.zohorecruit.com/jobs/Careers/741923000045226068/Remote-Growth-Marketing-Specialist?source=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Remote Cybersecurity Consultant",
+          "url": "https://scopicsoftware.zohorecruit.com/jobs/Careers/741923000045124074/Remote-Cybersecurity-Consultant?source=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Remote People Ops Intern – Internship Program",
+          "url": "https://scopicsoftware.zohorecruit.com/jobs/Careers/741923000044878122/Remote-People-Ops-Intern-Internship-Program?source=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Remote Solutions Architect",
+          "url": "https://scopicsoftware.zohorecruit.com/jobs/Careers/741923000044254139/Remote-Solutions-Architect?source=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Remote Meteorology Software QA",
+          "url": "https://scopicsoftware.zohorecruit.com/jobs/Careers/741923000042941387/Remote-Meteorology-Software-QA?source=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Talent Community - Software Test Engineers",
+          "url": "https://scopicsoftware.zohorecruit.com/jobs/Careers/741923000035332648/Talent-Community-Software-Test-Engineers?source=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Talent Community - MLOps Engineer",
+          "url": "https://scopicsoftware.zohorecruit.com/jobs/Careers/741923000028460053/Talent-Community-MLOps-Engineer?source=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Talent Community - C++ Engineer",
+          "url": "https://scopicsoftware.zohorecruit.com/jobs/Careers/741923000024648907/Talent-Community-C-Engineer?source=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Talent Community - Full-stack PHP Developer",
+          "url": "https://scopicsoftware.zohorecruit.com/jobs/Careers/741923000014896486/Talent-Community-Full-stack-PHP-Developer?source=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Talent Community - Full-stack JavaScript Developer",
+          "url": "https://scopicsoftware.zohorecruit.com/jobs/Careers/741923000014097462/Talent-Community-Full-stack-JavaScript-Developer?source=CareerSite",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-16T06:50:11.260Z",
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Sierra",
+      "careers_url": "https://sierra.ai/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 200,
+      "jobs": [
+        {
+          "title": "Software Engineer, Agent (New Grad 2027)San Francisco, CA•New York, NY",
+          "url": "https://jobs.ashbyhq.com/Sierra/149f368c-52d5-408f-ba26-ad888f318a00",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Agent (New Grad 2027)Singapore",
+          "url": "https://jobs.ashbyhq.com/Sierra/79953d72-60d4-43e0-8c8c-6eccda422dce",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Agent (New Grad 2027)London",
+          "url": "https://jobs.ashbyhq.com/Sierra/d0e78ab0-92ac-4fec-a667-837fa371b1db",
+          "location": null
+        },
+        {
+          "title": "APX (New Grad 2027)San Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/d9c445da-c7b4-43a3-8d71-d367681c3015",
+          "location": null
+        },
+        {
+          "title": "Software Engineer Intern, Agent (London 2027)London",
+          "url": "https://jobs.ashbyhq.com/Sierra/7af8aa4e-ba84-49ba-bc53-19358f4564ff",
+          "location": null
+        },
+        {
+          "title": "Software Engineer Intern, Agent (Summer 2027)San Francisco, CA•New York, NY",
+          "url": "https://jobs.ashbyhq.com/Sierra/34b31b67-268c-4270-b48f-72e59064c96e",
+          "location": null
+        },
+        {
+          "title": "Software Engineer Intern, Agent (Summer 2027)Singapore",
+          "url": "https://jobs.ashbyhq.com/Sierra/eb8e8b58-394b-43f0-b9bd-4f1407d9aa17",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager, AgentNew York, NY•San Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/2dee25a0-a0c1-425e-b67a-9d49fc821369",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager, AgentLondon",
+          "url": "https://jobs.ashbyhq.com/Sierra/1a0a0334-41f8-4c15-9ed8-615336855e5e",
+          "location": null
+        },
+        {
+          "title": "Healthcare Integrations ArchitectSan Francisco, CA•New York, NY",
+          "url": "https://jobs.ashbyhq.com/Sierra/97ca0c70-f371-4167-9908-2adca3464b8d",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, AgentLondon",
+          "url": "https://jobs.ashbyhq.com/Sierra/b7d1dbcd-ca72-472f-b15e-5b4b0f886be0",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, AgentSan Francisco, CA•New York, NY•Atlanta, GA",
+          "url": "https://jobs.ashbyhq.com/Sierra/e9f5fdb6-91ee-4c55-9230-41ec8865650e",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, AgentSingapore",
+          "url": "https://jobs.ashbyhq.com/Sierra/43e6eda7-6e46-43e8-82a5-6e5035f063bb",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, AgentMadrid",
+          "url": "https://jobs.ashbyhq.com/Sierra/df431e56-56f5-42ed-bc62-7d6f7041bd27",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, AgentParis",
+          "url": "https://jobs.ashbyhq.com/Sierra/b89816c1-80b2-449b-b69e-2c261b8e9e23",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, AgentMunich",
+          "url": "https://jobs.ashbyhq.com/Sierra/8646493c-93a6-482e-a810-4a0aa6e3438f",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, AgentToronto",
+          "url": "https://jobs.ashbyhq.com/Sierra/631848ec-1a74-4067-8b9f-cd04a71aab6d",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, AgentSydney",
+          "url": "https://jobs.ashbyhq.com/Sierra/787c1efd-2327-46e7-9335-59a20ad4be18",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, AgentSouth Korea",
+          "url": "https://jobs.ashbyhq.com/Sierra/3cdeb98c-a25c-4f3b-a704-1418556454bc",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Agent - Financial ServicesSan Francisco, CA•New York, NY•Atlanta, GA",
+          "url": "https://jobs.ashbyhq.com/Sierra/33dbd62f-8212-4ea8-9b59-74370c1f2803",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Agent - HealthcareNew York, NY•San Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/f3308520-6d7d-45ac-b96d-3f5a5012e6c9",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Agent - InsuranceSan Francisco, CA•New York, NY•Atlanta, GA",
+          "url": "https://jobs.ashbyhq.com/Sierra/b9b9b5e0-7304-4265-aa71-d71d80d29402",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Agent - Public SectorSan Francisco, CA•New York, NY•Washington, D.C.",
+          "url": "https://jobs.ashbyhq.com/Sierra/7dae2e7c-6556-438c-bf60-509931d8188c",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Agent - RetailSan Francisco, CA•New York, NY•Atlanta, GA•Toronto",
+          "url": "https://jobs.ashbyhq.com/Sierra/c729c633-0376-436e-8f2b-1501088b85b0",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Agent - Tech, Media & TelecomSan Francisco, CA•New York, NY",
+          "url": "https://jobs.ashbyhq.com/Sierra/fd5df98a-e2c8-4d47-a803-daee5cccb36f",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Agent - Travel , Transportation & HospitalitySan Francisco, CA•New York, NY•Atlanta, GA",
+          "url": "https://jobs.ashbyhq.com/Sierra/d2dc9baf-30d4-4708-9227-62a946b4b37e",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Agent (Arabic speaking)London",
+          "url": "https://jobs.ashbyhq.com/Sierra/ce463311-0c6c-43d9-ab79-dd751743104f",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Agent (Brazilian Portuguese speaking)San Francisco, CA•New York, NY",
+          "url": "https://jobs.ashbyhq.com/Sierra/f51d6c09-d767-4e86-bc62-216b2051e318",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Agent (Dutch speaking)London",
+          "url": "https://jobs.ashbyhq.com/Sierra/ae8840cd-f46e-4c96-87b1-53fedf40f94d",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Agent (Dutch speaking)Amsterdam",
+          "url": "https://jobs.ashbyhq.com/Sierra/8c3f4128-2618-4b92-a148-b9669efd8a48",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Agent (French speaking)London",
+          "url": "https://jobs.ashbyhq.com/Sierra/9d9e7d4a-2a27-4f64-9b1f-d79c5d3f129a",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Agent (German speaking)London",
+          "url": "https://jobs.ashbyhq.com/Sierra/9ebc3a79-82bf-478d-bd98-d473d41bdeaf",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Agent (Italian speaking)London",
+          "url": "https://jobs.ashbyhq.com/Sierra/6207b02d-d334-4000-b84e-2af779171838",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Agent (Mandarin Speaking)Singapore",
+          "url": "https://jobs.ashbyhq.com/Sierra/b37a6f9e-53c7-4c47-beb5-1ab4451f3001",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Agent (Spanish speaking)London",
+          "url": "https://jobs.ashbyhq.com/Sierra/aadfc0a0-93f6-454b-9767-c24793fa3eff",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Agent (Spanish speaking)San Francisco, CA•New York, NY•Toronto",
+          "url": "https://jobs.ashbyhq.com/Sierra/9d59c96e-e7f7-43cc-8069-bcdf3798fe2b",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Agent (Swedish speaking)Stockholm",
+          "url": "https://jobs.ashbyhq.com/Sierra/64219d65-4f2e-495c-9109-71e6cdacb91a",
+          "location": null
+        },
+        {
+          "title": "エンジニアリング・マネージャー（AIエージェント）Tokyo",
+          "url": "https://jobs.ashbyhq.com/sierra-jp/9e308ee0-7433-4d99-8692-8ff836a2af9c",
+          "location": null
+        },
+        {
+          "title": "ソフトウェアエンジニア（AIエージェント）Tokyo",
+          "url": "https://jobs.ashbyhq.com/sierra-jp/8f9d2381-aa28-4ad8-bdbd-8b6a7585b56c",
+          "location": null
+        },
+        {
+          "title": "AI Field Engineer, TelephonySan Francisco, CA•New York, NY",
+          "url": "https://jobs.ashbyhq.com/Sierra/f7d90e1b-0097-4ec2-b577-3b4610bdcc05",
+          "location": null
+        },
+        {
+          "title": "Deployed Infrastructure Engineer San Francisco, CA•New York, NY",
+          "url": "https://jobs.ashbyhq.com/Sierra/d9c0aa93-e35d-4752-9cef-4c39dcad5365",
+          "location": null
+        },
+        {
+          "title": "Research Engineer, Applied ResearchSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/ddae4a0c-2f6c-4cc3-80aa-da74a0dd667a",
+          "location": null
+        },
+        {
+          "title": "Security EngineerSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/bbef339c-3365-40df-804b-ece245386b43",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Agent BuilderSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/200df475-2175-45ce-9510-7d04afabd08d",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Agent RuntimeSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/0cb4da3e-3c67-4f14-a84d-956042669275",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, ChannelsSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/2f372b6b-d163-48bd-b5df-84f9bf2b4dbc",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Cloud InfrastructureSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/4b28305d-e601-4328-a8f5-9f236bd718bd",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Context EngineSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/ae8a501d-7f79-4398-b858-3d793756dd25",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Enterprise Identity & AccessSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/688d4d59-23d8-4100-9e2b-2fb11544753e",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, HorizonSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/0dfe7805-aa81-4b8c-88e0-f93a7f80ecee",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, InferenceSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/b8666a78-fcb1-47bb-ad07-5edb6cd3ad71",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, InfrastructureSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/802d17c5-fe47-4b44-90e5-65e5e731ff88",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, InsightsSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/43fe3ab5-60ce-4d2c-b3bb-90c201968de2",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Payments InfrastructureSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/50ec6f9a-25f9-44b4-b8cc-50c897e698b3",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, PlatformSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/d77487f9-bab3-44c6-be18-744e7125c8b3",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, ProductSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/5ae78769-a3a1-491c-8b4b-95472f1fb36c",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, SecuritySan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/201c6046-acb5-4fd4-a685-e993f34ec0d1",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Site Reliability (SRE)San Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/3914e14a-2339-4d49-97e8-3a0de793cfb1",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Web PlatformSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/3f6911c0-b49b-4d8e-a434-4064df2cde44",
+          "location": null
+        },
+        {
+          "title": "フォワードデプロイド・インフラエンジニア (Forward Deployed Infrastructure Engineer)Tokyo",
+          "url": "https://jobs.ashbyhq.com/sierra-jp/119977f8-4e2e-4518-b2ab-2100ec425bda",
+          "location": null
+        },
+        {
+          "title": "IT Support SpecialistSingapore",
+          "url": "https://jobs.ashbyhq.com/Sierra/805d8657-8763-48fe-8201-c6d9787355d5",
+          "location": null
+        },
+        {
+          "title": "Commercial CounselLondon",
+          "url": "https://jobs.ashbyhq.com/Sierra/58302161-9564-464d-b1e8-a316fed5a063",
+          "location": null
+        },
+        {
+          "title": "Commercial CounselNew York, NY",
+          "url": "https://jobs.ashbyhq.com/Sierra/b61f6eb8-2485-4ba8-b569-fa26eba5a6e8",
+          "location": null
+        },
+        {
+          "title": "Legal AnalystLondon",
+          "url": "https://jobs.ashbyhq.com/Sierra/424df603-a322-49c1-b9ed-baebe55a2be4",
+          "location": null
+        },
+        {
+          "title": "Product CounselSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/91668530-793c-4c84-a909-f64e9e5160a4",
+          "location": null
+        },
+        {
+          "title": "Senior Commercial CounselSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/bb4e7a94-5a6c-4dd0-8121-8c95a94c14b6",
+          "location": null
+        },
+        {
+          "title": "Senior Product CounselSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/53b35afd-8bdc-46d8-8006-c61968a923f5",
+          "location": null
+        },
+        {
+          "title": "シニア・リーガルカウンセル (Senior Legal Counsel)Tokyo",
+          "url": "https://jobs.ashbyhq.com/sierra-jp/d3e957bc-b1d8-4006-be41-064d8fe4097f",
+          "location": null
+        },
+        {
+          "title": "Digital MarketerSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/62d0a42a-0f33-4b15-8d86-d4c5a3eb9143",
+          "location": null
+        },
+        {
+          "title": "Digital Marketing & Campaigns LeadSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/be3dd739-0584-4d15-90ff-dea66bfdbc72",
+          "location": null
+        },
+        {
+          "title": "Event MarketerSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/6c3fb4c1-e6ba-4e47-8d02-93ea89e75619",
+          "location": null
+        },
+        {
+          "title": "Marketing Manager, SGSingapore",
+          "url": "https://jobs.ashbyhq.com/Sierra/6f3e6614-24be-48d1-87ad-53f0fa081a41",
+          "location": null
+        },
+        {
+          "title": "Product Marketing ManagerSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/66324233-f3af-496a-b43d-ebe1a6a0e2d0",
+          "location": null
+        },
+        {
+          "title": "Operations Manager, Product & Engineering (Incident Operations)San Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/82385a8a-4dd8-4767-b079-f7bb9c64a0ac",
+          "location": null
+        },
+        {
+          "title": "Executive Assistant, Legal & PartnershipsSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/2329f770-dd47-494f-80c8-0c8a11877bea",
+          "location": null
+        },
+        {
+          "title": "Deal OperationsSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/49049bf3-c1bb-4109-ab10-b222f3057225",
+          "location": null
+        },
+        {
+          "title": "Deal OperationsLondon",
+          "url": "https://jobs.ashbyhq.com/Sierra/39f03595-0f8f-4d18-be03-b5ba8c089385",
+          "location": null
+        },
+        {
+          "title": "Deal OperationsSingapore",
+          "url": "https://jobs.ashbyhq.com/Sierra/d23ef00b-4089-4e11-90da-1214e6b363fa",
+          "location": null
+        },
+        {
+          "title": "GTM EngineerSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/1c991675-099f-49dd-9b9b-bd3c9111e65c",
+          "location": null
+        },
+        {
+          "title": "GTM Operations, Agent DevelopmentSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/85e1d0f9-e0d5-4a82-9b30-fa4372e32872",
+          "location": null
+        },
+        {
+          "title": "GTM Operations, Business ValueSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/de46bdfc-6417-4682-9ef1-a3ead059d369",
+          "location": null
+        },
+        {
+          "title": "GTM Operations, PricingSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/39e15cc4-a16e-4ddb-b609-a345e2dd67c8",
+          "location": null
+        },
+        {
+          "title": "GTM Operations, PricingLondon",
+          "url": "https://jobs.ashbyhq.com/Sierra/3935e2a4-eb85-44dd-8e50-1443402bc2b4",
+          "location": null
+        },
+        {
+          "title": "GTM オペレーションズ (GTM Operations)Tokyo",
+          "url": "https://jobs.ashbyhq.com/sierra-jp/f608f09d-fd99-4eac-978a-264e6ae99a17",
+          "location": null
+        },
+        {
+          "title": "Marketing Strategy & OperationsSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/375aac8b-28f9-4122-b739-706b2c8565bb",
+          "location": null
+        },
+        {
+          "title": "Revenue OperationsSingapore",
+          "url": "https://jobs.ashbyhq.com/Sierra/f93532f0-c9aa-4fa2-9f3e-63a66eca8cd7",
+          "location": null
+        },
+        {
+          "title": "Revenue Operations LeadSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/a5acd2ec-af8b-49e3-b01f-1b6bd5e93337",
+          "location": null
+        },
+        {
+          "title": "RFP Strategy & Operations AnalystSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/03424869-528d-4db1-b099-5d7f736d1a39",
+          "location": null
+        },
+        {
+          "title": "RFP Strategy & Operations, Public SectorSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/ff028e8c-4406-4888-bfef-69646be37cb8",
+          "location": null
+        },
+        {
+          "title": "Sales Compensation AnalystSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/7ee4ef0f-a67c-403d-81d2-6af364b09a9f",
+          "location": null
+        },
+        {
+          "title": "Compensation PartnerSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/607530ef-bb37-43b4-be77-20bdef7683ad",
+          "location": null
+        },
+        {
+          "title": "Global Payroll San Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/1ad1c878-14c5-4d98-bc17-bd19ee0910e0",
+          "location": null
+        },
+        {
+          "title": "People Operations San Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/48fb4d34-8622-45fc-9fca-f8f20b6d034a",
+          "location": null
+        },
+        {
+          "title": "People Partner, SalesSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/afc1d541-7442-4bae-80f4-7ed8d444efe9",
+          "location": null
+        },
+        {
+          "title": "Recruiter (Contract) San Francisco, CA•New York, NY•Atlanta, GA",
+          "url": "https://jobs.ashbyhq.com/Sierra/140ea7e3-425a-46dd-93e3-a471fab07a4f",
+          "location": null
+        },
+        {
+          "title": "Sales RecruiterSan Francisco, CA•New York, NY•Atlanta, GA",
+          "url": "https://jobs.ashbyhq.com/Sierra/c0c29aa8-0c94-4d03-858e-201d19ee6937",
+          "location": null
+        },
+        {
+          "title": "University RecruiterSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/1131407f-e70a-4a23-9abc-3124c107d54a",
+          "location": null
+        },
+        {
+          "title": "Executive Business Center ManagerSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/672b53df-4f30-4a55-b73f-6f9d92fe1587",
+          "location": null
+        },
+        {
+          "title": "Physical Security LeadSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/b487d632-a99b-469e-b481-9707828f2917",
+          "location": null
+        },
+        {
+          "title": "Ecosystem Operations New York, NY•San Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/b5250817-ec41-449a-aeee-c4d7a68850d9",
+          "location": null
+        },
+        {
+          "title": "Partnerships Manager, Government and Public SectorSan Francisco, CA•Washington, D.C.",
+          "url": "https://jobs.ashbyhq.com/Sierra/f662fde2-ac88-40aa-96d2-4b2fab82efb8",
+          "location": null
+        },
+        {
+          "title": "パートナーセールス (Partnerships Sales)Tokyo",
+          "url": "https://jobs.ashbyhq.com/sierra-jp/8ee59347-bea3-4358-93bf-ef6d93d818fb",
+          "location": null
+        },
+        {
+          "title": "Developer Relations EngineerNew York, NY•San Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/06453dd1-a29f-4aea-bb06-2d49862860e8",
+          "location": null
+        },
+        {
+          "title": "Product Manager, Agent DevelopmentSan Francisco, CA•New York, NY",
+          "url": "https://jobs.ashbyhq.com/Sierra/effd7cd2-8a28-4bae-a3b8-40720ba09717",
+          "location": null
+        },
+        {
+          "title": "Product Manager, Agent DevelopmentLondon",
+          "url": "https://jobs.ashbyhq.com/Sierra/b4b762e6-8ce7-4ea7-b9b3-40c04f62135a",
+          "location": null
+        },
+        {
+          "title": "Product Manager, Agent Development - Financial ServicesSan Francisco, CA•New York, NY",
+          "url": "https://jobs.ashbyhq.com/Sierra/bc98b50a-d6ea-42b8-b1c6-f55099d1bb1c",
+          "location": null
+        },
+        {
+          "title": "Product Manager, Agent Development - Public SectorSan Francisco, CA•New York, NY",
+          "url": "https://jobs.ashbyhq.com/Sierra/cb841dfe-5d21-44ae-8496-fca6b5587ae6",
+          "location": null
+        },
+        {
+          "title": "Product Manager, Agent Development (Arabic speaking)London",
+          "url": "https://jobs.ashbyhq.com/Sierra/9dc1651d-43e9-4970-a757-a5223cef1c4d",
+          "location": null
+        },
+        {
+          "title": "Product Manager, Agent Development (Brazilian Portuguese speaking)San Francisco, CA•New York, NY",
+          "url": "https://jobs.ashbyhq.com/Sierra/4f0e65ba-b262-4d79-b926-3988f8eb0c00",
+          "location": null
+        },
+        {
+          "title": "Product Manager, Agent Development (French speaking)London",
+          "url": "https://jobs.ashbyhq.com/Sierra/38f06024-4ee9-47d6-a36f-f2791ac1e412",
+          "location": null
+        },
+        {
+          "title": "Product Manager, Agent Development (German speaking)London",
+          "url": "https://jobs.ashbyhq.com/Sierra/fed8ca9a-0bb7-44ef-a541-0be6a8ae7bba",
+          "location": null
+        },
+        {
+          "title": "Product Manager, Agent Development (Italian speaking)London",
+          "url": "https://jobs.ashbyhq.com/Sierra/2e07f536-bbaa-4cc0-957a-774ddf99de64",
+          "location": null
+        },
+        {
+          "title": "Product Manager, Agent Development (Spanish speaking)London",
+          "url": "https://jobs.ashbyhq.com/Sierra/4892f01e-8871-4b32-8963-527f1cf8db5d",
+          "location": null
+        },
+        {
+          "title": "Product Manager, Agent Development (Spanish speaking)San Francisco, CA•New York, NY",
+          "url": "https://jobs.ashbyhq.com/Sierra/9b94e279-5869-4a33-b50f-9aa01ff61a22",
+          "location": null
+        },
+        {
+          "title": "Technical Product Manager（AIエージェント）Tokyo",
+          "url": "https://jobs.ashbyhq.com/sierra-jp/edf44ab4-538b-4e65-b93c-392c950b9fe6",
+          "location": null
+        },
+        {
+          "title": "Agent StrategistSouth Korea",
+          "url": "https://jobs.ashbyhq.com/Sierra/575cf637-3a7a-4d9c-883c-8b0265811984",
+          "location": null
+        },
+        {
+          "title": "Strategist Lead, Agent DevelopmentSan Francisco, CA•New York, NY",
+          "url": "https://jobs.ashbyhq.com/Sierra/69ca85f1-240b-493e-9fe5-e2b03ffa2dd0",
+          "location": null
+        },
+        {
+          "title": "Strategist Lead, Agent DevelopmentSydney",
+          "url": "https://jobs.ashbyhq.com/Sierra/d8600e89-7541-4592-9503-b78d5f094f3b",
+          "location": null
+        },
+        {
+          "title": "Strategist Lead, Agent Development (Singapore)Singapore",
+          "url": "https://jobs.ashbyhq.com/Sierra/1debb753-b863-4e78-b438-ccd0629936e9",
+          "location": null
+        },
+        {
+          "title": "Strategist, Agent DevelopmentLondon",
+          "url": "https://jobs.ashbyhq.com/Sierra/548eccd8-85c7-4cfa-a145-1c6ba5c17dc2",
+          "location": null
+        },
+        {
+          "title": "Strategist, Agent DevelopmentSan Francisco, CA•New York, NY",
+          "url": "https://jobs.ashbyhq.com/Sierra/c25ca18c-dbe6-439d-9a40-ce23b40c323c",
+          "location": null
+        },
+        {
+          "title": "Strategist, Agent DevelopmentSydney",
+          "url": "https://jobs.ashbyhq.com/Sierra/99e82c10-977f-4b42-a737-2d9812ce614d",
+          "location": null
+        },
+        {
+          "title": "Strategist, Agent DevelopmentTokyo",
+          "url": "https://jobs.ashbyhq.com/Sierra/825215ce-9315-431f-95d0-bd6a831bd2be",
+          "location": null
+        },
+        {
+          "title": "Strategist, Agent Development Munich",
+          "url": "https://jobs.ashbyhq.com/Sierra/44120ba5-4cf7-48a1-86af-7981c41c179e",
+          "location": null
+        },
+        {
+          "title": "Strategist, Agent Development - Financial ServicesSan Francisco, CA•New York, NY",
+          "url": "https://jobs.ashbyhq.com/Sierra/d0055259-9801-4767-b659-39e967a88b50",
+          "location": null
+        },
+        {
+          "title": "Strategist, Agent Development - Flagship DeploymentSan Francisco, CA•New York, NY",
+          "url": "https://jobs.ashbyhq.com/Sierra/15f81581-ad9c-4b03-8ed7-097fbbce0469",
+          "location": null
+        },
+        {
+          "title": "Strategist, Agent Development - HealthcareSan Francisco, CA•New York, NY",
+          "url": "https://jobs.ashbyhq.com/Sierra/a2e49318-5967-4509-a592-56f089647b32",
+          "location": null
+        },
+        {
+          "title": "Strategist, Agent Development - RetailSan Francisco, CA•New York, NY",
+          "url": "https://jobs.ashbyhq.com/Sierra/01988f90-2d70-48ee-9c01-92e69c37706b",
+          "location": null
+        },
+        {
+          "title": "Strategist, Agent Development - Tech, Media & TelecomSan Francisco, CA•New York, NY",
+          "url": "https://jobs.ashbyhq.com/Sierra/2c5928df-28ec-468f-99f3-42b7e73cbf93",
+          "location": null
+        },
+        {
+          "title": "Strategist, Agent Development - Travel, Transportation and HospitalitySan Francisco, CA•New York, NY",
+          "url": "https://jobs.ashbyhq.com/Sierra/1e40515a-c2d9-4657-8a44-a99d6d49b15b",
+          "location": null
+        },
+        {
+          "title": "Strategist, Agent Development (Arabic speaking)London",
+          "url": "https://jobs.ashbyhq.com/Sierra/034c2c56-357f-4ed2-9da7-f4d36a999385",
+          "location": null
+        },
+        {
+          "title": "Strategist, Agent Development (Brazilian Portuguese speaking)San Francisco, CA•New York, NY",
+          "url": "https://jobs.ashbyhq.com/Sierra/4572d713-6df1-432a-9cce-67bdbbabf43b",
+          "location": null
+        },
+        {
+          "title": "Strategist, Agent Development (Cantonese Speaking)Singapore",
+          "url": "https://jobs.ashbyhq.com/Sierra/ab15547e-5c50-48a8-a560-f56c7bdad587",
+          "location": null
+        },
+        {
+          "title": "Strategist, Agent Development (Dutch speaking)London",
+          "url": "https://jobs.ashbyhq.com/Sierra/611a6f2c-b6f8-4dfd-9ae8-4b0b986ac258",
+          "location": null
+        },
+        {
+          "title": "Strategist, Agent Development (Dutch speaking)Amsterdam",
+          "url": "https://jobs.ashbyhq.com/Sierra/227a947a-bc89-4629-bae7-ce0753558411",
+          "location": null
+        },
+        {
+          "title": "Strategist, Agent Development (Flemish speaking)London",
+          "url": "https://jobs.ashbyhq.com/Sierra/9d54f016-7919-457b-a298-17a536ab8c5c",
+          "location": null
+        },
+        {
+          "title": "Strategist, Agent Development (French speaking)Paris",
+          "url": "https://jobs.ashbyhq.com/Sierra/b1fc320b-d0d2-4ca5-9ce3-2ce8f51cf70e",
+          "location": null
+        },
+        {
+          "title": "Strategist, Agent Development (French speaking)London",
+          "url": "https://jobs.ashbyhq.com/Sierra/ed38b1c1-2862-4e40-9894-3c6f20f7a785",
+          "location": null
+        },
+        {
+          "title": "Strategist, Agent Development (German speaking)London",
+          "url": "https://jobs.ashbyhq.com/Sierra/1045b1db-228b-40df-97d8-a8f9371d35bd",
+          "location": null
+        },
+        {
+          "title": "Strategist, Agent Development (Italian speaking)London",
+          "url": "https://jobs.ashbyhq.com/Sierra/0e73be8d-e05f-4c47-aa74-416b2984334c",
+          "location": null
+        },
+        {
+          "title": "Strategist, Agent Development (MBA Grad 2027)San Francisco, CA•New York, NY",
+          "url": "https://jobs.ashbyhq.com/Sierra/6c3fa1ef-5eea-4afc-967e-2d3bb920ad96",
+          "location": null
+        },
+        {
+          "title": "Strategist, Agent Development (Norwegian speaking)London",
+          "url": "https://jobs.ashbyhq.com/Sierra/837a134f-6ab3-485f-9cf7-a957cc1b8992",
+          "location": null
+        },
+        {
+          "title": "Strategist, Agent Development (Spanish speaking)Madrid",
+          "url": "https://jobs.ashbyhq.com/Sierra/8d46d44c-8294-4807-a6b1-5087f0506a38",
+          "location": null
+        },
+        {
+          "title": "Strategist, Agent Development (Spanish speaking)London",
+          "url": "https://jobs.ashbyhq.com/Sierra/3437596e-e545-42a9-af82-9947fabf828c",
+          "location": null
+        },
+        {
+          "title": "Strategist, Agent Development (Spanish speaking)San Francisco, CA•New York, NY",
+          "url": "https://jobs.ashbyhq.com/Sierra/32f98c30-916c-41c2-9e10-a7095a81e3b5",
+          "location": null
+        },
+        {
+          "title": "Strategist, Agent Development (Swedish speaking)London",
+          "url": "https://jobs.ashbyhq.com/Sierra/dcd50512-6575-46e5-8c28-b2bcd6acf81f",
+          "location": null
+        },
+        {
+          "title": "Strategist, Agent Development (Swedish speaking)Stockholm",
+          "url": "https://jobs.ashbyhq.com/Sierra/bbdd8536-0033-4759-95f2-23e44af93292",
+          "location": null
+        },
+        {
+          "title": "Technical Program Manager, Enterprise Cloud DeploymentsNew York, NY•San Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/869dc7e3-56a1-4e70-aa56-5f8f0c67974e",
+          "location": null
+        },
+        {
+          "title": "ストラテジストTokyo",
+          "url": "https://jobs.ashbyhq.com/sierra-jp/757f6d53-8849-46b5-b23e-184753c05e62",
+          "location": null
+        },
+        {
+          "title": "ストラテジスト・マネージャー Tokyo",
+          "url": "https://jobs.ashbyhq.com/sierra-jp/12d8b813-1e94-48f8-a6c9-a304f9a65029",
+          "location": null
+        },
+        {
+          "title": "Product DesignerSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/ba780c1d-ebd7-45b8-8c99-12666af5bfa3",
+          "location": null
+        },
+        {
+          "title": "Research InternSan Francisco, CA",
+          "url": "https://jobs.ashbyhq.com/Sierra/ef896ee9-e903-4a1f-84c2-537373cb9081",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales DirectorSingapore",
+          "url": "https://jobs.ashbyhq.com/Sierra/b514c750-efde-46ca-b9d3-6e76e64eb6c7",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales DirectorTokyo",
+          "url": "https://jobs.ashbyhq.com/Sierra/d4a8ec61-f97d-4010-9505-0fc2d8b00167",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales DirectorUS - Remote•San Francisco, CA•New York, NY•Atlanta, GA",
+          "url": "https://jobs.ashbyhq.com/Sierra/d48840fa-f567-482b-af77-afa4df4d0bce",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales DirectorCanada - Remote•Toronto",
+          "url": "https://jobs.ashbyhq.com/Sierra/49e6bfed-2d22-40eb-a3e3-1dfb10566546",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales DirectorSouth Korea",
+          "url": "https://jobs.ashbyhq.com/Sierra/f5a8fe57-ea2d-4e62-91d8-80c439fca299",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Director - MajorsUS - Remote•San Francisco, CA•New York, NY•Atlanta, GA",
+          "url": "https://jobs.ashbyhq.com/Sierra/41e66706-b647-4ab1-8c7f-8f2975babba7",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Director - MajorsCanada - Remote•Toronto",
+          "url": "https://jobs.ashbyhq.com/Sierra/43765060-50c1-4574-8134-428facdb388b",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Director - Majors, HealthcareUS - Remote•San Francisco, CA•New York, NY•Atlanta, GA",
+          "url": "https://jobs.ashbyhq.com/Sierra/b5ade182-e434-4f3d-9ce2-d14359036864",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Director - Majors, Public SectorSan Francisco, CA•New York, NY•Atlanta, GA•Washington, D.C.",
+          "url": "https://jobs.ashbyhq.com/Sierra/218bb363-73f9-4f4e-beac-d667a28b65ff",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Director - Majors, RetailUS - Remote•San Francisco, CA•New York, NY•Atlanta, GA",
+          "url": "https://jobs.ashbyhq.com/Sierra/63d41476-9621-4566-a6fa-8fde0d643836",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Director - Majors, RetailCanada - Remote",
+          "url": "https://jobs.ashbyhq.com/Sierra/82d714bd-4908-4648-b72e-3322ad4211b6",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Director - StrategicCanada - Remote•Toronto",
+          "url": "https://jobs.ashbyhq.com/Sierra/a79b2ff9-fa5e-4ab5-ac08-91916998bf91",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Director - StrategicUS - Remote•San Francisco, CA•New York, NY•Atlanta, GA",
+          "url": "https://jobs.ashbyhq.com/Sierra/3ad32de4-8fe4-4a68-8be9-30a28a320046",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Director - Strategic, RetailCanada - Remote",
+          "url": "https://jobs.ashbyhq.com/Sierra/7ec62895-e3b6-4a01-8d4b-df3909cbbbb8",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Director - Strategic, RetailUS - Remote•San Francisco, CA•New York, NY•Atlanta, GA",
+          "url": "https://jobs.ashbyhq.com/Sierra/e17cc0d2-9eee-476f-8fe2-b7b7ba8faa85",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Director, BeneluxAmsterdam",
+          "url": "https://jobs.ashbyhq.com/Sierra/ac994478-ec6f-4f02-b1f3-954f21c2daa0",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Director, EuropeLondon",
+          "url": "https://jobs.ashbyhq.com/Sierra/9501ffa2-b433-4f51-b7f0-d8e53e37442d",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Director, Financial ServicesUS - Remote•San Francisco, CA•New York, NY•Atlanta, GA",
+          "url": "https://jobs.ashbyhq.com/Sierra/cf34359f-1ac3-4eda-aa96-acbdf87fbc3b",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Director, Financial ServicesCanada - Remote",
+          "url": "https://jobs.ashbyhq.com/Sierra/177590bb-3851-4c40-a5c3-fffdf999d3b5",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Director, FranceParis",
+          "url": "https://jobs.ashbyhq.com/Sierra/2e5e46fd-9444-4768-94aa-2ef2bba54618",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Director, HealthcareUS - Remote•San Francisco, CA•New York, NY•Atlanta, GA",
+          "url": "https://jobs.ashbyhq.com/Sierra/7103380f-de16-4d28-968d-38fb5f0c9ce6",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Director, NordicsStockholm",
+          "url": "https://jobs.ashbyhq.com/Sierra/cfb17e80-6326-44b2-9c33-1f6e6cb0835b",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Director, RetailUS - Remote•San Francisco, CA•New York, NY•Atlanta, GA",
+          "url": "https://jobs.ashbyhq.com/Sierra/ae852ea8-a4fb-40b2-a390-e06f34622d9e",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Director, SpainMadrid",
+          "url": "https://jobs.ashbyhq.com/Sierra/ef109d91-43de-4f96-94e5-fac6f1d8c8e1",
+          "location": null
+        },
+        {
+          "title": "High Growth Enterprise Account ExecutiveSan Francisco, CA•New York, NY",
+          "url": "https://jobs.ashbyhq.com/Sierra/8da2071d-5e2f-43da-9bb1-2c7b30c078af",
+          "location": null
+        },
+        {
+          "title": "Public Sector Enterprise Sales LeaderUS - Remote•San Francisco, CA•New York, NY•Washington, D.C.",
+          "url": "https://jobs.ashbyhq.com/Sierra/89b2027d-d019-46ca-8071-f8a1a4e647d8",
+          "location": null
+        },
+        {
+          "title": "Regional VP, SalesSouth Korea",
+          "url": "https://jobs.ashbyhq.com/Sierra/8d4fe1fb-fb7c-40b2-8667-313e61970e46",
+          "location": null
+        },
+        {
+          "title": "Regional VP, Sales - High Growth EnterpriseSan Francisco, CA•New York, NY",
+          "url": "https://jobs.ashbyhq.com/Sierra/c3bfb681-065e-4dc7-bba8-ba6ff25d8fda",
+          "location": null
+        },
+        {
+          "title": "Regional VP, Sales - TechnologyUS - Remote•San Francisco, CA•New York, NY•Atlanta, GA",
+          "url": "https://jobs.ashbyhq.com/Sierra/a4376f1f-10bd-4804-899e-4b98b8245198",
+          "location": null
+        },
+        {
+          "title": "Regional VP, Sales (Benelux) Amsterdam",
+          "url": "https://jobs.ashbyhq.com/Sierra/5ca44c79-53bf-4f18-bed4-199796a4de13",
+          "location": null
+        },
+        {
+          "title": "Regional VP, Sales (Nordics)Stockholm",
+          "url": "https://jobs.ashbyhq.com/Sierra/fd7531c9-72ee-46de-a536-a8c151622c27",
+          "location": null
+        },
+        {
+          "title": "Sales Director, DACHMunich",
+          "url": "https://jobs.ashbyhq.com/Sierra/a9e0b5c2-3b06-4dba-94eb-ca8fb057d70c",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales EngineerSan Francisco, CA•US - Remote•New York, NY•Atlanta, GA",
+          "url": "https://jobs.ashbyhq.com/Sierra/8152eaf6-012b-4154-95e2-7d6c52faba93",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Engineer - MajorsToronto",
+          "url": "https://jobs.ashbyhq.com/Sierra/4ec93df5-05a5-45c8-9ce9-92e7e41e0cb8",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Engineer - MajorsSan Francisco, CA•US - Remote•New York, NY•Atlanta, GA",
+          "url": "https://jobs.ashbyhq.com/Sierra/7e6bcbfd-17ad-4ba2-a2e8-8df0d0f3a588",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Engineer - Majors, Consumer Business ServicesSan Francisco, CA•US - Remote•New York, NY•Atlanta, GA",
+          "url": "https://jobs.ashbyhq.com/Sierra/245f2cf8-84a5-4a33-9193-e0139f88e0f2",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Engineer - Majors, Financial ServicesSan Francisco, CA•US - Remote•New York, NY•Atlanta, GA",
+          "url": "https://jobs.ashbyhq.com/Sierra/2b511f15-831c-4c6b-86f4-b5a8d38d8019",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Engineer - Majors, HealthcareSan Francisco, CA•US - Remote•New York, NY•Atlanta, GA",
+          "url": "https://jobs.ashbyhq.com/Sierra/19d700ac-5624-42fc-ab2b-868c9a23c4ea",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Engineer - Majors, RetailSan Francisco, CA•US - Remote•New York, NY•Atlanta, GA",
+          "url": "https://jobs.ashbyhq.com/Sierra/b870fc11-f984-4aa8-9f16-26feb0281789",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Engineer - StrategicToronto",
+          "url": "https://jobs.ashbyhq.com/Sierra/834e54f7-ce33-4ea2-bb3b-0111933da667",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Engineer - StrategicSan Francisco, CA•US - Remote•New York, NY•Atlanta, GA",
+          "url": "https://jobs.ashbyhq.com/Sierra/17808d49-e6ab-4237-91b4-7ee153fa08d2",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Engineer - Strategic, Consumer Business ServicesSan Francisco, CA•US - Remote•New York, NY•Atlanta, GA",
+          "url": "https://jobs.ashbyhq.com/Sierra/9be563fa-0231-4e7a-a482-5ed640a2429b",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Engineer - Strategic, Financial ServicesSan Francisco, CA•US - Remote•New York, NY•Atlanta, GA",
+          "url": "https://jobs.ashbyhq.com/Sierra/3656758f-a16c-4122-8726-5e46868a35fa",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Engineer - Strategic, HealthcareSan Francisco, CA•US - Remote•New York, NY•Atlanta, GA",
+          "url": "https://jobs.ashbyhq.com/Sierra/020a5b49-082f-4883-952a-1594408e35bc",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Engineer - Strategic, RetailSan Francisco, CA•US - Remote•New York, NY•Atlanta, GA",
+          "url": "https://jobs.ashbyhq.com/Sierra/9eed16e3-9a45-4961-a10b-aea58777fa54",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Engineer (APAC)Singapore",
+          "url": "https://jobs.ashbyhq.com/Sierra/ea3d33e7-d5cb-480a-b542-535d70fe2736",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Engineer (Brazilian Portuguese speaking)San Francisco, CA•US - Remote•New York, NY•Atlanta, GA",
+          "url": "https://jobs.ashbyhq.com/Sierra/102b597d-876d-458f-bf11-58924df4b73d",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Engineer (Spain)Madrid",
+          "url": "https://jobs.ashbyhq.com/Sierra/39355227-d7a2-4066-b930-2bf2eeebc20c",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-16T06:50:22.820Z",
+      "note": "200 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "SIGNAL BRANDS",
+      "careers_url": "https://signalbrands.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-16T06:50:29.963Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "SIX SIGMA/Winslow Automation Inc",
+      "careers_url": "https://sixsigmaservices.isolvedhire.com/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-16T06:50:37.263Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Skyfish",
+      "careers_url": "https://skyfish.ai/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Production Manager Stevensville, MT / Missoula, MT August 13th, 2026",
+          "url": "https://www.skyfish.ai/careers/production-manager/",
+          "location": null
+        },
+        {
+          "title": "Chief Financial Officer (CFO) - Investor Relations Focus Stevensville, MT / Missoula, MT January 9th, 2026",
+          "url": "https://www.skyfish.ai/careers/cfo/",
+          "location": null
+        },
+        {
+          "title": "Drone Pilot (Part 107) Stevensville, MT April 10th, 2023",
+          "url": "https://www.skyfish.ai/careers/drone-pilot-part-107/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-16T06:50:44.659Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Sloat Garden Center",
+      "careers_url": "https://sloatgardens.com/about-us/employment-opportunities/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-16T06:50:53.177Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Snyk",
+      "careers_url": "https://snyk.io/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "See open jobs",
+          "url": "https://snyk.io/careers/all-jobs/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-16T06:51:08.319Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Southern Company (Technology Organization)",
+      "careers_url": "https://southerncompany.jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 11,
+      "jobs": [
+        {
+          "title": "Career Awareness",
+          "url": "https://southerncompany.jobs/career-awareness/",
+          "location": null
+        },
+        {
+          "title": "Engineering",
+          "url": "http://southerncompany-engineer.jobs/",
+          "location": null
+        },
+        {
+          "title": "Plant Operations",
+          "url": "http://southerncompany-powerplant.jobs/",
+          "location": null
+        },
+        {
+          "title": "Nuclear",
+          "url": "http://southerncompany-nuclear.jobs/",
+          "location": null
+        },
+        {
+          "title": "Line Operations",
+          "url": "http://southerncompany-lineman.jobs/",
+          "location": null
+        },
+        {
+          "title": "Gas Operations",
+          "url": "http://southerncompany-gas.jobs/",
+          "location": null
+        },
+        {
+          "title": "Information Technology",
+          "url": "http://southerncompany-it.jobs/",
+          "location": null
+        },
+        {
+          "title": "Professional",
+          "url": "http://southerncompany-professional.jobs/",
+          "location": null
+        },
+        {
+          "title": "Military",
+          "url": "http://southerncompany-veterans.jobs/",
+          "location": null
+        },
+        {
+          "title": "Co-ops & Interns",
+          "url": "http://southerncompany-campus.jobs/",
+          "location": null
+        },
+        {
+          "title": "Job Map",
+          "url": "https://southerncompany.jobs/job-map/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-16T06:51:15.399Z",
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Spectrum Association Management",
+      "careers_url": "https://spectrumam.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-16T06:51:24.173Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Spruce Technology",
+      "careers_url": "https://sprucetech.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Explore Opportunities",
+          "url": "https://www1.jobdiva.com/portal/?a=osjdnwnlzwntw8cai9l88bepkgpnmr09e8cupsaa2jy5c0pmgu5706tqnwn14axc&compid=-1#/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-16T06:51:31.386Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "1-800 Contacts",
+      "careers_url": "https://ssr.1800contacts.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "View openings",
+          "url": "https://ssr.1800contacts.com/job-listing",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-16T06:51:38.770Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Systems Soft Technologies",
+      "careers_url": "https://sstech.us/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-16T06:51:45.429Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Stability AI",
+      "careers_url": "https://stability.ai/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-16T06:51:56.157Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Stop & Shop",
+      "careers_url": "https://stopandshop.com/pages/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-16T06:52:04.853Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Stripe",
+      "careers_url": "https://stripe.com/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Compatibility",
+          "url": "https://stripe.com/careers/compatibility",
+          "location": null
+        },
+        {
+          "title": "Emerging talent",
+          "url": "https://stripe.com/careers/emerging-talent",
+          "location": null
+        },
+        {
+          "title": "Open roles",
+          "url": "https://stripe.com/careers/search",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-16T06:52:10.108Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Sunflower AI Labs",
+      "careers_url": "https://sunflower-labs.com/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "jobs@sunflower-labs.com",
+          "url": "mailto:jobs@sunflower-labs.com?subject=Application%20for%20Mechanical%20Engineer",
+          "location": null
+        },
+        {
+          "title": "jobs@sunflower-labs.com",
+          "url": "mailto:jobs@sunflower-labs.com?subject=Application%3A%20Electronics%20Engineer",
+          "location": null
+        },
+        {
+          "title": "jobs@sunflower-labs.com",
+          "url": "mailto:jobs@sunflower-labs.com?subject=Application%3A%20Logistics%20Manager",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-16T06:52:17.385Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Sunoco",
+      "careers_url": "https://sunocojobs.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-16T06:52:24.316Z",
+      "note": "bot-guard: block wording found on page"
+    }
+  ]
+}
