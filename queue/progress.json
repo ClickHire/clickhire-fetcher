@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 732,
-    "needs_review": 78,
+    "done": 756,
+    "needs_review": 79,
     "failed": 2
   },
-  "last_run_id": "49799829109",
-  "run_count": 30,
+  "last_run_id": "49874246545",
+  "run_count": 31,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -5690,8 +5690,183 @@
       "fetched_at": "2026-12-16T12:50:11.748Z",
       "jobs_found": 1,
       "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Vantage Robotics": {
+      "status": "done",
+      "run_id": "49874246545",
+      "fetched_at": "2026-12-16T18:38:47.670Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Volga Partners": {
+      "status": "done",
+      "run_id": "49874246545",
+      "fetched_at": "2026-12-16T18:38:57.985Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Weights & Biases": {
+      "status": "done",
+      "run_id": "49874246545",
+      "fetched_at": "2026-12-16T18:39:05.819Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Warburg Pincus": {
+      "status": "needs-review",
+      "run_id": "49874246545",
+      "fetched_at": "2026-12-16T18:39:13.426Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Waymo LLC": {
+      "status": "done",
+      "run_id": "49874246545",
+      "fetched_at": "2026-12-16T18:39:18.577Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Welltower": {
+      "status": "done",
+      "run_id": "49874246545",
+      "fetched_at": "2026-12-16T18:39:33.706Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Wikimedia Foundation": {
+      "status": "done",
+      "run_id": "49874246545",
+      "fetched_at": "2026-12-16T18:39:40.940Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Wing": {
+      "status": "done",
+      "run_id": "49874246545",
+      "fetched_at": "2026-12-16T18:39:47.911Z",
+      "jobs_found": 40,
+      "note": "40 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Workada": {
+      "status": "done",
+      "run_id": "49874246545",
+      "fetched_at": "2026-12-16T18:40:05.857Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Doximity": {
+      "status": "done",
+      "run_id": "49874246545",
+      "fetched_at": "2026-12-16T18:40:14.066Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Pinnacle Financial Partners": {
+      "status": "done",
+      "run_id": "49874246545",
+      "fetched_at": "2026-12-16T18:40:20.957Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "The Children's Center of Hamden Inc": {
+      "status": "done",
+      "run_id": "49874246545",
+      "fetched_at": "2026-12-16T18:40:29.447Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Elk Hill Farm Inc": {
+      "status": "done",
+      "run_id": "49874246545",
+      "fetched_at": "2026-12-16T18:40:37.961Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Eastern Airlines": {
+      "status": "done",
+      "run_id": "49874246545",
+      "fetched_at": "2026-12-16T18:40:46.190Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Leadership Education and Athletics in Partnership": {
+      "status": "done",
+      "run_id": "49874246545",
+      "fetched_at": "2026-12-16T18:40:54.595Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "West Haven Community House": {
+      "status": "done",
+      "run_id": "49874246545",
+      "fetched_at": "2026-12-16T18:41:02.446Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "LGI Homes": {
+      "status": "done",
+      "run_id": "49874246545",
+      "fetched_at": "2026-12-16T18:41:11.085Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Workhorse Group": {
+      "status": "done",
+      "run_id": "49874246545",
+      "fetched_at": "2026-12-16T18:41:19.247Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "1-800-Flowers.com": {
+      "status": "done",
+      "run_id": "49874246545",
+      "fetched_at": "2026-12-16T18:41:30.070Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "21st Century Insurance": {
+      "status": "done",
+      "run_id": "49874246545",
+      "fetched_at": "2026-12-16T18:41:39.135Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "4A-Consulting": {
+      "status": "done",
+      "run_id": "49874246545",
+      "fetched_at": "2026-12-16T18:41:46.984Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Fifth Third Bank (Technology)": {
+      "status": "done",
+      "run_id": "49874246545",
+      "fetched_at": "2026-12-16T18:42:00.633Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "7N USA Inc.": {
+      "status": "done",
+      "run_id": "49874246545",
+      "fetched_at": "2026-12-16T18:42:07.753Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "A-LIGN": {
+      "status": "done",
+      "run_id": "49874246545",
+      "fetched_at": "2026-12-16T18:42:15.567Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "American Automobile Association (AAA)": {
+      "status": "done",
+      "run_id": "49874246545",
+      "fetched_at": "2026-12-16T18:42:23.044Z",
+      "jobs_found": 13,
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-16T12:50:21.120Z",
+  "updated_at": "2026-12-16T18:42:31.002Z",
   "version": 1
 }

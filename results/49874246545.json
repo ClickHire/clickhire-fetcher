@@ -1,0 +1,677 @@
+{
+  "summary": {
+    "run_id": "49874246545",
+    "run_at": "2026-12-16T18:42:31.002Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 24,
+    "needs_review": 1,
+    "failed": 0,
+    "raw_found": 75,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1838
+  },
+  "results": [
+    {
+      "company": "Vantage Robotics",
+      "careers_url": "https://vantagerobotics.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-16T18:38:47.670Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Volga Partners",
+      "careers_url": "https://volgapartners.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-16T18:38:57.985Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Weights & Biases",
+      "careers_url": "https://wandb.ai/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "View all roles",
+          "url": "https://coreweave.com/careers/weights-biases",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-16T18:39:05.819Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Warburg Pincus",
+      "careers_url": "https://warburgpincus.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-16T18:39:13.426Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Waymo LLC",
+      "careers_url": "https://waymo.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "G & A",
+          "url": "https://careers.withwaymo.com/jobs/search?page=1&department_uids%5B%5D=a66edadddf5b8ece039882a8a6e4b8ba&department_uids%5B%5D=6246a629556790894a3066cbf49fa51b&department_uids%5B%5D=3503c70a7b8491b36a91893b28b49d49&department_uids%5B%5D=ae77697e4ae74fc3a23e7c599bd6f631&department_uids%5B%5D=e66ed462b11519c688915c4103e02cd4&department_uids%5B%5D=7263a1f70bbe60919f53127ead1bda34&department_uids%5B%5D=47a7cb8fc6919c7de9a6ba53c8bf23d4&department_uids%5B%5D=1b8700f78a9766c1ba18c9be224febd1&department_uids%5B%5D=e60d5d51c0537801c9622c8c40a23328&department_uids%5B%5D=270f3d41115e22d87e4179ba62b717bf&department_uids%5B%5D=472adbc492405ea0f48033f7e132d96f&department_uids%5B%5D=19d17c748ffd57fdd1b8b34510a5ee10&query=",
+          "location": null
+        },
+        {
+          "title": "Early careers",
+          "url": "https://careers.withwaymo.com/early-careers",
+          "location": null
+        },
+        {
+          "title": "Open roles",
+          "url": "https://careers.withwaymo.com/jobs/search",
+          "location": null
+        },
+        {
+          "title": "G & A",
+          "url": "https://careers.withwaymo.com/jobs/search?page=1&department_uids%5B%5D=6246a629556790894a3066cbf49fa51b&department_uids%5B%5D=3503c70a7b8491b36a91893b28b49d49&department_uids%5B%5D=ae77697e4ae74fc3a23e7c599bd6f631&department_uids%5B%5D=7263a1f70bbe60919f53127ead1bda34&department_uids%5B%5D=47a7cb8fc6919c7de9a6ba53c8bf23d4&department_uids%5B%5D=270f3d41115e22d87e4179ba62b717bf&query=",
+          "location": null
+        },
+        {
+          "title": "See our internships",
+          "url": "https://careers.withwaymo.com/jobs/search?page=1&employment_type_uids%5B%5D=fa4c4a8317c6c87309f488cb0d63aa7c&query=",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-16T18:39:18.577Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Welltower",
+      "careers_url": "https://welltower.com/newsroom/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "View job opportunities",
+          "url": "https://recruiting.ultipro.com/WEL1008WLLT/JobBoard/30969ce4-3b7e-40a6-b86c-34d3616fe0ed/?q=&o=postedDateDesc&w=&wc=&we=&wpst=",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-16T18:39:33.706Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Wikimedia Foundation",
+      "careers_url": "https://wikimediafoundation.org/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-16T18:39:40.940Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Wing",
+      "careers_url": "https://wing.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 40,
+      "jobs": [
+        {
+          "title": "Learn more about interning at WingLearn more about interning at WingLearn more about interning at Wing",
+          "url": "https://wing.com/careers/internships",
+          "location": null
+        },
+        {
+          "title": "Aerodynamics Engineering Intern, Summer 2027InternshipsPalo Alto, California",
+          "url": "https://wing.com/careers/details?gh_jid=8872473002",
+          "location": null
+        },
+        {
+          "title": "Associate General Counsel, CommercialLegalRemote, USA",
+          "url": "https://wing.com/careers/details?gh_jid=8957266002",
+          "location": null
+        },
+        {
+          "title": "Business Operations LeadBusiness StrategyPalo Alto, California",
+          "url": "https://wing.com/careers/details?gh_jid=8909093002",
+          "location": null
+        },
+        {
+          "title": "Director of Product, Aircraft Hardware and SoftwareProduct ManagementPalo Alto, California",
+          "url": "https://wing.com/careers/details?gh_jid=8935911002",
+          "location": null
+        },
+        {
+          "title": "Electrical EngineerHardware EngineeringPalo Alto, California",
+          "url": "https://wing.com/careers/details?gh_jid=8882220002",
+          "location": null
+        },
+        {
+          "title": "Electrical Engineering LeadHardware EngineeringPalo Alto, California",
+          "url": "https://wing.com/careers/details?gh_jid=8616738002",
+          "location": null
+        },
+        {
+          "title": "Flight Staff Manager Flight OperationsDallas, Texas; Durham, North Carolina, United States",
+          "url": "https://wing.com/careers/details?gh_jid=8809461002",
+          "location": null
+        },
+        {
+          "title": "Hardware-in-the-loop Simulation Engineer Software EngineeringPalo Alto, California",
+          "url": "https://wing.com/careers/details?gh_jid=8614956002",
+          "location": null
+        },
+        {
+          "title": "Head of Flight Test EngineeringFlight TestPalo Alto, California",
+          "url": "https://wing.com/careers/details?gh_jid=8658090002",
+          "location": null
+        },
+        {
+          "title": "Head of Product and Partner MarketingMarketingRemote, USA",
+          "url": "https://wing.com/careers/details?gh_jid=8935917002",
+          "location": null
+        },
+        {
+          "title": "Internal Communications LeadCommunicationsPalo Alto, California",
+          "url": "https://wing.com/careers/details?gh_jid=8935909002",
+          "location": null
+        },
+        {
+          "title": "Local Policy and Community Affairs ManagerPublic Policy and Government RelationsRemote, USA",
+          "url": "https://wing.com/careers/details?gh_jid=8949073002",
+          "location": null
+        },
+        {
+          "title": "Machine Learning Engineer, PerceptionSoftware EngineeringPalo Alto, California",
+          "url": "https://wing.com/careers/details?gh_jid=8604818002",
+          "location": null
+        },
+        {
+          "title": "Manufacturing Process EngineerManufacturing and Supply ChainDallas, Texas",
+          "url": "https://wing.com/careers/details?gh_jid=8957276002",
+          "location": null
+        },
+        {
+          "title": "People Operations and Compliance LeadPeoplePalo Alto, California",
+          "url": "https://wing.com/careers/details?gh_jid=8949077002",
+          "location": null
+        },
+        {
+          "title": "Permitting Development ManagerReal Estate and FacilitiesRemote, USA",
+          "url": "https://wing.com/careers/details?gh_jid=8935913002",
+          "location": null
+        },
+        {
+          "title": "Policy Communications LeadCommunicationsPalo Alto, California; Remote, USA",
+          "url": "https://wing.com/careers/details?gh_jid=8882299002",
+          "location": null
+        },
+        {
+          "title": "Senior Aerodynamics EngineerHardware EngineeringPalo Alto, California",
+          "url": "https://wing.com/careers/details?gh_jid=8731894002",
+          "location": null
+        },
+        {
+          "title": "Senior Backend Software EngineerSoftware EngineeringPalo Alto, California",
+          "url": "https://wing.com/careers/details?gh_jid=8882408002",
+          "location": null
+        },
+        {
+          "title": "Senior Counsel, EmploymentLegalRemote, USA",
+          "url": "https://wing.com/careers/details?gh_jid=8957268002",
+          "location": null
+        },
+        {
+          "title": "Senior Counsel, Global TradeLegalRemote, USA",
+          "url": "https://wing.com/careers/details?gh_jid=8957274002",
+          "location": null
+        },
+        {
+          "title": "Senior Director of Global OperationsOperationsRemote, USA",
+          "url": "https://wing.com/careers/details?gh_jid=8676230002",
+          "location": null
+        },
+        {
+          "title": "Senior Hardware Validation EngineerHardware EngineeringPalo Alto, California",
+          "url": "https://wing.com/careers/details?gh_jid=8544725002",
+          "location": null
+        },
+        {
+          "title": "Senior Mechanical EngineerHardware EngineeringPalo Alto, California",
+          "url": "https://wing.com/careers/details?gh_jid=8882200002",
+          "location": null
+        },
+        {
+          "title": "Senior RF & Antenna Hardware EngineerHardware EngineeringPalo Alto, California",
+          "url": "https://wing.com/careers/details?gh_jid=8957270002",
+          "location": null
+        },
+        {
+          "title": "Senior SAP Solutions ArchitectManufacturing and Supply ChainRemote, USA",
+          "url": "https://wing.com/careers/details?gh_jid=8780936002",
+          "location": null
+        },
+        {
+          "title": "Senior Software EngineerSoftware EngineeringPalo Alto, California",
+          "url": "https://wing.com/careers/details?gh_jid=8965849002",
+          "location": null
+        },
+        {
+          "title": "Senior Staff UX DesignerProduct ManagementPalo Alto, California; Remote, USA",
+          "url": "https://wing.com/careers/details?gh_jid=8882257002",
+          "location": null
+        },
+        {
+          "title": "Senior Strategic Finance ManagerAccounting and FinancePalo Alto, California; Remote, USA",
+          "url": "https://wing.com/careers/details?gh_jid=8935924002",
+          "location": null
+        },
+        {
+          "title": "Senior Supplier Development Engineer, Electro-MechanicalManufacturing and Supply ChainPalo Alto, California",
+          "url": "https://wing.com/careers/details?gh_jid=8698305002",
+          "location": null
+        },
+        {
+          "title": "Senior Talent PartnerPeopleRemote, USA",
+          "url": "https://wing.com/careers/details?gh_jid=8895382002",
+          "location": null
+        },
+        {
+          "title": "Social Media ManagerMarketingPalo Alto, California",
+          "url": "https://wing.com/careers/details?gh_jid=8949075002",
+          "location": null
+        },
+        {
+          "title": "Sourcing Lead, DirectSourcing & ProcurementPalo Alto, California",
+          "url": "https://wing.com/careers/details?gh_jid=8882303002",
+          "location": null
+        },
+        {
+          "title": "Staff Machine Learning Engineer, Simulation Software EngineeringPalo Alto, California",
+          "url": "https://wing.com/careers/details?gh_jid=8607033002",
+          "location": null
+        },
+        {
+          "title": "Staff Sourcing ManagerSourcing & ProcurementPalo Alto, California",
+          "url": "https://wing.com/careers/details?gh_jid=8617189002",
+          "location": null
+        },
+        {
+          "title": "Strategy LeadBusiness StrategyPalo Alto, California",
+          "url": "https://wing.com/careers/details?gh_jid=8935915002",
+          "location": null
+        },
+        {
+          "title": "sUAS Flight Operator (FTC), DurhamFlight OperationsDurham, North Carolina, United States",
+          "url": "https://wing.com/careers/details?gh_jid=8631954002",
+          "location": null
+        },
+        {
+          "title": "Technical Writer, Fleet OperationsOperationsPalo Alto, California",
+          "url": "https://wing.com/careers/details?gh_jid=8882259002",
+          "location": null
+        },
+        {
+          "title": "UTM Digital Ecosystem ManagerProduct ManagementRemote, USA",
+          "url": "https://wing.com/careers/details?gh_jid=8803673002",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-16T18:39:47.911Z",
+      "note": "40 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Workada",
+      "careers_url": "https://workada.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-16T18:40:05.857Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Doximity",
+      "careers_url": "https://workat.doximity.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-16T18:40:14.066Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Pinnacle Financial Partners",
+      "careers_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?ccId=19000101_000001&cid=f1326607-359c-4685-9e9c-b2c9a777c40c&lang=en_US",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-16T18:40:20.957Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "The Children's Center of Hamden Inc",
+      "careers_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=20c0073b-a052-4bd0-ad37-2828ae4812e3&ccId=19000101_000001&jobId=562156&lang=en_US",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-16T18:40:29.447Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Elk Hill Farm Inc",
+      "careers_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=707cca4f-f907-4387-a098-a8309a9a8641&ccId=19000101_000001&lang=en_US",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-16T18:40:37.961Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Eastern Airlines",
+      "careers_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d8ddccdb-e39c-46de-a2a1-c09b6b1e7e3e&ccId=19000101_000001&type=JS&lang=en_US",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-16T18:40:46.190Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Leadership Education and Athletics in Partnership",
+      "careers_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=da2d7053-eaa5-49ac-85b3-14537c0b8847&ccId=19000101_000001&lang=en_US&selectedMenuKey=CareerCenter",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-16T18:40:54.595Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "West Haven Community House",
+      "careers_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e2667918-584f-41a6-a96c-16a9c6b15441&ccId=19000101_000001&jobId=570854&lang=en_US&selectedMenuKey=CurrentOpenings",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-16T18:41:02.446Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "LGI Homes",
+      "careers_url": "https://workforlgihomes.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Job Openings",
+          "url": "https://workforlgihomes.com/job-openings.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-16T18:41:11.085Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Workhorse Group",
+      "careers_url": "https://workhorse.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "View Open Positions(opens in new tab)",
+          "url": "https://workhorse.com/work-at-workhorse/job-openings/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-16T18:41:19.247Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "1-800-Flowers.com",
+      "careers_url": "https://www.1800flowers.com/about-us-employment-opportunities",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Culture and Engagement",
+          "url": "https://www.1800flowersinc.com/careers/culture-and-engagement",
+          "location": null
+        },
+        {
+          "title": "Learning and Development",
+          "url": "https://www.1800flowersinc.com/careers/learning-and-development",
+          "location": null
+        },
+        {
+          "title": "Health and Wellbeing",
+          "url": "https://www.1800flowersinc.com/careers/benefits-and-wellbeing",
+          "location": null
+        },
+        {
+          "title": "Investment Proposition",
+          "url": "https://www.1800flowersinc.com/investors/investor-overview/investment-proposition",
+          "location": null
+        },
+        {
+          "title": "Committee Composition",
+          "url": "https://www.1800flowersinc.com/investors/corporate-governance/committee-composition",
+          "location": null
+        },
+        {
+          "title": "Career Opportunities",
+          "url": "https://recruiting.adp.com/srccar/public/RTI.home?d=Career&_icx=v02UJHr0uEU62JL9KI6IPzQXs4i7%2F_3rTnORppbDCDTNe%2Fu1pD2jYhf0UOLH_kQBG3r&c=1110541&_dissimuloSSO=tLf7tEpmvyM:hC0YqiP5gzNwX_1gNYXJeWwsPlI",
+          "location": null
+        },
+        {
+          "title": "Internships",
+          "url": "https://recruiting.adp.com/srccar/public/RTI.home?c=1110541&d=Career&keyword=%22Internship%22",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-16T18:41:30.070Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "21st Century Insurance",
+      "careers_url": "https://www.21st.com/auto-insurance-jobs-and-careers.htm?jobid=2398",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Benefits",
+          "url": "http://www.farmers.com/career_benefits.html",
+          "location": null
+        },
+        {
+          "title": "Search for Career Opportunities",
+          "url": "http://www.farmers.com/careers.html",
+          "location": null
+        },
+        {
+          "title": "Insurance Careers",
+          "url": "https://www.21st.com/auto-insurance-jobs-and-careers.htm",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-16T18:41:39.135Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "4A-Consulting",
+      "careers_url": "https://www.4a-consulting.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-16T18:41:46.984Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Fifth Third Bank (Technology)",
+      "careers_url": "https://www.53.com/content/fifth-third/en/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-16T18:42:00.633Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "7N USA Inc.",
+      "careers_url": "https://www.7n.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-16T18:42:07.753Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "A-LIGN",
+      "careers_url": "https://www.a-lign.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "See our openings",
+          "url": "https://align.wd503.myworkdayjobs.com/A-LIGN",
+          "location": null
+        },
+        {
+          "title": "Contact our team at careers@a-lign.com",
+          "url": "mailto:careers@a-lign.com",
+          "location": null
+        },
+        {
+          "title": "View our Career Privacy Policy",
+          "url": "https://www.a-lign.com/privacy-policy-job-ads",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-16T18:42:15.567Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "American Automobile Association (AAA)",
+      "careers_url": "https://www.aaa.com/aaa/212/careers/index-test.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 13,
+      "jobs": [
+        {
+          "title": "Search Jobs",
+          "url": "https://aaamidatlantic.wd5.myworkdayjobs.com/AAAMidAtlantic",
+          "location": null
+        },
+        {
+          "title": "Search Current Jobs",
+          "url": "https://aaamidatlantic.wd5.myworkdayjobs.com/AAAMidAtlantic?et_cid=HR_Overview",
+          "location": null
+        },
+        {
+          "title": "Join Talent Network",
+          "url": "http://www.jobs.net/jobs/aaa-midatlantic/join",
+          "location": null
+        },
+        {
+          "title": "SEARCH CURRENT JOBS",
+          "url": "https://aaamidatlantic.wd5.myworkdayjobs.com/AAAMidAtlantic?",
+          "location": null
+        },
+        {
+          "title": "Contact a car care recruiter",
+          "url": "mailto:jobs@aaamidatlantic.com?subject=Interested%20in%20Car%20Care%20positions",
+          "location": null
+        },
+        {
+          "title": "Find Careers",
+          "url": "https://aaamidatlantic.wd5.myworkdayjobs.com/AAAMidAtlantic?et_cid=HR_Alumni",
+          "location": null
+        },
+        {
+          "title": "This year we walked in memory of one of our own",
+          "url": "https://www.aaa.com/careers/alumni/january2018#walk",
+          "location": null
+        },
+        {
+          "title": "It's a social world - stay connected",
+          "url": "https://www.aaa.com/careers/alumni/january2018#social",
+          "location": null
+        },
+        {
+          "title": "A great party. A great cause",
+          "url": "https://www.aaa.com/careers/alumni/january2018#revved",
+          "location": null
+        },
+        {
+          "title": "Your New Year's resolutions and you",
+          "url": "https://www.aaa.com/careers/alumni/january2018#resolution",
+          "location": null
+        },
+        {
+          "title": "Read past articles",
+          "url": "https://www.aaa.com/careers/alumni/past-articles",
+          "location": null
+        },
+        {
+          "title": "Read Now",
+          "url": "https://www.aaa.com/aaa/212/careers/pdf/january-2018-001.pdf",
+          "location": null
+        },
+        {
+          "title": "Search Current Jobs",
+          "url": "https://aaamidatlantic.wd5.myworkdayjobs.com/AAAMidAtlantic?et_cid=Workday",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-16T18:42:23.044Z",
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}
