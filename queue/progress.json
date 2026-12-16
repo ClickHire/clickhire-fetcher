@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 663,
-    "needs_review": 72,
+    "done": 687,
+    "needs_review": 73,
     "failed": 2
   },
-  "last_run_id": "49625214602",
-  "run_count": 27,
+  "last_run_id": "49688963412",
+  "run_count": 28,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -5165,8 +5165,183 @@
       "fetched_at": "2026-12-15T19:20:54.335Z",
       "jobs_found": 0,
       "note": "board read, no job links found"
+    },
+    "Rent-A-Center": {
+      "status": "done",
+      "run_id": "49688963412",
+      "fetched_at": "2026-12-16T01:02:29.890Z",
+      "jobs_found": 12,
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Ramp": {
+      "status": "done",
+      "run_id": "49688963412",
+      "fetched_at": "2026-12-16T01:02:37.758Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "RealManage": {
+      "status": "done",
+      "run_id": "49688963412",
+      "fetched_at": "2026-12-16T01:02:46.322Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "TriWest Healthcare Alliance": {
+      "status": "needs-review",
+      "run_id": "49688963412",
+      "fetched_at": "2026-12-16T01:02:54.037Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: Timeout 20000ms exceeded.)"
+    },
+    "Hotel Californian": {
+      "status": "done",
+      "run_id": "49688963412",
+      "fetched_at": "2026-12-16T01:03:15.087Z",
+      "jobs_found": 17,
+      "note": "17 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "360 Management Group Co": {
+      "status": "done",
+      "run_id": "49688963412",
+      "fetched_at": "2026-12-16T01:03:23.036Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Solterra Academy": {
+      "status": "done",
+      "run_id": "49688963412",
+      "fetched_at": "2026-12-16T01:03:30.483Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Adams Fairacre Farms": {
+      "status": "done",
+      "run_id": "49688963412",
+      "fetched_at": "2026-12-16T01:03:38.066Z",
+      "jobs_found": 23,
+      "note": "23 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Bollinger Motors": {
+      "status": "done",
+      "run_id": "49688963412",
+      "fetched_at": "2026-12-16T01:03:45.756Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "KW Property Management & Consulting": {
+      "status": "done",
+      "run_id": "49688963412",
+      "fetched_at": "2026-12-16T01:03:53.237Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Politico": {
+      "status": "done",
+      "run_id": "49688963412",
+      "fetched_at": "2026-12-16T01:04:14.237Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Teal Drones / Red Cat Holdings": {
+      "status": "done",
+      "run_id": "49688963412",
+      "fetched_at": "2026-12-16T01:04:24.317Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Redis": {
+      "status": "done",
+      "run_id": "49688963412",
+      "fetched_at": "2026-12-16T01:04:31.345Z",
+      "jobs_found": 29,
+      "note": "29 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Reflection AI": {
+      "status": "done",
+      "run_id": "49688963412",
+      "fetched_at": "2026-12-16T01:04:46.138Z",
+      "jobs_found": 37,
+      "note": "37 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Render": {
+      "status": "done",
+      "run_id": "49688963412",
+      "fetched_at": "2026-12-16T01:04:52.976Z",
+      "jobs_found": 41,
+      "note": "41 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Replicate": {
+      "status": "done",
+      "run_id": "49688963412",
+      "fetched_at": "2026-12-16T01:04:59.945Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Ribbon Communications": {
+      "status": "done",
+      "run_id": "49688963412",
+      "fetched_at": "2026-12-16T01:05:07.543Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Alto (rideshare)": {
+      "status": "done",
+      "run_id": "49688963412",
+      "fetched_at": "2026-12-16T01:05:15.590Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "RightHand Robotics": {
+      "status": "done",
+      "run_id": "49688963412",
+      "fetched_at": "2026-12-16T01:05:22.998Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "LexisNexis Risk Solutions": {
+      "status": "done",
+      "run_id": "49688963412",
+      "fetched_at": "2026-12-16T01:05:30.108Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Runway": {
+      "status": "done",
+      "run_id": "49688963412",
+      "fetched_at": "2026-12-16T01:05:38.510Z",
+      "jobs_found": 32,
+      "note": "32 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Ryan LLC": {
+      "status": "done",
+      "run_id": "49688963412",
+      "fetched_at": "2026-12-16T01:05:45.482Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "SafePoint Insurance": {
+      "status": "done",
+      "run_id": "49688963412",
+      "fetched_at": "2026-12-16T01:05:53.145Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "SafetyWing": {
+      "status": "done",
+      "run_id": "49688963412",
+      "fetched_at": "2026-12-16T01:06:00.876Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "SambaNova Systems": {
+      "status": "done",
+      "run_id": "49688963412",
+      "fetched_at": "2026-12-16T01:06:08.488Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-15T19:21:03.218Z",
+  "updated_at": "2026-12-16T01:06:15.474Z",
   "version": 1
 }
