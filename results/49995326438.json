@@ -1,0 +1,677 @@
+{
+  "summary": {
+    "run_id": "49995326438",
+    "run_at": "2026-12-17T06:53:47.768Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 21,
+    "needs_review": 4,
+    "failed": 0,
+    "raw_found": 75,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1731
+  },
+  "results": [
+    {
+      "company": "AMC Networks",
+      "careers_url": "https://www.amcnetworks.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T06:50:40.817Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Amentum",
+      "careers_url": "https://www.amentum.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "About Us",
+          "url": "https://www.amentumcareers.com/about-us",
+          "location": null
+        },
+        {
+          "title": "Early Careers",
+          "url": "https://www.amentumcareers.com/early-careers",
+          "location": null
+        },
+        {
+          "title": "Veterans",
+          "url": "https://veterans.amentumcareers.com/",
+          "location": null
+        },
+        {
+          "title": "UK Early Careers",
+          "url": "https://www.amentumcareers.com/uk-early-careers",
+          "location": null
+        },
+        {
+          "title": "See all Opportunities",
+          "url": "https://www.amentumcareers.com/jobs/search",
+          "location": null
+        },
+        {
+          "title": "Antarctica jobs",
+          "url": "https://www.amentumcareers.com/jobs/search?page=1&country_codes%5B%5D=AQ&query=",
+          "location": null
+        },
+        {
+          "title": "Explore UK Operations",
+          "url": "https://www.amentumcareers.com/amentum-uk",
+          "location": null
+        },
+        {
+          "title": "Job Applicant Privacy Notice",
+          "url": "https://www.amentumcareers.com/amentum-job-applicant-privacy-notice/",
+          "location": null
+        },
+        {
+          "title": "Labor Law Posters",
+          "url": "https://postings.govdocs.com/#/vxSkbztPuAwwxfs",
+          "location": null
+        },
+        {
+          "title": "Amentum Fraud and Scam Awareness",
+          "url": "https://www.amentumcareers.com/amentum-fraud-and-scam-awareness",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-17T06:50:50.670Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "American Equity Investment Life Insurance Company",
+      "careers_url": "https://www.american-equity.com/about/careers/internships",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T06:51:03.226Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "American Seafoods Group",
+      "careers_url": "https://www.americanseafoods.com/jobs/vessels-crew-jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Corporate Jobs",
+          "url": "https://www.americanseafoods.com/jobs/corporate-jobs/",
+          "location": null
+        },
+        {
+          "title": "Processors apply here",
+          "url": "https://recruiting2.ultipro.com/AME1010AMSEA/JobBoard/00d7e216-2aed-4b81-b791-d819d8f29a0f/OpportunityDetail?opportunityId=7aade19b-b084-4fee-a946-cae67179719b",
+          "location": null
+        },
+        {
+          "title": "APPLY FOR CREW JOBS HERE",
+          "url": "https://recruiting2.ultipro.com/AME1010AMSEA/JobBoard/00d7e216-2aed-4b81-b791-d819d8f29a0f/?q=&o=postedDateDesc?q=&o=postedDateDesc",
+          "location": null
+        },
+        {
+          "title": "APPLY FOR CREW JOBS HERE",
+          "url": "https://recruiting2.ultipro.com/AME1010AMSEA/JobBoard/00d7e216-2aed-4b81-b791-d819d8f29a0f/?q=&o=postedDateDesc",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-17T06:51:10.807Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Ameriprise Auto & Home Insurance",
+      "careers_url": "https://www.ameriprise.com/careers/corporate/career-areas/index",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "Experienced Advisors",
+          "url": "https://www.ameriprise.com/careers/experienced-financial-advisors",
+          "location": null
+        },
+        {
+          "title": "New Advisors",
+          "url": "https://www.ameriprise.com/careers/new-financial-advisors",
+          "location": null
+        },
+        {
+          "title": "Corporate Professionals",
+          "url": "https://www.ameriprise.com/careers/corporate",
+          "location": null
+        },
+        {
+          "title": "Early Careers",
+          "url": "https://www.ameriprise.com/careers/early-careers",
+          "location": null
+        },
+        {
+          "title": "Search and Apply",
+          "url": "https://ameriprise.wd5.myworkdayjobs.com/Ameriprise",
+          "location": null
+        },
+        {
+          "title": "internship program",
+          "url": "https://www.ameriprise.com/careers/early-careers/internship-opportunities",
+          "location": null
+        },
+        {
+          "title": "rotational program",
+          "url": "https://www.ameriprise.com/careers/early-careers/ldp",
+          "location": null
+        },
+        {
+          "title": "India careers",
+          "url": "https://www.ameriprise.com/careers/india-jobs",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-17T06:51:17.832Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Anaplan",
+      "careers_url": "https://www.anaplan.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "From employee #1 to General Manager of Anaplan Japan: Jun Nakata",
+          "url": "https://www.anaplan.com/blog/careers-jun-nakata/",
+          "location": null
+        },
+        {
+          "title": "Growing together: How mentorship and connection build careers at Anaplan",
+          "url": "https://www.anaplan.com/blog/how-mentorship-and-connection-build-careers-at-anaplan/",
+          "location": null
+        },
+        {
+          "title": "Sales",
+          "url": "https://www.anaplan.com/careers/job-listing/?category=Field+Sales%2CPre-Sales%2CSales+Enablement%2CSales+Operations%2CSales+Performance",
+          "location": null
+        },
+        {
+          "title": "Engineering",
+          "url": "https://www.anaplan.com/careers/job-listing/?category=Engineering%2CInfrastructure+Engineering%2CIT%2CPlatform+Engineering",
+          "location": null
+        },
+        {
+          "title": "More",
+          "url": "https://www.anaplan.com/careers/job-listing/",
+          "location": null
+        },
+        {
+          "title": "North America",
+          "url": "https://www.anaplan.com/careers/job-listing/?country=United+States",
+          "location": null
+        },
+        {
+          "title": "EMEA",
+          "url": "https://www.anaplan.com/careers/job-listing/?country=France%2CGermany%2CItaly%2CNetherlands%2CSpain%2CSweden%2CUnited+Kingdom",
+          "location": null
+        },
+        {
+          "title": "APAC",
+          "url": "https://www.anaplan.com/careers/job-listing/?country=Australia%2CIndia%2CIndonesia%2CJapan%2CPhilippines%2CSingapore",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-17T06:51:24.705Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Anduril Industries",
+      "careers_url": "https://www.anduril.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T06:51:39.954Z",
+      "note": "bot-guard: block wording found on page"
+    },
+    {
+      "company": "Anthropic",
+      "careers_url": "https://www.anthropic.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T06:51:45.449Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Anywhere Real Estate",
+      "careers_url": "https://www.anywhere.re/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T06:51:52.380Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Associated Press",
+      "careers_url": "https://www.ap.org/about/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "View Jobs",
+          "url": "https://careers.ap.org/?_gl=1*wcg3s2*_ga*MTIxNTQyMjI4NS4xNzAyNDU3OTg5*_ga_ML6VNW2YK3*MTcwNzIxODI1MC4xMS4xLjE3MDcyMTkxNjkuMC4wLjA.",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-17T06:51:59.556Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Apexon",
+      "careers_url": "https://www.apexon.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T06:52:07.430Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Apex Systems",
+      "careers_url": "https://www.apexsystems.com/search-jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Career Resources",
+          "url": "https://www.apexsystems.com/career-resources",
+          "location": null
+        },
+        {
+          "title": "Internal Benefits",
+          "url": "https://www.apexsystems.com/careers/internal-benefits",
+          "location": null
+        },
+        {
+          "title": "Careers in Europe",
+          "url": "https://www.apexsystems.com/careers/careers-in-europe",
+          "location": null
+        },
+        {
+          "title": "Careers in India",
+          "url": "https://www.apexsystems.com/careers/careers-in-india",
+          "location": null
+        },
+        {
+          "title": "Careers in Mexico",
+          "url": "https://www.apexsystems.com/apex-careers/careers-in-mexico",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-17T06:52:12.608Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Apollo Global Management",
+      "careers_url": "https://www.apollo.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T06:52:20.088Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "AppLovin",
+      "careers_url": "https://www.applovin.com/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T06:52:29.287Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Apptad Inc.",
+      "careers_url": "https://www.apptad.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T06:52:36.407Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Articulate",
+      "careers_url": "https://www.articulate.com/about/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior Tax Accountant",
+          "url": "https://jobs.lever.co/articulate/b02c3df3-9bd8-4de6-b8c8-c916335ae8bd",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-17T06:52:43.450Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Artisan Partners",
+      "careers_url": "https://www.artisanpartners.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Our People",
+          "url": "https://www.artisanpartners.com/careers/our-people.html",
+          "location": null
+        },
+        {
+          "title": "Key Business Areas",
+          "url": "https://www.artisanpartners.com/careers/key-business-areas.html",
+          "location": null
+        },
+        {
+          "title": "Career Opportunities",
+          "url": "https://www.artisanpartners.com/careers/career-opportunities.html",
+          "location": null
+        },
+        {
+          "title": "Benefits & Rewards at Work",
+          "url": "https://www.artisanpartners.com/careers/benefits-and-rewards-at-work.html",
+          "location": null
+        },
+        {
+          "title": "Life at Artisan Partners",
+          "url": "https://www.artisanpartners.com/careers/life-at-artisan-partners.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-17T06:52:50.635Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Arvest Bank Group",
+      "careers_url": "https://www.arvest.com/careers/applynow",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T06:52:57.633Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "ASGN Incorporated",
+      "careers_url": "https://www.asgn.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T06:53:04.339Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "ASML",
+      "careers_url": "https://www.asml.com/en/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 22,
+      "jobs": [
+        {
+          "title": "Saved jobs",
+          "url": "https://www.asml.com/en/careers/saved-jobs",
+          "location": null
+        },
+        {
+          "title": "Search jobs",
+          "url": "https://www.asml.com/en/careers/find-your-job",
+          "location": null
+        },
+        {
+          "title": "Interviewing at ASML",
+          "url": "https://www.asml.com/en/careers/interview-tips",
+          "location": null
+        },
+        {
+          "title": "Working at ASML overview",
+          "url": "https://www.asml.com/en/careers/working-at-asml",
+          "location": null
+        },
+        {
+          "title": "The Netherlands",
+          "url": "https://www.asml.com/en/careers/working-at-asml/netherlands",
+          "location": null
+        },
+        {
+          "title": "United States",
+          "url": "https://www.asml.com/en/careers/working-at-asml/united-states",
+          "location": null
+        },
+        {
+          "title": "Taiwan",
+          "url": "https://www.asml.com/en/careers/working-at-asml/taiwan",
+          "location": null
+        },
+        {
+          "title": "South Korea",
+          "url": "https://www.asml.com/en/careers/working-at-asml/south-korea",
+          "location": null
+        },
+        {
+          "title": "China",
+          "url": "https://www.asml.com/en/careers/working-at-asml/china",
+          "location": null
+        },
+        {
+          "title": "Japan",
+          "url": "https://www.asml.com/en/careers/working-at-asml/japan",
+          "location": null
+        },
+        {
+          "title": "Germany",
+          "url": "https://www.asml.com/en/careers/working-at-asml/germany",
+          "location": null
+        },
+        {
+          "title": "Technical fields",
+          "url": "https://www.asml.com/en/careers/technical-fields",
+          "location": null
+        },
+        {
+          "title": "Teams",
+          "url": "https://www.asml.com/en/careers/teams",
+          "location": null
+        },
+        {
+          "title": "Students & graduates overview",
+          "url": "https://www.asml.com/en/careers/students-new-graduates",
+          "location": null
+        },
+        {
+          "title": "Early careers",
+          "url": "https://www.asml.com/en/careers/students-new-graduates/early-career-programs",
+          "location": null
+        },
+        {
+          "title": "The Netherlands",
+          "url": "https://www.asml.com/en/careers/students-new-graduates/netherlands",
+          "location": null
+        },
+        {
+          "title": "United States",
+          "url": "https://www.asml.com/en/careers/students-new-graduates/us",
+          "location": null
+        },
+        {
+          "title": "Taiwan",
+          "url": "https://www.asml.com/en/careers/students-new-graduates/taiwan",
+          "location": null
+        },
+        {
+          "title": "South Korea",
+          "url": "https://www.asml.com/en/careers/students-new-graduates/south-korea",
+          "location": null
+        },
+        {
+          "title": "China",
+          "url": "https://www.asml.com/en/careers/students-new-graduates/china",
+          "location": null
+        },
+        {
+          "title": "Go to job search",
+          "url": "https://www.asml.com/en/careers/find-your-job?icmp=careers-home-header-link",
+          "location": null
+        },
+        {
+          "title": "Show me life at ASML",
+          "url": "https://www.asml.com/en/careers/working-at-asml/life-at-asml",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-17T06:53:11.724Z",
+      "note": "22 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Aspen Technology (AspenTech)",
+      "careers_url": "https://www.aspentech.com/en/about-aspentech/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T06:53:19.124Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Associated Banc-Corp",
+      "careers_url": "https://www.associatedbank.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T06:53:26.206Z",
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.associatedbank.com/careers)"
+    },
+    {
+      "company": "At Home",
+      "careers_url": "https://www.athome.com/careers.html",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T06:53:27.426Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Atlantic Union Bankshares",
+      "careers_url": "https://www.atlanticunionbank.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 11,
+      "jobs": [
+        {
+          "title": "Internships Start your career in banking",
+          "url": "https://www.atlanticunionbank.com/about/careers/internship",
+          "location": null
+        },
+        {
+          "title": "Mortgage Loan Officer Careers",
+          "url": "https://www.atlanticunionbank.com/about/careers/mlo",
+          "location": null
+        },
+        {
+          "title": "Military & Veterans Bring your service to our team",
+          "url": "https://www.atlanticunionbank.com/about/careers/military-veterans",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.atlanticunionbank.com/about/careers/benefits",
+          "location": null
+        },
+        {
+          "title": "Learning & Development",
+          "url": "https://www.atlanticunionbank.com/about/careers/learning-development",
+          "location": null
+        },
+        {
+          "title": "View Open Positions (opens in a new tab)",
+          "url": "https://recruiting.ultipro.com/UNI1046UFMB/JobBoard/d8f90aad-672e-4f0a-bbc1-a17aa8cf1111%20/?q=&o=postedDateDesc&w=&wc=&we=&wpst=",
+          "location": null
+        },
+        {
+          "title": "Search Jobs (opens in a new tab)",
+          "url": "https://recruiting.ultipro.com/UNI1046UFMB/JobBoard/d8f90aad-672e-4f0a-bbc1-a17aa8cf1111%20/?q=&o=postedDateDesc&w=&wc=&we=&wpst=&f5=W_CS_h4eZE6hE1BkJ1_NZQ",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://recruiting.ultipro.com/UNI1046UFMB/JobBoard/d8f90aad-672e-4f0a-bbc1-a17aa8cf1111%20/?q=&o=postedDateDesc&w=&wc=&we=&wpst=&f5=ftOqdnWsokCO61fJFsoTkA+3GrIoMKb9EqARbRIzDzskg",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://recruiting.ultipro.com/UNI1046UFMB/JobBoard/d8f90aad-672e-4f0a-bbc1-a17aa8cf1111%20/?q=&o=postedDateDesc&w=&wc=&we=&wpst=&f5=tIYOH4XsTUKucYSGOykm5w",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://recruiting.ultipro.com/UNI1046UFMB/JobBoard/d8f90aad-672e-4f0a-bbc1-a17aa8cf1111%20/?q=&o=postedDateDesc&w=&wc=&we=&wpst=&f5=s6lCm5A4L02l__X8RXM3oA+WiVVpmmvqEC-jOAA041vIw+C_zzScW0o0Oz4ee7p8ZeVQ+cNyzQmtme0ytZrMluYzsHg",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://recruiting.ultipro.com/UNI1046UFMB/JobBoard/d8f90aad-672e-4f0a-bbc1-a17aa8cf1111%20/?q=&o=postedDateDesc&w=&wc=&we=&wpst=&f5=x4E_NtE65UGzY0ZMMTZ16w+9fDU1aQvpUCe6eM4WAT1RA+uxRw7PF1Mk6EbOmLFSmhvQ",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-17T06:53:32.533Z",
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Atlas Air",
+      "careers_url": "https://www.atlasair.com/passenger-services/our-flight-attendants/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T06:53:40.756Z",
+      "note": "board read, no job links found"
+    }
+  ]
+}

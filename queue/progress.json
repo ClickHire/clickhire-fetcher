@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 837,
-    "needs_review": 80,
+    "done": 858,
+    "needs_review": 84,
     "failed": 2
   },
-  "last_run_id": "49944971353",
-  "run_count": 33,
+  "last_run_id": "49995326438",
+  "run_count": 34,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -6439,8 +6439,183 @@
       "fetched_at": "2026-12-17T00:54:16.225Z",
       "jobs_found": 36,
       "note": "36 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "AMC Networks": {
+      "status": "done",
+      "run_id": "49995326438",
+      "fetched_at": "2026-12-17T06:50:40.817Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Amentum": {
+      "status": "done",
+      "run_id": "49995326438",
+      "fetched_at": "2026-12-17T06:50:50.670Z",
+      "jobs_found": 10,
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "American Equity Investment Life Insurance Company": {
+      "status": "done",
+      "run_id": "49995326438",
+      "fetched_at": "2026-12-17T06:51:03.226Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "American Seafoods Group": {
+      "status": "done",
+      "run_id": "49995326438",
+      "fetched_at": "2026-12-17T06:51:10.807Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Ameriprise Auto & Home Insurance": {
+      "status": "done",
+      "run_id": "49995326438",
+      "fetched_at": "2026-12-17T06:51:17.832Z",
+      "jobs_found": 8,
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Anaplan": {
+      "status": "done",
+      "run_id": "49995326438",
+      "fetched_at": "2026-12-17T06:51:24.705Z",
+      "jobs_found": 8,
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Anduril Industries": {
+      "status": "needs-review",
+      "run_id": "49995326438",
+      "fetched_at": "2026-12-17T06:51:39.954Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block wording found on page"
+    },
+    "Anthropic": {
+      "status": "done",
+      "run_id": "49995326438",
+      "fetched_at": "2026-12-17T06:51:45.449Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Anywhere Real Estate": {
+      "status": "done",
+      "run_id": "49995326438",
+      "fetched_at": "2026-12-17T06:51:52.380Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Associated Press": {
+      "status": "done",
+      "run_id": "49995326438",
+      "fetched_at": "2026-12-17T06:51:59.556Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Apexon": {
+      "status": "needs-review",
+      "run_id": "49995326438",
+      "fetched_at": "2026-12-17T06:52:07.430Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Apex Systems": {
+      "status": "done",
+      "run_id": "49995326438",
+      "fetched_at": "2026-12-17T06:52:12.608Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Apollo Global Management": {
+      "status": "done",
+      "run_id": "49995326438",
+      "fetched_at": "2026-12-17T06:52:20.088Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "AppLovin": {
+      "status": "done",
+      "run_id": "49995326438",
+      "fetched_at": "2026-12-17T06:52:29.287Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Apptad Inc.": {
+      "status": "done",
+      "run_id": "49995326438",
+      "fetched_at": "2026-12-17T06:52:36.407Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Articulate": {
+      "status": "done",
+      "run_id": "49995326438",
+      "fetched_at": "2026-12-17T06:52:43.450Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Artisan Partners": {
+      "status": "done",
+      "run_id": "49995326438",
+      "fetched_at": "2026-12-17T06:52:50.635Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Arvest Bank Group": {
+      "status": "done",
+      "run_id": "49995326438",
+      "fetched_at": "2026-12-17T06:52:57.633Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "ASGN Incorporated": {
+      "status": "done",
+      "run_id": "49995326438",
+      "fetched_at": "2026-12-17T06:53:04.339Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "ASML": {
+      "status": "done",
+      "run_id": "49995326438",
+      "fetched_at": "2026-12-17T06:53:11.724Z",
+      "jobs_found": 22,
+      "note": "22 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Aspen Technology (AspenTech)": {
+      "status": "done",
+      "run_id": "49995326438",
+      "fetched_at": "2026-12-17T06:53:19.124Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Associated Banc-Corp": {
+      "status": "needs-review",
+      "run_id": "49995326438",
+      "fetched_at": "2026-12-17T06:53:26.206Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.associatedbank.com/careers)"
+    },
+    "At Home": {
+      "status": "needs-review",
+      "run_id": "49995326438",
+      "fetched_at": "2026-12-17T06:53:27.426Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Atlantic Union Bankshares": {
+      "status": "done",
+      "run_id": "49995326438",
+      "fetched_at": "2026-12-17T06:53:32.533Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Atlas Air": {
+      "status": "done",
+      "run_id": "49995326438",
+      "fetched_at": "2026-12-17T06:53:40.756Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
     }
   },
-  "updated_at": "2026-12-17T00:54:23.762Z",
+  "updated_at": "2026-12-17T06:53:47.768Z",
   "version": 1
 }
