@@ -2,7 +2,7 @@
 
 A GitHub Actions worker that reads public company careers pages and returns
 candidate job postings. It runs in two steps (see "How a run works"):
-an **API fast lane** for Greenhouse / Ashby / Lever boards, then the
+an **API fast lane** for Greenhouse / Ashby / Lever / Workable boards, then the
 **browser worker** (Playwright + Chromium) for everything else. The API
 fast lane is the ATS fast path in the tier order: ATS fast path → raw HTML
 → TinyFetch render → **this worker (browser)**.
@@ -27,7 +27,7 @@ in anywhere.
 1. The workflow runs every 6 hours (and can be started by hand any time from
    the Actions tab → "ClickHire fetcher" → Run workflow).
 2. **API fast lane first.** `worker/fetch-api.mjs` takes every queued target
-   whose careers URL lives on a Greenhouse, Ashby, or Lever board and reads
+   whose careers URL lives on a Greenhouse, Ashby, Lever, or Workable board and reads
    it from that board's public job-board API — no login, no key, no browser,
    sub-second per company. It writes `results/api-<run-id>.json` and marks
    each of those targets in `queue/progress.json`.
@@ -92,10 +92,10 @@ Location is filled only when the page provides structured data (JSON-LD
 "unknown — verify" rather than trusting a guess. A wrong city attached to a
 posting is worse than none.
 
-## API fast lane (Greenhouse / Ashby / Lever)
+## API fast lane (Greenhouse / Ashby / Lever / Workable)
 
-`worker/fetch-api.mjs` reads the ~119 queued targets on these three boards
-(82 in the queue as of 2026-12-09; the rest join as the queue is refilled)
+`worker/fetch-api.mjs` reads the queued targets on these four boards
+(the rest join as the queue is refilled)
 from their public job-board APIs — the same requests the public career
 pages make. No login, no API key, no browser, no bot guard.
 
@@ -104,6 +104,7 @@ pages make. No login, no API key, no browser, no bot guard.
 | Greenhouse | `GET boards-api.greenhouse.io/v1/boards/{token}/jobs?content=true` | Token = first path segment of the careers URL. EU-fronted boards use the same API host (verified live). 404 = bad slug. |
 | Ashby | `GET api.ashbyhq.com/posting-api/job-board/{slug}?includeCompensation=true` | Slug = first path segment. Postings with `isListed=false` are dropped. 404 = bad slug. |
 | Lever | `GET api.lever.co/v0/postings/{slug}?mode=json` | Slug = first path segment. An empty result is retried once on `api.eu.lever.co` (EU-hosted boards); a 404 there means a genuinely empty board. 404 = bad slug. |
+| Workable | `GET apply.workable.com/api/v1/widget/accounts/{slug}?details=true` | Slug = first path segment of an `apply.workable.com/{slug}` URL. One row per location is collapsed by `shortcode`, preferring a US location. `jobs.workable.com/company/...` URLs carry no slug and stay with the browser worker. 404 = bad slug. |
 
 Rules the script follows:
 
@@ -124,6 +125,8 @@ Rules the script follows:
   so far still counts, and the browser covers the rest. The crash is loud
   in the workflow log and the missing `results/api-*.json` file.
 
+Workable added 2026-12-16 (Sharada approved): 61 Workable targets in the
+queue, 57 pending; dry run read all 57 boards clean, 122 jobs.
 Dry run 2026-12-09 against the real queue: 82 targets, 80 done,
 2 failed (both Ashby URLs with a `%20` in the slug — malformed careers
 URLs, correctly flagged for a human to fix), 3,942 jobs in ~65 seconds.
@@ -181,7 +184,7 @@ FETCH_API_SMOKE=1 npm run smoke:api   # first queued API target only; does not t
 | File | What it is |
 |---|---|
 | `.github/workflows/fetch.yml` | Schedule (every 6h) + manual trigger, API fast lane then browser worker, one-run-at-a-time, commit results back |
-| `worker/fetch-api.mjs` | The API fast lane: Greenhouse / Ashby / Lever public job-board APIs, no browser |
+| `worker/fetch-api.mjs` | The API fast lane: Greenhouse / Ashby / Lever / Workable public job-board APIs, no browser |
 | `worker/fetch.mjs` | The browser fetcher: Chromium, scroll, load-more, pagination, extraction |
 | `package.json` | Minimal deps — Playwright only |
 | `queue/targets.json` | The queue (seed: first 50 v25 targets) |
