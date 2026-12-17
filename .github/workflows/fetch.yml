@@ -2,7 +2,7 @@ name: ClickHire fetcher
 
 # Runs the fetcher in two steps:
 #   1. API fast lane (worker/fetch-api.mjs): every queued company on a
-#      Greenhouse / Ashby / Lever board is read from that board's public
+#      Greenhouse / Ashby / Lever / Workable board is read from that board's public
 #      job-board API — sub-second per company, no browser. It marks those
 #      targets in queue/progress.json, so step 2 never double-fetches them.
 #   2. Browser worker (worker/fetch.mjs): the next batch of remaining
@@ -14,7 +14,7 @@ on:
   workflow_dispatch: {}
   schedule:
     # Every 6 hours. 4 runs a day x ~25 browser targets (plus the API fast
-    # lane, which covers every Greenhouse/Ashby/Lever target each run) keeps
+    # lane, which covers every Greenhouse/Ashby/Lever/Workable target each run) keeps
     # the whole queue moving without ever approaching the free-minutes limits.
     - cron: "0 */6 * * *"
 
@@ -44,8 +44,8 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Run API fast lane (Greenhouse / Ashby / Lever)
-        # Reads every queued Greenhouse/Ashby/Lever board from its public
+      - name: Run API fast lane (Greenhouse / Ashby / Lever / Workable)
+        # Reads every queued Greenhouse/Ashby/Lever/Workable board from its public
         # job-board API (no browser, no key). Marks those targets in
         # queue/progress.json first, so the browser step below skips them.
         # If this step crashes, the browser step still runs and covers them.
