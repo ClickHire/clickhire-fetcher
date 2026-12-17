@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 858,
-    "needs_review": 84,
+    "done": 880,
+    "needs_review": 87,
     "failed": 2
   },
-  "last_run_id": "49995326438",
-  "run_count": 34,
+  "last_run_id": "50055537576",
+  "run_count": 35,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -6614,8 +6614,183 @@
       "fetched_at": "2026-12-17T06:53:40.756Z",
       "jobs_found": 0,
       "note": "board read, no job links found"
+    },
+    "Atmos Energy": {
+      "status": "done",
+      "run_id": "50055537576",
+      "fetched_at": "2026-12-17T12:43:58.794Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "AultCare Corporation": {
+      "status": "done",
+      "run_id": "50055537576",
+      "fetched_at": "2026-12-17T12:44:06.010Z",
+      "jobs_found": 40,
+      "note": "40 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Austin Community College": {
+      "status": "done",
+      "run_id": "50055537576",
+      "fetched_at": "2026-12-17T12:44:13.755Z",
+      "jobs_found": 15,
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Automation Anywhere": {
+      "status": "needs-review",
+      "run_id": "50055537576",
+      "fetched_at": "2026-12-17T12:44:20.839Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.automationanywhere.com/company/careers)"
+    },
+    "Avanade (Microsoft/Accenture JV)": {
+      "status": "done",
+      "run_id": "50055537576",
+      "fetched_at": "2026-12-17T12:44:22.264Z",
+      "jobs_found": 26,
+      "note": "26 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Avelo Airlines": {
+      "status": "done",
+      "run_id": "50055537576",
+      "fetched_at": "2026-12-17T12:44:30.442Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Avery Dennison Corporation": {
+      "status": "done",
+      "run_id": "50055537576",
+      "fetched_at": "2026-12-17T12:44:37.667Z",
+      "jobs_found": 42,
+      "note": "42 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "AeroVironment": {
+      "status": "done",
+      "run_id": "50055537576",
+      "fetched_at": "2026-12-17T12:45:04.553Z",
+      "jobs_found": 9,
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Avon (Avon Worldwide)": {
+      "status": "needs-review",
+      "run_id": "50055537576",
+      "fetched_at": "2026-12-17T12:45:19.474Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.avonworldwide.com/careers/)"
+    },
+    "Axos Financial": {
+      "status": "done",
+      "run_id": "50055537576",
+      "fetched_at": "2026-12-17T12:45:20.795Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Bain Capital": {
+      "status": "done",
+      "run_id": "50055537576",
+      "fetched_at": "2026-12-17T12:45:28.502Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Baja Fresh (MTY Food Group)": {
+      "status": "done",
+      "run_id": "50055537576",
+      "fetched_at": "2026-12-17T12:45:35.802Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Bajaj Finserv": {
+      "status": "done",
+      "run_id": "50055537576",
+      "fetched_at": "2026-12-17T12:45:43.000Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "BankUnited": {
+      "status": "done",
+      "run_id": "50055537576",
+      "fetched_at": "2026-12-17T12:45:49.964Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "United Bankshares": {
+      "status": "done",
+      "run_id": "50055537576",
+      "fetched_at": "2026-12-17T12:46:01.292Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Barnes & Noble": {
+      "status": "done",
+      "run_id": "50055537576",
+      "fetched_at": "2026-12-17T12:46:17.230Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Bazaarvoice": {
+      "status": "done",
+      "run_id": "50055537576",
+      "fetched_at": "2026-12-17T12:46:25.339Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "BBC News (US)": {
+      "status": "done",
+      "run_id": "50055537576",
+      "fetched_at": "2026-12-17T12:46:32.448Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Bechtel": {
+      "status": "done",
+      "run_id": "50055537576",
+      "fetched_at": "2026-12-17T12:46:39.820Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Betterment": {
+      "status": "done",
+      "run_id": "50055537576",
+      "fetched_at": "2026-12-17T12:47:05.109Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Bed Bath & Beyond": {
+      "status": "done",
+      "run_id": "50055537576",
+      "fetched_at": "2026-12-17T12:47:13.355Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Bill.com (BILL)": {
+      "status": "done",
+      "run_id": "50055537576",
+      "fetched_at": "2026-12-17T12:47:20.274Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Binance": {
+      "status": "done",
+      "run_id": "50055537576",
+      "fetched_at": "2026-12-17T12:47:27.968Z",
+      "jobs_found": 32,
+      "note": "32 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Biogen (Information Technology)": {
+      "status": "done",
+      "run_id": "50055537576",
+      "fetched_at": "2026-12-17T12:47:34.824Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Biotronik": {
+      "status": "needs-review",
+      "run_id": "50055537576",
+      "fetched_at": "2026-12-17T12:47:43.224Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
     }
   },
-  "updated_at": "2026-12-17T06:53:47.768Z",
+  "updated_at": "2026-12-17T12:47:50.208Z",
   "version": 1
 }
