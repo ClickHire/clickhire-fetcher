@@ -31,17 +31,27 @@ in anywhere.
    it from that board's public job-board API — no login, no key, no browser,
    sub-second per company. It writes `results/api-<run-id>.json` and marks
    each of those targets in `queue/progress.json`.
-3. **Browser worker second.** `worker/fetch.mjs` takes the next **25
+3. **Aggregator supplement.** `worker/fetch-aggregators.mjs` reads four
+   free, terms-compliant aggregator APIs — Arbeitnow, Jobicy, Himalayas,
+   Remote OK (no key, no signup, no payment) — filters to IT/software +
+   US/US-remote roles, labels every role `source` + `verify_first: true`
+   with the credit/link-back each source's terms require, dedupes against
+   the company-direct results (direct wins), and writes
+   `results/aggregators-<run-id>.json`. Adzuna (commercial licence after
+   14-day trial), Remotive (no republishing to job sites), The Muse and
+   USAJobs (both need a registered key) are deliberately excluded.
+   A 429 or 403 stops that source for the run; nothing is bypassed.
+4. **Browser worker second.** `worker/fetch.mjs` takes the next **25
    unprocessed targets** from `queue/targets.json`, in queue order. Because
    step 2 already marked the API targets terminal, the browser never
    double-fetches them. The concurrency group guarantees only one run
    executes at a time, so two runs can never fetch the same companies.
-4. Per company (browser step): open the careers page in headless Chromium
+5. Per company (browser step): open the careers page in headless Chromium
    (20s load budget, 4s to settle), scroll to trigger lazy loading, click
    "load more" up to **5 times**, follow "next page" up to **2 times**
    (3 pages total), then extract job postings — JSON-LD `JobPosting` blocks
    first, then the job-looking links on the page.
-5. The run writes `results/<run-id>.json` and updates `queue/progress.json`,
+6. The run writes `results/<run-id>.json` and updates `queue/progress.json`,
    and the workflow commits both back to this repo.
 
 A run that crashes mid-batch loses nothing: progress is saved after every
