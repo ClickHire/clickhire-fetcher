@@ -51,6 +51,14 @@ jobs:
         # If this step crashes, the browser step still runs and covers them.
         run: node worker/fetch-api.mjs
 
+      - name: Run aggregator supplement (Arbeitnow / Jobicy / Himalayas / Remote OK)
+        # Free, terms-compliant aggregator APIs only (no key, no signup):
+        # IT + US/US-remote filtered, source + verify-first labelled,
+        # deduped against the API fast lane results above (direct wins).
+        # Writes results/aggregators-<run-id>.json. A source that rate
+        # limits (429) or bot-blocks (403) is skipped, never bypassed.
+        run: node worker/fetch-aggregators.mjs
+
       - name: Install Chromium
         run: npx playwright install chromium --with-deps
 
