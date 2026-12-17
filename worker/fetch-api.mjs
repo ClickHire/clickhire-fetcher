@@ -2,18 +2,20 @@
 //
 // What it does:
 //   Reads queue/targets.json and fetches every queued company whose careers
-//   page lives on a Greenhouse, Ashby, or Lever job board — directly from
-//   that board's PUBLIC job-board API (no login, no API key, no browser):
+//   page lives on a Greenhouse, Ashby, Lever, or Workable job board —
+//   directly from that board's PUBLIC job-board API (no login, no API key,
+//   no browser):
 //     Greenhouse: GET boards-api.greenhouse.io/v1/boards/{token}/jobs?content=true
 //     Ashby:      GET api.ashbyhq.com/posting-api/job-board/{slug}?includeCompensation=true
 //     Lever:      GET api.lever.co/v0/postings/{slug}?mode=json
+//     Workable:   GET apply.workable.com/api/v1/widget/accounts/{slug}?details=true
 //   These are the same requests the public career pages make. They return
 //   clean JSON in under a second, with no bot guard and no browser.
 //
 // Why it exists:
 //   The browser worker (worker/fetch.mjs) needs up to ~150s per company and
 //   covers ~25 targets per run, so the whole queue takes ~26 days to cycle.
-//   The ~119 Greenhouse/Ashby/Lever targets refresh every run instead, and
+//   The Greenhouse/Ashby/Lever/Workable targets refresh every run instead, and
 //   the browser slots they would have taken go to the other targets.
 //
 // How it fits the workflow:
@@ -103,8 +105,8 @@ function normalizeUrl(raw, base) {
 // Board identification — host only, never the company name.
 // ---------------------------------------------------------------------------
 /**
- * Returns { ats: 'greenhouse'|'ashby'|'lever', slug } when the careers URL
- * lives on one of the three API-covered boards, otherwise null. The slug is
+ * Returns { ats: 'greenhouse'|'ashby'|'lever'|'workable', slug } when the
+ * careers URL lives on one of the API-covered boards, otherwise null. The slug is
  * always the first path segment of the careers URL (Greenhouse also accepts
  * an /embed?for=<token> board URL). A URL with no usable slug returns null
  * so the browser worker handles it instead.
@@ -146,6 +148,12 @@ function classifyTarget(target) {
   }
   if (host.endsWith('lever.co')) {
     return first ? { ats: 'lever', slug: first } : null;
+  }
+  if (host === 'apply.workable.com') {
+    // Account slug is the first path segment (apply.workable.com/{slug}).
+    // jobs.workable.com/company/<id>/... URLs carry no account slug, so
+    // they return null here and stay with the browser worker.
+    return first ? { ats: 'workable', slug: first } : null;
   }
   return null;
 }
@@ -303,7 +311,44 @@ async function fetchLever(slug) {
   );
 }
 
-const FETCHERS = { greenhouse: fetchGreenhouse, ashby: fetchAshby, lever: fetchLever };
+function workableLocation(j) {
+  const parts = [j.city, j.state, j.country].filter(
+    (v) => typeof v === 'string' && v.trim(),
+  );
+  if (parts.length) return parts.join(', ');
+  if (j.telecommuting) return 'Remote';
+  return null;
+}
+
+async function fetchWorkable(slug) {
+  const body = await getJson(
+    `https://apply.workable.com/api/v1/widget/accounts/${encodeURIComponent(slug)}?details=true`,
+  );
+  if (!body || !Array.isArray(body.jobs)) {
+    throw new ApiError('bad-response', 'Workable response had no jobs array');
+  }
+  // The widget can return one row per location for the same posting —
+  // collapse by shortcode, preferring a US row's location so downstream
+  // US filtering sees the US opening when one exists.
+  const byShortcode = new Map();
+  for (const j of body.jobs) {
+    const key = j.shortcode || j.url;
+    if (!key) continue;
+    const existing = byShortcode.get(key);
+    if (!existing || (existing.country !== 'United States' && j.country === 'United States')) {
+      byShortcode.set(key, j);
+    }
+  }
+  return dedupeJobs(
+    [...byShortcode.values()].map((j) => ({
+      title: j.title || null,
+      url: j.url || j.shortlink || null,
+      location: workableLocation(j),
+    })),
+  );
+}
+
+const FETCHERS = { greenhouse: fetchGreenhouse, ashby: fetchAshby, lever: fetchLever, workable: fetchWorkable };
 
 // ---------------------------------------------------------------------------
 // One target, start to finish — never throws.
@@ -368,7 +413,7 @@ async function main() {
   });
   const TERMINAL = new Set(['done', 'needs-review', 'failed']);
 
-  // API targets only: careers URL on a Greenhouse/Ashby/Lever board host,
+  // API targets only: careers URL on a Greenhouse/Ashby/Lever/Workable host,
   // and no terminal status yet. Same terminal rule as the browser worker,
   // so the two steps can never pick the same company in one run.
   const apiTargets = queue
@@ -376,7 +421,7 @@ async function main() {
     .filter(({ target, board }) => board && !TERMINAL.has(progress.targets[target.company]?.status));
   const batch = SMOKE ? apiTargets.slice(0, 1) : apiTargets;
   if (batch.length === 0) {
-    console.log('No pending Greenhouse/Ashby/Lever API targets — nothing for the fast lane.');
+    console.log('No pending Greenhouse/Ashby/Lever/Workable API targets — nothing for the fast lane.');
     return;
   }
   console.log(`API fast lane ${API_RUN_ID}: ${batch.length} target(s).`);
