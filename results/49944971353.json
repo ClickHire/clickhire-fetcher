@@ -1,0 +1,947 @@
+{
+  "summary": {
+    "run_id": "49944971353",
+    "run_at": "2026-12-17T00:54:23.762Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 24,
+    "needs_review": 1,
+    "failed": 0,
+    "raw_found": 127,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1756
+  },
+  "results": [
+    {
+      "company": "Wayfair (Engineering & Tech)",
+      "careers_url": "https://www.aboutwayfair.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "Engineering & Technology",
+          "url": "https://www.aboutwayfair.com/careers/engineering-technology",
+          "location": null
+        },
+        {
+          "title": "Fulfillment & Home Delivery",
+          "url": "https://www.aboutwayfair.com/careers/fulfillment-home-delivery",
+          "location": null
+        },
+        {
+          "title": "Business & Operations",
+          "url": "https://www.aboutwayfair.com/careers/business-operations",
+          "location": null
+        },
+        {
+          "title": "Customer Service & Sales",
+          "url": "https://www.aboutwayfair.com/careers/customer-service-sales",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://www.aboutwayfair.com/careers/locations",
+          "location": null
+        },
+        {
+          "title": "How We Work",
+          "url": "https://www.aboutwayfair.com/careers/how-we-work",
+          "location": null
+        },
+        {
+          "title": "Early Talent",
+          "url": "https://www.aboutwayfair.com/careers/early-talent",
+          "location": null
+        },
+        {
+          "title": "Early Talent - Europe",
+          "url": "https://www.aboutwayfair.com/careers/early-talent#early-talent-europe",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-17T00:50:26.528Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "ABX Air",
+      "careers_url": "https://www.abxair.com/careers/abx-air-pilots",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "ACC Pathway Program",
+          "url": "https://www.abxair.com/careers/acc-pathway-program",
+          "location": null
+        },
+        {
+          "title": "Apply Today!, ADVANCE YOUR CAREER",
+          "url": "https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/7f7953dc-22ab-4b56-ad7a-2fe1ad00de22/OpportunityDetail?opportunityId=ef95904d-aa63-4dfc-a819-2c1e83a57fc1",
+          "location": null
+        },
+        {
+          "title": "English",
+          "url": "https://www.abxair.com/~/media/Files/A/ATSG/ABXAIR/careers/abx-air-pilots/everify-english.pdf",
+          "location": null
+        },
+        {
+          "title": "Spanish",
+          "url": "https://www.abxair.com/~/media/Files/A/ATSG/ABXAIR/careers/abx-air-pilots/everify-espanol.pdf",
+          "location": null
+        },
+        {
+          "title": "English",
+          "url": "https://www.abxair.com/~/media/Files/A/ATSG/ABXAIR/careers/abx-air-pilots/right-to-work-english.pdf",
+          "location": null
+        },
+        {
+          "title": "Spanish",
+          "url": "https://www.abxair.com/~/media/Files/A/ATSG/ABXAIR/careers/abx-air-pilots/right-to-work-espanol.pdf",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-17T00:50:40.788Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "ACT, Inc.",
+      "careers_url": "https://www.act.org/content/act/en/careers-at-act.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Senior Proposal Specialist - Competitive Intelligence",
+          "url": "https://www.act.org/content/act/en/careers-at-act.html?jobId=63ac1df1-c76c-fcd2-1ff3-41a11a356f1c",
+          "location": null
+        },
+        {
+          "title": "Psychometrician I or II",
+          "url": "https://www.act.org/content/act/en/careers-at-act.html?jobId=1a6169af-8cef-092f-36a8-8300c0c52864",
+          "location": null
+        },
+        {
+          "title": "Go to our job portal.",
+          "url": "https://act.clearcompany.com/careers/portal",
+          "location": null
+        },
+        {
+          "title": "careers@act.org",
+          "url": "mailto: careers@act.org",
+          "location": null
+        },
+        {
+          "title": "Learn More about our Student Programs",
+          "url": "https://www.act.org/content/act/en/careers-at-act/student-programs.html",
+          "location": null
+        },
+        {
+          "title": "Learn More About Freelance Opportunities at ACT",
+          "url": "https://www.act.org/content/act/en/careers-at-act/freelance-content-development.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-17T00:50:48.161Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Actionphotos.com, LLC",
+      "careers_url": "https://www.actionphotos.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:50:55.592Z",
+      "note": "bot-guard: block page title: \"Access Denied\""
+    },
+    {
+      "company": "ActiveCampaign",
+      "careers_url": "https://www.activecampaign.com/about/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Benefits",
+          "url": "https://www.activecampaign.com/careers/benefits",
+          "location": null
+        },
+        {
+          "title": "Hiring Process",
+          "url": "https://www.activecampaign.com/careers/job-interview-preparation",
+          "location": null
+        },
+        {
+          "title": "Open roles",
+          "url": "https://www.activecampaign.com/careers/job-listings",
+          "location": null
+        },
+        {
+          "title": "careers@activecampaign.com",
+          "url": "mailto:careers@activecampaign.com",
+          "location": null
+        },
+        {
+          "title": "Submit a general application",
+          "url": "https://www.activecampaign.com/careers/interested-in-joining-our-team_5c3bb654-ad3a-4231-88c7-226866450802",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-17T00:51:00.723Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Aditi Consulting",
+      "careers_url": "https://www.aditiconsulting.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Corporate Careers",
+          "url": "https://www.aditiconsulting.com/careers/corporate-careers?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Consultant Careers",
+          "url": "https://www.aditiconsulting.com/careers/consultant-careers?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "VIEW CORPORATE ROLES",
+          "url": "https://www2.jobdiva.com/portal/?a=xjjdnwpf18g9t8z04b4cd0gl2tfz2l0915dgxfp28zq85fjefnns3804j77jt22a&compid=-1#/",
+          "location": null
+        },
+        {
+          "title": "VIEW CONSULTANT ROLES",
+          "url": "https://www2.jobdiva.com/portal/?a=lmjdnwstygivzwlr4davpil0fjeac503f5em529l58yp19ouif1l5b73opy9iwzs&compid=0#/",
+          "location": null
+        },
+        {
+          "title": "Corporate Careers",
+          "url": "https://www.aditiconsulting.com/careers/corporate-careers/?hsLang=en",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-17T00:51:08.438Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "A&E Networks",
+      "careers_url": "https://www.aenetworks.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Explore All Job Opportunities",
+          "url": "https://aenetworks.wd1.myworkdayjobs.com/AE-Careers/",
+          "location": null
+        },
+        {
+          "title": "careers@aegm.com",
+          "url": "mailto:careers@aegm.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-17T00:51:19.821Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "American Eagle Outfitters",
+      "careers_url": "https://www.aeo-inc.com/retail-careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Corporate Careers",
+          "url": "https://www.aeo-inc.com/corporate-careers/",
+          "location": null
+        },
+        {
+          "title": "Distribution Center Careers",
+          "url": "https://www.aeo-inc.com/distribution-center-careers/",
+          "location": null
+        },
+        {
+          "title": "SEARCH JOB OPPORTUNITIES",
+          "url": "https://hcml.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/AEO-Careers/pages/30014",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-17T00:51:27.269Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Agilysys",
+      "careers_url": "https://www.agilysys.com/en/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:51:34.074Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "American International Group",
+      "careers_url": "https://www.aig.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 11,
+      "jobs": [
+        {
+          "title": "Find your place – apply today! external_link",
+          "url": "https://aig.wd1.myworkdayjobs.com/aig",
+          "location": null
+        },
+        {
+          "title": "Experienced Professionals",
+          "url": "https://www.aig.com/home/careers/experienced-professionals",
+          "location": null
+        },
+        {
+          "title": "Students & Graduates",
+          "url": "https://www.aig.com/home/careers/students-and-graduates",
+          "location": null
+        },
+        {
+          "title": "Military & Veterans",
+          "url": "https://www.aig.com/home/careers/military-and-veterans",
+          "location": null
+        },
+        {
+          "title": "Life at AIG",
+          "url": "https://www.aig.com/home/careers/life-at-aig",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.aig.com/home/careers/benefits",
+          "location": null
+        },
+        {
+          "title": "Purpose & Values",
+          "url": "https://www.aig.com/home/careers/purpose-and-values",
+          "location": null
+        },
+        {
+          "title": "Career Returners",
+          "url": "https://www.aig.com/home/careers/experienced-professionals#cr",
+          "location": null
+        },
+        {
+          "title": "Right to Work",
+          "url": "https://www.aig.com/content/dam/aig/america-canada/us/documents/careers/osc-right-to-work-poster-brochure.pdf",
+          "location": null
+        },
+        {
+          "title": "Derecho a Trabajar",
+          "url": "https://www.aig.com/content/dam/aig/america-canada/us/documents/careers/osc-right-to-work-poster-es-brochure.pdf",
+          "location": null
+        },
+        {
+          "title": "E-Verify",
+          "url": "https://www.aig.com/content/dam/aig/america-canada/us/documents/careers/e-verify-participation-poster-es-brochure.pdf",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-17T00:51:46.294Z",
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Assured Information Security (AIS)",
+      "careers_url": "https://www.ainfosec.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 12,
+      "jobs": [
+        {
+          "title": "Job Openings",
+          "url": "https://recruiting.paylocity.com/recruiting/jobs/All/4cc515ee-a8ad-4e3a-ac7d-c105c5d24074/ASSURED-INFORMATION-SECURITY-INC",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.ainfosec.com/careers/benefits/",
+          "location": null
+        },
+        {
+          "title": "Culture",
+          "url": "https://www.ainfosec.com/careers/culture/",
+          "location": null
+        },
+        {
+          "title": "Internships",
+          "url": "https://www.ainfosec.com/careers/internships/",
+          "location": null
+        },
+        {
+          "title": "Talent Referral",
+          "url": "https://www.ainfosec.com/careers/talent-referral/",
+          "location": null
+        },
+        {
+          "title": "Job Search Guide",
+          "url": "https://www.ainfosec.com/careers/job-search-guide/",
+          "location": null
+        },
+        {
+          "title": "OCO Virtualization Product Manager Columbia, MD Virtualization",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4239519",
+          "location": null
+        },
+        {
+          "title": "OCO Networking and Internet Product Manager Columbia, MD Networking",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4239388",
+          "location": null
+        },
+        {
+          "title": "Human Resources Business Partner Rome, NY Human Resources",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4660552",
+          "location": null
+        },
+        {
+          "title": "Senior Systems Engineer Fort Meade, MD Engineering",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4490669",
+          "location": null
+        },
+        {
+          "title": "Program Control Analyst Rome, NY Business Management",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4639999",
+          "location": null
+        },
+        {
+          "title": "SME AI Engineer Columbia, MD Engineering",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4239297",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-17T00:52:00.411Z",
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Ajmera Infotech Inc.",
+      "careers_url": "https://www.ajmerainfotech.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:52:09.057Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Akraya, Inc.",
+      "careers_url": "https://www.akraya.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Search for jobs",
+          "url": "https://jobs.akraya.com/",
+          "location": null
+        },
+        {
+          "title": "Submit your profile",
+          "url": "https://www.akraya.com/careers/submit-resume",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-17T00:52:16.192Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Alarm.com",
+      "careers_url": "https://www.alarm.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Open Positions",
+          "url": "https://www.alarm.com/about/open-positions.aspx",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-17T00:52:23.387Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Alaska Communications",
+      "careers_url": "https://www.alaskacommunications.com/About/Careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "careers@acsalaska.com",
+          "url": "mailto:careers@acsalaska.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-17T00:52:31.371Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Alation",
+      "careers_url": "https://www.alation.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Explore Open Roles",
+          "url": "https://www.alation.com/careers/all-careers/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-17T00:52:39.664Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Alcon",
+      "careers_url": "https://www.alcon.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Life at Alcon",
+          "url": "https://www.alcon.com/careers/life-at-alcon/",
+          "location": null
+        },
+        {
+          "title": "Early Careers",
+          "url": "https://www.alcon.com/careers/early-careers/",
+          "location": null
+        },
+        {
+          "title": "Digital at Alcon",
+          "url": "https://www.alcon.com/careers/digital-health/",
+          "location": null
+        },
+        {
+          "title": "Research and Development",
+          "url": "https://www.alcon.com/careers/research-development/",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.alcon.com/careers/benefits/",
+          "location": null
+        },
+        {
+          "title": "SEARCH OPEN ROLES",
+          "url": "https://alcon.wd5.myworkdayjobs.com/careers_alcon",
+          "location": null
+        },
+        {
+          "title": "LEARN MORE ABOUT RESEARCH & DEVELOPMENT",
+          "url": "https://www.alcon.com/careers/research-development",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-17T00:52:46.565Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Alfa Insurance",
+      "careers_url": "https://www.alfainsurance.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Become an Agent >",
+          "url": "https://alfa-insurance-agent.careerplug.com/account?tknfv=%3Ee643eb56-f6fa-4cd7-aa9b-3ed7da08p1ojjo1",
+          "location": null
+        },
+        {
+          "title": "Become a Sales Representative >",
+          "url": "https://alfa-insurance-sales-rep.careerplug.com/account?tknfv=%3Ee643eb56-f6fa-4cd7-aa9b-3ed7da08p1ojjo1",
+          "location": null
+        },
+        {
+          "title": "Browse Corporate Job Opportunities >",
+          "url": "https://alfa-insurance-corporate.careerplug.com/account?tknfv=%3Ee643eb56-f6fa-4cd7-aa9b-3ed7da08p1ojjo1",
+          "location": null
+        },
+        {
+          "title": "Apply for an Internship >",
+          "url": "https://alfa-internship.careerplug.com/account?tknfv=%3Ee643eb56-f6fa-4cd7-aa9b-3ed7da08p1ojjo1",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-17T00:52:53.763Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Alkami Technology",
+      "careers_url": "https://www.alkami.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "MANTL Onboarding & Account Opening",
+          "url": "https://www.alkami.com/mantl-onboarding-account-opening/",
+          "location": null
+        },
+        {
+          "title": "Retail Account Opening Grow retail deposits and win the primary banking relationship",
+          "url": "https://www.alkami.com/mantl-onboarding-account-opening/mantl-retail-account-opening/",
+          "location": null
+        },
+        {
+          "title": "Business Account Opening Unlock deposit growth and increase operational efficiency",
+          "url": "https://www.alkami.com/mantl-onboarding-account-opening/mantl-business-account-opening/",
+          "location": null
+        },
+        {
+          "title": "In-Branch Account Opening Drive deeper relationships, increase operational efficiency, and empower teams",
+          "url": "https://www.alkami.com/mantl-onboarding-account-opening/mantl-in-branch-account-opening/",
+          "location": null
+        },
+        {
+          "title": "Partner Integration Connect systems into a powerful growth ecosystem",
+          "url": "https://www.alkami.com/mantl-onboarding-account-opening/mantl-partner-integration/",
+          "location": null
+        },
+        {
+          "title": "Loan Origination Unify loan and deposit origination to deliver seamless borrowing experiences",
+          "url": "https://www.alkami.com/mantl-onboarding-account-opening/loan-origination/",
+          "location": null
+        },
+        {
+          "title": "View open roles",
+          "url": "https://alkami.wd12.myworkdayjobs.com/Alkami",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-17T00:53:01.415Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Allegion (Digital & IoT)",
+      "careers_url": "https://www.allegion.com/corp/en/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "OverviewOverview",
+          "url": "https://www.allegion.com/en/careers.html",
+          "location": null
+        },
+        {
+          "title": "Life at Allegion",
+          "url": "https://www.allegion.com/en/careers/life-at-allegion.html",
+          "location": null
+        },
+        {
+          "title": "Teams & Career Areas",
+          "url": "https://www.allegion.com/en/careers/teams-career-areas.html",
+          "location": null
+        },
+        {
+          "title": "Read moreRead more",
+          "url": "https://www.allegion.com/en/careers/connected-access.html",
+          "location": null
+        },
+        {
+          "title": "Read moreRead more",
+          "url": "https://www.allegion.com/en/careers/technology-software-and-services.html",
+          "location": null
+        },
+        {
+          "title": "Read moreRead more",
+          "url": "https://www.allegion.com/en/careers/product-engineering.html",
+          "location": null
+        },
+        {
+          "title": "Read moreRead more",
+          "url": "https://www.allegion.com/en/careers/global-operations.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-17T00:53:12.354Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Allo Communications",
+      "careers_url": "https://www.allocommunications.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:53:27.154Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Altafiber",
+      "careers_url": "https://www.altafiber.com/about-us/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Apply Now",
+          "url": "https://myjobs.adp.com/altafibercareers/cx",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-17T00:53:53.360Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Alteryx",
+      "careers_url": "https://www.alteryx.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Explore Open Roles (opens in a new tab)",
+          "url": "https://alteryx.wd108.myworkdayjobs.com/AlteryxCareers",
+          "location": null
+        },
+        {
+          "title": "Alteryx Information Security",
+          "url": "mailto:reportjobfraud@alteryx.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-17T00:54:01.098Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Alto (retail crime prevention)",
+      "careers_url": "https://www.alto.us/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:54:08.486Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Amazon (AWS)",
+      "careers_url": "https://www.amazon.jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 36,
+      "jobs": [
+        {
+          "title": "My applications",
+          "url": "https://atoz.amazon/en-us/jobs/applications",
+          "location": null
+        },
+        {
+          "title": "Search for Fulfillment & Operations Management jobs",
+          "url": "https://atoz.amazon/en-us/jobs/search?filters=%5B%7B%22filterName%22%3A%22category%22%2C%22filterValues%22%3A%5B%22Fulfillment+%26+Operations+Management%22%5D%7D%5D",
+          "location": null
+        },
+        {
+          "title": "Search for Applied Science jobs",
+          "url": "https://atoz.amazon/en-us/jobs/search?filters=%5B%7B%22filterName%22%3A%22category%22%2C%22filterValues%22%3A%5B%22Applied+Science%22%5D%7D%5D",
+          "location": null
+        },
+        {
+          "title": "Search for Hardware Development jobs",
+          "url": "https://atoz.amazon/en-us/jobs/search?filters=%5B%7B%22filterName%22%3A%22category%22%2C%22filterValues%22%3A%5B%22Hardware+Development%22%5D%7D%5D",
+          "location": null
+        },
+        {
+          "title": "Learn about our job categories",
+          "url": "https://atoz.amazon/en-us/jobs/job-categories",
+          "location": null
+        },
+        {
+          "title": "Facilities, Maintenance, and Real Estate",
+          "url": "https://atoz.amazon/en-us/jobs/job-categories/facilities-maintenance-and-real-estate",
+          "location": null
+        },
+        {
+          "title": "Fulfillment and Operations Management",
+          "url": "https://atoz.amazon/en-us/jobs/job-categories/operations-management",
+          "location": null
+        },
+        {
+          "title": "Operations, IT, and Support Engineering",
+          "url": "https://atoz.amazon/en-us/jobs/job-categories/information-technology-and-support-engineering",
+          "location": null
+        },
+        {
+          "title": "Project, Program, and Product Management - Non Tech",
+          "url": "https://atoz.amazon/en-us/jobs/job-categories/project-program-and-product-management/non-technical",
+          "location": null
+        },
+        {
+          "title": "Project, Program, and Product Management - Technical",
+          "url": "https://atoz.amazon/en-us/jobs/job-categories/project-program-and-product-management/technical",
+          "location": null
+        },
+        {
+          "title": "Sales, Advertising, and Account Management",
+          "url": "https://atoz.amazon/en-us/jobs/job-categories/sales-advertising-and-account-management",
+          "location": null
+        },
+        {
+          "title": "Software Development",
+          "url": "https://atoz.amazon/en-us/jobs/job-categories/software-development",
+          "location": null
+        },
+        {
+          "title": "Solutions Architecture",
+          "url": "https://atoz.amazon/en-us/jobs/job-categories/solutions-architecture",
+          "location": null
+        },
+        {
+          "title": "Explore all teams",
+          "url": "https://atoz.amazon/en-us/jobs/teams",
+          "location": null
+        },
+        {
+          "title": "View all jobs",
+          "url": "https://atoz.amazon/en-us/jobs/teams/amazon-web-services/data-centers#jobs-search",
+          "location": null
+        },
+        {
+          "title": "Explore the team",
+          "url": "https://atoz.amazon/en-us/jobs/teams/amazon-web-services/data-centers",
+          "location": null
+        },
+        {
+          "title": "Controls Engineer, AWS Data Center Controls Deployment & Services team",
+          "url": "https://atoz.amazon/en-us/jobs/job/10631558",
+          "location": null
+        },
+        {
+          "title": "Controls Engineer, Controls Deployment Service",
+          "url": "https://atoz.amazon/en-us/jobs/job/10631494",
+          "location": null
+        },
+        {
+          "title": "Business Analyst II",
+          "url": "https://atoz.amazon/en-us/jobs/job/10631453",
+          "location": null
+        },
+        {
+          "title": "Senior Supplier Quality Engineer, (Infrastructure Reliability & Quality Engineer)",
+          "url": "https://atoz.amazon/en-us/jobs/job/10631433",
+          "location": null
+        },
+        {
+          "title": "Data Center Controls Tech, Controls Team",
+          "url": "https://atoz.amazon/en-us/jobs/job/10631402",
+          "location": null
+        },
+        {
+          "title": "View Career Programs",
+          "url": "https://atoz.amazon/en-us/jobs/career-programs",
+          "location": null
+        },
+        {
+          "title": "View all locations",
+          "url": "https://atoz.amazon/en-us/jobs/locations",
+          "location": null
+        },
+        {
+          "title": "View jobs",
+          "url": "https://atoz.amazon/en-us/jobs/locations/united-states/washington/puget-sound",
+          "location": null
+        },
+        {
+          "title": "Learn more about HQ1",
+          "url": "https://atoz.amazon/en-us/jobs/locations/seattle-hq1",
+          "location": null
+        },
+        {
+          "title": "View jobs",
+          "url": "https://atoz.amazon/en-us/jobs/locations/united-states/virginia/arlington",
+          "location": null
+        },
+        {
+          "title": "Learn more about HQ2",
+          "url": "https://atoz.amazon/en-us/jobs/locations/arlington-hq2",
+          "location": null
+        },
+        {
+          "title": "My applications",
+          "url": "https://atoz.amazon/jobs/applications",
+          "location": null
+        },
+        {
+          "title": "Hourly jobs",
+          "url": "https://atoz.amazon/jobs/hourly",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://atoz.amazon/jobs/locations",
+          "location": null
+        },
+        {
+          "title": "Job categories",
+          "url": "https://atoz.amazon/jobs/job-categories",
+          "location": null
+        },
+        {
+          "title": "Teams",
+          "url": "https://atoz.amazon/jobs/teams",
+          "location": null
+        },
+        {
+          "title": "Career programs",
+          "url": "https://atoz.amazon/jobs/career-programs",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://atoz.amazon/jobs/benefits",
+          "location": null
+        },
+        {
+          "title": "Hiring process",
+          "url": "https://atoz.amazon/jobs/hiring-process",
+          "location": null
+        },
+        {
+          "title": "accommodations",
+          "url": "https://atoz.amazon/jobs/hiring-process/accommodations",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-17T00:54:16.225Z",
+      "note": "36 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}

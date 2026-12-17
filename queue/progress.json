@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 756,
-    "needs_review": 79,
+    "done": 837,
+    "needs_review": 80,
     "failed": 2
   },
-  "last_run_id": "49874246545",
-  "run_count": 31,
+  "last_run_id": "49944971353",
+  "run_count": 33,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -5865,8 +5865,582 @@
       "fetched_at": "2026-12-16T18:42:23.044Z",
       "jobs_found": 13,
       "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "acct": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:44.744Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Adeva": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:45.174Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Algorand": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:45.517Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "ALICE": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:45.853Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "BandLab": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:46.206Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "CareCru": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:46.584Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "ChefsClub": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:46.927Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Zight": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:47.268Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "CodeSandbox": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:47.626Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Connexa": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:47.972Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Continu": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:48.320Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Conversio": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:48.665Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Dalenys": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:49.012Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Devsquad": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:49.355Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Digitise": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:49.692Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Entrision": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:50.046Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "FATMAP": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:50.386Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Fauna": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:50.728Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Fetlife": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:51.072Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Focusnetworks": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:51.407Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "GigSalad": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:51.746Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Glitch": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:52.096Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Graylog": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:52.438Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "iClinic": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:52.785Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Impala": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:53.129Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Intuition Machines, Inc": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:53.469Z",
+      "jobs_found": 18,
+      "note": "18 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "iwantmyname": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:53.843Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Jitera": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:54.183Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Jobsity": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:54.521Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "LaterPay": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:54.859Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Localistico": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:55.204Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Maxicus": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:55.541Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Merico": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:55.877Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Mixcloud": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:56.214Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Novoda": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:56.554Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Olist": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:56.901Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Packlink": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:57.247Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Plai": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:57.587Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Prezly": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:57.922Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Quantify": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:58.271Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "RemoteBase": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:58.611Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "ServMask": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:58.958Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Sigma Defense": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:59.304Z",
+      "jobs_found": 49,
+      "note": "49 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Skillshare": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:49:59.685Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Spreaker": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:50:00.033Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "StormX": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:50:00.384Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Taplytics": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:50:00.726Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Teleport": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:50:01.070Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Travis": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:50:01.436Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Uncapped": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:50:01.784Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Ushahidi": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:50:02.150Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Edify": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:50:02.499Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Animalz": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:50:02.837Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Celsius": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:50:03.175Z",
+      "jobs_found": 42,
+      "note": "42 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    "Crossover": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:50:03.552Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Litmus": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:50:03.899Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Filament": {
+      "status": "done",
+      "run_id": "api-49944971353",
+      "fetched_at": "2026-12-17T00:50:04.246Z",
+      "jobs_found": 0,
+      "note": "board read via public API, no jobs listed"
+    },
+    "Wayfair (Engineering & Tech)": {
+      "status": "done",
+      "run_id": "49944971353",
+      "fetched_at": "2026-12-17T00:50:26.528Z",
+      "jobs_found": 8,
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "ABX Air": {
+      "status": "done",
+      "run_id": "49944971353",
+      "fetched_at": "2026-12-17T00:50:40.788Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "ACT, Inc.": {
+      "status": "done",
+      "run_id": "49944971353",
+      "fetched_at": "2026-12-17T00:50:48.161Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Actionphotos.com, LLC": {
+      "status": "needs-review",
+      "run_id": "49944971353",
+      "fetched_at": "2026-12-17T00:50:55.592Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block page title: \"Access Denied\""
+    },
+    "ActiveCampaign": {
+      "status": "done",
+      "run_id": "49944971353",
+      "fetched_at": "2026-12-17T00:51:00.723Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Aditi Consulting": {
+      "status": "done",
+      "run_id": "49944971353",
+      "fetched_at": "2026-12-17T00:51:08.438Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "A&E Networks": {
+      "status": "done",
+      "run_id": "49944971353",
+      "fetched_at": "2026-12-17T00:51:19.821Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "American Eagle Outfitters": {
+      "status": "done",
+      "run_id": "49944971353",
+      "fetched_at": "2026-12-17T00:51:27.269Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Agilysys": {
+      "status": "done",
+      "run_id": "49944971353",
+      "fetched_at": "2026-12-17T00:51:34.074Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "American International Group": {
+      "status": "done",
+      "run_id": "49944971353",
+      "fetched_at": "2026-12-17T00:51:46.294Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Assured Information Security (AIS)": {
+      "status": "done",
+      "run_id": "49944971353",
+      "fetched_at": "2026-12-17T00:52:00.411Z",
+      "jobs_found": 12,
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Ajmera Infotech Inc.": {
+      "status": "done",
+      "run_id": "49944971353",
+      "fetched_at": "2026-12-17T00:52:09.057Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Akraya, Inc.": {
+      "status": "done",
+      "run_id": "49944971353",
+      "fetched_at": "2026-12-17T00:52:16.192Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Alarm.com": {
+      "status": "done",
+      "run_id": "49944971353",
+      "fetched_at": "2026-12-17T00:52:23.387Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Alaska Communications": {
+      "status": "done",
+      "run_id": "49944971353",
+      "fetched_at": "2026-12-17T00:52:31.371Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Alation": {
+      "status": "done",
+      "run_id": "49944971353",
+      "fetched_at": "2026-12-17T00:52:39.664Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Alcon": {
+      "status": "done",
+      "run_id": "49944971353",
+      "fetched_at": "2026-12-17T00:52:46.565Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Alfa Insurance": {
+      "status": "done",
+      "run_id": "49944971353",
+      "fetched_at": "2026-12-17T00:52:53.763Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Alkami Technology": {
+      "status": "done",
+      "run_id": "49944971353",
+      "fetched_at": "2026-12-17T00:53:01.415Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Allegion (Digital & IoT)": {
+      "status": "done",
+      "run_id": "49944971353",
+      "fetched_at": "2026-12-17T00:53:12.354Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Allo Communications": {
+      "status": "done",
+      "run_id": "49944971353",
+      "fetched_at": "2026-12-17T00:53:27.154Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Altafiber": {
+      "status": "done",
+      "run_id": "49944971353",
+      "fetched_at": "2026-12-17T00:53:53.360Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Alteryx": {
+      "status": "done",
+      "run_id": "49944971353",
+      "fetched_at": "2026-12-17T00:54:01.098Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Alto (retail crime prevention)": {
+      "status": "done",
+      "run_id": "49944971353",
+      "fetched_at": "2026-12-17T00:54:08.486Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Amazon (AWS)": {
+      "status": "done",
+      "run_id": "49944971353",
+      "fetched_at": "2026-12-17T00:54:16.225Z",
+      "jobs_found": 36,
+      "note": "36 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-16T18:42:31.002Z",
+  "updated_at": "2026-12-17T00:54:23.762Z",
   "version": 1
 }

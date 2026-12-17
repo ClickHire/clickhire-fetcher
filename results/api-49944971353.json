@@ -1,0 +1,1261 @@
+{
+  "summary": {
+    "run_id": "api-49944971353",
+    "run_at": "2026-12-17T00:50:04.588Z",
+    "batch_size": 57,
+    "attempted": 57,
+    "done": 57,
+    "needs_review": 0,
+    "failed": 0,
+    "raw_found": 122,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1781
+  },
+  "results": [
+    {
+      "company": "acct",
+      "careers_url": "https://apply.workable.com/acct",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:44.744Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Adeva",
+      "careers_url": "https://apply.workable.com/adeva",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:45.174Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Algorand",
+      "careers_url": "https://apply.workable.com/algorand",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:45.517Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "ALICE",
+      "careers_url": "https://apply.workable.com/alice",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:45.853Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "BandLab",
+      "careers_url": "https://apply.workable.com/bandlab",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:46.206Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "CareCru",
+      "careers_url": "https://apply.workable.com/carecru",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:46.584Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "ChefsClub",
+      "careers_url": "https://apply.workable.com/chefsclub",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:46.927Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Zight",
+      "careers_url": "https://apply.workable.com/zight",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:47.268Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "CodeSandbox",
+      "careers_url": "https://apply.workable.com/codesandbox",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:47.626Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Connexa",
+      "careers_url": "https://apply.workable.com/connexa",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "AI Solutions Specialist",
+          "url": "https://apply.workable.com/j/4A93D3C0DC",
+          "location": "Auckland CBD, Auckland, New Zealand"
+        },
+        {
+          "title": "Engagement Manager",
+          "url": "https://apply.workable.com/j/28E4B61A91",
+          "location": "Auckland, Auckland, New Zealand"
+        }
+      ],
+      "fetched_at": "2026-12-17T00:49:47.972Z",
+      "note": "2 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Continu",
+      "careers_url": "https://apply.workable.com/continu",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:48.320Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Conversio",
+      "careers_url": "https://apply.workable.com/conversio",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:48.665Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Dalenys",
+      "careers_url": "https://apply.workable.com/dalenys",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:49.012Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Devsquad",
+      "careers_url": "https://apply.workable.com/devsquad",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:49.355Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Digitise",
+      "careers_url": "https://apply.workable.com/digitise",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:49.692Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Entrision",
+      "careers_url": "https://apply.workable.com/entrision",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:50.046Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "FATMAP",
+      "careers_url": "https://apply.workable.com/fatmap",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:50.386Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Fauna",
+      "careers_url": "https://apply.workable.com/fauna",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:50.728Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Fetlife",
+      "careers_url": "https://apply.workable.com/fetlife",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:51.072Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Focusnetworks",
+      "careers_url": "https://apply.workable.com/focusnetworks",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:51.407Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "GigSalad",
+      "careers_url": "https://apply.workable.com/gigsalad",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:51.746Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Glitch",
+      "careers_url": "https://apply.workable.com/glitch",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:52.096Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Graylog",
+      "careers_url": "https://apply.workable.com/graylog",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:52.438Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "iClinic",
+      "careers_url": "https://apply.workable.com/iclinic",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:52.785Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Impala",
+      "careers_url": "https://apply.workable.com/impala",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:53.129Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Intuition Machines, Inc",
+      "careers_url": "https://apply.workable.com/imachines/",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 18,
+      "jobs": [
+        {
+          "title": "2027 AI/ML Research Fellow",
+          "url": "https://apply.workable.com/j/8FF70BA7C5",
+          "location": "New York, New York, United States"
+        },
+        {
+          "title": "Cyber Security Analyst - Americas",
+          "url": "https://apply.workable.com/j/F11A4AC66F",
+          "location": "Buenos Aires, Buenos Aires, Argentina"
+        },
+        {
+          "title": "Cyber Security Fraud Analyst",
+          "url": "https://apply.workable.com/j/C4BE13DA8A",
+          "location": "Warsaw, Masovian Voivodeship, Poland"
+        },
+        {
+          "title": "Engineering Manager, Detection",
+          "url": "https://apply.workable.com/j/4C573D2F72",
+          "location": "Poland"
+        },
+        {
+          "title": "Lead ML Engineer",
+          "url": "https://apply.workable.com/j/3B70672C1A",
+          "location": "Kraków, Lesser Poland Voivodeship, Poland"
+        },
+        {
+          "title": "Machine Learning Manager, Security & Research",
+          "url": "https://apply.workable.com/j/2A562B4CE5",
+          "location": "Buenos Aires, Buenos Aires, Argentina"
+        },
+        {
+          "title": "Sales Engineer",
+          "url": "https://apply.workable.com/j/FC261ECDFE",
+          "location": "Argentina"
+        },
+        {
+          "title": "Security Software Engineer",
+          "url": "https://apply.workable.com/j/5A7D44ECFA",
+          "location": "Brazil"
+        },
+        {
+          "title": "Senior Backend Engineer, Security Automation",
+          "url": "https://apply.workable.com/j/73CFEFCDC9",
+          "location": "Buenos Aires, Buenos Aires, Argentina"
+        },
+        {
+          "title": "Senior Cyber Security Analyst - APAC",
+          "url": "https://apply.workable.com/j/9E0F181626",
+          "location": "Manila, Metro Manila, Philippines"
+        },
+        {
+          "title": "Senior Cyber Security Analyst - EMEA",
+          "url": "https://apply.workable.com/j/25A740F1AD",
+          "location": "Poland"
+        },
+        {
+          "title": "Senior Frontend Engineer",
+          "url": "https://apply.workable.com/j/2EECC9D13D",
+          "location": "Buenos Aires, Buenos Aires, Argentina"
+        },
+        {
+          "title": "Senior ML Ops Engineer",
+          "url": "https://apply.workable.com/j/D31D65BF69",
+          "location": "Warsaw, Poland"
+        },
+        {
+          "title": "Senior Site Reliability Engineer",
+          "url": "https://apply.workable.com/j/CD0057C4CC",
+          "location": "Brazil"
+        },
+        {
+          "title": "Senior Technical Support Engineer - Cybersecurity SaaS",
+          "url": "https://apply.workable.com/j/D4B1046681",
+          "location": "Poland"
+        },
+        {
+          "title": "Senior/Lead ML Applied Scientist",
+          "url": "https://apply.workable.com/j/912CC62559",
+          "location": "Poland"
+        },
+        {
+          "title": "SOC Manager, Bot Management & Fraud Prevention, APAC",
+          "url": "https://apply.workable.com/j/594506A5C9",
+          "location": "Philippines"
+        },
+        {
+          "title": "Technical Marketing Lead",
+          "url": "https://apply.workable.com/j/A791867AA4",
+          "location": "United States"
+        }
+      ],
+      "fetched_at": "2026-12-17T00:49:53.469Z",
+      "note": "18 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "iwantmyname",
+      "careers_url": "https://apply.workable.com/iwantmyname",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:53.843Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Jitera",
+      "careers_url": "https://apply.workable.com/jitera",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:54.183Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Jobsity",
+      "careers_url": "https://apply.workable.com/jobsity",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:54.521Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "LaterPay",
+      "careers_url": "https://apply.workable.com/laterpay",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:54.859Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Localistico",
+      "careers_url": "https://apply.workable.com/localistico",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:55.204Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Maxicus",
+      "careers_url": "https://apply.workable.com/maxicus",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:55.541Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Merico",
+      "careers_url": "https://apply.workable.com/merico",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:55.877Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Mixcloud",
+      "careers_url": "https://apply.workable.com/mixcloud",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:56.214Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Novoda",
+      "careers_url": "https://apply.workable.com/novoda",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:56.554Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Olist",
+      "careers_url": "https://apply.workable.com/olist",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:56.901Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Packlink",
+      "careers_url": "https://apply.workable.com/packlink",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:57.247Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Plai",
+      "careers_url": "https://apply.workable.com/plai",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:57.587Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Prezly",
+      "careers_url": "https://apply.workable.com/prezly",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:57.922Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Quantify",
+      "careers_url": "https://apply.workable.com/quantify",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:58.271Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "RemoteBase",
+      "careers_url": "https://apply.workable.com/remotebase",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Senior Compute Sourcing | AI Hardware & GPU Cloud",
+          "url": "https://apply.workable.com/j/B155537F24",
+          "location": "Riyadh, Ar Riyāḍ, Saudi Arabia"
+        },
+        {
+          "title": "Senior Data Governance & Analytics Lead",
+          "url": "https://apply.workable.com/j/276BF825C9",
+          "location": "Abu Dhabi, Abu Dhabi, United Arab Emirates"
+        },
+        {
+          "title": "Senior Full-Stack Developer (.NET + React)",
+          "url": "https://apply.workable.com/j/3C744C32A7",
+          "location": "Brazil"
+        },
+        {
+          "title": "Senior GeoAI Engineer (Remote Sensing & GIS)",
+          "url": "https://apply.workable.com/j/AE03A6D810",
+          "location": "Saudi Arabia"
+        },
+        {
+          "title": "Senior GPU & AI Infrastructure Security Researcher",
+          "url": "https://apply.workable.com/j/F7CACF0843",
+          "location": "Brazil"
+        },
+        {
+          "title": "Senior Mobile App Developer",
+          "url": "https://apply.workable.com/j/504896FCC0",
+          "location": "Brazil"
+        },
+        {
+          "title": "Technical Recruiter",
+          "url": "https://apply.workable.com/j/50EC0E9B99",
+          "location": "Pakistan"
+        }
+      ],
+      "fetched_at": "2026-12-17T00:49:58.611Z",
+      "note": "7 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "ServMask",
+      "careers_url": "https://apply.workable.com/servmask",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:49:58.958Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Sigma Defense",
+      "careers_url": "https://apply.workable.com/sigmadefense",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 49,
+      "jobs": [
+        {
+          "title": "1142 - BMD Tactical Operations Subject Matter Expert (SME)",
+          "url": "https://apply.workable.com/j/17A347D365",
+          "location": "San Diego, California, United States"
+        },
+        {
+          "title": "1269 - TTGP Fleet Data Manager/Senior JICO",
+          "url": "https://apply.workable.com/j/30146A8E7D",
+          "location": "San Diego, California, United States"
+        },
+        {
+          "title": "1285 - Senior Surface Warfare/IAMD Analyst",
+          "url": "https://apply.workable.com/j/6831CBE988",
+          "location": "San Diego, California, United States"
+        },
+        {
+          "title": "1307 - SMWDC Integrated Air and Missile Defense (IAMD) Ops SME",
+          "url": "https://apply.workable.com/j/C17D27E771",
+          "location": "San Diego, California, United States"
+        },
+        {
+          "title": "1454 - RF Electrical Engineer",
+          "url": "https://apply.workable.com/j/DAEA691E19",
+          "location": "Huntsville, Alabama, United States"
+        },
+        {
+          "title": "1482 - Engineering Technician IV",
+          "url": "https://apply.workable.com/j/81D34F2F62",
+          "location": "Fort Polk North, Louisiana, United States"
+        },
+        {
+          "title": "1507 - Ballistic Missile Defense Operations & Training Expert",
+          "url": "https://apply.workable.com/j/F310D93C09",
+          "location": "San Diego, California, United States"
+        },
+        {
+          "title": "1519 - Systems Engineer III",
+          "url": "https://apply.workable.com/j/F43F4AF9F8",
+          "location": "San Diego, California, United States"
+        },
+        {
+          "title": "1597 - Senior Test Engineer",
+          "url": "https://apply.workable.com/j/5669EB7D0B",
+          "location": "Mount Laurel Township, New Jersey, United States"
+        },
+        {
+          "title": "1602 - Senior ATGPAC Training Requirements and Policy Analyst",
+          "url": "https://apply.workable.com/j/26953AECCB",
+          "location": "San Diego, California, United States"
+        },
+        {
+          "title": "1604 - Surface Warfare Combat Training Continuum (SWCTC) Specialist",
+          "url": "https://apply.workable.com/j/CFA60F6967",
+          "location": "San Diego, California, United States"
+        },
+        {
+          "title": "1607 - Project Manager",
+          "url": "https://apply.workable.com/j/AA5948386E",
+          "location": "Grand Forks Air Force Base, North Dakota, United States"
+        },
+        {
+          "title": "1640 - Information Security Analyst",
+          "url": "https://apply.workable.com/j/C755A74A85",
+          "location": "Belcamp, Maryland, United States"
+        },
+        {
+          "title": "1669 - Help Desk Network Administrator",
+          "url": "https://apply.workable.com/j/83B1A80155",
+          "location": "Indian Springs, Nevada, United States"
+        },
+        {
+          "title": "1691 - Tactical Relay Field Service Engineer II",
+          "url": "https://apply.workable.com/j/4AC788E242",
+          "location": "United States"
+        },
+        {
+          "title": "1699 - Network Engineer IV",
+          "url": "https://apply.workable.com/j/DEDDCAF3BD",
+          "location": "San Diego, California, United States"
+        },
+        {
+          "title": "1700 - Network Engineer III",
+          "url": "https://apply.workable.com/j/ADEF1E5B14",
+          "location": "San Diego, California, United States"
+        },
+        {
+          "title": "1710 - Software Engineer II",
+          "url": "https://apply.workable.com/j/65D73A4611",
+          "location": "Huntsville, Alabama, United States"
+        },
+        {
+          "title": "1711 - General Engineering Technician",
+          "url": "https://apply.workable.com/j/3580A8963E",
+          "location": "Huntsville, Alabama, United States"
+        },
+        {
+          "title": "1732 - Information System Security Officer (ISSO)",
+          "url": "https://apply.workable.com/j/40AEBF5B66",
+          "location": "Grand Forks Air Force Base, North Dakota, United States"
+        },
+        {
+          "title": "1737 - Electronic Warfare Systems Engineer",
+          "url": "https://apply.workable.com/j/99E45937C8",
+          "location": "Huntsville, Alabama, United States"
+        },
+        {
+          "title": "1742 - Junior System Administrator",
+          "url": "https://apply.workable.com/j/C2BD9E157C",
+          "location": "Wahiawa, Hawaii, United States"
+        },
+        {
+          "title": "1750 - Virtual Desktop Infrastructure Engineer",
+          "url": "https://apply.workable.com/j/7348F00696",
+          "location": "Rome, New York, United States"
+        },
+        {
+          "title": "1751 - Senior Systems Analyst: Training Technical Assessment SME",
+          "url": "https://apply.workable.com/j/635A6F4E00",
+          "location": "San Diego, California, United States"
+        },
+        {
+          "title": "1752 - Senior Training Specialist: Fleet Training Management",
+          "url": "https://apply.workable.com/j/93F097D91F",
+          "location": "San Diego, California, United States"
+        },
+        {
+          "title": "1753 - Senior Training Specialist: Learning & Performance Solutions (L&PS)",
+          "url": "https://apply.workable.com/j/74015D724C",
+          "location": "San Diego, California, United States"
+        },
+        {
+          "title": "1758 - Senior Kubernetes Infrastructure Developer",
+          "url": "https://apply.workable.com/j/807DB0DF3F",
+          "location": "Rome, New York, United States"
+        },
+        {
+          "title": "1759 - DevSecOps Engineer",
+          "url": "https://apply.workable.com/j/EEE4A85882",
+          "location": "Rome, New York, United States"
+        },
+        {
+          "title": "1760 - Application Developer",
+          "url": "https://apply.workable.com/j/978BE86C01",
+          "location": "Dahlgren, Virginia, United States"
+        },
+        {
+          "title": "1763 - Systems Engineer II",
+          "url": "https://apply.workable.com/j/9FAE64E6C4",
+          "location": "San Diego, California, United States"
+        },
+        {
+          "title": "1767 - Senior Information Systems Security Engineer (ISSE)",
+          "url": "https://apply.workable.com/j/E0E8BC29E6",
+          "location": "Rome, New York, United States"
+        },
+        {
+          "title": "1769 - ATGPAC BMD Ashore SME",
+          "url": "https://apply.workable.com/j/8801A6BAC0",
+          "location": "San Diego, California, United States"
+        },
+        {
+          "title": "1770 - Software Engineering Manager",
+          "url": "https://apply.workable.com/j/198920AFD1",
+          "location": "Mount Laurel Township, New Jersey, United States"
+        },
+        {
+          "title": "1776 - Software Engineer",
+          "url": "https://apply.workable.com/j/F207C966C1",
+          "location": "Fairmont, West Virginia, United States"
+        },
+        {
+          "title": "1778 - Web Developer",
+          "url": "https://apply.workable.com/j/4E45B8D4BD",
+          "location": "San Diego, California, United States"
+        },
+        {
+          "title": "1782 - PNT Specialist",
+          "url": "https://apply.workable.com/j/D21B0B206D",
+          "location": "White Sands Missile Range, New Mexico, United States"
+        },
+        {
+          "title": "1791 - Computer Engineer",
+          "url": "https://apply.workable.com/j/A1C01BD621",
+          "location": "Norfolk, Virginia, United States"
+        },
+        {
+          "title": "1792 - Software Engineer",
+          "url": "https://apply.workable.com/j/26693DF183",
+          "location": "Norfolk, Virginia, United States"
+        },
+        {
+          "title": "1795 - Deputy Program Manager/Executive Assistant",
+          "url": "https://apply.workable.com/j/F4CB18BA02",
+          "location": "Washington, District of Columbia, United States"
+        },
+        {
+          "title": "1796 - Senior Program Manager/Director, Navy Programs & Growth",
+          "url": "https://apply.workable.com/j/72F98701E4",
+          "location": "Patuxent, Maryland, United States"
+        },
+        {
+          "title": "1797 - Systems Engineer",
+          "url": "https://apply.workable.com/j/9FF576A85E",
+          "location": "Perry, Georgia, United States"
+        },
+        {
+          "title": "1798 - 390 Software Application Developer",
+          "url": "https://apply.workable.com/j/BF95E2C499",
+          "location": "Dahlgren, Virginia, United States"
+        },
+        {
+          "title": "1799 - Information Systems Security Officer (ISSO)",
+          "url": "https://apply.workable.com/j/C4CB09992F",
+          "location": "San Antonio, Texas, United States"
+        },
+        {
+          "title": "1800 - Theater Logistician",
+          "url": "https://apply.workable.com/j/F5520556EC",
+          "location": "Manama, Capital Governorate, Bahrain"
+        },
+        {
+          "title": "1802 - Threat Analyst",
+          "url": "https://apply.workable.com/j/77D1E6196C",
+          "location": "Redstone Arsenal, Alabama, United States"
+        },
+        {
+          "title": "1804 - Tactical Relay Tier III Operations Support Engineer",
+          "url": "https://apply.workable.com/j/602169C598",
+          "location": "Perry, Georgia, United States"
+        },
+        {
+          "title": "1805 - Tactical Relay Senior Operations Center Technician",
+          "url": "https://apply.workable.com/j/D36BC66B09",
+          "location": "Perry, Georgia, United States"
+        },
+        {
+          "title": "1806 - Tactical Relay Field Service Engineer III",
+          "url": "https://apply.workable.com/j/F87E52C8DC",
+          "location": "Manama, Capital Governorate, Bahrain"
+        },
+        {
+          "title": "1808 - Tactical Relay Operations Center Technician",
+          "url": "https://apply.workable.com/j/197031DAF0",
+          "location": "Perry, Georgia, United States"
+        }
+      ],
+      "fetched_at": "2026-12-17T00:49:59.304Z",
+      "note": "49 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Skillshare",
+      "careers_url": "https://apply.workable.com/skillshare/",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Join Our Talent Network (Non-US)",
+          "url": "https://apply.workable.com/j/82102C5355",
+          "location": "Canada"
+        },
+        {
+          "title": "Join Our Talent Network (U.S. only)",
+          "url": "https://apply.workable.com/j/31E8D08A0D",
+          "location": "United States"
+        }
+      ],
+      "fetched_at": "2026-12-17T00:49:59.685Z",
+      "note": "2 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Spreaker",
+      "careers_url": "https://apply.workable.com/spreaker",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:50:00.033Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "StormX",
+      "careers_url": "https://apply.workable.com/stormx",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:50:00.384Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Taplytics",
+      "careers_url": "https://apply.workable.com/taplytics",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:50:00.726Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Teleport",
+      "careers_url": "https://apply.workable.com/teleport",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:50:01.070Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Travis",
+      "careers_url": "https://apply.workable.com/travis",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:50:01.436Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Uncapped",
+      "careers_url": "https://apply.workable.com/uncapped",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Head of Data Science",
+          "url": "https://apply.workable.com/j/CD5B0BC2B3",
+          "location": "London, England, United Kingdom"
+        },
+        {
+          "title": "Mid Backend Engineer",
+          "url": "https://apply.workable.com/j/6EC69525A3",
+          "location": "Warsaw, Masovian Voivodeship, Poland"
+        }
+      ],
+      "fetched_at": "2026-12-17T00:50:01.784Z",
+      "note": "2 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Ushahidi",
+      "careers_url": "https://apply.workable.com/ushahidi",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:50:02.150Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Edify",
+      "careers_url": "https://apply.workable.com/edify",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:50:02.499Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Animalz",
+      "careers_url": "https://apply.workable.com/animalz",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:50:02.837Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Celsius",
+      "careers_url": "https://apply.workable.com/celsius",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 42,
+      "jobs": [
+        {
+          "title": "AR Analyst - Billing",
+          "url": "https://apply.workable.com/j/64B9A14DF4",
+          "location": "Boca Raton, Florida, United States"
+        },
+        {
+          "title": "AR Analyst - Collections & Cash Application",
+          "url": "https://apply.workable.com/j/1B20804C28",
+          "location": "Boca Raton, Florida, United States"
+        },
+        {
+          "title": "Associate Key Account Manager - Boston, MA",
+          "url": "https://apply.workable.com/j/DAE5C15200",
+          "location": "Boston, Massachusetts, United States"
+        },
+        {
+          "title": "Associate Manager, Partnerships",
+          "url": "https://apply.workable.com/j/4E54ED48CA",
+          "location": "Boca Raton, Florida, United States"
+        },
+        {
+          "title": "Brand Apparel Operations Coordinator",
+          "url": "https://apply.workable.com/j/86AFC105A4",
+          "location": "Boca Raton, Florida, United States"
+        },
+        {
+          "title": "Director of Manufacturing - Big Beverages",
+          "url": "https://apply.workable.com/j/E045ED2162",
+          "location": "Charlotte, North Carolina, United States"
+        },
+        {
+          "title": "Field Execution Representative",
+          "url": "https://apply.workable.com/j/B970D6BE04",
+          "location": "San Fernando, California, United States"
+        },
+        {
+          "title": "Field Execution Representative",
+          "url": "https://apply.workable.com/j/257BA1560E",
+          "location": "Indianapolis, Indiana, United States"
+        },
+        {
+          "title": "Field Execution Representative",
+          "url": "https://apply.workable.com/j/32BF29FA8D",
+          "location": "Indiana, United States"
+        },
+        {
+          "title": "Field Execution Representative",
+          "url": "https://apply.workable.com/j/74731AE6D8",
+          "location": "Erlanger, Kentucky, United States"
+        },
+        {
+          "title": "Field Execution Representative",
+          "url": "https://apply.workable.com/j/3D5CE88163",
+          "location": "Olathe, Kansas, United States"
+        },
+        {
+          "title": "Field Execution Representative",
+          "url": "https://apply.workable.com/j/96F9792655",
+          "location": "Knoxville, Tennessee, United States"
+        },
+        {
+          "title": "Field Execution Representative",
+          "url": "https://apply.workable.com/j/37E6BD6DCC",
+          "location": "Columbia, Maryland, United States"
+        },
+        {
+          "title": "Field Execution Representative",
+          "url": "https://apply.workable.com/j/E5CA3BFEB0",
+          "location": "Dallas, Texas, United States"
+        },
+        {
+          "title": "Field Marketing Ambassador - Alani Nu",
+          "url": "https://apply.workable.com/j/856FFE0D43",
+          "location": "Louisville, Kentucky, United States"
+        },
+        {
+          "title": "Field Marketing Ambassador - Alani Nu",
+          "url": "https://apply.workable.com/j/7E20F16A29",
+          "location": "Nashville, Tennessee, United States"
+        },
+        {
+          "title": "Field Marketing Ambassador - Celsius",
+          "url": "https://apply.workable.com/j/24DC33EE02",
+          "location": "Chicago, Illinois, United States"
+        },
+        {
+          "title": "Field Marketing Manager - Alani Nu",
+          "url": "https://apply.workable.com/j/EF2BFFBB94",
+          "location": "Chicago, Illinois, United States"
+        },
+        {
+          "title": "Field Marketing Manager - Alani Nu",
+          "url": "https://apply.workable.com/j/13D594CF30",
+          "location": "Austin, Texas, United States"
+        },
+        {
+          "title": "Field Marketing Manager - Celsius",
+          "url": "https://apply.workable.com/j/CEB5DBAC0E",
+          "location": "Los Angeles, California, United States"
+        },
+        {
+          "title": "Field Marketing Manager - Celsius",
+          "url": "https://apply.workable.com/j/48AA098400",
+          "location": "New York, New York, United States"
+        },
+        {
+          "title": "Field Marketing Manager - Celsius & Alani Nu",
+          "url": "https://apply.workable.com/j/2AB20A290A",
+          "location": "Miami, Florida, United States"
+        },
+        {
+          "title": "Field Marketing Manager - Rockstar Energy",
+          "url": "https://apply.workable.com/j/240E3B79B1",
+          "location": "Los Angeles, California, United States"
+        },
+        {
+          "title": "HR Manager - Big Beverages",
+          "url": "https://apply.workable.com/j/F38F5455EC",
+          "location": "Charlotte, North Carolina, United States"
+        },
+        {
+          "title": "Manager, Integration Solutions",
+          "url": "https://apply.workable.com/j/96D8460F59",
+          "location": "Boca Raton, Florida, United States"
+        },
+        {
+          "title": "Marketing Compliance Paralegal",
+          "url": "https://apply.workable.com/j/9EBE87B9C0",
+          "location": "Boca Raton, Florida, United States"
+        },
+        {
+          "title": "On Premise - Territory Sales Manager",
+          "url": "https://apply.workable.com/j/F9E1F6D2ED",
+          "location": "Miami, Florida, United States"
+        },
+        {
+          "title": "Oracle Fusion Technical Architect",
+          "url": "https://apply.workable.com/j/12E286C97E",
+          "location": "Boca Raton, Florida, United States"
+        },
+        {
+          "title": "Senior Counsel, Global Marketing & Advertising",
+          "url": "https://apply.workable.com/j/DDE42A14AD",
+          "location": "Boca Raton, Florida, United States"
+        },
+        {
+          "title": "Social Media Community & Influencer Coordinator",
+          "url": "https://apply.workable.com/j/12A69BC4C6",
+          "location": "Boca Raton, Florida, United States"
+        },
+        {
+          "title": "Spring IT Internship (AI/Data)",
+          "url": "https://apply.workable.com/j/70278C652B",
+          "location": "Boca Raton, Florida, United States"
+        },
+        {
+          "title": "Sr. Accountant",
+          "url": "https://apply.workable.com/j/19FFD3C261",
+          "location": "Boca Raton, Florida, United States"
+        },
+        {
+          "title": "Sr. CLM Systems Analyst",
+          "url": "https://apply.workable.com/j/064C4D83BC",
+          "location": "Boca Raton, Florida, United States"
+        },
+        {
+          "title": "Sr. Digital Designer - Alani Nu",
+          "url": "https://apply.workable.com/j/EE08B8F82F",
+          "location": "Boca Raton, Florida, United States"
+        },
+        {
+          "title": "Sr. Graphic Designer - Celsius",
+          "url": "https://apply.workable.com/j/EA84BBAC65",
+          "location": "Boca Raton, Florida, United States"
+        },
+        {
+          "title": "Student Marketing Ambassador - Rockstar - Spring 2027",
+          "url": "https://apply.workable.com/j/1B2EC52DF0",
+          "location": "United States"
+        },
+        {
+          "title": "Student Marketing Ambassador - Spring 2027",
+          "url": "https://apply.workable.com/j/8820CDA067",
+          "location": "United States"
+        },
+        {
+          "title": "Summer IT Internship",
+          "url": "https://apply.workable.com/j/F8FD29D413",
+          "location": "Boca Raton, Florida, United States"
+        },
+        {
+          "title": "Territory Sales Manager",
+          "url": "https://apply.workable.com/j/33D35DA878",
+          "location": "Dallas, Texas, United States"
+        },
+        {
+          "title": "Territory Sales Manager",
+          "url": "https://apply.workable.com/j/9E02083C1D",
+          "location": "South Bend, Indiana, United States"
+        },
+        {
+          "title": "Territory Sales Manager",
+          "url": "https://apply.workable.com/j/BC4A2C2E8A",
+          "location": "Chattanooga, Tennessee, United States"
+        },
+        {
+          "title": "Territory Sales Manager",
+          "url": "https://apply.workable.com/j/64FF2CF0F4",
+          "location": "Raleigh, North Carolina, United States"
+        }
+      ],
+      "fetched_at": "2026-12-17T00:50:03.175Z",
+      "note": "42 candidate job(s) found via public API (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Crossover",
+      "careers_url": "https://apply.workable.com/crossover",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:50:03.552Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Litmus",
+      "careers_url": "https://apply.workable.com/litmus",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:50:03.899Z",
+      "note": "board read via public API, no jobs listed"
+    },
+    {
+      "company": "Filament",
+      "careers_url": "https://apply.workable.com/filament",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "api",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-17T00:50:04.246Z",
+      "note": "board read via public API, no jobs listed"
+    }
+  ]
+}
