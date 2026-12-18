@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 903,
-    "needs_review": 89,
+    "done": 927,
+    "needs_review": 90,
     "failed": 2
   },
-  "last_run_id": "50128176706",
-  "run_count": 36,
+  "last_run_id": "50195465479",
+  "run_count": 37,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -6964,8 +6964,183 @@
       "fetched_at": "2026-12-17T18:43:15.947Z",
       "jobs_found": 0,
       "note": "bot-guard: HTTP 403"
+    },
+    "CareFirst": {
+      "status": "done",
+      "run_id": "50195465479",
+      "fetched_at": "2026-12-18T00:47:55.415Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "CareOregon": {
+      "status": "done",
+      "run_id": "50195465479",
+      "fetched_at": "2026-12-18T00:48:02.367Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Carey International": {
+      "status": "done",
+      "run_id": "50195465479",
+      "fetched_at": "2026-12-18T00:48:11.107Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Cathay General Bancorp": {
+      "status": "done",
+      "run_id": "50195465479",
+      "fetched_at": "2026-12-18T00:48:18.050Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Cato Networks (US)": {
+      "status": "done",
+      "run_id": "50195465479",
+      "fetched_at": "2026-12-18T00:48:26.387Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "CBTS (Cincinnati Bell Technology Solutions)": {
+      "status": "done",
+      "run_id": "50195465479",
+      "fetched_at": "2026-12-18T00:48:35.063Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "City Colleges of Chicago": {
+      "status": "done",
+      "run_id": "50195465479",
+      "fetched_at": "2026-12-18T00:48:42.326Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Capital District Physicians' Health Plan": {
+      "status": "done",
+      "run_id": "50195465479",
+      "fetched_at": "2026-12-18T00:48:52.924Z",
+      "jobs_found": 13,
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Cengage": {
+      "status": "done",
+      "run_id": "50195465479",
+      "fetched_at": "2026-12-18T00:49:00.411Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Cenovus": {
+      "status": "done",
+      "run_id": "50195465479",
+      "fetched_at": "2026-12-18T00:49:07.945Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Century 21": {
+      "status": "needs-review",
+      "run_id": "50195465479",
+      "fetched_at": "2026-12-18T00:49:16.986Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Cerebras Systems": {
+      "status": "done",
+      "run_id": "50195465479",
+      "fetched_at": "2026-12-18T00:49:22.112Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Cerence Inc.": {
+      "status": "done",
+      "run_id": "50195465479",
+      "fetched_at": "2026-12-18T00:49:29.250Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "California FAIR Plan Association": {
+      "status": "done",
+      "run_id": "50195465479",
+      "fetched_at": "2026-12-18T00:49:36.562Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "CGI Inc. (CGI Federal/US)": {
+      "status": "done",
+      "run_id": "50195465479",
+      "fetched_at": "2026-12-18T00:49:43.803Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Chandra Technologies, Inc.": {
+      "status": "done",
+      "run_id": "50195465479",
+      "fetched_at": "2026-12-18T00:50:09.670Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Children's Mercy": {
+      "status": "done",
+      "run_id": "50195465479",
+      "fetched_at": "2026-12-18T00:50:16.877Z",
+      "jobs_found": 33,
+      "note": "33 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Ciber Global": {
+      "status": "done",
+      "run_id": "50195465479",
+      "fetched_at": "2026-12-18T00:50:24.336Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Circle Internet Financial": {
+      "status": "done",
+      "run_id": "50195465479",
+      "fetched_at": "2026-12-18T00:50:36.530Z",
+      "jobs_found": 22,
+      "note": "22 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Creative Information Technology Inc. (CITI)": {
+      "status": "done",
+      "run_id": "50195465479",
+      "fetched_at": "2026-12-18T00:50:44.138Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Citizens Property Insurance Corporation": {
+      "status": "done",
+      "run_id": "50195465479",
+      "fetched_at": "2026-12-18T00:50:51.571Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Clark Construction Group": {
+      "status": "done",
+      "run_id": "50195465479",
+      "fetched_at": "2026-12-18T00:50:58.657Z",
+      "jobs_found": 48,
+      "note": "48 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Cloudflare": {
+      "status": "done",
+      "run_id": "50195465479",
+      "fetched_at": "2026-12-18T00:51:30.980Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "The Coca-Cola Company (Platform Services)": {
+      "status": "done",
+      "run_id": "50195465479",
+      "fetched_at": "2026-12-18T00:51:38.825Z",
+      "jobs_found": 41,
+      "note": "41 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Cockroach Labs": {
+      "status": "done",
+      "run_id": "50195465479",
+      "fetched_at": "2026-12-18T00:51:46.558Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-17T18:43:21.133Z",
+  "updated_at": "2026-12-18T00:51:54.075Z",
   "version": 1
 }

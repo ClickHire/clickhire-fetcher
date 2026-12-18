@@ -1,0 +1,1281 @@
+{
+  "summary": {
+    "run_id": "50195465479",
+    "run_at": "2026-12-18T00:51:54.075Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 24,
+    "needs_review": 1,
+    "failed": 0,
+    "raw_found": 194,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1656
+  },
+  "results": [
+    {
+      "company": "CareFirst",
+      "careers_url": "https://www.carefirst.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T00:47:55.415Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "CareOregon",
+      "careers_url": "https://www.careoregon.org/careers/job-openings",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Our culture",
+          "url": "https://www.careoregon.org/about-us/careers/our-culture",
+          "location": null
+        },
+        {
+          "title": "Working here",
+          "url": "https://www.careoregon.org/about-us/careers/working-here",
+          "location": null
+        },
+        {
+          "title": "Explore our jobs",
+          "url": "https://careoregon.wd12.myworkdayjobs.com/CO",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T00:48:02.367Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Carey International",
+      "careers_url": "https://www.carey.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Current Openings",
+          "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6b7eb89f-fbbb-41a9-b5ba-5e5eff003cbc&ccId=19000101_000001&source=CC2&lang=en_US&selectedMenuKey=CurrentOpenings",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T00:48:11.107Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Cathay General Bancorp",
+      "careers_url": "https://www.cathaybank.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Training",
+          "url": "https://www.cathaybank.com/about-us/careers/training",
+          "location": null
+        },
+        {
+          "title": "Our Culture",
+          "url": "https://www.cathaybank.com/about-us/careers/our-culture",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.cathaybank.com/about-us/careers/benefits",
+          "location": null
+        },
+        {
+          "title": "Cathay Bank California Job Applicant Privacy Notice",
+          "url": "https://www.cathaybank.com/CA-job-applicant-privacy-notice",
+          "location": null
+        },
+        {
+          "title": "Search for opportunities",
+          "url": "https://cathaygbcp.rec.pro.ukg.net/CAT1503CATB/JobBoard/2a99c4a3-52c4-4648-8537-aaad00b3ef01/?q=&o=postedDateDesc",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T00:48:18.050Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Cato Networks (US)",
+      "careers_url": "https://www.catonetworks.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Greenhouse job board",
+          "url": "https://job-boards.greenhouse.io/catonetworks",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T00:48:26.387Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "CBTS (Cincinnati Bell Technology Solutions)",
+      "careers_url": "https://www.cbts.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Explore open roles",
+          "url": "https://jobs.cbts.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T00:48:35.063Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "City Colleges of Chicago",
+      "careers_url": "https://www.ccc.edu/departments/Recruiting/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Career Development",
+          "url": "https://www.ccc.edu/departments/career-services/",
+          "location": null
+        },
+        {
+          "title": "Find a Job or Internship",
+          "url": "https://www.ccc.edu/departments/Career-Services",
+          "location": null
+        },
+        {
+          "title": "Transfer & Career",
+          "url": "https://www.ccc.edu/menu/transfer-career",
+          "location": null
+        },
+        {
+          "title": "College to Careers",
+          "url": "https://www.ccc.edu/menu/college-to-careers",
+          "location": null
+        },
+        {
+          "title": "New Employee Or​ientation​",
+          "url": "https://www.ccc.edu/intranet/hr/Job%20Analysis%20Forms/Forms/AllItems.aspx",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T00:48:42.326Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Capital District Physicians' Health Plan",
+      "careers_url": "https://www.cdphp.com/about-us/jobs/benefits",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 13,
+      "jobs": [
+        {
+          "title": "Cookie Settings",
+          "url": "https://careers.cdphp.com/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Company Logo",
+          "url": "https://careers.cdphp.com/us/en/home",
+          "location": null
+        },
+        {
+          "title": "Job Categories",
+          "url": "https://careers.cdphp.com/us/en/career-areas",
+          "location": null
+        },
+        {
+          "title": "Our Hiring Process",
+          "url": "https://careers.cdphp.com/us/en/our-hiring-process",
+          "location": null
+        },
+        {
+          "title": "Application FAQs",
+          "url": "https://careers.cdphp.com/us/en/application-faqs",
+          "location": null
+        },
+        {
+          "title": "Why Choose CDPHP",
+          "url": "https://careers.cdphp.com/us/en/why-choose-cdphp",
+          "location": null
+        },
+        {
+          "title": "Our Inclusive Culture",
+          "url": "https://careers.cdphp.com/us/en/our-inclusive-culture",
+          "location": null
+        },
+        {
+          "title": "Equal Opportunity Employment",
+          "url": "https://careers.cdphp.com/us/en/equal-opportunity-employment",
+          "location": null
+        },
+        {
+          "title": "Employee Benefits",
+          "url": "https://careers.cdphp.com/us/en/employee-benefits",
+          "location": null
+        },
+        {
+          "title": "Talent Community",
+          "url": "https://careers.cdphp.com/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.cdphp.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Learn more about working here Why CDPHP",
+          "url": "https://careers.cdphp.com/us/en/work-environment",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://careers.cdphp.com/us/en/emailpersonalinfo",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T00:48:52.924Z",
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Cengage",
+      "careers_url": "https://www.cengagegroup.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Career and Workforce",
+          "url": "https://www.cengage.com/career-workforce",
+          "location": null
+        },
+        {
+          "title": "View open positions",
+          "url": "https://cengage.wd5.myworkdayjobs.com/CengageNorthAmericaCareers",
+          "location": null
+        },
+        {
+          "title": "Europe",
+          "url": "https://cengage.wd5.myworkdayjobs.com/CengageEMEACareers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T00:49:00.411Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Cenovus",
+      "careers_url": "https://www.cenovus.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T00:49:07.945Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Century 21",
+      "careers_url": "https://www.century21.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T00:49:16.986Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Cerebras Systems",
+      "careers_url": "https://www.cerebras.ai/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "View open positions",
+          "url": "https://www.cerebras.ai/open-positions",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T00:49:22.112Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Cerence Inc.",
+      "careers_url": "https://www.cerence.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "View All Open Positions External",
+          "url": "https://cerence.wd5.myworkdayjobs.com/Cerence",
+          "location": null
+        },
+        {
+          "title": "Statutory & Tax Accounting Manager (Senior)",
+          "url": "https://cerence.wd5.myworkdayjobs.com/Cerence/job/Remote---India/Statutory---Tax-Accounting-Manager--Senior-_R0006074-1",
+          "location": null
+        },
+        {
+          "title": "Principal Software Engineer – Edge Voice SDK & Developer Platform",
+          "url": "https://cerence.wd5.myworkdayjobs.com/Cerence/job/Remote---USA/Principal-Software-Engineer---Edge-Voice-SDK---Developer-Platform_R0006066",
+          "location": null
+        },
+        {
+          "title": "Senior Application Developer – Industrial Voice AI & Edge Applications",
+          "url": "https://cerence.wd5.myworkdayjobs.com/Cerence/job/Remote---USA/Senior-Application-Developer---Industrial-Voice-AI---Edge-Applications_R0006085-1",
+          "location": null
+        },
+        {
+          "title": "Senior Solutions Architect – Manufacturing & Industrial Automation",
+          "url": "https://cerence.wd5.myworkdayjobs.com/Cerence/job/Remote---USA/Senior-Solutions-Architect---Manufacturing---Industrial-Automation_R0006083",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T00:49:29.250Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "California FAIR Plan Association",
+      "careers_url": "https://www.cfpnet.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T00:49:36.562Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "CGI Inc. (CGI Federal/US)",
+      "careers_url": "https://www.cgi.com/us/en-us/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Apply now",
+          "url": "https://cgi.njoyn.com/corp/xweb/xweb.asp?CLID=21001&page=joblisting&CountryID=US&lang=1&_gl=1%2A1czb3eb%2A_gcl_au%2AMTcxNDIxOTY2NS4xNzU3NTIzMDcz%2A_ga%2AMTE4NjA0MDk5Ny4xNzQ5NzQ3MDM0%2A_ga_LC0YVRL587%2AczE3NjM5OTgyNzEkbzE3MSRnMSR0MTc2Mzk5OTc2MSRqNTYkbDAkaDE1NTc5NDUwMDY.",
+          "location": null
+        },
+        {
+          "title": "Entry level and early careers",
+          "url": "https://www.cgi.com/us/en-us/careers/early-careers",
+          "location": null
+        },
+        {
+          "title": "Experienced talent",
+          "url": "https://www.cgi.com/us/en-us/careers/experienced-talent",
+          "location": null
+        },
+        {
+          "title": "Military veterans",
+          "url": "https://www.cgi.com/us/en-us/careers/military-veterans",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.cgi.com/us/en-us/careers/our-benefits",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T00:49:43.803Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Chandra Technologies, Inc.",
+      "careers_url": "https://www.chandratech.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T00:50:09.670Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Children's Mercy",
+      "careers_url": "https://www.childrensmercy.org/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 33,
+      "jobs": [
+        {
+          "title": "Apply Now",
+          "url": "https://jobs-childrensmercykc.icims.com/jobs/search?ss=1&searchRelation=keyword_all",
+          "location": null
+        },
+        {
+          "title": "Why Children's Mercy",
+          "url": "https://www.childrensmercy.org/careers/why-childrens-mercy/",
+          "location": null
+        },
+        {
+          "title": "Administrative Support/Customer Service",
+          "url": "https://jobs-childrensmercykc.icims.com/jobs/search?ss=1&searchRelation=keyword_all&searchCategory=8718",
+          "location": null
+        },
+        {
+          "title": "Advanced Practice Providers",
+          "url": "https://faculty-childrensmercykc.icims.com/jobs/search?ss=1&searchRelation=keyword_all&searchCategory=17354",
+          "location": null
+        },
+        {
+          "title": "Allied Health",
+          "url": "https://jobs-childrensmercykc.icims.com/jobs/search?ss=1&searchRelation=keyword_all&searchCategory=27604",
+          "location": null
+        },
+        {
+          "title": "Food Service",
+          "url": "https://www.altogethergreat.com/careers/job-opportunities-compassgroupusa/",
+          "location": null
+        },
+        {
+          "title": "Graduate Medical Education",
+          "url": "https://jobs-childrensmercykc.icims.com/jobs/search?ss=1&searchRelation=keyword_all&searchCategory=27605",
+          "location": null
+        },
+        {
+          "title": "Information Services",
+          "url": "https://jobs-childrensmercykc.icims.com/jobs/search?ss=1&searchRelation=keyword_all&searchCategory=8730",
+          "location": null
+        },
+        {
+          "title": "Nursing",
+          "url": "https://jobs-childrensmercykc.icims.com/jobs/search?ss=1&searchRelation=keyword_all&searchCategory=17380",
+          "location": null
+        },
+        {
+          "title": "Physician and Faculty",
+          "url": "https://faculty-childrensmercykc.icims.com/jobs/search?ss=1&searchRelation=keyword_all",
+          "location": null
+        },
+        {
+          "title": "Professionals",
+          "url": "https://jobs-childrensmercykc.icims.com/jobs/search?ss=1&searchRelation=keyword_all&searchCategory=8725",
+          "location": null
+        },
+        {
+          "title": "Research",
+          "url": "https://jobs-childrensmercykc.icims.com/jobs/search?ss=1&searchRelation=keyword_all&searchCategory=8737",
+          "location": null
+        },
+        {
+          "title": "Service/Maintenance/Trades/Facilities",
+          "url": "https://jobs-childrensmercykc.icims.com/jobs/search?ss=1&searchRelation=keyword_all&searchCategory=17394",
+          "location": null
+        },
+        {
+          "title": "Other Opportunities",
+          "url": "https://nopush-childrensmercykc.icims.com/jobs/intro?hashed=-625978159&mobile=false&width=1140&height=500&bga=true&needsRedirect=false&jan1offset=-360&jun1offset=-300",
+          "location": null
+        },
+        {
+          "title": "Employer Supported Training Programs",
+          "url": "https://www.childrensmercy.org/careers/employer-supported-training-programs/",
+          "location": null
+        },
+        {
+          "title": "Explore physician opportunities",
+          "url": "https://www.childrensmercy.org/careers/take-your-place/",
+          "location": null
+        },
+        {
+          "title": "View your dashboard",
+          "url": "https://jobs-childrensmercykc.icims.com/",
+          "location": null
+        },
+        {
+          "title": "View our candidacy process",
+          "url": "https://www.childrensmercy.org/careers/what-to-expect-as-a-candidate/",
+          "location": null
+        },
+        {
+          "title": "Get started here",
+          "url": "https://jobs-childrensmercykc.icims.com/connect?back=intro&hashed=-625978159&mobile=false&width=1233&height=500&bga=true&needsRedirect=false&jan1offset=-360&jun1offset=-300",
+          "location": null
+        },
+        {
+          "title": "Explore KC",
+          "url": "https://www.childrensmercy.org/careers/explore-kansas-city/",
+          "location": null
+        },
+        {
+          "title": "Meet our talent recruitment team",
+          "url": "https://www.childrensmercy.org/careers/meet-our-talent-recruitment-team/",
+          "location": null
+        },
+        {
+          "title": "Share this page on Threads",
+          "url": "https://www.threads.net/intent/post?url=https%3A%2F%2Fwww.childrensmercy.org%2Fcareers%2F",
+          "location": null
+        },
+        {
+          "title": "Employee Benefits",
+          "url": "https://www.childrensmercy.org/careers/why-childrens-mercy/employee-benefits/",
+          "location": null
+        },
+        {
+          "title": "Children's Mercy Berry Institute",
+          "url": "https://www.childrensmercy.org/careers/berry-institute/",
+          "location": null
+        },
+        {
+          "title": "Employment Policy",
+          "url": "https://www.childrensmercy.org/careers/employment-policy/",
+          "location": null
+        },
+        {
+          "title": "Meet the trainers",
+          "url": "https://www.childrensmercy.org/careers/careerway/meet-the-trainer/",
+          "location": null
+        },
+        {
+          "title": "Email",
+          "url": "mailto:?subject=Careers%20at%20Children%27s%20Mercy&body=Children%27s%20Mercy%20is%20widely%20recognized%20for%20outstanding%20clinical%20achievements%20and%20compassionate%20care.%20But%20we%27re%20also%20known%20for%20taking%20great%20care%20of%20our%20employees.%0Ahttps%3A%2F%2Fwww.childrensmercy.org%2Fcareers%2F",
+          "location": null
+        },
+        {
+          "title": "Bluesky",
+          "url": "https://bsky.app/intent/compose?text=Careers%20at%20Children%27s%20Mercy%20https%3A%2F%2Fwww.childrensmercy.org%2Fcareers%2F",
+          "location": null
+        },
+        {
+          "title": "Facebook",
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.childrensmercy.org%2Fcareers%2F",
+          "location": null
+        },
+        {
+          "title": "Threads",
+          "url": "https://www.threads.net/intent/post?url=https%3A%2F%2Fwww.childrensmercy.org%2Fcareers%2F&text=Careers%20at%20Children%27s%20Mercy",
+          "location": null
+        },
+        {
+          "title": "Twitter",
+          "url": "http://twitter.com/intent/tweet?url=https%3A%2F%2Fwww.childrensmercy.org%2Fcareers%2F&text=Careers%20at%20Children%27s%20Mercy",
+          "location": null
+        },
+        {
+          "title": "LinkedIn",
+          "url": "https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fwww.childrensmercy.org%2Fcareers%2F&title=Careers%20at%20Children%27s%20Mercy&summary=Children%27s%20Mercy%20is%20widely%20recognized%20for%20outstanding%20clinical%20achievements%20and%20compassionate%20care.%20But%20we%27re%20also%20known%20for%20taking%20great%20care%20of%20our%20employees.",
+          "location": null
+        },
+        {
+          "title": "Physician Opportunities",
+          "url": "https://www.childrensmercy.org/careers/physician-opportunities/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T00:50:16.877Z",
+      "note": "33 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Ciber Global",
+      "careers_url": "https://www.ciber.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T00:50:24.336Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Circle Internet Financial",
+      "careers_url": "https://www.circle.com/en/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 22,
+      "jobs": [
+        {
+          "title": "Company Logo",
+          "url": "https://careers.circle.com/us/en/home",
+          "location": null
+        },
+        {
+          "title": "Working at Circle",
+          "url": "https://careers.circle.com/us/en/#working-at-circle",
+          "location": null
+        },
+        {
+          "title": "Perks & benefits",
+          "url": "https://careers.circle.com/us/en/#perks-and-benefits",
+          "location": null
+        },
+        {
+          "title": "Circle community",
+          "url": "https://careers.circle.com/us/en/#circle-community",
+          "location": null
+        },
+        {
+          "title": "Application process",
+          "url": "https://careers.circle.com/us/en/#application-information",
+          "location": null
+        },
+        {
+          "title": "Business",
+          "url": "https://careers.circle.com/us/en/c/business-jobs",
+          "location": null
+        },
+        {
+          "title": "Compliance & Risk Management",
+          "url": "https://careers.circle.com/us/en/c/compliance-risk-management-jobs",
+          "location": null
+        },
+        {
+          "title": "Engineering",
+          "url": "https://careers.circle.com/us/en/c/engineering-jobs",
+          "location": null
+        },
+        {
+          "title": "Finance",
+          "url": "https://careers.circle.com/us/en/c/finance-jobs",
+          "location": null
+        },
+        {
+          "title": "Internal Audit",
+          "url": "https://careers.circle.com/us/en/c/internal-audit-jobs",
+          "location": null
+        },
+        {
+          "title": "Legal",
+          "url": "https://careers.circle.com/us/en/c/legal-jobs",
+          "location": null
+        },
+        {
+          "title": "Marketing",
+          "url": "https://careers.circle.com/us/en/c/marketing-jobs",
+          "location": null
+        },
+        {
+          "title": "People & Workplace",
+          "url": "https://careers.circle.com/us/en/c/people-workplace-jobs",
+          "location": null
+        },
+        {
+          "title": "Product",
+          "url": "https://careers.circle.com/us/en/c/product-jobs",
+          "location": null
+        },
+        {
+          "title": "Security",
+          "url": "https://careers.circle.com/us/en/c/security-jobs",
+          "location": null
+        },
+        {
+          "title": "Strategy, Policy & Communications",
+          "url": "https://careers.circle.com/us/en/c/strategy-policy-communications-jobs",
+          "location": null
+        },
+        {
+          "title": "Tech Ops & IT",
+          "url": "https://careers.circle.com/us/en/c/tech-ops-it-jobs",
+          "location": null
+        },
+        {
+          "title": "Explore all jobs",
+          "url": "https://careers.circle.com/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "Talent Community",
+          "url": "https://careers.circle.com/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.circle.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Transcript",
+          "url": "https://assets.phenompeople.com/CareerConnectResources/prod/PMCNUS/documents/W3C_INTRO_SFHI1-1688724067716.pdf",
+          "location": null
+        },
+        {
+          "title": "Personal information",
+          "url": "https://careers.circle.com/us/en/emailpersonalinfo",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T00:50:36.530Z",
+      "note": "22 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Creative Information Technology Inc. (CITI)",
+      "careers_url": "https://www.citi-us.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "careers@citi-us.com",
+          "url": "mailto:careers@citi-us.com?body=Please%20attach%20your%20updated%20resume.",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T00:50:44.138Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Citizens Property Insurance Corporation",
+      "careers_url": "https://www.citizensfla.com/careers?p_p_id=com_liferay_portal_search_web_portlet_SearchPortlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view%2Fcontactus",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "link opens in a new window",
+          "url": "https://eeab.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CItizensCareers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T00:50:51.571Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Clark Construction Group",
+      "careers_url": "https://www.clarkconstruction.com/build-your-career/search-apply",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 48,
+      "jobs": [
+        {
+          "title": "Build Your Career",
+          "url": "https://www.clarkconstruction.com/build-your-career",
+          "location": null
+        },
+        {
+          "title": "Life at Clark",
+          "url": "https://www.clarkconstruction.com/build-your-career/life-clark",
+          "location": null
+        },
+        {
+          "title": "#OneClark",
+          "url": "https://www.clarkconstruction.com/build-your-career/one-clark",
+          "location": null
+        },
+        {
+          "title": "Search & Apply",
+          "url": "https://www.clarkconstruction.com/build-your-career/search-apply",
+          "location": null
+        },
+        {
+          "title": "Early Careers",
+          "url": "https://www.clarkconstruction.com/build-your-career/recent-graduates",
+          "location": null
+        },
+        {
+          "title": "Summer Associates",
+          "url": "https://www.clarkconstruction.com/build-your-career/summer-associates",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Washington-DC/Carpenter_R5020757",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Louisa-VA/Concrete-Laborer_R5024720",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Chicago-IL/Compliance-Analyst_R5026022",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/McLean-VA/Welder-Fabricator_R5017075",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Fort-Meade-MD/Concrete-Laborer_R5018105",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Upper-Marlboro-MD/CDL-Trash-Truck-Driver_R5020981",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Ashburn-VA/Pipe-Fitter_R5021381",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Fort-Meade-MD/Concrete-Carpenter_R5018104",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Ashburn-VA/Pipefitter-Helper_R5021383",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/McLean-Office/Senior-Quality-Control-Manager_R5026020",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/McLean-VA/Marketing-Proposal-Manager_R5026018",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/McLean-VA/Project-Executive--Civil-_R5024843",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Los-Angeles-CA/Safety-Coordinator--Winter-2026-Spring-2027-Graduates-_R5026008",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Washington-DC/Safety-Coordinator--Winter-2026-Spring-2027-Graduates-_R5026006",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Chicago-IL/Market-Development-Analyst_R5025052",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Los-Angeles-CA/Assistant-Superintendent--multifamily-_R5025999",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Houston-TX/Safety-Coordinator--Winter-2026-Spring-2027-Graduates-_R5026007",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Richmond-VA/Construction-Scheduling-Analyst_R5024707",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Los-Angeles-CA/Project-Manager--multifamily-_R5026000",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Washington-DC/Safety-Engineer_R5026001",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Charleston-SC/Surveyor_R5023457",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Oakland-CA/Project-Manager--Civil-_R5020420",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/San-Francisco-CA/Senior-Project-Manager_R5021539",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/San-Francisco-CA/Assistant-Superintendent_R5021537-1",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Reno-NV/Construction-Scheduling-Analyst_R5025316",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Kansas-City-MO/Project-Engineer_R5025997",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Costa-Mesa-CA/Project-Scheduler_R5023448",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/San-Diego-CA/Senior-Superintendent_R5024450",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/San-Francisco-CA/Project-Controls-Manager_R5024376",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Los-Angeles-CA/Systems---MEP-Preconstruction-Engineer_R5023444",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/San-Diego-CA/Superintendent_R5024277",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Boardman-OR/Project-Manager--Mission-Critical-_R5015720",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/San-Diego-CA/Project-Manager_R5021425",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Los-Angeles-CA/Project-Engineer_R5023445",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Los-Angeles-CA/Quality-Control-Manager_R5024996",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/San-Francisco-CA/Preconstruction-Manager_R5023716",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Los-Angeles-CA/Project-Scheduler_R5023469",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/San-Francisco-CA/Project-Scheduler_R5017965",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Reno-NV/Project-Scheduler_R5020883",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Boardman-OR/Project-Scheduler_R5023136",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/McLean-VA/Project-Controls-Analyst_R5025991",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://clark.wd503.myworkdayjobs.com/ClarkExternal/job/Reno-NV/VDC-Project-Engineer_R5024808",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T00:50:58.657Z",
+      "note": "48 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Cloudflare",
+      "careers_url": "https://www.cloudflare.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Life at Cloudflare",
+          "url": "https://www.cloudflare.com/careers/life-at-cloudflare",
+          "location": null
+        },
+        {
+          "title": "Early Talent",
+          "url": "https://www.cloudflare.com/careers/early-talent/",
+          "location": null
+        },
+        {
+          "title": "Customer Engineering Manager, Majors(opens in a new tab)Sales·, Munich, GermanyyesterdayDate posted: December 17, 2026",
+          "url": "https://boards.greenhouse.io/cloudflare/jobs/8495615?gh_jid=8495615",
+          "location": null
+        },
+        {
+          "title": "Analyst Relations Director(opens in a new tab)Marketing·, USyesterdayDate posted: December 17, 2026",
+          "url": "https://boards.greenhouse.io/cloudflare/jobs/8495039?gh_jid=8495039",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T00:51:30.980Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "The Coca-Cola Company (Platform Services)",
+      "careers_url": "https://www.coca-colacompany.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 41,
+      "jobs": [
+        {
+          "title": "Life at Coca‑Cola",
+          "url": "https://www.coca-colacompany.com/careers/life-at-coca-cola",
+          "location": null
+        },
+        {
+          "title": "Culture",
+          "url": "https://www.coca-colacompany.com/careers/life-at-coca-cola#our-culture",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.coca-colacompany.com/careers/life-at-coca-cola#benefits",
+          "location": null
+        },
+        {
+          "title": "Career Development",
+          "url": "https://www.coca-colacompany.com/careers/life-at-coca-cola/career-development",
+          "location": null
+        },
+        {
+          "title": "Work With Us",
+          "url": "https://www.coca-colacompany.com/careers/work-with-us",
+          "location": null
+        },
+        {
+          "title": "Career Areas",
+          "url": "https://www.coca-colacompany.com/careers/career-areas",
+          "location": null
+        },
+        {
+          "title": "Military",
+          "url": "https://www.coca-colacompany.com/careers/career-areas/our-military-community",
+          "location": null
+        },
+        {
+          "title": "Accessible Workplace",
+          "url": "https://www.coca-colacompany.com/careers/career-areas/accessible-workplace",
+          "location": null
+        },
+        {
+          "title": "Early Careers",
+          "url": "https://www.coca-colacompany.com/careers/early-careers",
+          "location": null
+        },
+        {
+          "title": "Hiring Process",
+          "url": "https://www.coca-colacompany.com/careers/hiring-process",
+          "location": null
+        },
+        {
+          "title": "Application Process",
+          "url": "https://www.coca-colacompany.com/careers/hiring-process#application-process",
+          "location": null
+        },
+        {
+          "title": "Interview",
+          "url": "https://www.coca-colacompany.com/careers/hiring-process#interview",
+          "location": null
+        },
+        {
+          "title": "Offers",
+          "url": "https://www.coca-colacompany.com/careers/hiring-process#offers",
+          "location": null
+        },
+        {
+          "title": "Job Search",
+          "url": "https://careers.coca-colacompany.com/",
+          "location": null
+        },
+        {
+          "title": "Coca‑Cola System Jobs",
+          "url": "https://www.coca-colacompany.com/careers/job-search/systemjobs",
+          "location": null
+        },
+        {
+          "title": "Early Careers Learn More",
+          "url": "https://www.coca-colacompany.com/careers/career-areas/a-role-for-everyone#early-careers",
+          "location": null
+        },
+        {
+          "title": "Revenue Growth Management Learn More",
+          "url": "https://www.coca-colacompany.com/careers/career-areas/a-role-for-everyone#rgm",
+          "location": null
+        },
+        {
+          "title": "Public Affairs, Communications and Sustainability (PACS) Learn More",
+          "url": "https://www.coca-colacompany.com/careers/career-areas/a-role-for-everyone#pacs",
+          "location": null
+        },
+        {
+          "title": "Brand Management & Marketing Learn More",
+          "url": "https://www.coca-colacompany.com/careers/career-areas/a-role-for-everyone#marketing",
+          "location": null
+        },
+        {
+          "title": "Digital & Technology Learn More",
+          "url": "https://www.coca-colacompany.com/careers/career-areas/digital-and-technology-careers",
+          "location": null
+        },
+        {
+          "title": "Account Management Learn More",
+          "url": "https://www.coca-colacompany.com/careers/career-areas/a-role-for-everyone#sales",
+          "location": null
+        },
+        {
+          "title": "Finance & Accounting Learn More",
+          "url": "https://www.coca-colacompany.com/careers/career-areas/a-role-for-everyone#finance-and-accounting",
+          "location": null
+        },
+        {
+          "title": "Technical Learn More",
+          "url": "https://www.coca-colacompany.com/careers/career-areas/a-role-for-everyone#technical",
+          "location": null
+        },
+        {
+          "title": "Supply Chain Learn More",
+          "url": "https://www.coca-colacompany.com/careers/career-areas/a-role-for-everyone#supply-chain",
+          "location": null
+        },
+        {
+          "title": "Explore Jobs",
+          "url": "https://careers.coca-colacompany.com/?store_id=United%20States%20of%20America",
+          "location": null
+        },
+        {
+          "title": "Explore Jobs",
+          "url": "https://careers.coca-colacompany.com/?store_id=India",
+          "location": null
+        },
+        {
+          "title": "Explore Jobs",
+          "url": "https://careers.coca-colacompany.com/?store_id=China",
+          "location": null
+        },
+        {
+          "title": "Explore Jobs",
+          "url": "https://careers.coca-colacompany.com/?store_id=Belgium",
+          "location": null
+        },
+        {
+          "title": "Explore Jobs",
+          "url": "https://careers.coca-colacompany.com/?store_id=Argentina",
+          "location": null
+        },
+        {
+          "title": "Explore Jobs",
+          "url": "https://careers.coca-colacompany.com/?store_id=Egypt",
+          "location": null
+        },
+        {
+          "title": "Explore Jobs",
+          "url": "https://careers.coca-colacompany.com/?store_id=Turkey",
+          "location": null
+        },
+        {
+          "title": "Explore Jobs",
+          "url": "https://careers.coca-colacompany.com/?store_id=Brazil",
+          "location": null
+        },
+        {
+          "title": "Explore Jobs",
+          "url": "https://careers.coca-colacompany.com/?store_id=Kenya",
+          "location": null
+        },
+        {
+          "title": "Explore Jobs",
+          "url": "https://careers.coca-colacompany.com/?store_id=Chile",
+          "location": null
+        },
+        {
+          "title": "Explore Jobs",
+          "url": "https://careers.coca-colacompany.com/?store_id=Singapore",
+          "location": null
+        },
+        {
+          "title": "Explore Jobs",
+          "url": "https://careers.coca-colacompany.com/?store_id=Poland",
+          "location": null
+        },
+        {
+          "title": "Explore Jobs",
+          "url": "https://careers.coca-colacompany.com/?store_id=Ireland",
+          "location": null
+        },
+        {
+          "title": "Explore Jobs",
+          "url": "https://careers.coca-colacompany.com/?store_id=Indonesia",
+          "location": null
+        },
+        {
+          "title": "Explore Jobs",
+          "url": "https://careers.coca-colacompany.com/?store_id=Mexico",
+          "location": null
+        },
+        {
+          "title": "Explore Jobs",
+          "url": "https://careers.coca-colacompany.com/?store_id=France",
+          "location": null
+        },
+        {
+          "title": "Explore Jobs",
+          "url": "https://careers.coca-colacompany.com/?store_id=Japan",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T00:51:38.825Z",
+      "note": "41 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Cockroach Labs",
+      "careers_url": "https://www.cockroachlabs.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Search open positions",
+          "url": "https://www.cockroachlabs.com/careers/open-positions/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T00:51:46.558Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}
