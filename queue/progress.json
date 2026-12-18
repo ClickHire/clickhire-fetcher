@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 927,
-    "needs_review": 90,
+    "done": 950,
+    "needs_review": 92,
     "failed": 2
   },
-  "last_run_id": "50195465479",
-  "run_count": 37,
+  "last_run_id": "50243049311",
+  "run_count": 38,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -7139,8 +7139,183 @@
       "fetched_at": "2026-12-18T00:51:46.558Z",
       "jobs_found": 1,
       "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Coforge Inc.": {
+      "status": "needs-review",
+      "run_id": "50243049311",
+      "fetched_at": "2026-12-18T06:50:36.309Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.coforge.com/careers)"
+    },
+    "Cogent Communications": {
+      "status": "done",
+      "run_id": "50243049311",
+      "fetched_at": "2026-12-18T06:50:37.553Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Commerce Bancshares": {
+      "status": "done",
+      "run_id": "50243049311",
+      "fetched_at": "2026-12-18T06:50:45.528Z",
+      "jobs_found": 30,
+      "note": "30 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "CommonSpirit Health (Digital & IT)": {
+      "status": "done",
+      "run_id": "50243049311",
+      "fetched_at": "2026-12-18T06:51:01.683Z",
+      "jobs_found": 34,
+      "note": "34 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "CompuCom": {
+      "status": "done",
+      "run_id": "50243049311",
+      "fetched_at": "2026-12-18T06:51:16.163Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Con Edison": {
+      "status": "done",
+      "run_id": "50243049311",
+      "fetched_at": "2026-12-18T06:51:23.996Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "The Container Store": {
+      "status": "done",
+      "run_id": "50243049311",
+      "fetched_at": "2026-12-18T06:51:31.131Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "CoolSoft LLC": {
+      "status": "done",
+      "run_id": "50243049311",
+      "fetched_at": "2026-12-18T06:51:37.060Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "CooperCompanies": {
+      "status": "needs-review",
+      "run_id": "50243049311",
+      "fetched_at": "2026-12-18T06:51:48.830Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Coretek Services": {
+      "status": "done",
+      "run_id": "50243049311",
+      "fetched_at": "2026-12-18T06:51:53.916Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "CoreWeave": {
+      "status": "done",
+      "run_id": "50243049311",
+      "fetched_at": "2026-12-18T06:52:00.852Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Cornerstone OnDemand": {
+      "status": "done",
+      "run_id": "50243049311",
+      "fetched_at": "2026-12-18T06:52:08.048Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Coveo": {
+      "status": "done",
+      "run_id": "50243049311",
+      "fetched_at": "2026-12-18T06:52:15.063Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Covestro AG": {
+      "status": "done",
+      "run_id": "50243049311",
+      "fetched_at": "2026-12-18T06:52:26.643Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "CPKC": {
+      "status": "done",
+      "run_id": "50243049311",
+      "fetched_at": "2026-12-18T06:52:33.974Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Crescens Inc.": {
+      "status": "done",
+      "run_id": "50243049311",
+      "fetched_at": "2026-12-18T06:52:40.768Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "CrowdStrike Holdings": {
+      "status": "done",
+      "run_id": "50243049311",
+      "fetched_at": "2026-12-18T06:52:47.679Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "CSI (Consultant Specialists Inc.)": {
+      "status": "done",
+      "run_id": "50243049311",
+      "fetched_at": "2026-12-18T06:52:54.851Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Customers Bancorp": {
+      "status": "done",
+      "run_id": "50243049311",
+      "fetched_at": "2026-12-18T06:53:01.970Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "CyberCoders (Everforth/ASGN)": {
+      "status": "done",
+      "run_id": "50243049311",
+      "fetched_at": "2026-12-18T06:53:08.905Z",
+      "jobs_found": 10,
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Cyient Inc.": {
+      "status": "done",
+      "run_id": "50243049311",
+      "fetched_at": "2026-12-18T06:53:17.803Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Databricks": {
+      "status": "done",
+      "run_id": "50243049311",
+      "fetched_at": "2026-12-18T06:53:24.829Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "DataRobot": {
+      "status": "done",
+      "run_id": "50243049311",
+      "fetched_at": "2026-12-18T06:53:35.287Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "DAZN": {
+      "status": "done",
+      "run_id": "50243049311",
+      "fetched_at": "2026-12-18T06:53:42.155Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "DB Schenker": {
+      "status": "done",
+      "run_id": "50243049311",
+      "fetched_at": "2026-12-18T06:53:49.236Z",
+      "jobs_found": 8,
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-18T00:51:54.075Z",
+  "updated_at": "2026-12-18T06:53:56.848Z",
   "version": 1
 }

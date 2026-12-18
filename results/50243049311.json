@@ -1,0 +1,901 @@
+{
+  "summary": {
+    "run_id": "50243049311",
+    "run_at": "2026-12-18T06:53:56.848Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 23,
+    "needs_review": 2,
+    "failed": 0,
+    "raw_found": 119,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1631
+  },
+  "results": [
+    {
+      "company": "Coforge Inc.",
+      "careers_url": "https://www.coforge.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T06:50:36.309Z",
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.coforge.com/careers)"
+    },
+    {
+      "company": "Cogent Communications",
+      "careers_url": "https://www.cogentco.com/en/45-about-cogent/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "careers@cogentco.com",
+          "url": "mailto:careers@cogentco.com",
+          "location": null
+        },
+        {
+          "title": "Bilingual Global Account Manager (GAM) - Japanese & English",
+          "url": "https://www.cogentco.com/en/about-cogent/45-careers/410-bilingual-global-account-manager-gam-japanese-english",
+          "location": null
+        },
+        {
+          "title": "Customer Support Engineer - Washington, DC",
+          "url": "https://www.cogentco.com/en/about-cogent/45-careers/4630-customer-support-engineer-washington-dc",
+          "location": null
+        },
+        {
+          "title": "Customer Support Engineer - Herndon, VA",
+          "url": "https://www.cogentco.com/en/about-cogent/45-careers/4137-customer-support-engineer-herndon-va",
+          "location": null
+        },
+        {
+          "title": "Sales Vice President",
+          "url": "https://www.cogentco.com/en/about-cogent/45-careers/5120-sales-vice-president",
+          "location": null
+        },
+        {
+          "title": "...",
+          "url": "https://www.cogentco.com/en/about-cogent/45-careers?start=20",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T06:50:37.553Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Commerce Bancshares",
+      "careers_url": "https://www.commercebank.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 30,
+      "jobs": [
+        {
+          "title": "Company Logo",
+          "url": "https://careers.commercebank.com/us/en/",
+          "location": null
+        },
+        {
+          "title": "Our Hiring Process",
+          "url": "https://careers.commercebank.com/us/en/our-hiring-process",
+          "location": null
+        },
+        {
+          "title": "Early Career Paths",
+          "url": "https://careers.commercebank.com/us/en/early-career-paths",
+          "location": null
+        },
+        {
+          "title": "Personal Bankers",
+          "url": "https://careers.commercebank.com/us/en/personal-bankers",
+          "location": null
+        },
+        {
+          "title": "Military Job Search",
+          "url": "https://careers.commercebank.com/us/en/veterans",
+          "location": null
+        },
+        {
+          "title": "Team Member Stories",
+          "url": "https://careers.commercebank.com/us/en/teammember-stories",
+          "location": null
+        },
+        {
+          "title": "Our Culture",
+          "url": "https://careers.commercebank.com/us/en/our-culture",
+          "location": null
+        },
+        {
+          "title": "Inclusion at Commerce",
+          "url": "https://careers.commercebank.com/us/en/inclusion-at-commerce",
+          "location": null
+        },
+        {
+          "title": "Career Growth and Development",
+          "url": "https://careers.commercebank.com/us/en/growth-and-development",
+          "location": null
+        },
+        {
+          "title": "Our Benefits",
+          "url": "https://careers.commercebank.com/us/en/benefits",
+          "location": null
+        },
+        {
+          "title": "Join talent Community",
+          "url": "https://careers.commercebank.com/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "Events",
+          "url": "https://careers.commercebank.com/us/en/events",
+          "location": null
+        },
+        {
+          "title": "Search All Jobs",
+          "url": "https://careers.commercebank.com/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.commercebank.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Join Our Talent Community",
+          "url": "https://careers.commercebank.com/us/en/Join%20Our%20Talent%20Community",
+          "location": null
+        },
+        {
+          "title": "2026 Your Career Wrapped",
+          "url": "https://careers.commercebank.com/us/en/blogarticle/2026-your-career-wrapped",
+          "location": null
+        },
+        {
+          "title": "What we are most grateful for in our careers",
+          "url": "https://careers.commercebank.com/us/en/blogarticle/what-we-are-most-grateful-for-in-our-careers",
+          "location": null
+        },
+        {
+          "title": "No Tricks, Just Career Tips",
+          "url": "https://careers.commercebank.com/us/en/blogarticle/no-tricks-just-career-tips",
+          "location": null
+        },
+        {
+          "title": "Don't Fall Back, Fall Forward",
+          "url": "https://careers.commercebank.com/us/en/blogarticle/don-t-fall-back-fall-forward",
+          "location": null
+        },
+        {
+          "title": "Q&A with our Summer Interns",
+          "url": "https://careers.commercebank.com/us/en/blogarticle/qa-with-our-summer-interns",
+          "location": null
+        },
+        {
+          "title": "Mid Year Career Check In",
+          "url": "https://careers.commercebank.com/us/en/blogarticle/mid-year-career-check-in",
+          "location": null
+        },
+        {
+          "title": "The Power of Mentoring",
+          "url": "https://careers.commercebank.com/us/en/blogarticle/the-power-of-mentoring",
+          "location": null
+        },
+        {
+          "title": "Team members guide to taking time off well and coming back well",
+          "url": "https://careers.commercebank.com/us/en/blogarticle/team-members-guide-to-taking-time-off-well-and-coming-back-well",
+          "location": null
+        },
+        {
+          "title": "Spring into your next step",
+          "url": "https://careers.commercebank.com/us/en/blogarticle/spring-into-your-next-step",
+          "location": null
+        },
+        {
+          "title": "Telling Your Story",
+          "url": "https://careers.commercebank.com/us/en/blogarticle/telling-your-story",
+          "location": null
+        },
+        {
+          "title": "Making a career transition?",
+          "url": "https://careers.commercebank.com/us/en/blogarticle/making-a-career-transition",
+          "location": null
+        },
+        {
+          "title": "Bring Your Transferable Skills to Commerce Bank",
+          "url": "https://careers.commercebank.com/us/en/blogarticle/bring-your-transferable-skills-to-commerce-bank",
+          "location": null
+        },
+        {
+          "title": "Careers Home",
+          "url": "https://careers.commercebank.com/us/en/home",
+          "location": null
+        },
+        {
+          "title": "Equal Opportunity Employer",
+          "url": "https://careers.commercebank.com/us/en/eoe",
+          "location": null
+        },
+        {
+          "title": "facebook",
+          "url": "https://www.instagram.com/commercebankcareers/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T06:50:45.528Z",
+      "note": "30 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "CommonSpirit Health (Digital & IT)",
+      "careers_url": "https://www.commonspirit.careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 34,
+      "jobs": [
+        {
+          "title": "Talent Network",
+          "url": "https://careers-commonspirit.icims.com/connect",
+          "location": null
+        },
+        {
+          "title": "Team Members",
+          "url": "https://www.commonspirit.careers/employee",
+          "location": null
+        },
+        {
+          "title": "Saved Jobs",
+          "url": "https://www.commonspirit.careers/saved-jobs",
+          "location": null
+        },
+        {
+          "title": "View CHI Jobs",
+          "url": "https://www.commonspirit.careers/chi-jobs",
+          "location": null
+        },
+        {
+          "title": "View Dignity Health Jobs",
+          "url": "https://www.commonspirit.careers/dh-jobs",
+          "location": null
+        },
+        {
+          "title": "View Virginia Mason Franciscan Health Jobs",
+          "url": "https://www.commonspirit.careers/vmfh-jobs",
+          "location": null
+        },
+        {
+          "title": "Providers",
+          "url": "https://providers.commonspirit.careers/",
+          "location": null
+        },
+        {
+          "title": "Corporate",
+          "url": "https://www.commonspirit.careers/commonspirit-jobs",
+          "location": null
+        },
+        {
+          "title": "Home Health & Hospice",
+          "url": "https://www.commonspirit.careers/hhh-jobs",
+          "location": null
+        },
+        {
+          "title": "Imaging",
+          "url": "https://www.commonspirit.careers/ir-jobs",
+          "location": null
+        },
+        {
+          "title": "Information Technology",
+          "url": "https://www.commonspirit.careers/it-jobs",
+          "location": null
+        },
+        {
+          "title": "Lab Sciences",
+          "url": "https://www.commonspirit.careers/lab-jobs",
+          "location": null
+        },
+        {
+          "title": "Advanced Practice",
+          "url": "https://providers.commonspirit.careers/category/advanced-practice-jobs/35300/8699488/1",
+          "location": null
+        },
+        {
+          "title": "Cath Lab Nursing",
+          "url": "https://www.commonspirit.careers/category/cath-lab-nursing-jobs/35300/8231312/1",
+          "location": null
+        },
+        {
+          "title": "Emergency Nursing",
+          "url": "https://www.commonspirit.careers/category/emergency-nursing-jobs/35300/8231040/1",
+          "location": null
+        },
+        {
+          "title": "Home Health & Hospice",
+          "url": "https://www.commonspirit.careers/category/home-health-and-hospice-jobs/35300/8231344/1",
+          "location": null
+        },
+        {
+          "title": "ICU Nurse",
+          "url": "https://www.commonspirit.careers/category/icu-nurse-jobs/35300/8230912/1",
+          "location": null
+        },
+        {
+          "title": "Labor and Delivery Nursing",
+          "url": "https://www.commonspirit.careers/category/labor-and-delivery-nursing-jobs/35300/8230880/1",
+          "location": null
+        },
+        {
+          "title": "New Grad Nursing",
+          "url": "https://www.commonspirit.careers/category/new-grad-nursing-jobs/35300/8231424/1",
+          "location": null
+        },
+        {
+          "title": "Nursing Leadership",
+          "url": "https://www.commonspirit.careers/category/nursing-leadership-jobs/35300/8231280/1",
+          "location": null
+        },
+        {
+          "title": "Staff Nurse",
+          "url": "https://www.commonspirit.careers/category/staff-nurse-jobs/35300/8231200/1",
+          "location": null
+        },
+        {
+          "title": "Surgical Services Nursing",
+          "url": "https://www.commonspirit.careers/category/surgical-services-nursing-jobs/35300/8231296/1",
+          "location": null
+        },
+        {
+          "title": "Travel Nursing",
+          "url": "https://www.commonspirit.careers/category/travel-nursing-jobs/35300/8264112/1",
+          "location": null
+        },
+        {
+          "title": "All Nursing Opportunities",
+          "url": "https://www.commonspirit.careers/nursing-jobs",
+          "location": null
+        },
+        {
+          "title": "Pharmacy",
+          "url": "https://www.commonspirit.careers/pharmacy-jobs",
+          "location": null
+        },
+        {
+          "title": "Providers",
+          "url": "https://providers.commonspirit.careers/search-jobs",
+          "location": null
+        },
+        {
+          "title": "Therapy",
+          "url": "https://www.commonspirit.careers/ts-jobs",
+          "location": null
+        },
+        {
+          "title": "Cookie Policy",
+          "url": "https://www.commonspirit.careers/cookie-list",
+          "location": null
+        },
+        {
+          "title": "Privacy Policy",
+          "url": "https://www.commonspirit.careers/legal-and-privacy-notices",
+          "location": null
+        },
+        {
+          "title": "Facebook",
+          "url": "https://www.facebook.com/CommonSpiritHealthCareers",
+          "location": null
+        },
+        {
+          "title": "Instagram",
+          "url": "https://www.instagram.com/CSH_careers/",
+          "location": null
+        },
+        {
+          "title": "Our Opportunities",
+          "url": "https://www.commonspirit.careers/search-jobs",
+          "location": null
+        },
+        {
+          "title": "Talent Network",
+          "url": "https://careers-commonspirit.icims.com/connect?_gl=1*1pq1h6v*_gcl_au*MjEwNDI2MDY2Ni4xNzU4ODMxMDk5",
+          "location": null
+        },
+        {
+          "title": "Instagram",
+          "url": "https://www.instagram.com/CSH_careers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T06:51:01.683Z",
+      "note": "34 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "CompuCom",
+      "careers_url": "https://www.compucom.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T06:51:16.163Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Con Edison",
+      "careers_url": "https://www.coned.com/en/about-us/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T06:51:23.996Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "The Container Store",
+      "careers_url": "https://www.containerstore.com/careers/index.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T06:51:31.131Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "CoolSoft LLC",
+      "careers_url": "https://www.coolsofttech.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T06:51:37.060Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "CooperCompanies",
+      "careers_url": "https://www.coopercos.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T06:51:48.830Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Coretek Services",
+      "careers_url": "https://www.coretek.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "View Current Openings",
+          "url": "https://coretek.com/career-portal?hsLang=en",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T06:51:53.916Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "CoreWeave",
+      "careers_url": "https://www.coreweave.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Notice on recruitment fraud →",
+          "url": "https://www.coreweave.com/careers/notice-on-recruitment-fraud",
+          "location": null
+        },
+        {
+          "title": "Openings in Europe →",
+          "url": "https://www.coreweave.com/careers/eu",
+          "location": null
+        },
+        {
+          "title": "Openings in Canada →",
+          "url": "https://www.coreweave.com/careers/ca",
+          "location": null
+        },
+        {
+          "title": "Openings in APAC →",
+          "url": "https://www.coreweave.com/careers/apac",
+          "location": null
+        },
+        {
+          "title": "Careers - Weights & Biases",
+          "url": "https://www.coreweave.com/careers/weights-biases",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T06:52:00.852Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Cornerstone OnDemand",
+      "careers_url": "https://www.cornerstoneondemand.com/company/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Search for open positions at Cornerstone.",
+          "url": "https://cornerstone.csod.com/ux/ats/careersite/2/home?c=cornerstone",
+          "location": null
+        },
+        {
+          "title": "careers@csod.com",
+          "url": "mailto:careers@csod.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T06:52:08.048Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Coveo",
+      "careers_url": "https://www.coveo.com/en/company/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T06:52:15.063Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Covestro AG",
+      "careers_url": "https://www.covestro.com/en/career",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 11,
+      "jobs": [
+        {
+          "title": "Open positions (opens in a new tab)",
+          "url": "https://covestro.wd3.myworkdayjobs.com/cov_external",
+          "location": null
+        },
+        {
+          "title": "Students",
+          "url": "https://www.covestro.com/en/career/students",
+          "location": null
+        },
+        {
+          "title": "Graduates",
+          "url": "https://www.covestro.com/en/career/graduates",
+          "location": null
+        },
+        {
+          "title": "Pro­fes­sion­als",
+          "url": "https://www.covestro.com/en/career/professionals",
+          "location": null
+        },
+        {
+          "title": "Corporate Functions",
+          "url": "https://www.covestro.com/en/career/professionals/corporate-functions",
+          "location": null
+        },
+        {
+          "title": "Engineers",
+          "url": "https://www.covestro.com/en/career/professionals/engineers",
+          "location": null
+        },
+        {
+          "title": "Scientists",
+          "url": "https://www.covestro.com/en/career/professionals/scientists",
+          "location": null
+        },
+        {
+          "title": "How we work",
+          "url": "https://www.covestro.com/en/career/life-at-covestro/how-we-work",
+          "location": null
+        },
+        {
+          "title": "Diversity, Equity, Inclusion",
+          "url": "https://www.covestro.com/en/career/life-at-covestro/diversity-equity-inclusion",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.covestro.com/en/career/life-at-covestro/benefits",
+          "location": null
+        },
+        {
+          "title": "How to applyWant a more colorful career? Discover how to successfully apply.How to apply",
+          "url": "https://www.covestro.com/en/career/join-us/how-to-apply",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T06:52:26.643Z",
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "CPKC",
+      "careers_url": "https://www.cpkcr.com/en-ca/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T06:52:33.974Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Crescens Inc.",
+      "careers_url": "https://www.crescensinc.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T06:52:40.768Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "CrowdStrike Holdings",
+      "careers_url": "https://www.crowdstrike.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "View job postings",
+          "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers",
+          "location": null
+        },
+        {
+          "title": "Join our talent community",
+          "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/page/56040874354a1000d20c322b45450000",
+          "location": null
+        },
+        {
+          "title": "View openings",
+          "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers?Job_Family=1408861ee6e2017e954d08f7b000f40b&Job_Family=1408861ee6e20177a63efbf6b000ec0b",
+          "location": null
+        },
+        {
+          "title": "View openings",
+          "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers?Job_Family=cb19f044639b1001f6a02595bc920000&Job_Family=1408861ee6e201641be2c2f6b000c00b&Job_Family=1408861ee6e201b287b816f7b000020c&Job_Family=1408861ee6e20197f95adbf6b000d20b",
+          "location": null
+        },
+        {
+          "title": "View openings",
+          "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers?Job_Family=1408861ee6e201d67af3e0f6b000d60b",
+          "location": null
+        },
+        {
+          "title": "View openings",
+          "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers?Job_Family=1408861ee6e201dd8f7601f7b000f00b&Job_Family=1408861ee6e201739a99bbf6b000bc0b&Job_Family=1408861ee6e201df327f0ff7b000fa0b",
+          "location": null
+        },
+        {
+          "title": "View openings",
+          "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers?Job_Family=1408861ee6e201d8b5decef6b000ca0b&Job_Family=1408861ee6e20164b2b5d4f6b000ce0b&Job_Family=1408861ee6e201ed65abf4f6b000e60b&Job_Family=1408861ee6e201e6d8ddc8f6b000c60b&Job_Family=1408861ee6e201d4db6ea7f6b000ae0b",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T06:52:47.679Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "CSI (Consultant Specialists Inc.)",
+      "careers_url": "https://www.csitech.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T06:52:54.851Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Customers Bancorp",
+      "careers_url": "https://www.customersbank.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "See openings",
+          "url": "https://customersbank.wd1.myworkdayjobs.com/customersbankcareers",
+          "location": null
+        },
+        {
+          "title": "Privacy Notice for California Residents – Job Applicants",
+          "url": "https://www.customersbank.com/disclosures/customers-bank-privacy-notice-for-california-residents-job-applicants/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T06:53:01.970Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "CyberCoders (Everforth/ASGN)",
+      "careers_url": "https://www.cybercoders.com/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "Hiring Tips",
+          "url": "https://www.cybercoders.com/careeradvice/hiring-tips",
+          "location": null
+        },
+        {
+          "title": "Career Advice",
+          "url": "https://www.cybercoders.com/careeradvice",
+          "location": null
+        },
+        {
+          "title": "Job Search Tips",
+          "url": "https://www.cybercoders.com/careeradvice/advice-article",
+          "location": null
+        },
+        {
+          "title": "Resume Writing",
+          "url": "https://www.cybercoders.com/careeradvice/resume-tips",
+          "location": null
+        },
+        {
+          "title": "Interview Preparation",
+          "url": "https://www.cybercoders.com/careeradvice/job-interview-help",
+          "location": null
+        },
+        {
+          "title": "Professional Development",
+          "url": "https://www.cybercoders.com/careeradvice/career-advice",
+          "location": null
+        },
+        {
+          "title": "Industry Insights",
+          "url": "https://www.cybercoders.com/careeradvice/insights",
+          "location": null
+        },
+        {
+          "title": "Job Directory",
+          "url": "https://www.cybercoders.com/browse-jobs",
+          "location": null
+        },
+        {
+          "title": "Career Advice",
+          "url": "https://www.cybercoders.com/careeradvice/",
+          "location": null
+        },
+        {
+          "title": "Click here",
+          "url": "https://cybercoders.com/careeradvice/job-interview-help/getting-started-with-virtual-recruiter-teri",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T06:53:08.905Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Cyient Inc.",
+      "careers_url": "https://www.cyient.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "See our open positions",
+          "url": "https://careers.cyient.com/cyient/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T06:53:17.803Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Databricks",
+      "careers_url": "https://www.databricks.com/company/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Open Jobs",
+          "url": "https://www.databricks.com/company/careers/open-positions",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T06:53:24.829Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "DataRobot",
+      "careers_url": "https://www.datarobot.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Open Positions",
+          "url": "https://www.datarobot.com/careers/open-positions/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T06:53:35.287Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "DAZN",
+      "careers_url": "https://www.dazn.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T06:53:42.155Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "DB Schenker",
+      "careers_url": "https://www.dbschenker.com/na-en/careers/jobs-portal",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "Job search See jobs openings and apply Click to visit page",
+          "url": "https://www.dsv.com/en/careers/job-openings",
+          "location": null
+        },
+        {
+          "title": "Meet our people Get to know the people shaping DSV worldwide Click to visit page",
+          "url": "https://www.dsv.com/en/careers/meet-our-people",
+          "location": null
+        },
+        {
+          "title": "Why join DSV See what makes DSV a rewarding place to grow your career Click to visit page",
+          "url": "https://www.dsv.com/en/careers/why-dsv",
+          "location": null
+        },
+        {
+          "title": "Recruitment FAQs Applying & Hiring at DSV Click to visit page",
+          "url": "https://www.dsv.com/en/careers/recruitment-faqs",
+          "location": null
+        },
+        {
+          "title": "Corporate functions Careers in Finance, IT, HR, Legal, Quality, Sales, Marketing and Communications. Click to visit page",
+          "url": "https://www.dsv.com/en/careers/corporate-functions",
+          "location": null
+        },
+        {
+          "title": "Logistics professionals Careers in transport, logistics and supply chain management. Click to visit page",
+          "url": "https://www.dsv.com/en/careers/logistics-professionals",
+          "location": null
+        },
+        {
+          "title": "Frontline Click to visit page",
+          "url": "https://www.dsv.com/en/careers/frontline",
+          "location": null
+        },
+        {
+          "title": "Early careers Click to visit page",
+          "url": "https://www.dsv.com/en/careers/early-careers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T06:53:49.236Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}
