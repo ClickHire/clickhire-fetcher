@@ -1,0 +1,1013 @@
+{
+  "summary": {
+    "run_id": "50297780672",
+    "run_at": "2026-12-18T12:48:37.692Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 22,
+    "needs_review": 3,
+    "failed": 0,
+    "raw_found": 141,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1606
+  },
+  "results": [
+    {
+      "company": "Deel",
+      "careers_url": "https://www.deel.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Job Description Templates",
+          "url": "https://www.deel.com/job-description-templates/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T12:44:53.322Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Devon Energy",
+      "careers_url": "https://www.devonenergy.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "Our Work Life",
+          "url": "https://www.devonenergy.com/careers/our-work-life",
+          "location": null
+        },
+        {
+          "title": "Compensation & Benefits",
+          "url": "https://www.devonenergy.com/careers/compensation-benefits",
+          "location": null
+        },
+        {
+          "title": "Internships",
+          "url": "https://www.devonenergy.com/careers/interns-graduates",
+          "location": null
+        },
+        {
+          "title": "Military Recruiting",
+          "url": "https://www.devonenergy.com/careers/military-recruiting",
+          "location": null
+        },
+        {
+          "title": "U.S. Alumni",
+          "url": "https://www.devonenergy.com/careers/alumni-u-s",
+          "location": null
+        },
+        {
+          "title": "Job Search",
+          "url": "https://careers.devonenergy.com/",
+          "location": null
+        },
+        {
+          "title": "Sign Up Now",
+          "url": "https://wd5.myworkdaysite.com/en-US/recruiting/devonenergy/Careers/introduceYourself",
+          "location": null
+        },
+        {
+          "title": "please review our guidelines",
+          "url": "https://www.devonenergy.com/fraudulent-job-offers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T12:45:00.226Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "DeVry",
+      "careers_url": "https://www.devry.edu/about/careers-at-devry.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Alumni & Family Savings",
+          "url": "https://www.devry.edu/career-resources/alumni-network.html",
+          "location": null
+        },
+        {
+          "title": "Career Services",
+          "url": "https://www.devry.edu/career-resources/career-services.html",
+          "location": null
+        },
+        {
+          "title": "Career Resources",
+          "url": "https://www.devry.edu/career-resources.html",
+          "location": null
+        },
+        {
+          "title": "Career-centered Education",
+          "url": "https://www.devry.edu/career-focused-education.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T12:45:07.472Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "DGX — Dependable Global Express",
+      "careers_url": "https://www.dgxglobal.com/careers.aspx",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "resumes@dhx.com",
+          "url": "mailto:resumes@dhx.com?subject=Career%20Opportunities",
+          "location": null
+        },
+        {
+          "title": "CUSTOMER SERVICE REPRESENTATIVE",
+          "url": "https://www.dgxglobal.com/job-details.aspx?JobID=3313",
+          "location": null
+        },
+        {
+          "title": "PROJECT CARGO COORDINATOR",
+          "url": "https://www.dgxglobal.com/job-details.aspx?JobID=3312",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T12:45:14.472Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "DigitalOcean",
+      "careers_url": "https://www.digitalocean.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T12:45:22.395Z",
+      "note": "bot-guard: block wording found on page"
+    },
+    {
+      "company": "DLocal (US)",
+      "careers_url": "https://www.dlocal.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 33,
+      "jobs": [
+        {
+          "title": "Mid-Market Account ManagerShanghai, China / Shenzhen, ChinaFull-timeHybrid",
+          "url": "https://app.nodi.global/jobs/public/b7ed79b6-479f-4be0-9f87-7187c0057e9e",
+          "location": null
+        },
+        {
+          "title": "Account Manager - GrowthBuenos Aires, Montevideo, Sao PauloFull-timeHybrid",
+          "url": "https://app.nodi.global/jobs/public/7cfd427a-fc2c-4cb4-a020-083f0b92bd45",
+          "location": null
+        },
+        {
+          "title": "Head of PartnershipsMadridFull-timeHybrid",
+          "url": "https://app.nodi.global/jobs/public/1407a6d1-ab36-414c-a88b-56bcc9750b7d",
+          "location": null
+        },
+        {
+          "title": "Staff AI EngineerFull-timeRemote",
+          "url": "https://app.nodi.global/jobs/public/67860734-f696-457d-a136-077b26e72b69",
+          "location": null
+        },
+        {
+          "title": "Staff Engineer, AI GovernanceMontevideo · Buenos Aires · São Paulo · Barcelona · Madrid · BucharestFull-timeHybrid",
+          "url": "https://app.nodi.global/jobs/public/ba9cafb2-65a4-41a6-8832-a7d8cbda641b",
+          "location": null
+        },
+        {
+          "title": "Staff Engineer, AI R&DMontevideo, Buenos Aires, São Paulo, Barcelona, Madrid, BucharestFull-timeRemote",
+          "url": "https://app.nodi.global/jobs/public/6f66e6f6-0cc4-42a4-a49d-b493cdeb6f23",
+          "location": null
+        },
+        {
+          "title": "Staff AI Engineer - AI LabsMadrid, Barcelona, Buenos Aires, Sao Paulo, MontevideoFull-timeHybrid",
+          "url": "https://app.nodi.global/jobs/public/d0a72f60-e9f6-42d1-8b55-fc20b5002257",
+          "location": null
+        },
+        {
+          "title": "Business Continuity AssociateBuenos Aires, Argentina / Montevideo, UruguayFull-timeHybrid",
+          "url": "https://app.nodi.global/jobs/public/6af2963b-3d30-482a-8835-1632088f6b1a",
+          "location": null
+        },
+        {
+          "title": "Business Optimization SpecialistBuenos Aires, Argentina / São Paulo, BrazilFull-timeHybrid",
+          "url": "https://app.nodi.global/jobs/public/5a810861-afc0-42bf-9fd3-44aeb70b884e",
+          "location": null
+        },
+        {
+          "title": "Head of Sales ChinaShanghai, China / Shenzhen, ChinaFull-timeRemote",
+          "url": "https://app.nodi.global/jobs/public/ca350ebd-853b-4323-96ac-9765d964819c",
+          "location": null
+        },
+        {
+          "title": "Senior Account Manager - USSan FranciscoFull-timeHybrid",
+          "url": "https://app.nodi.global/jobs/public/a8bba5b5-469b-41a7-a332-f669dcf789be",
+          "location": null
+        },
+        {
+          "title": "Account Manager - APACSingaporeFull-timeHybrid",
+          "url": "https://app.nodi.global/jobs/public/9aecf63f-ae91-448b-949b-dac7a3f3898f",
+          "location": null
+        },
+        {
+          "title": "Account Manager ChinaShanghaiFull-timeHybrid",
+          "url": "https://app.nodi.global/jobs/public/9104dd2b-fb5e-4a85-bf7a-7d5d7fd52b5f",
+          "location": null
+        },
+        {
+          "title": "Business Development Manager - ChinaShanghai, China / Shenzhen, ChinaFull-timeHybrid",
+          "url": "https://app.nodi.global/jobs/public/b7b780e2-5109-4cd4-9372-edf43a965666",
+          "location": null
+        },
+        {
+          "title": "Payment Optimization - APM LeadMontevideo, Buenos Aires, São PauloFull-timeHybrid",
+          "url": "https://app.nodi.global/jobs/public/af4a17f0-ea05-4a26-8e0a-ffebfe654d01",
+          "location": null
+        },
+        {
+          "title": "Technical Account ManagerBuenos Aires, Montevideo, Sao PauloFull-timeHybrid",
+          "url": "https://app.nodi.global/jobs/public/2c067fdd-a1fe-4ab9-beb9-05a46c65ed88",
+          "location": null
+        },
+        {
+          "title": "Account Management DirectorShanghaiFull-timeHybrid",
+          "url": "https://app.nodi.global/jobs/public/637569df-91d9-415d-b287-d1f0ef221f0d",
+          "location": null
+        },
+        {
+          "title": "Compliance Officer BrazilSao Paulo (Hybrid)Full-timeHybrid",
+          "url": "https://app.nodi.global/jobs/public/d0d2c132-38e2-4f38-a594-36fbf01c87fe",
+          "location": null
+        },
+        {
+          "title": "Compliance Specialist & MLRO – IndonesiaIndonesiaFull-timeHybrid",
+          "url": "https://app.nodi.global/jobs/public/31fefd09-0c4c-4278-b436-8a954c9dd8cf",
+          "location": null
+        },
+        {
+          "title": "Compliance Officer / MLRO- SenegalDakarFull-timeRemote",
+          "url": "https://app.nodi.global/jobs/public/a6723c9e-d0fb-4f2c-bbbb-1dbf9a5dd753",
+          "location": null
+        },
+        {
+          "title": "Compliance Officer / MLRO - CameroonYaoundéFull-timeHybrid",
+          "url": "https://app.nodi.global/jobs/public/66c6332f-960f-468b-8d4c-6f392e405e8d",
+          "location": null
+        },
+        {
+          "title": "Customer Success Manager BrazilSão Paulo, BrazilFull-timeHybrid",
+          "url": "https://app.nodi.global/jobs/public/02a1b58d-4f32-40b4-8303-27a93db43792",
+          "location": null
+        },
+        {
+          "title": "Customer Success Manager LatamMontevideo, Sao Paulo, Ciudad de MexicoFull-timeHybrid",
+          "url": "https://app.nodi.global/jobs/public/34e9a027-cad3-4d39-af70-13f286af39e1",
+          "location": null
+        },
+        {
+          "title": "Senior Delivery SolutionsSão Paulo, BrazilFull-timeHybrid",
+          "url": "https://app.nodi.global/jobs/public/30b1def7-68a8-4775-be8d-67a2771dd8d4",
+          "location": null
+        },
+        {
+          "title": "Fraud Prevention Team LeadMontevideo, Buenos Aires, São PauloFull-timeHybrid",
+          "url": "https://app.nodi.global/jobs/public/926ca482-b8a3-4863-a294-d6625bd6da70",
+          "location": null
+        },
+        {
+          "title": "Traffic Monitoring AssociateBuenos Aires, ArgentinaFull-timeHybrid",
+          "url": "https://app.nodi.global/jobs/public/03e69858-a055-44b1-ac8b-1d1fa061978f",
+          "location": null
+        },
+        {
+          "title": "VP Internal AuditBuenos Aires, Argentina / Madrid, Spain / Montevideo, Uruguay / São Paulo, BrazilFull-timeHybrid",
+          "url": "https://app.nodi.global/jobs/public/12ef3fbe-8ff0-4a8a-8ffa-dda1023ff344",
+          "location": null
+        },
+        {
+          "title": "Internal Audit Specialist - BrazilSao PauloFull-timeHybrid",
+          "url": "https://app.nodi.global/jobs/public/2499d27f-cebe-41c0-8479-152218a909df",
+          "location": null
+        },
+        {
+          "title": "Internal Audit ManagerMontevideo, Buenos Aires, São PauloFull-timeHybrid",
+          "url": "https://app.nodi.global/jobs/public/91761b70-ca99-43f5-921b-31c71786e17f",
+          "location": null
+        },
+        {
+          "title": "Senior WAF EngineerFull-timeRemote",
+          "url": "https://app.nodi.global/jobs/public/cbbf1c44-9df3-4a4e-9222-36776fc2c08a",
+          "location": null
+        },
+        {
+          "title": "Staff DevOps EngineerMadrid, Barcelona, Buenos Aires, Sao Paulo, MontevideoFull-timeHybrid",
+          "url": "https://app.nodi.global/jobs/public/edefb513-b7d7-4bf8-a5c9-723e5651413b",
+          "location": null
+        },
+        {
+          "title": "Platform ArchitectMadrid / BarcelonaFull-timeHybrid",
+          "url": "https://app.nodi.global/jobs/public/427d49e4-e597-4e65-af68-68b2da9a658d",
+          "location": null
+        },
+        {
+          "title": "Software Engineering Technical Referent - RUSTBarcelonaFull-timeHybrid",
+          "url": "https://app.nodi.global/jobs/public/519789e4-6d5c-4e10-a391-979cb4e658d2",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T12:45:28.465Z",
+      "note": "33 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Dodge & Cox",
+      "careers_url": "https://www.dodgeandcox.com/individual-investor/us/en/careers/overview/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Overview",
+          "url": "https://www.dodgeandcox.com/individual-investor/us/en/careers/overview.html",
+          "location": null
+        },
+        {
+          "title": "Early Career Programs",
+          "url": "https://www.dodgeandcox.com/individual-investor/us/en/careers/early-career-programs.html",
+          "location": null
+        },
+        {
+          "title": "Job Search",
+          "url": "https://dodgeandcox.wd5.myworkdayjobs.com/Dodgecox",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T12:45:54.746Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Dremio",
+      "careers_url": "https://www.dremio.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Open Roles",
+          "url": "https://www.dremio.com/careers/job-postings/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T12:46:02.318Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Dr. Praeger's",
+      "careers_url": "https://www.drpraegers.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T12:46:09.907Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Document Storage Systems, Inc. (DSS)",
+      "careers_url": "https://www.dssinc.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Apply Now",
+          "url": "https://www.paycomonline.net/v4/ats/web.php/portal/88036A1F069F6AE81CCBAD254C2591DE/jobs/614050",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T12:46:16.798Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "DSV",
+      "careers_url": "https://www.dsv.com/en/careers/job-search",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 28,
+      "jobs": [
+        {
+          "title": "Job search See jobs openings and apply Click to visit page",
+          "url": "https://www.dsv.com/en/careers/job-openings",
+          "location": null
+        },
+        {
+          "title": "Meet our people Get to know the people shaping DSV worldwide Click to visit page",
+          "url": "https://www.dsv.com/en/careers/meet-our-people",
+          "location": null
+        },
+        {
+          "title": "Why join DSV See what makes DSV a rewarding place to grow your career Click to visit page",
+          "url": "https://www.dsv.com/en/careers/why-dsv",
+          "location": null
+        },
+        {
+          "title": "Recruitment FAQs Applying & Hiring at DSV Click to visit page",
+          "url": "https://www.dsv.com/en/careers/recruitment-faqs",
+          "location": null
+        },
+        {
+          "title": "Corporate functions Careers in Finance, IT, HR, Legal, Quality, Sales, Marketing and Communications. Click to visit page",
+          "url": "https://www.dsv.com/en/careers/corporate-functions",
+          "location": null
+        },
+        {
+          "title": "Logistics professionals Careers in transport, logistics and supply chain management. Click to visit page",
+          "url": "https://www.dsv.com/en/careers/logistics-professionals",
+          "location": null
+        },
+        {
+          "title": "Frontline Click to visit page",
+          "url": "https://www.dsv.com/en/careers/frontline",
+          "location": null
+        },
+        {
+          "title": "Early careers Click to visit page",
+          "url": "https://www.dsv.com/en/careers/early-careers",
+          "location": null
+        },
+        {
+          "title": "Read more Read more",
+          "url": "https://www.dsv.com/en/careers/job-search/joboffer/v2/asystent-asystentka-ds-operacji-finansowych-warsaw-106070-en_GB",
+          "location": null
+        },
+        {
+          "title": "Read more Read more",
+          "url": "https://www.dsv.com/en/careers/job-search/joboffer/v2/finance-project-controller-strengthening-hedehusene-135790-en_GB",
+          "location": null
+        },
+        {
+          "title": "Read more Read more",
+          "url": "https://www.dsv.com/en/careers/job-search/joboffer/v2/pricing-analyst-senec-136007-en_GB",
+          "location": null
+        },
+        {
+          "title": "Read more Read more",
+          "url": "https://www.dsv.com/en/careers/job-search/joboffer/v2/senior-product-manager-operation-bangkok-134041-en_GB",
+          "location": null
+        },
+        {
+          "title": "Read more Read more",
+          "url": "https://www.dsv.com/en/careers/job-search/joboffer/v2/2nd-shift-team-lead-whitestown-135941-en_US",
+          "location": null
+        },
+        {
+          "title": "Read more Read more",
+          "url": "https://www.dsv.com/en/careers/job-search/joboffer/v2/regional-key-account-manager-itasca-135959-en_US",
+          "location": null
+        },
+        {
+          "title": "Read more Read more",
+          "url": "https://www.dsv.com/en/careers/job-search/joboffer/v2/material-handler-inventory-walton-136094-en_US",
+          "location": null
+        },
+        {
+          "title": "Read more Read more",
+          "url": "https://www.dsv.com/en/careers/job-search/joboffer/v2/supervisor-operations-walton-136097-en_US",
+          "location": null
+        },
+        {
+          "title": "Read more Read more",
+          "url": "https://www.dsv.com/en/careers/job-search/joboffer/v2/freight-forwarder-ocean-import-laredo-air-laredo-136118-en_US",
+          "location": null
+        },
+        {
+          "title": "Read more Read more",
+          "url": "https://www.dsv.com/en/careers/job-search/joboffer/v2/warehouse-operator-clerk-walton-136095-en_US",
+          "location": null
+        },
+        {
+          "title": "Read more Read more",
+          "url": "https://www.dsv.com/en/careers/job-search/joboffer/v2/solutions-design-engineer-shanghai-135343-en_GB",
+          "location": null
+        },
+        {
+          "title": "Read more Read more",
+          "url": "https://www.dsv.com/en/careers/job-search/joboffer/v2/control-tower-assistant-nanjing-135873-en_GB",
+          "location": null
+        },
+        {
+          "title": "Read more Read more",
+          "url": "https://www.dsv.com/en/careers/job-search/joboffer/v2/dsv-haulage-sker-en-ce-nattchauffr-till-malm-malmo-136022-en_GB",
+          "location": null
+        },
+        {
+          "title": "Read more Read more",
+          "url": "https://www.dsv.com/en/careers/job-search/joboffer/v2/dsv-sker-skadereglerare-till-jnkping-jonkoping-135725-en_GB",
+          "location": null
+        },
+        {
+          "title": "Read more Read more",
+          "url": "https://www.dsv.com/en/careers/job-search/joboffer/v2/business-support-assistant-export-m-f-d-bucuresti-135896-en_GB",
+          "location": null
+        },
+        {
+          "title": "Read more Read more",
+          "url": "https://www.dsv.com/en/careers/job-search/joboffer/v2/customer-service-agent-salt-lake-city-135862-en_US",
+          "location": null
+        },
+        {
+          "title": "Read more Read more",
+          "url": "https://www.dsv.com/en/careers/job-search/joboffer/v2/forklift-driver-goodyear-134707-en_US",
+          "location": null
+        },
+        {
+          "title": "Read more Read more",
+          "url": "https://www.dsv.com/en/careers/job-search/joboffer/v2/health-safety-assistant-northlake-134720-en_US",
+          "location": null
+        },
+        {
+          "title": "Read more Read more",
+          "url": "https://www.dsv.com/en/careers/job-search/joboffer/v2/team-lead-inventory-hainesport-136056-en_US",
+          "location": null
+        },
+        {
+          "title": "Read more Read more",
+          "url": "https://www.dsv.com/en/careers/job-search/joboffer/v2/team-lead-5pm-5-30am-wed-sat-goodyear-135944-en_US",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T12:46:23.729Z",
+      "note": "28 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Direct Travel",
+      "careers_url": "https://www.dt.com/about-us/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T12:46:31.193Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Duke Energy (Information Technology)",
+      "careers_url": "https://www.duke-energy.com/our-company/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "Search for Jobs",
+          "url": "https://dukeenergy.wd1.myworkdayjobs.com/search",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.duke-energy.com/our-company/careers/benefits",
+          "location": null
+        },
+        {
+          "title": "Employment Tests",
+          "url": "https://www.duke-energy.com/our-company/careers/employment-tests",
+          "location": null
+        },
+        {
+          "title": "Accommodations",
+          "url": "https://www.duke-energy.com/our-company/careers/accommodations",
+          "location": null
+        },
+        {
+          "title": "Lineworker",
+          "url": "https://www.duke-energy.com/our-company/careers/line-workers",
+          "location": null
+        },
+        {
+          "title": "Customer Care",
+          "url": "https://www.duke-energy.com/our-company/careers/customer-service",
+          "location": null
+        },
+        {
+          "title": "Military and Veterans",
+          "url": "https://www.duke-energy.com/our-company/careers/military-programs",
+          "location": null
+        },
+        {
+          "title": "set up job alerts here",
+          "url": "https://www.duke-energy.com/-/media/pdfs/our-company/careers/setting-up-job-alerts.pdf?la=en&rev=6962070124bd4580b5b0857fe0664750",
+          "location": null
+        },
+        {
+          "title": "a step-by-step application guide",
+          "url": "https://www.duke-energy.com/-/media/pdfs/our-company/202704-ext-job-postiing-application-job-aid.pdf?la=en&rev=f4dd36397ad64a67b6f2f2199c5d6a7c",
+          "location": null
+        },
+        {
+          "title": "Federal Infrastructure Funding‌",
+          "url": "https://www.duke-energy.com/partner-with-us/infrastructure-investment-jobs-act",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T12:46:38.121Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "E2open",
+      "careers_url": "https://www.e2open.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T12:46:45.529Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Electronic Arts (EA Technology)",
+      "careers_url": "https://www.ea.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T12:46:52.979Z",
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.ea.com/careers)"
+    },
+    {
+      "company": "Earl May",
+      "careers_url": "https://www.earlmay.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T12:46:54.046Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "EarthLink",
+      "careers_url": "https://www.earthlink.net/about-us/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Explore Our Openings",
+          "url": "https://www.earthlink.net/about-us/careers/job-listings/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T12:47:05.073Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Eastman",
+      "careers_url": "https://www.eastman.com/Careers.aspx",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Why Eastman",
+          "url": "https://www.eastman.com/en/careers/why-eastman",
+          "location": null
+        },
+        {
+          "title": "Career choices",
+          "url": "https://www.eastman.com/en/careers/career-choices",
+          "location": null
+        },
+        {
+          "title": "Featured locations",
+          "url": "https://www.eastman.com/en/careers/featured-locations",
+          "location": null
+        },
+        {
+          "title": "College programs",
+          "url": "https://www.eastman.com/en/careers/college-programs",
+          "location": null
+        },
+        {
+          "title": "Find jobs",
+          "url": "https://jobs.eastman.com/search/?createNewAlert=false&q=&locationsearch=",
+          "location": null
+        },
+        {
+          "title": "Join our talent community",
+          "url": "https://jobs.eastman.com/talentcommunity/subscribe/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T12:47:30.136Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "East West Bancorp",
+      "careers_url": "https://www.eastwestbank.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Search Jobs - Connecting You With Opportunity",
+          "url": "https://careers-eastwestbank.icims.com/jobs/intro",
+          "location": null
+        },
+        {
+          "title": "Who We Are",
+          "url": "https://www.eastwestbank.com/en/careers/our-company",
+          "location": null
+        },
+        {
+          "title": "Career Opportunities",
+          "url": "https://www.eastwestbank.com/en/careers/opportunities",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T12:47:37.068Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "eBay Inc.",
+      "careers_url": "https://www.ebayinc.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T12:47:47.823Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "ECU Worldwide",
+      "careers_url": "https://www.ecuworldwide.com/career",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T12:47:52.901Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Southern California Edison",
+      "careers_url": "https://www.edisoncareers.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 30,
+      "jobs": [
+        {
+          "title": "X opens in new tab",
+          "url": "https://x.com/sce_careers",
+          "location": null
+        },
+        {
+          "title": "About SCE",
+          "url": "https://www.edisoncareers.com/about-sce/",
+          "location": null
+        },
+        {
+          "title": "About Edison International",
+          "url": "https://www.edisoncareers.com/edison-international-careers/",
+          "location": null
+        },
+        {
+          "title": "Abilities",
+          "url": "https://www.edisoncareers.com/abilities/",
+          "location": null
+        },
+        {
+          "title": "Innovative Women",
+          "url": "https://www.edisoncareers.com/innovative-women-2/",
+          "location": null
+        },
+        {
+          "title": "Military/Veterans",
+          "url": "https://www.edisoncareers.com/veterans/",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.edisoncareers.com/benefits/",
+          "location": null
+        },
+        {
+          "title": "Hiring Process",
+          "url": "https://www.edisoncareers.com/hiring-process/",
+          "location": null
+        },
+        {
+          "title": "Pre-Employment Testing",
+          "url": "https://www.edisoncareers.com/sce-pre-employment-study-guides/",
+          "location": null
+        },
+        {
+          "title": "Learning At SCE",
+          "url": "https://www.edisoncareers.com/learning-at-edison/",
+          "location": null
+        },
+        {
+          "title": "Power of Our Stories",
+          "url": "https://www.edisoncareers.com/power-of-our-stories/",
+          "location": null
+        },
+        {
+          "title": "Data Scientist",
+          "url": "https://www.edisoncareers.com/data-scientist/",
+          "location": null
+        },
+        {
+          "title": "Skilled Trades",
+          "url": "https://www.edisoncareers.com/skilled-trades-2/",
+          "location": null
+        },
+        {
+          "title": "Continuous Improvement",
+          "url": "https://www.edisoncareers.com/continuous-improvement/",
+          "location": null
+        },
+        {
+          "title": "Information Technology",
+          "url": "https://www.edisoncareers.com/information-technology/",
+          "location": null
+        },
+        {
+          "title": "Environmental Policy",
+          "url": "https://www.edisoncareers.com/environmental-policy/",
+          "location": null
+        },
+        {
+          "title": "Engineering",
+          "url": "https://www.edisoncareers.com/engineering-2/",
+          "location": null
+        },
+        {
+          "title": "Planning",
+          "url": "https://www.edisoncareers.com/planning/",
+          "location": null
+        },
+        {
+          "title": "Strategy",
+          "url": "https://www.edisoncareers.com/strategy/",
+          "location": null
+        },
+        {
+          "title": "Finance/Mergers Acquisitions",
+          "url": "https://www.edisoncareers.com/finance-mergers-acquisitions/",
+          "location": null
+        },
+        {
+          "title": "Audit",
+          "url": "https://www.edisoncareers.com/eix-audit/",
+          "location": null
+        },
+        {
+          "title": "Interns/Recent Graduates",
+          "url": "https://www.edisoncareers.com/early-career/",
+          "location": null
+        },
+        {
+          "title": "MBA Leadership Program",
+          "url": "https://www.edisoncareers.com/mba-leadership/",
+          "location": null
+        },
+        {
+          "title": "Southern California Edison Jobs",
+          "url": "https://www.edisoncareers.com/job-search-results/?brand=Southern%20California%20Edison",
+          "location": null
+        },
+        {
+          "title": "Edison International Jobs",
+          "url": "https://www.edisoncareers.com/job-search-results/?brand=Edison%20International",
+          "location": null
+        },
+        {
+          "title": "vignesh",
+          "url": "https://www.edisoncareers.com/author/vignesh/",
+          "location": null
+        },
+        {
+          "title": "Explore open jobs at SCE",
+          "url": "https://www.edisoncareers.com/job-search-results/",
+          "location": null
+        },
+        {
+          "title": "Edison International Careers",
+          "url": "https://www.edisoncareers.com/job-search-results/?compliment=EIX",
+          "location": null
+        },
+        {
+          "title": "Career Energizer Toolkit",
+          "url": "https://www.edisoncareers.com/career-energizing-toolkit",
+          "location": null
+        },
+        {
+          "title": "Interns & Recent Grads",
+          "url": "https://www.edisoncareers.com/early_career/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T12:48:01.307Z",
+      "note": "30 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "eGrove Systems Corporation",
+      "careers_url": "https://www.egrovesys.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "H-1B LCA Posting",
+          "url": "https://www.egrovesys.com/h-1b-lca-posting/",
+          "location": null
+        },
+        {
+          "title": "Identity Architect (IAM Architect) – IA20263110001",
+          "url": "https://www.egrovesys.com/jobs/identity-architect-iam-architect-ia20263110001/?job_title=Identity+Architect+%28IAM+Architect%29+%26%238211%3B+IA20263110001",
+          "location": null
+        },
+        {
+          "title": "PYTHON DEVELOPER (React – Python) – PD20262110001",
+          "url": "https://www.egrovesys.com/jobs/python-developer-react-python-pd20262110001/?job_title=PYTHON+DEVELOPER+%28React+%26%238211%3B+Python%29+%26%238211%3B+PD20262110001",
+          "location": null
+        },
+        {
+          "title": "DATABASE ADMINISTRATOR (IBM DB2) – DA20261310002",
+          "url": "https://www.egrovesys.com/jobs/database-administrator-ibm-db2-da20261310002/?job_title=DATABASE+ADMINISTRATOR+%28IBM+DB2%29+%26%238211%3B+DA20261310002",
+          "location": null
+        },
+        {
+          "title": "Technical Specialist – TS20261310001",
+          "url": "https://www.egrovesys.com/jobs/technical-specialist-ts20261310001/?job_title=Technical+Specialist+%26%238211%3B+TS20261310001",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T12:48:15.621Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Early Intervention Associates LLC",
+      "careers_url": "https://www.eiapt.com/volunteeremployment.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T12:48:23.009Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Elastic (Elasticsearch)",
+      "careers_url": "https://www.elastic.co/about/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Apply now",
+          "url": "https://jobs.elastic.co/",
+          "location": null
+        },
+        {
+          "title": "How we hire",
+          "url": "https://www.elastic.co/careers/how-we-hire",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.elastic.co/careers/benefits",
+          "location": null
+        },
+        {
+          "title": "Career portal",
+          "url": "https://jobs.elastic.co/#/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T12:48:30.126Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}

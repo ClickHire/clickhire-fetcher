@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 950,
-    "needs_review": 92,
+    "done": 972,
+    "needs_review": 95,
     "failed": 2
   },
-  "last_run_id": "50243049311",
-  "run_count": 38,
+  "last_run_id": "50297780672",
+  "run_count": 39,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -7314,8 +7314,183 @@
       "fetched_at": "2026-12-18T06:53:49.236Z",
       "jobs_found": 8,
       "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Deel": {
+      "status": "done",
+      "run_id": "50297780672",
+      "fetched_at": "2026-12-18T12:44:53.322Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Devon Energy": {
+      "status": "done",
+      "run_id": "50297780672",
+      "fetched_at": "2026-12-18T12:45:00.226Z",
+      "jobs_found": 8,
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "DeVry": {
+      "status": "done",
+      "run_id": "50297780672",
+      "fetched_at": "2026-12-18T12:45:07.472Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "DGX — Dependable Global Express": {
+      "status": "done",
+      "run_id": "50297780672",
+      "fetched_at": "2026-12-18T12:45:14.472Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "DigitalOcean": {
+      "status": "needs-review",
+      "run_id": "50297780672",
+      "fetched_at": "2026-12-18T12:45:22.395Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block wording found on page"
+    },
+    "DLocal (US)": {
+      "status": "done",
+      "run_id": "50297780672",
+      "fetched_at": "2026-12-18T12:45:28.465Z",
+      "jobs_found": 33,
+      "note": "33 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Dodge & Cox": {
+      "status": "done",
+      "run_id": "50297780672",
+      "fetched_at": "2026-12-18T12:45:54.746Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Dremio": {
+      "status": "done",
+      "run_id": "50297780672",
+      "fetched_at": "2026-12-18T12:46:02.318Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Dr. Praeger's": {
+      "status": "done",
+      "run_id": "50297780672",
+      "fetched_at": "2026-12-18T12:46:09.907Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Document Storage Systems, Inc. (DSS)": {
+      "status": "done",
+      "run_id": "50297780672",
+      "fetched_at": "2026-12-18T12:46:16.798Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "DSV": {
+      "status": "done",
+      "run_id": "50297780672",
+      "fetched_at": "2026-12-18T12:46:23.729Z",
+      "jobs_found": 28,
+      "note": "28 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Direct Travel": {
+      "status": "done",
+      "run_id": "50297780672",
+      "fetched_at": "2026-12-18T12:46:31.193Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Duke Energy (Information Technology)": {
+      "status": "done",
+      "run_id": "50297780672",
+      "fetched_at": "2026-12-18T12:46:38.121Z",
+      "jobs_found": 10,
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "E2open": {
+      "status": "done",
+      "run_id": "50297780672",
+      "fetched_at": "2026-12-18T12:46:45.529Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Electronic Arts (EA Technology)": {
+      "status": "needs-review",
+      "run_id": "50297780672",
+      "fetched_at": "2026-12-18T12:46:52.979Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.ea.com/careers)"
+    },
+    "Earl May": {
+      "status": "done",
+      "run_id": "50297780672",
+      "fetched_at": "2026-12-18T12:46:54.046Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "EarthLink": {
+      "status": "done",
+      "run_id": "50297780672",
+      "fetched_at": "2026-12-18T12:47:05.073Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Eastman": {
+      "status": "done",
+      "run_id": "50297780672",
+      "fetched_at": "2026-12-18T12:47:30.136Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "East West Bancorp": {
+      "status": "done",
+      "run_id": "50297780672",
+      "fetched_at": "2026-12-18T12:47:37.068Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "eBay Inc.": {
+      "status": "needs-review",
+      "run_id": "50297780672",
+      "fetched_at": "2026-12-18T12:47:47.823Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "ECU Worldwide": {
+      "status": "done",
+      "run_id": "50297780672",
+      "fetched_at": "2026-12-18T12:47:52.901Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Southern California Edison": {
+      "status": "done",
+      "run_id": "50297780672",
+      "fetched_at": "2026-12-18T12:48:01.307Z",
+      "jobs_found": 30,
+      "note": "30 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "eGrove Systems Corporation": {
+      "status": "done",
+      "run_id": "50297780672",
+      "fetched_at": "2026-12-18T12:48:15.621Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Early Intervention Associates LLC": {
+      "status": "done",
+      "run_id": "50297780672",
+      "fetched_at": "2026-12-18T12:48:23.009Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Elastic (Elasticsearch)": {
+      "status": "done",
+      "run_id": "50297780672",
+      "fetched_at": "2026-12-18T12:48:30.126Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-18T06:53:56.848Z",
+  "updated_at": "2026-12-18T12:48:37.692Z",
   "version": 1
 }
