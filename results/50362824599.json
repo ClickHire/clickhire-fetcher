@@ -1,0 +1,1468 @@
+{
+  "summary": {
+    "run_id": "50362824599",
+    "run_at": "2026-12-18T18:44:03.291Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 16,
+    "needs_review": 9,
+    "failed": 0,
+    "raw_found": 232,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1581
+  },
+  "results": [
+    {
+      "company": "Elastic N.V.",
+      "careers_url": "https://www.elastic.co/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Apply now",
+          "url": "https://jobs.elastic.co/",
+          "location": null
+        },
+        {
+          "title": "How we hire",
+          "url": "https://www.elastic.co/careers/how-we-hire",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.elastic.co/careers/benefits",
+          "location": null
+        },
+        {
+          "title": "Career portal",
+          "url": "https://jobs.elastic.co/#/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T18:40:25.327Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Estée Lauder Companies (IT)",
+      "careers_url": "https://www.elcompanies.com/en/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T18:40:32.686Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Elegant Enterprise-Wide Solutions",
+      "careers_url": "https://www.elegantsolutions.us/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T18:40:37.903Z",
+      "note": "page load timed out (page.goto: Timeout 20000ms exceeded.)"
+    },
+    {
+      "company": "ElevaIT Solutions",
+      "careers_url": "https://www.elevaitsolutions.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T18:40:58.960Z",
+      "note": "page load timed out (page.goto: net::ERR_CONNECTION_CLOSED at https://www.elevaitsolutions.com/careers/)"
+    },
+    {
+      "company": "e.l.f. Beauty",
+      "careers_url": "https://www.elfbeauty.com/work-with-us",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 50,
+      "jobs": [
+        {
+          "title": "Accountant",
+          "url": "https://jobs.lever.co/elfbeauty/63c5aa10-f44f-4e58-9fd6-e4885d58498b",
+          "location": null
+        },
+        {
+          "title": "Analyst, Deductions",
+          "url": "https://jobs.lever.co/elfbeauty/897e3235-92a5-4a06-8c9b-b0ed99e121b1",
+          "location": null
+        },
+        {
+          "title": "Interim Director, Procurement, International",
+          "url": "https://jobs.lever.co/elfbeauty/3ba5fa18-ff57-4eaa-a12a-f546612e0fa3",
+          "location": null
+        },
+        {
+          "title": "Senior Accountant",
+          "url": "https://jobs.lever.co/elfbeauty/2dab7124-ad43-4f62-9d71-8c7c99ae15ab",
+          "location": null
+        },
+        {
+          "title": "Senior Analyst, Finance, e.l.f. Brands",
+          "url": "https://jobs.lever.co/elfbeauty/a4549b7f-0f4e-4a34-a37d-12c516868b0d",
+          "location": null
+        },
+        {
+          "title": "Senior Associate, Tax (EU/UK VAT)",
+          "url": "https://jobs.lever.co/elfbeauty/870fdc4c-6052-4485-8418-d9e70f2633bf",
+          "location": null
+        },
+        {
+          "title": "AVP, Product Marketing, Naturium",
+          "url": "https://jobs.lever.co/elfbeauty/2e2edbdf-e994-4799-8020-567d590167da",
+          "location": null
+        },
+        {
+          "title": "Copywriter, rhode",
+          "url": "https://jobs.lever.co/elfbeauty/b7b46cdd-7bb9-4d2c-99a1-8fdcb5b7d172",
+          "location": null
+        },
+        {
+          "title": "Manager, C&B",
+          "url": "https://jobs.lever.co/elfbeauty/e9b8be89-e31f-435c-ad05-d4e86e05ff6f",
+          "location": null
+        },
+        {
+          "title": "Manager, Logistics",
+          "url": "https://jobs.lever.co/elfbeauty/cfc2b60c-d976-4e76-80c3-c729c1e97b2a",
+          "location": null
+        },
+        {
+          "title": "Head, Project Management Office",
+          "url": "https://jobs.lever.co/elfbeauty/64b9c31d-8ac1-417e-a968-6bc41cfe102b",
+          "location": null
+        },
+        {
+          "title": "Associate Manager, Packaging Development",
+          "url": "https://jobs.lever.co/elfbeauty/e195d4c2-f131-4f48-94ad-86ffd6a68bc1",
+          "location": null
+        },
+        {
+          "title": "Manager, Planning",
+          "url": "https://jobs.lever.co/elfbeauty/647c7e15-7fbb-4aca-a431-305d40fef2b2",
+          "location": null
+        },
+        {
+          "title": "Manager, Project Sourcing",
+          "url": "https://jobs.lever.co/elfbeauty/d9b6fc13-8115-4262-b11f-558bc22c4c10",
+          "location": null
+        },
+        {
+          "title": "Associate Director, Quality",
+          "url": "https://jobs.lever.co/elfbeauty/28e043f6-9569-4a8e-acdf-1194e79fa977",
+          "location": null
+        },
+        {
+          "title": "Senior Manager, Quality (Microbiologist)",
+          "url": "https://jobs.lever.co/elfbeauty/9b74fa84-9bd7-43d4-8146-2d00f249b378",
+          "location": null
+        },
+        {
+          "title": "Director, Social Commerce Affiliates",
+          "url": "https://jobs.lever.co/elfbeauty/a7d64cbc-7b12-462e-858d-7d18e671c406",
+          "location": null
+        },
+        {
+          "title": "Manager, Post Production, rhode",
+          "url": "https://jobs.lever.co/elfbeauty/97b62579-92e7-4c00-aa9c-89a52a578a0b",
+          "location": null
+        },
+        {
+          "title": "AI Product Owner, Agentic Commerce",
+          "url": "https://jobs.lever.co/elfbeauty/47b5ddbd-17e5-4688-a505-8d517ddd000d",
+          "location": null
+        },
+        {
+          "title": "AI Product Owner, Intelligent Operations",
+          "url": "https://jobs.lever.co/elfbeauty/a750ff48-953c-4618-b39f-433431e5468d",
+          "location": null
+        },
+        {
+          "title": "Master Data, Technical Analyst (Evolve/Precisely)",
+          "url": "https://jobs.lever.co/elfbeauty/dad746e1-24e5-4205-aef3-478231f62b6f",
+          "location": null
+        },
+        {
+          "title": "Merchandising Manager, Retailer.com",
+          "url": "https://jobs.lever.co/elfbeauty/893a03bb-fcf7-4016-9251-dfa779401f96",
+          "location": null
+        },
+        {
+          "title": "Transportation Manager",
+          "url": "https://jobs.lever.co/elfbeauty/75196bec-be48-4d47-b22c-2cb535dfa1da",
+          "location": null
+        },
+        {
+          "title": "Director, Brand Partnerships",
+          "url": "https://jobs.lever.co/elfbeauty/9214b7f2-8da5-4d9f-b18f-eca778ee29ff",
+          "location": null
+        },
+        {
+          "title": "Senior Project Manager International",
+          "url": "https://jobs.lever.co/elfbeauty/14e0f9eb-38f4-49b6-aa20-43434fc09831",
+          "location": null
+        },
+        {
+          "title": "Field Account Coordinator, rhode",
+          "url": "https://jobs.lever.co/elfbeauty/b6f7a74a-394b-4697-ad0f-3e785382b0df",
+          "location": null
+        },
+        {
+          "title": "Field Account Executive, rhode",
+          "url": "https://jobs.lever.co/elfbeauty/015a5229-3e9d-477d-8c3f-62292d3fa3a7",
+          "location": null
+        },
+        {
+          "title": "VP, Quality",
+          "url": "https://jobs.lever.co/elfbeauty/e0514233-b6ed-41ca-b83e-dc5bb88d16b2",
+          "location": null
+        },
+        {
+          "title": "Interim, Director of Product Development, Hair & Fragrance",
+          "url": "https://jobs.lever.co/elfbeauty/1858f028-3335-4f8a-889e-46c60f5d2288",
+          "location": null
+        },
+        {
+          "title": "Associate Director, Influencer Marketing, Naturium",
+          "url": "https://jobs.lever.co/elfbeauty/3dd391ef-54fa-486b-8b78-b7c081e788f1",
+          "location": null
+        },
+        {
+          "title": "Associate, Community Manager",
+          "url": "https://jobs.lever.co/elfbeauty/42d82eab-0bc2-44b8-8a49-d8229a0d37c2",
+          "location": null
+        },
+        {
+          "title": "Coordinator, Influencer Marketing, Naturium",
+          "url": "https://jobs.lever.co/elfbeauty/40d59f36-a7ed-4391-a61b-389a3fbd79a8",
+          "location": null
+        },
+        {
+          "title": "Director, Influencer & Creator Marketing",
+          "url": "https://jobs.lever.co/elfbeauty/c338ddde-2ecc-4b46-805b-b18e94a3ecb5",
+          "location": null
+        },
+        {
+          "title": "Sr. Manager, Education: e.l.f. Hair & e.l.f. POP",
+          "url": "https://jobs.lever.co/elfbeauty/11b17617-37fa-426b-b3f0-d2bf31a48e0f",
+          "location": null
+        },
+        {
+          "title": "Associate Director, International Sales, rhode",
+          "url": "https://jobs.lever.co/elfbeauty/1860220b-a091-4e3c-b778-3cbf62ec8f18",
+          "location": null
+        },
+        {
+          "title": "Senior Manager, Finance, e.l.f. Brands",
+          "url": "https://jobs.lever.co/elfbeauty/6fbd4fd8-49b1-48d6-8629-3c422e825097",
+          "location": null
+        },
+        {
+          "title": "AVP Marketing, Americas",
+          "url": "https://jobs.lever.co/elfbeauty/21b6afac-b505-4925-afba-a1eae5e0476c",
+          "location": null
+        },
+        {
+          "title": "Office Coordinator, Oakland Office",
+          "url": "https://jobs.lever.co/elfbeauty/b2808956-f60d-44c0-b7df-b7a15ca8b1f2",
+          "location": null
+        },
+        {
+          "title": "Office Manager, NYC",
+          "url": "https://jobs.lever.co/elfbeauty/e81fbc18-5d57-4065-8947-02d7a2d4b341",
+          "location": null
+        },
+        {
+          "title": "Assoc. Project Manager, Commercialization, rhode",
+          "url": "https://jobs.lever.co/elfbeauty/38f8212c-465b-4128-a60d-f4f8d093b08a",
+          "location": null
+        },
+        {
+          "title": "Associate Director, Transportation UK & EU",
+          "url": "https://jobs.lever.co/elfbeauty/5577657a-77d9-4742-98c2-3142e9e594cf",
+          "location": null
+        },
+        {
+          "title": "Associate Manager, Supply Planning",
+          "url": "https://jobs.lever.co/elfbeauty/06e9e9a1-c823-4737-99ec-bf51165ad5c3",
+          "location": null
+        },
+        {
+          "title": "Manager, Demand Planning, International",
+          "url": "https://jobs.lever.co/elfbeauty/399e1232-c504-4c51-9414-f7e42bde29d3",
+          "location": null
+        },
+        {
+          "title": "Manager, Demand Planning, Naturium",
+          "url": "https://jobs.lever.co/elfbeauty/7696be13-7271-47e3-8839-d411e79bd518",
+          "location": null
+        },
+        {
+          "title": "Sr. Manager, Intl Demand Planning, rhode",
+          "url": "https://jobs.lever.co/elfbeauty/f26a0204-415e-4931-86bb-8b26f9d7d203",
+          "location": null
+        },
+        {
+          "title": "Sr. Manager, Sourcing, rhode",
+          "url": "https://jobs.lever.co/elfbeauty/4e5556c7-e7f3-4ccd-8062-9a5be0e02b3a",
+          "location": null
+        },
+        {
+          "title": "Retailers Account Specialist, Naturium",
+          "url": "https://jobs.lever.co/elfbeauty/5925223e-ad02-44d7-ad86-a1eb91d0bf6d",
+          "location": null
+        },
+        {
+          "title": "Manager, Continuous Improvement",
+          "url": "https://jobs.lever.co/elfbeauty/0ff30ea6-dd97-496e-96bd-2c6ee3d3281b",
+          "location": null
+        },
+        {
+          "title": "HR & Legal Technology Operations Manager",
+          "url": "https://jobs.lever.co/elfbeauty/65420e79-c295-4d93-9b91-4ddeb96095bb",
+          "location": null
+        },
+        {
+          "title": "Job Applicant Privacy Notice",
+          "url": "https://www.elfbeauty.com/us-job-applicant-privacy-notice",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T18:41:00.150Z",
+      "note": "50 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Eliassen Group",
+      "careers_url": "https://www.eliassen.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Explore Consulting Careers",
+          "url": "https://careers.eliassen.com/",
+          "location": null
+        },
+        {
+          "title": "See Open Roles",
+          "url": "https://internalcareers.eliassen.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T18:41:07.406Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "EmblemHealth",
+      "careers_url": "https://www.emblemhealth.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Why Work with Us?, 2 of 4",
+          "url": "https://www.emblemhealth.com/careers/why-work-with-us",
+          "location": null
+        },
+        {
+          "title": "Engagement, Inclusion, and Culture, 3 of 4",
+          "url": "https://www.emblemhealth.com/careers/inclusion-and-culture",
+          "location": null
+        },
+        {
+          "title": "Marketplace Sales, 4 of 4",
+          "url": "https://www.emblemhealth.com/careers/marketplace-sales",
+          "location": null
+        },
+        {
+          "title": "View Job Posting Facilitated Enrollment Representative",
+          "url": "https://careers.emblemhealth.com/jobs/facilitated-enrollment-representative-field-on-site-6749",
+          "location": null
+        },
+        {
+          "title": "Search All Jobs",
+          "url": "https://careers.emblemhealth.com/",
+          "location": null
+        },
+        {
+          "title": "Search Hot Jobs",
+          "url": "https://careers.emblemhealth.com/hot-jobs",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T18:41:14.632Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Emerson Electric (Software & Control)",
+      "careers_url": "https://www.emerson.com/en-us/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Explore All Opportunities",
+          "url": "https://www.emerson.com/en/corporate/careers/career-opportunities",
+          "location": null
+        },
+        {
+          "title": "Students & Graduate Opportunities",
+          "url": "https://www.emerson.com/en/corporate/careers/students-and-graduate-programs",
+          "location": null
+        },
+        {
+          "title": "View more employer awards",
+          "url": "https://www.emerson.com/is/content/emerson/en/corporate/careers/documents/emerson-employer-awards.pdf",
+          "location": null
+        },
+        {
+          "title": "Veteran Careers and Transition Assistance Programs",
+          "url": "https://www.emerson.com/en/corporate/careers/military",
+          "location": null
+        },
+        {
+          "title": "Learning and Development",
+          "url": "https://www.emerson.com/en/corporate/careers/training-and-development",
+          "location": null
+        },
+        {
+          "title": "Visit our Instagram page",
+          "url": "https://www.instagram.com/emersoncareers/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T18:41:22.818Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Emirates",
+      "careers_url": "https://www.emiratesgroupcareers.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 11,
+      "jobs": [
+        {
+          "title": "View events",
+          "url": "https://www.emiratesgroupcareers.com/pilots/#upcoming_events_comp",
+          "location": null
+        },
+        {
+          "title": "Airline & Airport Operations",
+          "url": "https://www.emiratesgroupcareers.com/search-and-apply/?jobcategory=Airline%20--%20Airport%20Operations",
+          "location": null
+        },
+        {
+          "title": "Corporate",
+          "url": "https://www.emiratesgroupcareers.com/search-and-apply/?jobcategory=Corporate",
+          "location": null
+        },
+        {
+          "title": "Information Technology",
+          "url": "https://www.emiratesgroupcareers.com/search-and-apply/?jobcategory=Information%20Technology",
+          "location": null
+        },
+        {
+          "title": "Cabin Crew",
+          "url": "https://www.emiratesgroupcareers.com/search-and-apply/?jobcategory=Cabin%20Crew",
+          "location": null
+        },
+        {
+          "title": "Customer Services",
+          "url": "https://www.emiratesgroupcareers.com/search-and-apply/?jobcategory=Customer%20Services",
+          "location": null
+        },
+        {
+          "title": "Pilots",
+          "url": "https://www.emiratesgroupcareers.com/search-and-apply/?jobcategory=Pilots",
+          "location": null
+        },
+        {
+          "title": "Commercial",
+          "url": "https://www.emiratesgroupcareers.com/search-and-apply/?jobcategory=Commercial",
+          "location": null
+        },
+        {
+          "title": "Engineering",
+          "url": "https://www.emiratesgroupcareers.com/search-and-apply/?jobcategory=Engineering",
+          "location": null
+        },
+        {
+          "title": "UAE Nationals",
+          "url": "https://www.emiratesgroupcareers.com/search-and-apply/?jobcategory=UAE%20Nationals",
+          "location": null
+        },
+        {
+          "title": "cookie policy",
+          "url": "https://www.emiratesgroupcareers.com/cookie-policy/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T18:41:56.575Z",
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Emonics LLC",
+      "careers_url": "https://www.emonics.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 11,
+      "jobs": [
+        {
+          "title": "Career",
+          "url": "https://emonics.com/career/",
+          "location": null
+        },
+        {
+          "title": "North America",
+          "url": "https://emonics.com/careers-in-north-america/",
+          "location": null
+        },
+        {
+          "title": "APAC",
+          "url": "https://emonics.com/careers-in-asias/",
+          "location": null
+        },
+        {
+          "title": "Employment",
+          "url": "https://emonics.com/current-jobs/",
+          "location": null
+        },
+        {
+          "title": "Career Tips",
+          "url": "https://emonics.com/blog/category/career-tips/",
+          "location": null
+        },
+        {
+          "title": "Career-related",
+          "url": "https://emonics.com/blog/working-with-a-career-consultant-what-to-expect/",
+          "location": null
+        },
+        {
+          "title": "career-related",
+          "url": "https://www.monster.com/career-advice/article/10-professional-resolutions-for-the-new-year-hot-jobs",
+          "location": null
+        },
+        {
+          "title": "Common Career Mistakes to Avoid in Your 20s",
+          "url": "https://emonics.com/blog/common-career-mistakes-to-avoid-in-your-20s/",
+          "location": null
+        },
+        {
+          "title": "How Working a Temp-to-Hire Job Will Benefit Your Career",
+          "url": "https://emonics.com/blog/how-working-a-temp-to-hire-job-will-benefit-your-career/",
+          "location": null
+        },
+        {
+          "title": "6 Ways To Calm Your Nerves Before Job Interview",
+          "url": "https://emonics.com/blog/6-ways-to-calm-your-nerves-before-job-interview/",
+          "location": null
+        },
+        {
+          "title": "Top Interview Questions to Ask Job Candidates",
+          "url": "https://emonics.com/blog/top-interview-questions-to-ask-job-candidates/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T18:42:04.633Z",
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Employers Compensation Insurance Company",
+      "careers_url": "https://www.employers.com/careers/our-benefits-and-perks/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Our People",
+          "url": "https://www.employers.com/careers/our-people/",
+          "location": null
+        },
+        {
+          "title": "Our Core Values",
+          "url": "https://www.employers.com/careers/our-values/",
+          "location": null
+        },
+        {
+          "title": "Our Locations",
+          "url": "https://www.employers.com/careers/our-locations",
+          "location": null
+        },
+        {
+          "title": "View Job Openings",
+          "url": "https://employers.csod.com/ux/ats/careersite/4/home?c=employers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T18:42:15.393Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Encompass Insurance Company",
+      "careers_url": "https://www.encompassinsurance.com/about-us/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "See job listings",
+          "url": "https://www.allstate.jobs/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T18:42:22.994Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Endeavor Air",
+      "careers_url": "https://www.endeavorair.com/content/endeavor-air/en_us/careers/pilots.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Flight Attendants",
+          "url": "https://www.endeavorair.com/content/endeavor-air/en_us/careers/flight-attendants.html",
+          "location": null
+        },
+        {
+          "title": "Tech Ops",
+          "url": "https://www.endeavorair.com/content/endeavor-air/en_us/careers/technicians.html",
+          "location": null
+        },
+        {
+          "title": "Corporate",
+          "url": "https://www.endeavorair.com/content/endeavor-air/en_us/careers/corporate.html",
+          "location": null
+        },
+        {
+          "title": "Recruitment Events",
+          "url": "https://www.endeavorair.com/content/endeavor-air/en_us/careers/events.html",
+          "location": null
+        },
+        {
+          "title": "Employee Benefits",
+          "url": "https://www.endeavorair.com/content/endeavor-air/en_us/careers/Benefits.html",
+          "location": null
+        },
+        {
+          "title": "Internships",
+          "url": "https://www.endeavorair.com/content/endeavor-air/en_us/careers/Internships.html",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://www.airlineapps.com/jobs/details.aspx?emp=Endeavor-Air&job=First-Officer",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T18:42:35.160Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Enterprise Mobility",
+      "careers_url": "https://www.enterprisemobility.com/en/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T18:42:42.861Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Entrust",
+      "careers_url": "https://www.entrust.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T18:42:48.233Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Envestnet",
+      "careers_url": "https://www.envestnet.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T18:42:53.438Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Envoy Air",
+      "careers_url": "https://www.envoyair.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T18:42:58.672Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Epic Games",
+      "careers_url": "https://www.epicgames.com/site/en-US/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T18:43:03.841Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Ericsson Inc. (North America)",
+      "careers_url": "https://www.ericsson.com/en/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-18T18:43:09.019Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Erie Insurance Group",
+      "careers_url": "https://www.erieinsurance.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 12,
+      "jobs": [
+        {
+          "title": "Inclusion and Belonging",
+          "url": "https://www.erieinsurance.com/careers/inclusion-and-belonging/",
+          "location": null
+        },
+        {
+          "title": "Internships",
+          "url": "https://www.erieinsurance.com/careers/internships/",
+          "location": null
+        },
+        {
+          "title": "View jobs",
+          "url": "https://jobs.erieinsurance.com/",
+          "location": null
+        },
+        {
+          "title": "Learn more about our benefits.",
+          "url": "https://www.erieinsurance.com/careers/benefits/",
+          "location": null
+        },
+        {
+          "title": "Learn more about these opportunities",
+          "url": "https://www.erieinsurance.com/careers/opportunities/",
+          "location": null
+        },
+        {
+          "title": "actively hiring military veterans",
+          "url": "https://www.erieinsurance.com/careers/military-veterans/",
+          "location": null
+        },
+        {
+          "title": "why we love Erie.",
+          "url": "https://www.erieinsurance.com/careers/working-in-erie-pa/",
+          "location": null
+        },
+        {
+          "title": "our hiring process.",
+          "url": "https://www.erieinsurance.com/careers/hiring-process/",
+          "location": null
+        },
+        {
+          "title": "Facebook Careers",
+          "url": "https://www.facebook.com/ERIECareers",
+          "location": null
+        },
+        {
+          "title": "Instagram Careers",
+          "url": "https://instagram.com/eriecareers",
+          "location": null
+        },
+        {
+          "title": "X Careers",
+          "url": "https://twitter.com/eriecareers",
+          "location": null
+        },
+        {
+          "title": "Equal Opportunity Employer",
+          "url": "https://www.erieinsurance.com/careers/equal-opportunity-employer/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T18:43:14.278Z",
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Esri (Environmental Systems Research)",
+      "careers_url": "https://www.esri.com/en-us/about/careers/overview",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 16,
+      "jobs": [
+        {
+          "title": "Working at Esri",
+          "url": "https://www.esri.com/en-us/about/careers/working-esri",
+          "location": null
+        },
+        {
+          "title": "Student Programs",
+          "url": "https://www.esri.com/en-us/about/careers/student-jobs",
+          "location": null
+        },
+        {
+          "title": "Recruiting Events",
+          "url": "https://www.esri.com/en-us/about/careers/recruiting-events",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://www.esri.com/en-us/about/careers/job-search",
+          "location": null
+        },
+        {
+          "title": "Learn how to avoid recruitment fraud",
+          "url": "https://www.esri.com/content/esri-sites/en-us/about/careers/recruiting-events/fraud-alert",
+          "location": null
+        },
+        {
+          "title": "Engineering and design",
+          "url": "https://www.esri.com/en-us/about/careers/job-search?category=ArcGIS+Product+Engineering&category=Design&category=Software+Development+and+Engineering",
+          "location": null
+        },
+        {
+          "title": "Business development",
+          "url": "https://www.esri.com/en-us/about/careers/job-search?category=Business+Development+and+Sales",
+          "location": null
+        },
+        {
+          "title": "Professional services and consulting",
+          "url": "https://www.esri.com/en-us/about/careers/job-search?category=Professional+Services+and+Consulting",
+          "location": null
+        },
+        {
+          "title": "Product management",
+          "url": "https://www.esri.com/en-us/about/careers/job-search?category=Product+Business+Management&category=Product+Management",
+          "location": null
+        },
+        {
+          "title": "Solution engineering",
+          "url": "https://www.esri.com/en-us/about/careers/job-search?category=Presales+and+Solution+Engineering",
+          "location": null
+        },
+        {
+          "title": "Marketing",
+          "url": "https://www.esri.com/en-us/about/careers/job-search?category=Marketing",
+          "location": null
+        },
+        {
+          "title": "Education services and technical support",
+          "url": "https://www.esri.com/en-us/about/careers/job-search?category=Educational+Services",
+          "location": null
+        },
+        {
+          "title": "Information technology",
+          "url": "https://www.esri.com/en-us/about/careers/job-search?category=Information+Technology",
+          "location": null
+        },
+        {
+          "title": "Finance and accounting",
+          "url": "https://www.esri.com/en-us/about/careers/job-search?category=Finance+and+Accounting",
+          "location": null
+        },
+        {
+          "title": "Business operations",
+          "url": "https://www.esri.com/en-us/about/careers/job-search?category=Administrative+Support&category=Contracts+and+Legal+Services&category=Customer+Service&category=Human+Resources&category=Operations",
+          "location": null
+        },
+        {
+          "title": "View FAQ and resources",
+          "url": "https://www.esri.com/en-us/about/careers/application-resources",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T18:43:21.482Z",
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "EssilorLuxottica",
+      "careers_url": "https://www.essilorluxottica.com/en/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Discover our job offers",
+          "url": "https://careers.essilorluxottica.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T18:43:29.084Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Eventbrite",
+      "careers_url": "https://www.eventbrite.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 94,
+      "jobs": [
+        {
+          "title": "Graduate software engineer, USAtlanta (GA), Boston (MA), Miami (FL), or New York (NY)",
+          "url": "https://jobs.bendingspoons.com/positions/6ace4e547cbcd6cf9947b5b0",
+          "location": null
+        },
+        {
+          "title": "Registration of interest - Software engineer, LondonLondon (UK)",
+          "url": "https://jobs.bendingspoons.com/positions/6b1d7ac3f9fa2ea8a94be7de",
+          "location": null
+        },
+        {
+          "title": "Registration of interest - Software engineer, MadridMadrid (Spain)",
+          "url": "https://jobs.bendingspoons.com/positions/6b1ae1b9db9d35e0b71a8e72",
+          "location": null
+        },
+        {
+          "title": "Registration of interest - Software engineer, MilanMilan (Italy)",
+          "url": "https://jobs.bendingspoons.com/positions/6b1ae1dadb9d35e0b71a8e76",
+          "location": null
+        },
+        {
+          "title": "Registration of interest - Software engineer, WarsawWarsaw (Poland)",
+          "url": "https://jobs.bendingspoons.com/positions/6b1ae1fff11523eacc0005b8",
+          "location": null
+        },
+        {
+          "title": "Security engineer, MadridMadrid (Spain)",
+          "url": "https://jobs.bendingspoons.com/positions/6b191aed16479a22bf981b81",
+          "location": null
+        },
+        {
+          "title": "Security engineer, MilanMilan (Italy)",
+          "url": "https://jobs.bendingspoons.com/positions/67c6dc18c70c531d6db8bc3e",
+          "location": null
+        },
+        {
+          "title": "Security engineer, USAtlanta (GA), Boston (MA), Miami (FL), or New York (NY)",
+          "url": "https://jobs.bendingspoons.com/positions/6ae123268b07d8a00f7d410a",
+          "location": null
+        },
+        {
+          "title": "Security engineer, WarsawWarsaw (Poland)",
+          "url": "https://jobs.bendingspoons.com/positions/6b191b55483d2f7621fb586b",
+          "location": null
+        },
+        {
+          "title": "Software engineer, summer intern, LondonLondon (UK)",
+          "url": "https://jobs.bendingspoons.com/positions/6b1af2dd917559da834794c7",
+          "location": null
+        },
+        {
+          "title": "Software engineer, summer intern, MadridMadrid (Spain)",
+          "url": "https://jobs.bendingspoons.com/positions/6b1af28df11523eacc0006a9",
+          "location": null
+        },
+        {
+          "title": "Software engineer, summer intern, MilanMilan (Italy)",
+          "url": "https://jobs.bendingspoons.com/positions/6b1af221917559da834794bd",
+          "location": null
+        },
+        {
+          "title": "Software engineer, summer intern, WarsawWarsaw (Poland)",
+          "url": "https://jobs.bendingspoons.com/positions/6b1af2c3f11523eacc0006ac",
+          "location": null
+        },
+        {
+          "title": "Finance operations manager, MadridMadrid (Spain)",
+          "url": "https://jobs.bendingspoons.com/positions/6b198c7dd9683cff026ab555",
+          "location": null
+        },
+        {
+          "title": "Finance operations manager, MilanMilan (Italy)",
+          "url": "https://jobs.bendingspoons.com/positions/6b198c40d9683cff026ab551",
+          "location": null
+        },
+        {
+          "title": "Finance operations manager, WarsawWarsaw (Poland)",
+          "url": "https://jobs.bendingspoons.com/positions/6b198c610639774cf762a874",
+          "location": null
+        },
+        {
+          "title": "Design engineer, MadridMadrid (Spain)",
+          "url": "https://jobs.bendingspoons.com/positions/6b1d714726e03141ad99fc92",
+          "location": null
+        },
+        {
+          "title": "Design engineer, MilanMilan (Italy)",
+          "url": "https://jobs.bendingspoons.com/positions/6b1d711126e03141ad99fc90",
+          "location": null
+        },
+        {
+          "title": "Design engineer, WarsawWarsaw (Poland)",
+          "url": "https://jobs.bendingspoons.com/positions/6b1d715dc9f1e18b6188d1d0",
+          "location": null
+        },
+        {
+          "title": "AI & privacy counsel, LondonLondon (UK)",
+          "url": "https://jobs.bendingspoons.com/positions/6b155b448c24a02d6ad0cd45",
+          "location": null
+        },
+        {
+          "title": "AI & privacy counsel, MadridMadrid (Spain)",
+          "url": "https://jobs.bendingspoons.com/positions/6b155ade8c24a02d6ad0cd42",
+          "location": null
+        },
+        {
+          "title": "AI & privacy counsel, MilanMilan (Italy)",
+          "url": "https://jobs.bendingspoons.com/positions/6adcc34adf7a8d0f4aac0905",
+          "location": null
+        },
+        {
+          "title": "AI & privacy counsel, WarsawWarsaw (Poland)",
+          "url": "https://jobs.bendingspoons.com/positions/6b155af68c24a02d6ad0cd44",
+          "location": null
+        },
+        {
+          "title": "Associate general counsel, USNew York (NY), Atlanta (GA), Miami (FL), or fully remote from the United States",
+          "url": "https://jobs.bendingspoons.com/positions/6b02f4b50195d8f53db3ea92",
+          "location": null
+        },
+        {
+          "title": "Law enforcement specialist, USNew York (NY), Atlanta (GA), or Miami (FL)",
+          "url": "https://jobs.bendingspoons.com/positions/6adb2cf62b442f36deff4ccf",
+          "location": null
+        },
+        {
+          "title": "Legal counsel, compliance, LondonLondon (UK)",
+          "url": "https://jobs.bendingspoons.com/positions/6b155bfd7e68ca1113cd41ef",
+          "location": null
+        },
+        {
+          "title": "Legal counsel, compliance, MadridMadrid (Spain)",
+          "url": "https://jobs.bendingspoons.com/positions/6b155bd27e68ca1113cd41ee",
+          "location": null
+        },
+        {
+          "title": "Legal counsel, compliance, MilanMilan (Italy)",
+          "url": "https://jobs.bendingspoons.com/positions/6ae0ccfe64091077f95895d7",
+          "location": null
+        },
+        {
+          "title": "Legal counsel, compliance, WarsawWarsaw (Poland)",
+          "url": "https://jobs.bendingspoons.com/positions/6b155be7c7df64861ee3afb5",
+          "location": null
+        },
+        {
+          "title": "Legal counsel, corporate, LondonLondon (UK)",
+          "url": "https://jobs.bendingspoons.com/positions/6b19280a844598ea4e967763",
+          "location": null
+        },
+        {
+          "title": "Legal counsel, corporate, MadridMadrid (Spain)",
+          "url": "https://jobs.bendingspoons.com/positions/6b19284f483d2f7621fb59ab",
+          "location": null
+        },
+        {
+          "title": "Legal counsel, corporate, MilanMilan (Italy)",
+          "url": "https://jobs.bendingspoons.com/positions/6b192a5e844598ea4e96779b",
+          "location": null
+        },
+        {
+          "title": "Legal counsel, corporate, WarsawWarsaw (Poland)",
+          "url": "https://jobs.bendingspoons.com/positions/6b192a7916479a22bf981d01",
+          "location": null
+        },
+        {
+          "title": "Legal counsel, employment, LondonLondon (UK)",
+          "url": "https://jobs.bendingspoons.com/positions/6b153b3b7e68ca1113cd40e7",
+          "location": null
+        },
+        {
+          "title": "Legal counsel, employment, MadridMadrid (Spain)",
+          "url": "https://jobs.bendingspoons.com/positions/6b153b4c3c23993650d9b80b",
+          "location": null
+        },
+        {
+          "title": "Legal counsel, employment, MilanMilan (Italy)",
+          "url": "https://jobs.bendingspoons.com/positions/6b153b257e68ca1113cd40e6",
+          "location": null
+        },
+        {
+          "title": "Legal counsel, employment, WarsawWarsaw (Poland)",
+          "url": "https://jobs.bendingspoons.com/positions/6b153b5d3c23993650d9b80f",
+          "location": null
+        },
+        {
+          "title": "Legal counsel, intellectual property, LondonLondon (UK)",
+          "url": "https://jobs.bendingspoons.com/positions/6b192d66844598ea4e9677e3",
+          "location": null
+        },
+        {
+          "title": "Legal counsel, intellectual property, MadridMadrid (Spain)",
+          "url": "https://jobs.bendingspoons.com/positions/6b192d9b7ef24e01fa701ae4",
+          "location": null
+        },
+        {
+          "title": "Legal counsel, intellectual property, MilanMilan (Italy)",
+          "url": "https://jobs.bendingspoons.com/positions/6b192d52aebb2be4e33b5edc",
+          "location": null
+        },
+        {
+          "title": "Legal counsel, intellectual property, WarsawWarsaw (Poland)",
+          "url": "https://jobs.bendingspoons.com/positions/6b192dba20b7fb29abfac7b6",
+          "location": null
+        },
+        {
+          "title": "Legal counsel, product & commercial, LondonLondon (UK)",
+          "url": "https://jobs.bendingspoons.com/positions/6b192b49aebb2be4e33b5e9a",
+          "location": null
+        },
+        {
+          "title": "Legal counsel, product & commercial, MadridMadrid (Spain)",
+          "url": "https://jobs.bendingspoons.com/positions/6b192c77844598ea4e9677c3",
+          "location": null
+        },
+        {
+          "title": "Legal counsel, product & commercial, MilanMilan (Italy)",
+          "url": "https://jobs.bendingspoons.com/positions/6b192b1a483d2f7621fb59ea",
+          "location": null
+        },
+        {
+          "title": "Legal counsel, product & commercial, WarsawWarsaw (Poland)",
+          "url": "https://jobs.bendingspoons.com/positions/6b192c9620b7fb29abfac7a2",
+          "location": null
+        },
+        {
+          "title": "Legal counsel, USNew York (NY), Boston (MA), Miami (FL), Atlanta (GA), or fully remote from the United States",
+          "url": "https://jobs.bendingspoons.com/positions/6a7997d9b72fd0b9be016bca",
+          "location": null
+        },
+        {
+          "title": "IT support specialist, LondonLondon (UK)",
+          "url": "https://jobs.bendingspoons.com/positions/6b198a1b0639774cf762a83f",
+          "location": null
+        },
+        {
+          "title": "IT support specialist, MilanMilan (Italy)",
+          "url": "https://jobs.bendingspoons.com/positions/6b1989a86251e94d4800c1c4",
+          "location": null
+        },
+        {
+          "title": "IT team assistant, LondonLondon (UK)",
+          "url": "https://jobs.bendingspoons.com/positions/6b1a5148d761ee0f437411f8",
+          "location": null
+        },
+        {
+          "title": "IT team assistant, MadridMadrid (Spain)",
+          "url": "https://jobs.bendingspoons.com/positions/6b1a5117d761ee0f437411f7",
+          "location": null
+        },
+        {
+          "title": "IT team assistant, MilanMilan (Italy)",
+          "url": "https://jobs.bendingspoons.com/positions/69b191020df65acc8f845c72",
+          "location": null
+        },
+        {
+          "title": "Team assistant, LondonLondon (UK)",
+          "url": "https://jobs.bendingspoons.com/positions/6b1a5290d761ee0f437411ff",
+          "location": null
+        },
+        {
+          "title": "Team assistant, MadridMadrid (Spain)",
+          "url": "https://jobs.bendingspoons.com/positions/6b2426c7474cdf9294fc7de7",
+          "location": null
+        },
+        {
+          "title": "Team assistant, MilanMilan (Italy)",
+          "url": "https://jobs.bendingspoons.com/positions/6a68b09937c1ca39fc7cadae",
+          "location": null
+        },
+        {
+          "title": "Trust & safety manager, MadridMadrid (Spain)",
+          "url": "https://jobs.bendingspoons.com/positions/6b19be8bd761ee0f43740eb5",
+          "location": null
+        },
+        {
+          "title": "Trust & safety manager, MilanMilan (Italy)",
+          "url": "https://jobs.bendingspoons.com/positions/6b19be54bdbc72bda97ea5ef",
+          "location": null
+        },
+        {
+          "title": "Trust & safety manager, WarsawWarsaw (Poland)",
+          "url": "https://jobs.bendingspoons.com/positions/6b19beafe55f1008b08210c5",
+          "location": null
+        },
+        {
+          "title": "Trust & safety specialist, MadridMadrid (Spain)",
+          "url": "https://jobs.bendingspoons.com/positions/6b19bedfe55f1008b08210c8",
+          "location": null
+        },
+        {
+          "title": "Trust & safety specialist, MilanMilan (Italy)",
+          "url": "https://jobs.bendingspoons.com/positions/6b19bec5bea510de1e402ee8",
+          "location": null
+        },
+        {
+          "title": "Trust & safety specialist, WarsawWarsaw (Poland)",
+          "url": "https://jobs.bendingspoons.com/positions/6b19befabea510de1e402eea",
+          "location": null
+        },
+        {
+          "title": "Registration of interest - Talent manager, LondonLondon (UK)",
+          "url": "https://jobs.bendingspoons.com/positions/6b24edbdd18738d28f9e5c24",
+          "location": null
+        },
+        {
+          "title": "Registration of interest - Talent manager, MadridMadrid (Spain)",
+          "url": "https://jobs.bendingspoons.com/positions/6b24edaf831631bd644596cc",
+          "location": null
+        },
+        {
+          "title": "Registration of interest - Talent manager, MilanMilan (Italy)",
+          "url": "https://jobs.bendingspoons.com/positions/6b24ebef831631bd644596c1",
+          "location": null
+        },
+        {
+          "title": "Registration of interest - Talent manager, WarsawWarsaw (Poland)",
+          "url": "https://jobs.bendingspoons.com/positions/6b24edcc5101be439b845176",
+          "location": null
+        },
+        {
+          "title": "Associate general manager, MadridMadrid (Spain)",
+          "url": "https://jobs.bendingspoons.com/positions/6b191d1b483d2f7621fb589e",
+          "location": null
+        },
+        {
+          "title": "Associate general manager, MilanMilan (Italy)",
+          "url": "https://jobs.bendingspoons.com/positions/6afef29d305368fbcdfe582f",
+          "location": null
+        },
+        {
+          "title": "Associate general manager, WarsawWarsaw (Poland)",
+          "url": "https://jobs.bendingspoons.com/positions/6b191d3920b7fb29abfac632",
+          "location": null
+        },
+        {
+          "title": "Business associate, MadridMadrid (Spain)",
+          "url": "https://jobs.bendingspoons.com/positions/6b191c247ef24e01fa70190f",
+          "location": null
+        },
+        {
+          "title": "Business associate, MilanMilan (Italy)",
+          "url": "https://jobs.bendingspoons.com/positions/6afed641fd66a3a9faf5d16f",
+          "location": null
+        },
+        {
+          "title": "Business associate, WarsawWarsaw (Poland)",
+          "url": "https://jobs.bendingspoons.com/positions/6b191c6f483d2f7621fb588a",
+          "location": null
+        },
+        {
+          "title": "Growth manager, summer intern, LondonLondon (UK)",
+          "url": "https://jobs.bendingspoons.com/positions/6b1ffbb4791fdb8d4d0fbbee",
+          "location": null
+        },
+        {
+          "title": "Growth manager, summer intern, MadridMadrid (Spain)",
+          "url": "https://jobs.bendingspoons.com/positions/6b1ffc050be77340d97492e7",
+          "location": null
+        },
+        {
+          "title": "Growth manager, summer intern, MilanMilan (Italy)",
+          "url": "https://jobs.bendingspoons.com/positions/6b1ffbf60be77340d97492e5",
+          "location": null
+        },
+        {
+          "title": "Growth manager, summer intern, WarsawWarsaw (Poland)",
+          "url": "https://jobs.bendingspoons.com/positions/6b1ffc210be77340d97492e9",
+          "location": null
+        },
+        {
+          "title": "Product manager, summer intern, LondonLondon (UK)",
+          "url": "https://jobs.bendingspoons.com/positions/6b1ffc5e791fdb8d4d0fbc00",
+          "location": null
+        },
+        {
+          "title": "Product manager, summer intern, MadridMadrid (Spain)",
+          "url": "https://jobs.bendingspoons.com/positions/6b1ffc86629bf572ca702979",
+          "location": null
+        },
+        {
+          "title": "Product manager, summer intern, MilanMilan (Italy)",
+          "url": "https://jobs.bendingspoons.com/positions/6b1ffc75629bf572ca702975",
+          "location": null
+        },
+        {
+          "title": "Product manager, summer intern, WarsawWarsaw (Poland)",
+          "url": "https://jobs.bendingspoons.com/positions/6b1ffca7af86d679bd9c0351",
+          "location": null
+        },
+        {
+          "title": "Business development representative, LondonLondon (UK)",
+          "url": "https://jobs.bendingspoons.com/positions/6b19964d0639774cf762a951",
+          "location": null
+        },
+        {
+          "title": "Business development representative, MadridMadrid (Spain)",
+          "url": "https://jobs.bendingspoons.com/positions/6b19963e0639774cf762a950",
+          "location": null
+        },
+        {
+          "title": "Business development representative, MilanMilan (Italy)",
+          "url": "https://jobs.bendingspoons.com/positions/6a984ec10fbf556cac1b30fc",
+          "location": null
+        },
+        {
+          "title": "Business development representative, WarsawWarsaw (Poland)",
+          "url": "https://jobs.bendingspoons.com/positions/6b19965bf7e3f7eb8d90b13b",
+          "location": null
+        },
+        {
+          "title": "Graduate sales & account manager, LondonLondon (UK)",
+          "url": "https://jobs.bendingspoons.com/positions/6b199565d9683cff026ab5f3",
+          "location": null
+        },
+        {
+          "title": "Graduate sales & account manager, MadridMadrid (Spain)",
+          "url": "https://jobs.bendingspoons.com/positions/6b19950ff7e3f7eb8d90b12b",
+          "location": null
+        },
+        {
+          "title": "Graduate sales & account manager, MilanMilan (Italy)",
+          "url": "https://jobs.bendingspoons.com/positions/695e19e0f8029dd400ffeb26",
+          "location": null
+        },
+        {
+          "title": "Graduate sales & account manager, WarsawWarsaw (Poland)",
+          "url": "https://jobs.bendingspoons.com/positions/6b19951f6251e94d4800c2ba",
+          "location": null
+        },
+        {
+          "title": "Sales & account manager, LondonLondon (UK)",
+          "url": "https://jobs.bendingspoons.com/positions/6b1995a7d9683cff026ab5f6",
+          "location": null
+        },
+        {
+          "title": "Sales & account manager, MadridMadrid (Spain)",
+          "url": "https://jobs.bendingspoons.com/positions/6b19959a6251e94d4800c2c0",
+          "location": null
+        },
+        {
+          "title": "Sales & account manager, MilanMilan (Italy)",
+          "url": "https://jobs.bendingspoons.com/positions/69b7df034e1fefaea1496bad",
+          "location": null
+        },
+        {
+          "title": "Sales & account manager, WarsawWarsaw (Poland)",
+          "url": "https://jobs.bendingspoons.com/positions/6b1995b616a9779c85d86299",
+          "location": null
+        },
+        {
+          "title": "Senior sales & account manager, LondonLondon (UK)",
+          "url": "https://jobs.bendingspoons.com/positions/6b1996c616a9779c85d862b8",
+          "location": null
+        },
+        {
+          "title": "Senior sales & account manager, MadridMadrid (Spain)",
+          "url": "https://jobs.bendingspoons.com/positions/6b1996ab16a9779c85d862b5",
+          "location": null
+        },
+        {
+          "title": "Senior sales & account manager, MilanMilan (Italy)",
+          "url": "https://jobs.bendingspoons.com/positions/6aa04102e88fde69b03aa98e",
+          "location": null
+        },
+        {
+          "title": "Senior sales & account manager, WarsawWarsaw (Poland)",
+          "url": "https://jobs.bendingspoons.com/positions/6b1996b66251e94d4800c2dd",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T18:43:37.210Z",
+      "note": "94 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "EverBank",
+      "careers_url": "https://www.everbank.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Explore open roles",
+          "url": "https://myjobs.adp.com/everbank/cx",
+          "location": null
+        },
+        {
+          "title": "Notice to job seekers",
+          "url": "https://www.everbank.com/about/careers/notice-to-job-seekers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T18:43:44.672Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Evercore",
+      "careers_url": "https://www.evercore.com/careers/professionals/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "The Evercore Difference",
+          "url": "https://www.evercore.com/careers/the-evercore-difference/",
+          "location": null
+        },
+        {
+          "title": "Students & Graduates",
+          "url": "https://www.evercore.com/careers/students-graduates/",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.evercore.com/careers/benefits/",
+          "location": null
+        },
+        {
+          "title": "Career Opportunities",
+          "url": "https://evercore.tal.net/vx/lang-en-GB/mobile-0/channel-1/appcentre-ext/brand-5/candidate/jobboard/vacancy/3/adv/",
+          "location": null
+        },
+        {
+          "title": "Interview Preparation",
+          "url": "https://www.evercore.com/careers/interview-preparation/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-18T18:43:52.612Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}

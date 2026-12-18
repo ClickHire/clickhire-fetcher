@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 972,
-    "needs_review": 95,
+    "done": 988,
+    "needs_review": 104,
     "failed": 2
   },
-  "last_run_id": "50297780672",
-  "run_count": 39,
+  "last_run_id": "50362824599",
+  "run_count": 40,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -7489,8 +7489,183 @@
       "fetched_at": "2026-12-18T12:48:30.126Z",
       "jobs_found": 4,
       "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Elastic N.V.": {
+      "status": "done",
+      "run_id": "50362824599",
+      "fetched_at": "2026-12-18T18:40:25.327Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Estée Lauder Companies (IT)": {
+      "status": "needs-review",
+      "run_id": "50362824599",
+      "fetched_at": "2026-12-18T18:40:32.686Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Elegant Enterprise-Wide Solutions": {
+      "status": "needs-review",
+      "run_id": "50362824599",
+      "fetched_at": "2026-12-18T18:40:37.903Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: Timeout 20000ms exceeded.)"
+    },
+    "ElevaIT Solutions": {
+      "status": "needs-review",
+      "run_id": "50362824599",
+      "fetched_at": "2026-12-18T18:40:58.960Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: net::ERR_CONNECTION_CLOSED at https://www.elevaitsolutions.com/careers/)"
+    },
+    "e.l.f. Beauty": {
+      "status": "done",
+      "run_id": "50362824599",
+      "fetched_at": "2026-12-18T18:41:00.150Z",
+      "jobs_found": 50,
+      "note": "50 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Eliassen Group": {
+      "status": "done",
+      "run_id": "50362824599",
+      "fetched_at": "2026-12-18T18:41:07.406Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "EmblemHealth": {
+      "status": "done",
+      "run_id": "50362824599",
+      "fetched_at": "2026-12-18T18:41:14.632Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Emerson Electric (Software & Control)": {
+      "status": "done",
+      "run_id": "50362824599",
+      "fetched_at": "2026-12-18T18:41:22.818Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Emirates": {
+      "status": "done",
+      "run_id": "50362824599",
+      "fetched_at": "2026-12-18T18:41:56.575Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Emonics LLC": {
+      "status": "done",
+      "run_id": "50362824599",
+      "fetched_at": "2026-12-18T18:42:04.633Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Employers Compensation Insurance Company": {
+      "status": "done",
+      "run_id": "50362824599",
+      "fetched_at": "2026-12-18T18:42:15.393Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Encompass Insurance Company": {
+      "status": "done",
+      "run_id": "50362824599",
+      "fetched_at": "2026-12-18T18:42:22.994Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Endeavor Air": {
+      "status": "done",
+      "run_id": "50362824599",
+      "fetched_at": "2026-12-18T18:42:35.160Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Enterprise Mobility": {
+      "status": "needs-review",
+      "run_id": "50362824599",
+      "fetched_at": "2026-12-18T18:42:42.861Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Entrust": {
+      "status": "needs-review",
+      "run_id": "50362824599",
+      "fetched_at": "2026-12-18T18:42:48.233Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Envestnet": {
+      "status": "needs-review",
+      "run_id": "50362824599",
+      "fetched_at": "2026-12-18T18:42:53.438Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Envoy Air": {
+      "status": "needs-review",
+      "run_id": "50362824599",
+      "fetched_at": "2026-12-18T18:42:58.672Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Epic Games": {
+      "status": "needs-review",
+      "run_id": "50362824599",
+      "fetched_at": "2026-12-18T18:43:03.841Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Ericsson Inc. (North America)": {
+      "status": "needs-review",
+      "run_id": "50362824599",
+      "fetched_at": "2026-12-18T18:43:09.019Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Erie Insurance Group": {
+      "status": "done",
+      "run_id": "50362824599",
+      "fetched_at": "2026-12-18T18:43:14.278Z",
+      "jobs_found": 12,
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Esri (Environmental Systems Research)": {
+      "status": "done",
+      "run_id": "50362824599",
+      "fetched_at": "2026-12-18T18:43:21.482Z",
+      "jobs_found": 16,
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "EssilorLuxottica": {
+      "status": "done",
+      "run_id": "50362824599",
+      "fetched_at": "2026-12-18T18:43:29.084Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Eventbrite": {
+      "status": "done",
+      "run_id": "50362824599",
+      "fetched_at": "2026-12-18T18:43:37.210Z",
+      "jobs_found": 94,
+      "note": "94 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "EverBank": {
+      "status": "done",
+      "run_id": "50362824599",
+      "fetched_at": "2026-12-18T18:43:44.672Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Evercore": {
+      "status": "done",
+      "run_id": "50362824599",
+      "fetched_at": "2026-12-18T18:43:52.612Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-18T12:48:37.692Z",
+  "updated_at": "2026-12-18T18:44:03.291Z",
   "version": 1
 }
