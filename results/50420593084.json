@@ -1,0 +1,2565 @@
+{
+  "summary": {
+    "run_id": "50420593084",
+    "run_at": "2026-12-19T00:51:33.941Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 23,
+    "needs_review": 1,
+    "failed": 1,
+    "raw_found": 451,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1556
+  },
+  "results": [
+    {
+      "company": "Evolutyz Corp.",
+      "careers_url": "https://www.evolutyz.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 19,
+      "jobs": [
+        {
+          "title": "View all openings",
+          "url": "https://www1.jobdiva.com/portal/?a=ypjdnw9x9n5kkap9z4zfryddgm7fhi08a0eld9fomnporaex00hs1joae8bqaiks&compid=0#/",
+          "location": null
+        },
+        {
+          "title": "Apply on JobDiva",
+          "url": "https://www1.jobdiva.com/portal/?a=ypjdnw9x9n5kkap9z4zfryddgm7fhi08a0eld9fomnporaex00hs1joae8bqaiks&compid=0#/jobs/32770665?jobtitle=Senior%20Project%20Manager%20%E2%80%93%20Palantir%20Foundry%20Platform",
+          "location": null
+        },
+        {
+          "title": "Apply on JobDiva",
+          "url": "https://www1.jobdiva.com/portal/?a=ypjdnw9x9n5kkap9z4zfryddgm7fhi08a0eld9fomnporaex00hs1joae8bqaiks&compid=0#/jobs/32769556?jobtitle=Scrum%20Master%20%E2%80%93%20Geospatial%20Intelligence%20%26%20Operations%20Data",
+          "location": null
+        },
+        {
+          "title": "Apply on JobDiva",
+          "url": "https://www1.jobdiva.com/portal/?a=ypjdnw9x9n5kkap9z4zfryddgm7fhi08a0eld9fomnporaex00hs1joae8bqaiks&compid=0#/jobs/32752070?jobtitle=Solutions%20Architect%20(Enterprise%20Security%20%26%20Cloud%20Architecture)",
+          "location": null
+        },
+        {
+          "title": "Apply on JobDiva",
+          "url": "https://www1.jobdiva.com/portal/?a=ypjdnw9x9n5kkap9z4zfryddgm7fhi08a0eld9fomnporaex00hs1joae8bqaiks&compid=0#/jobs/32750894?jobtitle=AI%20UI%2FUX%20Developer",
+          "location": null
+        },
+        {
+          "title": "Apply on JobDiva",
+          "url": "https://www1.jobdiva.com/portal/?a=ypjdnw9x9n5kkap9z4zfryddgm7fhi08a0eld9fomnporaex00hs1joae8bqaiks&compid=0#/jobs/32750470?jobtitle=SAP%20Technical%20Developer%20(Fiori%2FUI5%2C%20ABAP%2C%20CDS%20%26%20HANA)",
+          "location": null
+        },
+        {
+          "title": "Apply on JobDiva",
+          "url": "https://www1.jobdiva.com/portal/?a=ypjdnw9x9n5kkap9z4zfryddgm7fhi08a0eld9fomnporaex00hs1joae8bqaiks&compid=0#/jobs/32737056?jobtitle=RPA%20Analytics%20Automation%20%26%20AI%20(AAA)%20Manager",
+          "location": null
+        },
+        {
+          "title": "Apply on JobDiva",
+          "url": "https://www1.jobdiva.com/portal/?a=ypjdnw9x9n5kkap9z4zfryddgm7fhi08a0eld9fomnporaex00hs1joae8bqaiks&compid=0#/jobs/32703796?jobtitle=Technical%20Program%20Manager%20(SAP)",
+          "location": null
+        },
+        {
+          "title": "Apply on JobDiva",
+          "url": "https://www1.jobdiva.com/portal/?a=ypjdnw9x9n5kkap9z4zfryddgm7fhi08a0eld9fomnporaex00hs1joae8bqaiks&compid=0#/jobs/32563319?jobtitle=Observability%20Engineer",
+          "location": null
+        },
+        {
+          "title": "Apply on JobDiva",
+          "url": "https://www1.jobdiva.com/portal/?a=ypjdnw9x9n5kkap9z4zfryddgm7fhi08a0eld9fomnporaex00hs1joae8bqaiks&compid=0#/jobs/32526927?jobtitle=Jr%20OCM%20(Organizational%20Change%20Management)%20Analyst",
+          "location": null
+        },
+        {
+          "title": "Apply on JobDiva",
+          "url": "https://www1.jobdiva.com/portal/?a=ypjdnw9x9n5kkap9z4zfryddgm7fhi08a0eld9fomnporaex00hs1joae8bqaiks&compid=0#/jobs/32510103?jobtitle=IT%2FOT%20Azure%20Consultant",
+          "location": null
+        },
+        {
+          "title": "Apply on JobDiva",
+          "url": "https://www1.jobdiva.com/portal/?a=ypjdnw9x9n5kkap9z4zfryddgm7fhi08a0eld9fomnporaex00hs1joae8bqaiks&compid=0#/jobs/32507519?jobtitle=Junior%20Data%20Center%20Engineer",
+          "location": null
+        },
+        {
+          "title": "Apply on JobDiva",
+          "url": "https://www1.jobdiva.com/portal/?a=ypjdnw9x9n5kkap9z4zfryddgm7fhi08a0eld9fomnporaex00hs1joae8bqaiks&compid=0#/jobs/32495868?jobtitle=SAP%20Security%20%2F%20GRC%20Consultant",
+          "location": null
+        },
+        {
+          "title": "Apply on JobDiva",
+          "url": "https://www1.jobdiva.com/portal/?a=ypjdnw9x9n5kkap9z4zfryddgm7fhi08a0eld9fomnporaex00hs1joae8bqaiks&compid=0#/jobs/32493981?jobtitle=Senior%20Cloud%20Platform%20Engineer",
+          "location": null
+        },
+        {
+          "title": "Apply on JobDiva",
+          "url": "https://www1.jobdiva.com/portal/?a=ypjdnw9x9n5kkap9z4zfryddgm7fhi08a0eld9fomnporaex00hs1joae8bqaiks&compid=0#/jobs/32490914?jobtitle=Azure%20Application%20Modernization%20Architect",
+          "location": null
+        },
+        {
+          "title": "Apply on JobDiva",
+          "url": "https://www1.jobdiva.com/portal/?a=ypjdnw9x9n5kkap9z4zfryddgm7fhi08a0eld9fomnporaex00hs1joae8bqaiks&compid=0#/jobs/32450127?jobtitle=Principal%20Data%20Architect",
+          "location": null
+        },
+        {
+          "title": "Apply on JobDiva",
+          "url": "https://www1.jobdiva.com/portal/?a=ypjdnw9x9n5kkap9z4zfryddgm7fhi08a0eld9fomnporaex00hs1joae8bqaiks&compid=0#/jobs/32336667?jobtitle=Splunk%20Engineer%20%2F%20Administrator",
+          "location": null
+        },
+        {
+          "title": "Apply on JobDiva",
+          "url": "https://www1.jobdiva.com/portal/?a=ypjdnw9x9n5kkap9z4zfryddgm7fhi08a0eld9fomnporaex00hs1joae8bqaiks&compid=0#/jobs/32437693?jobtitle=Business%20Systems%20Analyst%20(2%20positions)",
+          "location": null
+        },
+        {
+          "title": "Apply on JobDiva",
+          "url": "https://www1.jobdiva.com/portal/?a=ypjdnw9x9n5kkap9z4zfryddgm7fhi08a0eld9fomnporaex00hs1joae8bqaiks&compid=0#/jobs/32399986?jobtitle=Azure%20Senior%20Systems%20Engineer",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T00:47:49.824Z",
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Evolver Federal",
+      "careers_url": "https://www.evolverinc.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Explore Open Positions (opens in a new tab)",
+          "url": "https://evolverinc.applicantpro.com/jobsbyorganization/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T00:47:57.379Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "eWorld Enterprise Solutions",
+      "careers_url": "https://www.eworldes.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Learn more about our internship programs",
+          "url": "https://eworldes.com/careers/internships/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T00:48:05.066Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "EXL Service (ExlService Holdings)",
+      "careers_url": "https://www.exlservice.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-19T00:48:14.679Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Expedite InfoTech Inc.",
+      "careers_url": "https://www.expediteinfotech.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-19T00:48:31.356Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Experian North America (Tech)",
+      "careers_url": "https://www.experian.com/careers/",
+      "ats_hint": "smartrecruiters",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 14,
+      "jobs": [
+        {
+          "title": "Experian life",
+          "url": "https://www.experian.com/careers/experian-life",
+          "location": null
+        },
+        {
+          "title": "Tech careers",
+          "url": "https://www.experian.com/careers/tech-careers",
+          "location": null
+        },
+        {
+          "title": "Early careers",
+          "url": "https://www.experian.com/careers/early-careers",
+          "location": null
+        },
+        {
+          "title": "All locations and teams",
+          "url": "https://www.experian.com/careers/locations-teams",
+          "location": null
+        },
+        {
+          "title": "EMEA APAC",
+          "url": "https://www.experian.com/careers/locations-teams/emea-apac",
+          "location": null
+        },
+        {
+          "title": "North America",
+          "url": "https://www.experian.com/careers/locations-teams/north-america",
+          "location": null
+        },
+        {
+          "title": "Latin America",
+          "url": "https://www.experian.com/careers/locations-teams/latin-america",
+          "location": null
+        },
+        {
+          "title": "UK & Ireland",
+          "url": "https://www.experian.com/careers/locations-teams/uk---ireland",
+          "location": null
+        },
+        {
+          "title": "Search jobs",
+          "url": "https://jobs.experian.com/",
+          "location": null
+        },
+        {
+          "title": "Hiring process",
+          "url": "https://www.experian.com/careers/hiring-process",
+          "location": null
+        },
+        {
+          "title": "link",
+          "url": "https://www.experian.com/careers/discover-the-unexpected",
+          "location": null
+        },
+        {
+          "title": "Button",
+          "url": "https://www.experian.com/careers/experian-life#DTU",
+          "location": null
+        },
+        {
+          "title": "link",
+          "url": "https://www.experian.com/careers/hiring-process#faq",
+          "location": null
+        },
+        {
+          "title": "Social links",
+          "url": "https://qrco.de/experianjobs",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T00:48:40.356Z",
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Ettain Group / ManpowerGroup Talent",
+      "careers_url": "https://www.experis.com/en/search",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "IT Senior Business Systems Analyst",
+          "url": "https://www.experis.com/en/job/419745/it-senior-business-systems-analyst",
+          "location": "[addressLocality], [addressRegion], US"
+        },
+        {
+          "title": "For Job Seekers",
+          "url": "https://www.experis.com/en/for-job-seekers",
+          "location": null
+        },
+        {
+          "title": "Working with Experis",
+          "url": "https://www.experis.com/en/for-job-seekers/working-with-experis",
+          "location": null
+        },
+        {
+          "title": "Experis Academy",
+          "url": "https://www.experis.com/en/for-job-seekers/experis-academy",
+          "location": null
+        },
+        {
+          "title": "Corporate Careers",
+          "url": "https://www.experis.com/en/about-us/corporate-careers",
+          "location": null
+        },
+        {
+          "title": "Go to Article",
+          "url": "https://www.experis.com/en/insights/articles/5-tech-tips-for-your-job-search",
+          "location": null
+        },
+        {
+          "title": "View All Jobs",
+          "url": "https://www.experis.com/en/all-jobs",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T00:48:55.001Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Extreme Networks",
+      "careers_url": "https://www.extremenetworks.com/about-extreme-networks/company/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Career",
+          "url": "https://www.extremenetworks.com/about-extreme-networks/career",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T00:49:06.291Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "F5 Networks",
+      "careers_url": "https://www.f5.com/company/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Search jobs",
+          "url": "https://ffive.wd5.myworkdayjobs.com/f5jobs",
+          "location": null
+        },
+        {
+          "title": "Learn more about our culture ›",
+          "url": "https://www.f5.com/company/careers/culture",
+          "location": null
+        },
+        {
+          "title": "See our global offices ›",
+          "url": "https://www.f5.com/company/careers/locations",
+          "location": null
+        },
+        {
+          "title": "Learn about benefits ›",
+          "url": "https://www.f5.com/company/careers/benefits",
+          "location": null
+        },
+        {
+          "title": "Find an internship ›",
+          "url": "https://www.f5.com/company/careers/early-careers",
+          "location": null
+        },
+        {
+          "title": "Join our talent community (Open)",
+          "url": "https://ffive.wd5.myworkdayjobs.com/en-US/f5jobs/introduceYourself",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T00:49:14.532Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "FactSet",
+      "careers_url": "https://www.factset.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "View Open Roles",
+          "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers",
+          "location": null
+        },
+        {
+          "title": "Learn more about our roles and who we hire",
+          "url": "https://www.factset.com/careers/our-teams",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T00:49:21.814Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Fareway",
+      "careers_url": "https://www.fareway.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 13,
+      "jobs": [
+        {
+          "title": "View Opportunities",
+          "url": "https://secure.entertimeonline.com/ta/KPAY1001560.careers?CareersSearch&ein_id=744554&career_portal_id=2211842&lang=en-US",
+          "location": null
+        },
+        {
+          "title": "Why Fareway?",
+          "url": "https://www.fareway.com/careers/why-fareway/",
+          "location": null
+        },
+        {
+          "title": "Military Careers",
+          "url": "https://www.fareway.com/careers/military-careers/",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.fareway.com/careers/benefits/",
+          "location": null
+        },
+        {
+          "title": "Students",
+          "url": "https://www.fareway.com/careers/students/",
+          "location": null
+        },
+        {
+          "title": "Distribution Center Careers",
+          "url": "https://www.fareway.com/careers/distribution-center-careers/",
+          "location": null
+        },
+        {
+          "title": "Store Hiring Events",
+          "url": "https://www.fareway.com/careers/new-store-hiring-events/",
+          "location": null
+        },
+        {
+          "title": "Internship and Growth Opportunities",
+          "url": "https://www.fareway.com/careers/internship-opportunities/",
+          "location": null
+        },
+        {
+          "title": "FAQ",
+          "url": "https://www.fareway.com/careers/faq/",
+          "location": null
+        },
+        {
+          "title": "Share on Facebook",
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww%2Efareway%2Ecom%2Fcareers&t=Careers",
+          "location": null
+        },
+        {
+          "title": "Share on Twitter",
+          "url": "https://twitter.com/intent/tweet?source=https%3A%2F%2Fwww%2Efareway%2Ecom%2Fcareers&text=",
+          "location": null
+        },
+        {
+          "title": "Pin on Pinterest",
+          "url": "https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fwww%2Efareway%2Ecom%2Fcareers&media=&description=Careers",
+          "location": null
+        },
+        {
+          "title": "Email This Page",
+          "url": "mailto:?subject=Careers&body=https%3A%2F%2Fwww%2Efareway%2Ecom%2Fcareers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T00:49:29.109Z",
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Fastly",
+      "careers_url": "https://www.fastly.com/about/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Explore Opportunities",
+          "url": "https://www.fastly.com/about/careers/current-openings",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T00:49:36.079Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Fidelity & Guaranty Life Insurance Company",
+      "careers_url": "https://www.fglife.com/about/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Internships",
+          "url": "https://www.fglife.com/about/careers/intern",
+          "location": null
+        },
+        {
+          "title": "View jobs & apply",
+          "url": "https://www.fglife.com/about/careers/opportunities",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T00:49:42.926Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "First Hawaiian",
+      "careers_url": "https://www.fhb.com/careers",
+      "ats_hint": "other",
+      "status": "failed",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-19T00:49:50.845Z",
+      "note": "hard error: page.evaluate: Execution context was destroyed, most likely because of a navigation"
+    },
+    {
+      "company": "Fair Isaac Corporation (FICO)",
+      "careers_url": "https://www.fico.com/en/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-19T00:50:04.492Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "First Insurance Company of Hawaii",
+      "careers_url": "https://www.ficoh.com/about-us/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "here",
+          "url": "https://careers.ficoh.com/?Action=U&FOCUS=Applicant&SiteId=1",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T00:50:11.333Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Figma",
+      "careers_url": "https://www.figma.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 152,
+      "jobs": [
+        {
+          "title": "Manager, Distribution Partnerships",
+          "url": "https://boards.greenhouse.io/figma/jobs/6118332004?gh_jid=6118332004",
+          "location": null
+        },
+        {
+          "title": "Product Partner Manager, Emerging & Enterprise",
+          "url": "https://boards.greenhouse.io/figma/jobs/6276865004?gh_jid=6276865004",
+          "location": null
+        },
+        {
+          "title": "AI Engineer",
+          "url": "https://boards.greenhouse.io/figma/jobs/6283943004?gh_jid=6283943004",
+          "location": null
+        },
+        {
+          "title": "AI Engineer, Internal Tools",
+          "url": "https://boards.greenhouse.io/figma/jobs/6233043004?gh_jid=6233043004",
+          "location": null
+        },
+        {
+          "title": "Director, Governance Risk & Compliance",
+          "url": "https://boards.greenhouse.io/figma/jobs/6211088004?gh_jid=6211088004",
+          "location": null
+        },
+        {
+          "title": "Manager, Strategic Finance",
+          "url": "https://boards.greenhouse.io/figma/jobs/6252853004?gh_jid=6252853004",
+          "location": null
+        },
+        {
+          "title": "Senior Manager, Technical Revenue Accounting (Dublin, Ireland)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6288373004?gh_jid=6288373004",
+          "location": null
+        },
+        {
+          "title": "Senior Revenue Accountant",
+          "url": "https://boards.greenhouse.io/figma/jobs/6290596004?gh_jid=6290596004",
+          "location": null
+        },
+        {
+          "title": "Strategic Finance",
+          "url": "https://boards.greenhouse.io/figma/jobs/6251998004?gh_jid=6251998004",
+          "location": null
+        },
+        {
+          "title": "Technical Program Manager, Business Systems",
+          "url": "https://boards.greenhouse.io/figma/jobs/6298084004?gh_jid=6298084004",
+          "location": null
+        },
+        {
+          "title": "Business Systems Analyst",
+          "url": "https://boards.greenhouse.io/figma/jobs/6215865004?gh_jid=6215865004",
+          "location": null
+        },
+        {
+          "title": "Customer Support Specialist",
+          "url": "https://boards.greenhouse.io/figma/jobs/6277975004?gh_jid=6277975004",
+          "location": null
+        },
+        {
+          "title": "Director, Trust & Safety",
+          "url": "https://boards.greenhouse.io/figma/jobs/6238506004?gh_jid=6238506004",
+          "location": null
+        },
+        {
+          "title": "Manager, Technical Support (London, United Kingdom)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6189444004?gh_jid=6189444004",
+          "location": null
+        },
+        {
+          "title": "Product Support Specialist (Bengaluru, India)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6223879004?gh_jid=6223879004",
+          "location": null
+        },
+        {
+          "title": "Support Engineer, AI & Automations",
+          "url": "https://boards.greenhouse.io/figma/jobs/5802956004?gh_jid=5802956004",
+          "location": null
+        },
+        {
+          "title": "Technical Operations & Insights Analyst",
+          "url": "https://boards.greenhouse.io/figma/jobs/6249978004?gh_jid=6249978004",
+          "location": null
+        },
+        {
+          "title": "Voice of the Customer Program Manager",
+          "url": "https://boards.greenhouse.io/figma/jobs/6008343004?gh_jid=6008343004",
+          "location": null
+        },
+        {
+          "title": "Director, Product Design - AI & Context",
+          "url": "https://boards.greenhouse.io/figma/jobs/6201114004?gh_jid=6201114004",
+          "location": null
+        },
+        {
+          "title": "Director, Product Design - Systems & Infrastructure",
+          "url": "https://boards.greenhouse.io/figma/jobs/6251950004?gh_jid=6251950004",
+          "location": null
+        },
+        {
+          "title": "Product Builder, AI Insights",
+          "url": "https://boards.greenhouse.io/figma/jobs/6227402004?gh_jid=6227402004",
+          "location": null
+        },
+        {
+          "title": "Product Designer, AI Models",
+          "url": "https://boards.greenhouse.io/figma/jobs/5711913004?gh_jid=5711913004",
+          "location": null
+        },
+        {
+          "title": "Product Designer, CMS",
+          "url": "https://boards.greenhouse.io/figma/jobs/6126976004?gh_jid=6126976004",
+          "location": null
+        },
+        {
+          "title": "Product Designer, Core Experience",
+          "url": "https://boards.greenhouse.io/figma/jobs/6231027004?gh_jid=6231027004",
+          "location": null
+        },
+        {
+          "title": "Product Designer, FigJam",
+          "url": "https://boards.greenhouse.io/figma/jobs/6282422004?gh_jid=6282422004",
+          "location": null
+        },
+        {
+          "title": "Product Designer, Growth",
+          "url": "https://boards.greenhouse.io/figma/jobs/6251104004?gh_jid=6251104004",
+          "location": null
+        },
+        {
+          "title": "Researcher, AI Evaluations",
+          "url": "https://boards.greenhouse.io/figma/jobs/6242701004?gh_jid=6242701004",
+          "location": null
+        },
+        {
+          "title": "Researcher, Figma Design",
+          "url": "https://boards.greenhouse.io/figma/jobs/6212642004?gh_jid=6212642004",
+          "location": null
+        },
+        {
+          "title": "Researcher - Rapid Research",
+          "url": "https://boards.greenhouse.io/figma/jobs/6204360004?gh_jid=6204360004",
+          "location": null
+        },
+        {
+          "title": "PhD Intern, AI Applied Scientist (2027)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6207801004?gh_jid=6207801004",
+          "location": null
+        },
+        {
+          "title": "PhD Intern, Data Science (2027)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6200626004?gh_jid=6200626004",
+          "location": null
+        },
+        {
+          "title": "PhD Intern, Security Engineer (2027)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6238015004?gh_jid=6238015004",
+          "location": null
+        },
+        {
+          "title": "Product Design Intern (2027)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6180005004?gh_jid=6180005004",
+          "location": null
+        },
+        {
+          "title": "Software Engineer Intern (London, United Kingdom) (Summer 2027)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6152695004?gh_jid=6152695004",
+          "location": null
+        },
+        {
+          "title": "Software Engineer Intern (Summer 2027)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004",
+          "location": null
+        },
+        {
+          "title": "AI Applied Scientist",
+          "url": "https://boards.greenhouse.io/figma/jobs/5707966004?gh_jid=5707966004",
+          "location": null
+        },
+        {
+          "title": "Applied Data Researcher",
+          "url": "https://boards.greenhouse.io/figma/jobs/6238480004?gh_jid=6238480004",
+          "location": null
+        },
+        {
+          "title": "Data Scientist, Marketing",
+          "url": "https://boards.greenhouse.io/figma/jobs/6265726004?gh_jid=6265726004",
+          "location": null
+        },
+        {
+          "title": "Director, Data Science",
+          "url": "https://boards.greenhouse.io/figma/jobs/6130865004?gh_jid=6130865004",
+          "location": null
+        },
+        {
+          "title": "Executive Assistant, Engineering",
+          "url": "https://boards.greenhouse.io/figma/jobs/6274158004?gh_jid=6274158004",
+          "location": null
+        },
+        {
+          "title": "Forward Deployed Engineer",
+          "url": "https://boards.greenhouse.io/figma/jobs/6158162004?gh_jid=6158162004",
+          "location": null
+        },
+        {
+          "title": "Manager, Software Engineering - AI Design Systems",
+          "url": "https://boards.greenhouse.io/figma/jobs/6235282004?gh_jid=6235282004",
+          "location": null
+        },
+        {
+          "title": "Manager, Software Engineering - AI Observability",
+          "url": "https://boards.greenhouse.io/figma/jobs/5807963004?gh_jid=5807963004",
+          "location": null
+        },
+        {
+          "title": "Manager, Software Engineering - AI Platform",
+          "url": "https://boards.greenhouse.io/figma/jobs/6138981004?gh_jid=6138981004",
+          "location": null
+        },
+        {
+          "title": "Manager, Software Engineering - Billing",
+          "url": "https://boards.greenhouse.io/figma/jobs/5722244004?gh_jid=5722244004",
+          "location": null
+        },
+        {
+          "title": "Manager, Software Engineering - DevEx AI Tools",
+          "url": "https://boards.greenhouse.io/figma/jobs/6008752004?gh_jid=6008752004",
+          "location": null
+        },
+        {
+          "title": "Manager, Software Engineering - External Platform",
+          "url": "https://boards.greenhouse.io/figma/jobs/6224661004?gh_jid=6224661004",
+          "location": null
+        },
+        {
+          "title": "Manager, Software Engineering - Production Engineering",
+          "url": "https://boards.greenhouse.io/figma/jobs/6223657004?gh_jid=6223657004",
+          "location": null
+        },
+        {
+          "title": "Manager, Software Engineering - UX Platform",
+          "url": "https://boards.greenhouse.io/figma/jobs/6237757004?gh_jid=6237757004",
+          "location": null
+        },
+        {
+          "title": "Security Engineer",
+          "url": "https://boards.greenhouse.io/figma/jobs/5829751004?gh_jid=5829751004",
+          "location": null
+        },
+        {
+          "title": "Security Scientist",
+          "url": "https://boards.greenhouse.io/figma/jobs/6180172004?gh_jid=6180172004",
+          "location": null
+        },
+        {
+          "title": "Software Engineer - AI Platforms",
+          "url": "https://boards.greenhouse.io/figma/jobs/5691886004?gh_jid=5691886004",
+          "location": null
+        },
+        {
+          "title": "Software Engineer - AI Product",
+          "url": "https://boards.greenhouse.io/figma/jobs/5551730004?gh_jid=5551730004",
+          "location": null
+        },
+        {
+          "title": "Software Engineer - AI Product (London, United Kingdom)",
+          "url": "https://boards.greenhouse.io/figma/jobs/5551697004?gh_jid=5551697004",
+          "location": null
+        },
+        {
+          "title": "Software Engineer - Application Platform",
+          "url": "https://boards.greenhouse.io/figma/jobs/6242561004?gh_jid=6242561004",
+          "location": null
+        },
+        {
+          "title": "Software Engineer - C++",
+          "url": "https://boards.greenhouse.io/figma/jobs/5552530004?gh_jid=5552530004",
+          "location": null
+        },
+        {
+          "title": "Software Engineer - Data Infrastructure",
+          "url": "https://boards.greenhouse.io/figma/jobs/5551686004?gh_jid=5551686004",
+          "location": null
+        },
+        {
+          "title": "Software Engineer - Developer Experience",
+          "url": "https://boards.greenhouse.io/figma/jobs/5790627004?gh_jid=5790627004",
+          "location": null
+        },
+        {
+          "title": "Software Engineer - Distributed Systems",
+          "url": "https://boards.greenhouse.io/figma/jobs/5552549004?gh_jid=5552549004",
+          "location": null
+        },
+        {
+          "title": "Software Engineer - Full Stack",
+          "url": "https://boards.greenhouse.io/figma/jobs/5691911004?gh_jid=5691911004",
+          "location": null
+        },
+        {
+          "title": "Software Engineer - Machine Learning",
+          "url": "https://boards.greenhouse.io/figma/jobs/5551532004?gh_jid=5551532004",
+          "location": null
+        },
+        {
+          "title": "Technical Program Manager, AI",
+          "url": "https://boards.greenhouse.io/figma/jobs/6261622004?gh_jid=6261622004",
+          "location": null
+        },
+        {
+          "title": "Technical Program Manager - Infrastructure",
+          "url": "https://boards.greenhouse.io/figma/jobs/6020719004?gh_jid=6020719004",
+          "location": null
+        },
+        {
+          "title": "Account Executive - Figma Weave (London, United Kingdom)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6243897004?gh_jid=6243897004",
+          "location": null
+        },
+        {
+          "title": "Customer Success Manager - Figma Weave (London, United Kingdom)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6232584004?gh_jid=6232584004",
+          "location": null
+        },
+        {
+          "title": "Growth Marketing Manager - Figma Weave (New York, United States)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6278330004?gh_jid=6278330004",
+          "location": null
+        },
+        {
+          "title": "Manager, Customer Success - Figma Weave (New York, United States)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6232422004?gh_jid=6232422004",
+          "location": null
+        },
+        {
+          "title": "Manager, Designer Advocates - Figma Weave (New York, United States)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6266096004?gh_jid=6266096004",
+          "location": null
+        },
+        {
+          "title": "Manager, Sales - Figma Weave (London, United Kingdom)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6245293004?gh_jid=6245293004",
+          "location": null
+        },
+        {
+          "title": "Manager, Sales - Figma Weave (New York, United States)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6291572004?gh_jid=6291572004",
+          "location": null
+        },
+        {
+          "title": "Motion Designer - Figma Weave (Tel Aviv, Israel)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6266114004?gh_jid=6266114004",
+          "location": null
+        },
+        {
+          "title": "Product Designer - Figma Weave (Tel Aviv, Israel)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6247174004?gh_jid=6247174004",
+          "location": null
+        },
+        {
+          "title": "Product Marketing Manager - Figma Weave (Tel Aviv, Israel)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6105673004?gh_jid=6105673004",
+          "location": null
+        },
+        {
+          "title": "Senior Account Executive, Expansion - Figma Weave (New York, United States)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6288746004?gh_jid=6288746004",
+          "location": null
+        },
+        {
+          "title": "Senior Account Executive - Figma Weave (Singapore)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6288962004?gh_jid=6288962004",
+          "location": null
+        },
+        {
+          "title": "Senior Account Executive - Figma Weave (Tokyo, Japan)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6288969004?gh_jid=6288969004",
+          "location": null
+        },
+        {
+          "title": "Software Engineer - Figma Weave (Tel Aviv, Israel)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6073106004?gh_jid=6073106004",
+          "location": null
+        },
+        {
+          "title": "Senior Counsel (London, United Kingdom)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6224085004?gh_jid=6224085004",
+          "location": null
+        },
+        {
+          "title": "Communications Manager (São Paulo, Brazil)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6291419004?gh_jid=6291419004",
+          "location": null
+        },
+        {
+          "title": "Content Strategist",
+          "url": "https://boards.greenhouse.io/figma/jobs/6282461004?gh_jid=6282461004",
+          "location": null
+        },
+        {
+          "title": "Demand Generation Campaign Manager",
+          "url": "https://boards.greenhouse.io/figma/jobs/6261239004?gh_jid=6261239004",
+          "location": null
+        },
+        {
+          "title": "Designer Advocate (Berlin, Germany)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6203089004?gh_jid=6203089004",
+          "location": null
+        },
+        {
+          "title": "Developer Advocate, Payload",
+          "url": "https://boards.greenhouse.io/figma/jobs/6231582004?gh_jid=6231582004",
+          "location": null
+        },
+        {
+          "title": "Director, Creative Brand Experience",
+          "url": "https://boards.greenhouse.io/figma/jobs/6232528004?gh_jid=6232528004",
+          "location": null
+        },
+        {
+          "title": "Director, Marketing (London, United Kingdom)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6274152004?gh_jid=6274152004",
+          "location": null
+        },
+        {
+          "title": "Events Manager",
+          "url": "https://boards.greenhouse.io/figma/jobs/6193468004?gh_jid=6193468004",
+          "location": null
+        },
+        {
+          "title": "Events Manager, Partnerships",
+          "url": "https://boards.greenhouse.io/figma/jobs/6286031004?gh_jid=6286031004",
+          "location": null
+        },
+        {
+          "title": "Growth Marketing Manager",
+          "url": "https://boards.greenhouse.io/figma/jobs/6281440004?gh_jid=6281440004",
+          "location": null
+        },
+        {
+          "title": "International Communications Manager (London, United Kingdom)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6293029004?gh_jid=6293029004",
+          "location": null
+        },
+        {
+          "title": "Manager, Creative Operations",
+          "url": "https://boards.greenhouse.io/figma/jobs/6278354004?gh_jid=6278354004",
+          "location": null
+        },
+        {
+          "title": "Marketing Engineer, GTM",
+          "url": "https://boards.greenhouse.io/figma/jobs/6280180004?gh_jid=6280180004",
+          "location": null
+        },
+        {
+          "title": "Product Marketing Manager, Expressive Design",
+          "url": "https://boards.greenhouse.io/figma/jobs/6281209004?gh_jid=6281209004",
+          "location": null
+        },
+        {
+          "title": "Video Strategist",
+          "url": "https://boards.greenhouse.io/figma/jobs/6204556004?gh_jid=6204556004",
+          "location": null
+        },
+        {
+          "title": "Executive Assistant, People",
+          "url": "https://boards.greenhouse.io/figma/jobs/5969046004?gh_jid=5969046004",
+          "location": null
+        },
+        {
+          "title": "HRIS Program Manager, Integrations",
+          "url": "https://boards.greenhouse.io/figma/jobs/6290543004?gh_jid=6290543004",
+          "location": null
+        },
+        {
+          "title": "L&D & Onboarding Partner",
+          "url": "https://boards.greenhouse.io/figma/jobs/6281313004?gh_jid=6281313004",
+          "location": null
+        },
+        {
+          "title": "People Partner",
+          "url": "https://boards.greenhouse.io/figma/jobs/6239153004?gh_jid=6239153004",
+          "location": null
+        },
+        {
+          "title": "Director, Product Management - Design Systems",
+          "url": "https://boards.greenhouse.io/figma/jobs/6283245004?gh_jid=6283245004",
+          "location": null
+        },
+        {
+          "title": "Product Manager, Billing",
+          "url": "https://boards.greenhouse.io/figma/jobs/6266479004?gh_jid=6266479004",
+          "location": null
+        },
+        {
+          "title": "Product Manager, FigJam",
+          "url": "https://boards.greenhouse.io/figma/jobs/6134770004?gh_jid=6134770004",
+          "location": null
+        },
+        {
+          "title": "Product Manager, Figma Pattern Library",
+          "url": "https://boards.greenhouse.io/figma/jobs/6228774004?gh_jid=6228774004",
+          "location": null
+        },
+        {
+          "title": "Product Manager, Wayfinding",
+          "url": "https://boards.greenhouse.io/figma/jobs/6282558004?gh_jid=6282558004",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Emerging Enterprise",
+          "url": "https://boards.greenhouse.io/figma/jobs/6280374004?gh_jid=6280374004",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Enterprise",
+          "url": "https://boards.greenhouse.io/figma/jobs/5426468004?gh_jid=5426468004",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Enterprise (Bengaluru, India)",
+          "url": "https://boards.greenhouse.io/figma/jobs/5579204004?gh_jid=5579204004",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Enterprise (Berlin, Germany)",
+          "url": "https://boards.greenhouse.io/figma/jobs/5783812004?gh_jid=5783812004",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Enterprise (London, United Kingdom)",
+          "url": "https://boards.greenhouse.io/figma/jobs/5458801004?gh_jid=5458801004",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Enterprise (São Paulo, Brazil)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6231956004?gh_jid=6231956004",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Enterprise (Seoul, South Korea)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6270797004?gh_jid=6270797004",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Enterprise (Tokyo, Japan)",
+          "url": "https://boards.greenhouse.io/figma/jobs/5806875004?gh_jid=5806875004",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Mid-Market (Berlin, Germany)",
+          "url": "https://boards.greenhouse.io/figma/jobs/5364702004?gh_jid=5364702004",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Mid-Market (London, United Kingdom)",
+          "url": "https://boards.greenhouse.io/figma/jobs/5415515004?gh_jid=5415515004",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Mid-Market, Mandarin Speaking (Singapore)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6161021004?gh_jid=6161021004",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Mid-Market (Paris, France)",
+          "url": "https://boards.greenhouse.io/figma/jobs/5844225004?gh_jid=5844225004",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Mid Market (Seoul, South Korea)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6280479004?gh_jid=6280479004",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Public Sector - State & Local",
+          "url": "https://boards.greenhouse.io/figma/jobs/6230952004?gh_jid=6230952004",
+          "location": null
+        },
+        {
+          "title": "Account Executive, SMB",
+          "url": "https://boards.greenhouse.io/figma/jobs/5694259004?gh_jid=5694259004",
+          "location": null
+        },
+        {
+          "title": "Account Executive, SMB (Berlin, Germany)",
+          "url": "https://boards.greenhouse.io/figma/jobs/5985397004?gh_jid=5985397004",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Strategic",
+          "url": "https://boards.greenhouse.io/figma/jobs/5558737004?gh_jid=5558737004",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Strategic (London, United Kingdom)",
+          "url": "https://boards.greenhouse.io/figma/jobs/5822886004?gh_jid=5822886004",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Strategic (Paris, France)",
+          "url": "https://boards.greenhouse.io/figma/jobs/5565921004?gh_jid=5565921004",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Strategic (São Paulo, Brazil)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6211119004?gh_jid=6211119004",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Strategic (Seoul, South Korea)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6280481004?gh_jid=6280481004",
+          "location": null
+        },
+        {
+          "title": "Customer Activation Manager (São Paulo, Brazil)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6262341004?gh_jid=6262341004",
+          "location": null
+        },
+        {
+          "title": "Customer Activation Manager (Seoul, South Korea)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6280278004?gh_jid=6280278004",
+          "location": null
+        },
+        {
+          "title": "Customer Activation Manager (Tokyo, Japan)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6231832004?gh_jid=6231832004",
+          "location": null
+        },
+        {
+          "title": "Customer Success Manager (São Paulo, Brazil)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6104028004?gh_jid=6104028004",
+          "location": null
+        },
+        {
+          "title": "Director, Sales Operations",
+          "url": "https://boards.greenhouse.io/figma/jobs/6279008004?gh_jid=6279008004",
+          "location": null
+        },
+        {
+          "title": "Executive Assistant, Sales (São Paulo, Brazil)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6147761004?gh_jid=6147761004",
+          "location": null
+        },
+        {
+          "title": "Field Engineer",
+          "url": "https://boards.greenhouse.io/figma/jobs/6181922004?gh_jid=6181922004",
+          "location": null
+        },
+        {
+          "title": "Manager, Customer Success (Tokyo, Japan)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6144873004?gh_jid=6144873004",
+          "location": null
+        },
+        {
+          "title": "Manager, Deal Desk (London, United Kingdom)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6264943004?gh_jid=6264943004",
+          "location": null
+        },
+        {
+          "title": "Manager, Enterprise Sales",
+          "url": "https://boards.greenhouse.io/figma/jobs/5996930004?gh_jid=5996930004",
+          "location": null
+        },
+        {
+          "title": "Manager, Mid-Market Sales",
+          "url": "https://boards.greenhouse.io/figma/jobs/5564202004?gh_jid=5564202004",
+          "location": null
+        },
+        {
+          "title": "Manager, Mid-Market Sales (Berlin, Germany)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6110744004?gh_jid=6110744004",
+          "location": null
+        },
+        {
+          "title": "Manager, Mid-Market Sales (London, United Kingdom)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6186265004?gh_jid=6186265004",
+          "location": null
+        },
+        {
+          "title": "Manager, Strategic Sales",
+          "url": "https://boards.greenhouse.io/figma/jobs/5620034004?gh_jid=5620034004",
+          "location": null
+        },
+        {
+          "title": "Sales Operations Manager",
+          "url": "https://boards.greenhouse.io/figma/jobs/6235320004?gh_jid=6235320004",
+          "location": null
+        },
+        {
+          "title": "Sales Operations Manager (London, United Kingdom)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6295398004?gh_jid=6295398004",
+          "location": null
+        },
+        {
+          "title": "Senior Account Executive, SMB",
+          "url": "https://boards.greenhouse.io/figma/jobs/5565447004?gh_jid=5565447004",
+          "location": null
+        },
+        {
+          "title": "Senior Customer Success Manager (Seoul, South Korea)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6288953004?gh_jid=6288953004",
+          "location": null
+        },
+        {
+          "title": "Senior Inside Sales Representative",
+          "url": "https://boards.greenhouse.io/figma/jobs/6250826004?gh_jid=6250826004",
+          "location": null
+        },
+        {
+          "title": "Senior Inside Sales Representative (Berlin, Germany)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6263992004?gh_jid=6263992004",
+          "location": null
+        },
+        {
+          "title": "Senior Inside Sales Representative (Paris, France)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6263994004?gh_jid=6263994004",
+          "location": null
+        },
+        {
+          "title": "Senior Solutions Consultant (Seoul, South Korea)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6225172004?gh_jid=6225172004",
+          "location": null
+        },
+        {
+          "title": "Solutions Consultant, Enterprise",
+          "url": "https://boards.greenhouse.io/figma/jobs/5783377004?gh_jid=5783377004",
+          "location": null
+        },
+        {
+          "title": "Solutions Consultant, Mid-Market",
+          "url": "https://boards.greenhouse.io/figma/jobs/6237654004?gh_jid=6237654004",
+          "location": null
+        },
+        {
+          "title": "Solutions Consultant, SMB (London, United Kingdom)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6236341004?gh_jid=6236341004",
+          "location": null
+        },
+        {
+          "title": "Solutions Consultant, Strategic",
+          "url": "https://boards.greenhouse.io/figma/jobs/6284146004?gh_jid=6284146004",
+          "location": null
+        },
+        {
+          "title": "Manager, Recruiting - Engineering",
+          "url": "https://boards.greenhouse.io/figma/jobs/6253326004?gh_jid=6253326004",
+          "location": null
+        },
+        {
+          "title": "Manager, Recruiting (London, United Kingdom)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6226427004?gh_jid=6226427004",
+          "location": null
+        },
+        {
+          "title": "Sales Recruiter (London, United Kingdom)",
+          "url": "https://boards.greenhouse.io/figma/jobs/6238252004?gh_jid=6238252004",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T00:50:18.537Z",
+      "note": "152 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "First Horizon",
+      "careers_url": "https://www.firsthorizon.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-19T00:50:26.678Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "FirstLight Fiber",
+      "careers_url": "https://www.firstlight.net/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "Billing Analyst | Albany or Victor, NY – Portsmouth, NH – Somerville, MA",
+          "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=557111cb-2adf-49ae-987e-371b372af4c0&ccId=19000101_000001&lang=en_US&jobId=9201928008859_26&&source=EN",
+          "location": null
+        },
+        {
+          "title": "Facilities Engineer | Williston, VT",
+          "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=557111cb-2adf-49ae-987e-371b372af4c0&ccId=19000101_000001&lang=en_US&jobId=9201907575267_7&&source=EN",
+          "location": null
+        },
+        {
+          "title": "Field Services Technician | Brunswick, ME",
+          "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=557111cb-2adf-49ae-987e-371b372af4c0&ccId=19000101_000001&lang=en_US&&source=EN&selectedMenuKey=CareerCenter&jobId=589659",
+          "location": null
+        },
+        {
+          "title": "NOC Intern | Victor, NY",
+          "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=557111cb-2adf-49ae-987e-371b372af4c0&ccId=19000101_000001&lang=en_US&&source=EN&selectedMenuKey=CurrentOpenings&jobId=589286",
+          "location": null
+        },
+        {
+          "title": "NOC Technician | Albany or Victor, NY – Portsmouth, NH – Somerville, MA",
+          "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=557111cb-2adf-49ae-987e-371b372af4c0&ccId=19000101_000001&lang=en_US&jobId=9201933474366_6&&source=EN",
+          "location": null
+        },
+        {
+          "title": "See All Our Current Openings on ADP",
+          "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=557111cb-2adf-49ae-987e-371b372af4c0&ccId=19000101_000001&type=MP&lang=en_US&selectedMenuKey=CurrentOpenings",
+          "location": null
+        },
+        {
+          "title": "Apply Online",
+          "url": "https://www.firstlight.net/job-position/facilities-engineer-associate/",
+          "location": null
+        },
+        {
+          "title": "Apply Online",
+          "url": "https://www.firstlight.net/job-position/facilities-engineer-2/",
+          "location": null
+        },
+        {
+          "title": "Apply Online",
+          "url": "https://www.firstlight.net/job-position/facilities-engineer/",
+          "location": null
+        },
+        {
+          "title": "Apply Online",
+          "url": "https://www.firstlight.net/job-position/account-executive/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T00:50:31.879Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "First Solar (IT & Automation)",
+      "careers_url": "https://www.firstsolar.com/Careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Maintenance Technician",
+          "url": "https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1013781",
+          "location": null
+        },
+        {
+          "title": "Manufacturing Engineering Technician",
+          "url": "https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1012967?keyword=manufacturing&location=Perrysburg%2C+OH%2C+United+States&locationId=300000003177414&locationLevel=city&mode=location&radius=25&radiusUnit=MI",
+          "location": null
+        },
+        {
+          "title": "Electrical and Controls Technician",
+          "url": "https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1013782?keyword=technician&location=Perrysburg%2C+OH%2C+United+States&locationId=300000003177414&locationLevel=city&mode=location&radius=25&radiusUnit=MI",
+          "location": null
+        },
+        {
+          "title": "jobs@firstsolar.com",
+          "url": "mailto:jobs@firstsolar.com",
+          "location": null
+        },
+        {
+          "title": "First Solar's Commitment to EEO",
+          "url": "https://www.firstsolar.com/-/media/First-Solar/Documents/Careers/FirstSolar_EEO_Statement.pdf",
+          "location": null
+        },
+        {
+          "title": "Learn More About EEO",
+          "url": "https://www.firstsolar.com/-/media/First-Solar/Documents/Careers/EEO_Law.pdf",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T00:50:39.162Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "First United Bank",
+      "careers_url": "https://www.firstunitedbank.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "Start here by going to our First United Bank Career Site",
+          "url": "https://osv-firstunited.wd5.myworkdayjobs.com/FUBCareersite",
+          "location": null
+        },
+        {
+          "title": "First United Bank Career Site",
+          "url": "https://osv-firstunited.wd5.myworkdayjobs.com/en-US/FUBCareersite",
+          "location": null
+        },
+        {
+          "title": "First United Bank Career Site",
+          "url": "https://osv-firstunited.wd5.myworkdayjobs.com/FUBCareersite/1/refreshFacet/318c8bb6f553100021d223d9780d30be",
+          "location": null
+        },
+        {
+          "title": "First United Bank Career Site",
+          "url": "https://osv-firstunited.wd5.myworkdayjobs.com/FUBCareersite/7/refreshFacet/318c8bb6f553100021d223d9780d30be",
+          "location": null
+        },
+        {
+          "title": "First United Bank Career Site",
+          "url": "https://osv-firstunited.wd5.myworkdayjobs.com/FUBCareersite/16/refreshFacet/318c8bb6f553100021d223d9780d30be",
+          "location": null
+        },
+        {
+          "title": "Navigating Your Career Path blog",
+          "url": "https://www.firstunitedbank.com/spendlifewisely/navigating-your-career-path",
+          "location": null
+        },
+        {
+          "title": "Building A Successful Career in Banking blog",
+          "url": "https://www.firstunitedbank.com/spendlifewisely/building-successful-career-banking",
+          "location": null
+        },
+        {
+          "title": "Ace Your Job Interview blog",
+          "url": "https://www.firstunitedbank.com/spendlifewisely/ace-your-job-interview",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T00:50:46.459Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Five9",
+      "careers_url": "https://www.five9.com/company/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-19T00:51:01.419Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Fivetran",
+      "careers_url": "https://www.fivetran.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-19T00:51:09.101Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Flexport",
+      "careers_url": "https://www.flexport.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 200,
+      "jobs": [
+        {
+          "title": "Account ManagerAccount ManagementAccount ManagementAmsterdam",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7559949",
+          "location": null
+        },
+        {
+          "title": "Senior Account ManagerAccount ManagementAccount ManagementAmsterdam",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7734785",
+          "location": null
+        },
+        {
+          "title": "Account ManagerAccount ManagementAccount ManagementManchester",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8017046",
+          "location": null
+        },
+        {
+          "title": "Manager, Account ManagementAccount ManagementAccount ManagementSingapore",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8166224",
+          "location": null
+        },
+        {
+          "title": "Rotational Development ProgramAccount ManagementAccount ManagementChicago, Los Angeles",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8172300",
+          "location": null
+        },
+        {
+          "title": "Rotational Development ProgramAccount ManagementAccount ManagementLos Angeles, New York City",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8224715",
+          "location": null
+        },
+        {
+          "title": "Senior Associate, Account ManagementAccount ManagementAccount ManagementShanghai",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8276112",
+          "location": null
+        },
+        {
+          "title": "Manager, Account Management Account ManagementAccount ManagementJakarta",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8287922",
+          "location": null
+        },
+        {
+          "title": "Rotational Development ProgramAccount ManagementAccount ManagementAtlanta, Dallas",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8353044",
+          "location": null
+        },
+        {
+          "title": "Manager, Account Management - LOBAccount ManagementAccount ManagementShenzhen",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8370385",
+          "location": null
+        },
+        {
+          "title": "Account ManagerAccount ManagementAccount ManagementAntwerpen",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8413832",
+          "location": null
+        },
+        {
+          "title": "Senior Associate, Account ManagementAccount ManagementAccount ManagementShenzhen",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8492621",
+          "location": null
+        },
+        {
+          "title": "Senior Regional Manager, Air FreightAir Freight ManagementAir Freight ManagementLos Angeles",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8332366",
+          "location": null
+        },
+        {
+          "title": "Senior Regional Manager, Air FreightAir Freight ManagementAir Freight ManagementNew York City",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8394631",
+          "location": null
+        },
+        {
+          "title": "Air Operations Associate, ChennaiAir Freight ManagementAir Freight ManagementChennai",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8411338",
+          "location": null
+        },
+        {
+          "title": "Air Operations Associate, GurugramAir Freight ManagementAir Freight ManagementGurugram",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8417156",
+          "location": null
+        },
+        {
+          "title": "Director, APAC Air ProcurementAir Freight ManagementAir Freight ManagementSingapore",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8475773",
+          "location": null
+        },
+        {
+          "title": "Air Operations Associate, HanoiAir Gateway OperationsAir Gateway OperationsHanoi",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7742856",
+          "location": null
+        },
+        {
+          "title": "Air Operations AssociateAir Gateway OperationsAir Gateway OperationsShanghai",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8203454",
+          "location": null
+        },
+        {
+          "title": "Senior Air Planning AssociateAir Gateway OperationsAir Gateway OperationsShanghai",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8245878",
+          "location": null
+        },
+        {
+          "title": "Air Operations AssociateAir Gateway OperationsAir Gateway OperationsBangkok",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8382386",
+          "location": null
+        },
+        {
+          "title": "Air Pricing AssociateAir & Ocean Freight ManagementAir & Ocean Freight ManagementParis",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8245833",
+          "location": null
+        },
+        {
+          "title": "Senior Air Pricing AssociateAir & Ocean Freight ManagementAir & Ocean Freight ManagementGuadalajara",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8404213",
+          "location": null
+        },
+        {
+          "title": "Regional Pricing AssociateAir & Ocean Freight ManagementAir & Ocean Freight ManagementShanghai",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8488040",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Flexport CapitalCapitalCapitalSan Francisco",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8347716",
+          "location": null
+        },
+        {
+          "title": "Capital Solutions AnalystCapitalCapitalDallas",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8435053",
+          "location": null
+        },
+        {
+          "title": "Account Manager, Flexport CapitalCapitalCapitalBellevue",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8439445",
+          "location": null
+        },
+        {
+          "title": "Senior Business Operations Associate, Flexport CapitalCapitalCapitalDallas",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8439447",
+          "location": null
+        },
+        {
+          "title": "Senior Business Operations Associate, Flexport CapitalCapitalCapitalSan Francisco",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8471232",
+          "location": null
+        },
+        {
+          "title": "Lead, Capital Strategy & ProductCapitalCapitalSan Francisco",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8488034",
+          "location": null
+        },
+        {
+          "title": "Lead, Capital Strategy & ProductCapitalCapitalDallas",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8499950",
+          "location": null
+        },
+        {
+          "title": "Customs SpecialistCustomsCustomsAtlanta, Dallas, Denver",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7384202",
+          "location": null
+        },
+        {
+          "title": "Customs SpecialistCustomsCustomsNew York City",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7713237",
+          "location": null
+        },
+        {
+          "title": "Customs Specialist - Join Our Talent CommunityCustomsCustomsLos Angeles",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7867207",
+          "location": null
+        },
+        {
+          "title": "Customs Specialist - Laredo, TXCustomsCustomsUnited States",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8075645",
+          "location": null
+        },
+        {
+          "title": "Customs Specialist (Second Shift) - Laredo, TXCustomsCustomsUnited States",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8110297",
+          "location": null
+        },
+        {
+          "title": "Douane DeclarantCustomsCustomsAmsterdam",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8207500",
+          "location": null
+        },
+        {
+          "title": "Customs AssociateCustomsCustomsAtlanta",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8263427",
+          "location": null
+        },
+        {
+          "title": "Customs SpecialistCustomsCustomsLos Angeles",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8286860",
+          "location": null
+        },
+        {
+          "title": "Customs AssociateCustomsCustomsAntwerpen",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8336787",
+          "location": null
+        },
+        {
+          "title": "Senior Customs AssociateCustomsCustomsAmsterdam",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8406039",
+          "location": null
+        },
+        {
+          "title": "Customs AssociateCustomsCustomsChicago",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8466373",
+          "location": null
+        },
+        {
+          "title": "Customs AssociateCustomsCustomsNew York City",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8470445",
+          "location": null
+        },
+        {
+          "title": "Customs AssociateCustomsCustomsU.S. Remote",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8477952",
+          "location": null
+        },
+        {
+          "title": "Customs Brokerage Solutions ManagerCustoms Business DevelopmentCustoms Business DevelopmentAtlanta",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8399578",
+          "location": null
+        },
+        {
+          "title": "Customs Brokerage Solutions ManagerCustoms Business DevelopmentCustoms Business DevelopmentChicago",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8435658",
+          "location": null
+        },
+        {
+          "title": "Customs Brokerage Solutions ManagerCustoms Business DevelopmentCustoms Business DevelopmentBellevue",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8435667",
+          "location": null
+        },
+        {
+          "title": "Software Engineer IIEngineeringEngineeringShanghai",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/5745289",
+          "location": null
+        },
+        {
+          "title": "Staff Applied AI Engineer, Autonomous Supply ChainsEngineeringEngineeringAmsterdam",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7311883",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Autonomous Freight SystemsEngineeringEngineeringSan Francisco",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7819181",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, DevExEngineeringEngineeringAmsterdam",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7921068",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, Autonomous Freight SystemsEngineeringEngineeringSan Francisco",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7975365",
+          "location": null
+        },
+        {
+          "title": "Senior Software EngineerEngineeringEngineeringShanghai",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8131941",
+          "location": null
+        },
+        {
+          "title": "Technical Program ManagerEngineeringEngineeringShanghai",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8143326",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, CustomsEngineeringEngineeringAmsterdam",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8200724",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, DevExEngineeringEngineeringAmsterdam",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8256566",
+          "location": null
+        },
+        {
+          "title": "Software Engineer II: Autonomous Supply ChainsEngineeringEngineeringAmsterdam",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8393237",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, IdentityEngineeringEngineeringAmsterdam",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8399698",
+          "location": null
+        },
+        {
+          "title": "Product Manager, Client ExperienceEngineering, CustomsEngineering, CustomsBellevue, San Francisco",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8433185",
+          "location": null
+        },
+        {
+          "title": "Data Analyst IEngineering, CustomsEngineering, CustomsShanghai",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8433187",
+          "location": null
+        },
+        {
+          "title": "Integration Support EngineerEngineering, EcosystemEngineering, EcosystemSan Francisco",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8260171",
+          "location": null
+        },
+        {
+          "title": "Software Engineer IIEngineering, Freight Forwarding ApplicationsEngineering, Freight Forwarding ApplicationsShenzhen",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7906161",
+          "location": null
+        },
+        {
+          "title": "Software Engineer ⅠEngineering, Freight Forwarding ApplicationsEngineering, Freight Forwarding ApplicationsShenzhen",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7978696",
+          "location": null
+        },
+        {
+          "title": "Software Engineer II, Autonomous Freight TechnologyEngineering, OceanEngineering, OceanBellevue",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8326088",
+          "location": null
+        },
+        {
+          "title": "Software Engineer II, Warehouse Management SystemsEngineering, OceanEngineering, OceanBellevue",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8448613",
+          "location": null
+        },
+        {
+          "title": "Product Data Analyst Engineering, OpsEngineering, OpsShanghai",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8040985",
+          "location": null
+        },
+        {
+          "title": "Senior Security Engineer, Detection & ResponseEngineering, SecurityEngineering, SecurityAmsterdam",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8258547",
+          "location": null
+        },
+        {
+          "title": "Security Engineer, Corporate SecurityEngineering, SecurityEngineering, SecurityBellevue",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8489274",
+          "location": null
+        },
+        {
+          "title": "Security Engineer, Product SecurityEngineering, SecurityEngineering, SecurityBellevue",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8490141",
+          "location": null
+        },
+        {
+          "title": "Staff Security Engineer, Product SecurityEngineering, SecurityEngineering, SecurityBellevue",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8490144",
+          "location": null
+        },
+        {
+          "title": "Senior Security Engineer, Detection & Response Engineering, SecurityEngineering, SecurityBellevue",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8490147",
+          "location": null
+        },
+        {
+          "title": "Auditor, Accounts Payable & Freight AuditFinanceFinanceHo Chi Minh City",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7660304",
+          "location": null
+        },
+        {
+          "title": "Senior Accounting AnalystFinanceFinanceGuadalajara",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7961631",
+          "location": null
+        },
+        {
+          "title": "Senior Financial Analyst, North America Sales & Operations FinanceFinanceFinanceSan Francisco",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8025116",
+          "location": null
+        },
+        {
+          "title": "Manager, Credit Control, APACFinanceFinanceHong Kong",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8238697",
+          "location": null
+        },
+        {
+          "title": "Auditor, Accounts Payable & Freight AuditFinanceFinanceShenzhen",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8265074",
+          "location": null
+        },
+        {
+          "title": "Senior Manager, TreasuryFinanceFinanceChicago",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8282867",
+          "location": null
+        },
+        {
+          "title": "Manager, Account PayableFinanceFinanceHo Chi Minh City",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8336471",
+          "location": null
+        },
+        {
+          "title": "Accounts Receivable Collections AnalystFinanceFinanceGuadalajara, Mexico City",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8394473",
+          "location": null
+        },
+        {
+          "title": "Area ManagerFulfillmentFulfillmentDallas Warehouse",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8029374",
+          "location": null
+        },
+        {
+          "title": "Area Manager - New GradFulfillmentFulfillmentPhillipsburg Warehouse",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8070269",
+          "location": null
+        },
+        {
+          "title": "Senior Operations ManagerFulfillmentFulfillmentPhillipsburg Warehouse",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8070801",
+          "location": null
+        },
+        {
+          "title": "Operations Solutions ManagerFulfillmentFulfillmentLos Angeles",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8072690",
+          "location": null
+        },
+        {
+          "title": "Operations ManagerFulfillmentFulfillmentSan Bernardino Warehouse",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8073106",
+          "location": null
+        },
+        {
+          "title": "Site LeaderFulfillmentFulfillmentDallas Warehouse",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8082850",
+          "location": null
+        },
+        {
+          "title": "Area ManagerFulfillmentFulfillmentPhillipsburg Warehouse",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8240206",
+          "location": null
+        },
+        {
+          "title": "Omnichannel Customer Support Program ManagerFulfillmentFulfillmentDallas Warehouse",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8384368",
+          "location": null
+        },
+        {
+          "title": "Operations ManagerFulfillmentFulfillmentAtlanta Warehouse",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8386921",
+          "location": null
+        },
+        {
+          "title": "Area Manager FulfillmentFulfillmentSan Bernardino Warehouse",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8396799",
+          "location": null
+        },
+        {
+          "title": "Operations ManagerFulfillmentFulfillmentPhillipsburg Warehouse",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8396840",
+          "location": null
+        },
+        {
+          "title": "Area ManagerFulfillmentFulfillmentAtlanta Warehouse",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8473907",
+          "location": null
+        },
+        {
+          "title": "Area ManagerFulfillmentFulfillmentPleasant Prairie",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8473909",
+          "location": null
+        },
+        {
+          "title": "Operations ManagerFulfillmentFulfillmentPleasant Prairie",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8473911",
+          "location": null
+        },
+        {
+          "title": "Global Operations AssociateGlobal OperationsGlobal OperationsWarsaw",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7311915",
+          "location": null
+        },
+        {
+          "title": "Global Operations AssociateGlobal OperationsGlobal OperationsBellevue",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7438763",
+          "location": null
+        },
+        {
+          "title": "Global Operations AssociateGlobal OperationsGlobal OperationsAtlanta",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7450530",
+          "location": null
+        },
+        {
+          "title": "Global Operations AssociateGlobal OperationsGlobal OperationsChicago",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7450532",
+          "location": null
+        },
+        {
+          "title": "Global Operations AssociateGlobal OperationsGlobal OperationsSan Francisco",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7450540",
+          "location": null
+        },
+        {
+          "title": "Global Operations AssociateGlobal OperationsGlobal OperationsLos Angeles",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7450543",
+          "location": null
+        },
+        {
+          "title": "Senior Global Operations AssociateGlobal OperationsGlobal OperationsParis",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8043416",
+          "location": null
+        },
+        {
+          "title": "Global Operations SpecialistGlobal OperationsGlobal OperationsLos Angeles",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8106441",
+          "location": null
+        },
+        {
+          "title": "Global Operations Associate - Ocean FreightGlobal OperationsGlobal OperationsKøbenhavn",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8195554",
+          "location": null
+        },
+        {
+          "title": "Global Operations Associate - German speakerGlobal OperationsGlobal OperationsFrankfurt, Frankfurt am Main",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8207646",
+          "location": null
+        },
+        {
+          "title": "Global Operations AssociateGlobal OperationsGlobal OperationsAntwerpen",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8207775",
+          "location": null
+        },
+        {
+          "title": "Senior Global Operations Associate - Air freightGlobal OperationsGlobal OperationsParis",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8300314",
+          "location": null
+        },
+        {
+          "title": "Speditionskaufmann Luftfracht Export (m/w/d)Global OperationsGlobal OperationsFrankfurt, Frankfurt am Main",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8378967",
+          "location": null
+        },
+        {
+          "title": "Partner Procurement ManagerGlobal OperationsGlobal OperationsBarcelona",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8399604",
+          "location": null
+        },
+        {
+          "title": "Global Operations SpecialistGlobal OperationsGlobal OperationsAtlanta",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8414620",
+          "location": null
+        },
+        {
+          "title": "Global Operations SpecialistGlobal OperationsGlobal OperationsNew York City",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8414628",
+          "location": null
+        },
+        {
+          "title": "Global Operations SpecialistGlobal OperationsGlobal OperationsSan Francisco",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8414677",
+          "location": null
+        },
+        {
+          "title": "Global Operations AssociateGlobal OperationsGlobal OperationsToronto",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8460962",
+          "location": null
+        },
+        {
+          "title": "Senior Manager, EMEA Air OperationsGlobal OperationsGlobal OperationsAmsterdam",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8463240",
+          "location": null
+        },
+        {
+          "title": "Global Operations SpecialistGlobal OperationsGlobal OperationsDenver",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8472125",
+          "location": null
+        },
+        {
+          "title": "Global Operations SpecialistGlobal OperationsGlobal OperationsDallas",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8488969",
+          "location": null
+        },
+        {
+          "title": "Operations Supervisor, Air Import GatewayGlobal OperationsGlobal OperationsGuadalajara",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8496272",
+          "location": null
+        },
+        {
+          "title": "Senior IT Systems Engineer ITITBellevue, San Francisco",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8337254",
+          "location": null
+        },
+        {
+          "title": "Senior IT Systems Engineer ITITU.S. Remote",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8337256",
+          "location": null
+        },
+        {
+          "title": "Corporate Paralegal, EMEALegal & ComplianceLegal & ComplianceAmsterdam",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7480196",
+          "location": null
+        },
+        {
+          "title": "Employment CounselLegal & ComplianceLegal & ComplianceAtlanta, Dallas, Miami",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8457851",
+          "location": null
+        },
+        {
+          "title": "Employment CounselLegal & ComplianceLegal & ComplianceChicago, Denver",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8457913",
+          "location": null
+        },
+        {
+          "title": "Employment CounselLegal & ComplianceLegal & ComplianceLos Angeles",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8457928",
+          "location": null
+        },
+        {
+          "title": "Employment CounselLegal & ComplianceLegal & ComplianceBellevue, New York City",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8457943",
+          "location": null
+        },
+        {
+          "title": "Employment CounselLegal & ComplianceLegal & ComplianceSan Francisco",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8457945",
+          "location": null
+        },
+        {
+          "title": "Social Media & Content ManagerMarketingMarketingSan Francisco",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8044163",
+          "location": null
+        },
+        {
+          "title": "Social Media & Content ManagerMarketingMarketingNew York City",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8054644",
+          "location": null
+        },
+        {
+          "title": "Social Media & Content ManagerMarketingMarketingChicago",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8054645",
+          "location": null
+        },
+        {
+          "title": "Senior Brand DesignerMarketingMarketingSan Francisco",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8337877",
+          "location": null
+        },
+        {
+          "title": "Senior Growth Marketing ManagerMarketingMarketingSan Francisco",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8386745",
+          "location": null
+        },
+        {
+          "title": "Events SpecialistMarketingMarketingSan Francisco",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8403584",
+          "location": null
+        },
+        {
+          "title": "Field Events SpecialistMarketingMarketingNew York City",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8485707",
+          "location": null
+        },
+        {
+          "title": "Field Events SpecialistMarketingMarketingChicago",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8485722",
+          "location": null
+        },
+        {
+          "title": "Manager, Ocean FreightOcean Freight ManagementOcean Freight ManagementBellevue, San Francisco",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8222058",
+          "location": null
+        },
+        {
+          "title": "Manager, Ocean ProcurementOcean Freight ManagementOcean Freight ManagementLos Angeles",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8247659",
+          "location": null
+        },
+        {
+          "title": "Manager, Ocean ProcurementOcean Freight ManagementOcean Freight ManagementNew York City",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8265884",
+          "location": null
+        },
+        {
+          "title": "Manager, Ocean Freight Ocean Freight ManagementOcean Freight ManagementSingapore",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8280926",
+          "location": null
+        },
+        {
+          "title": "Manager, Ocean FreightOcean Freight ManagementOcean Freight ManagementLos Angeles",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8335626",
+          "location": null
+        },
+        {
+          "title": "Director, Ocean Gateway (PRS)Ocean Freight ManagementOcean Freight ManagementShenzhen",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8345211",
+          "location": null
+        },
+        {
+          "title": "Manager, Ocean FreightOcean Freight ManagementOcean Freight ManagementMexico City",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8381262",
+          "location": null
+        },
+        {
+          "title": "Senior Associate, Allocation & Yield ManagementOcean Freight ManagementOcean Freight ManagementShenzhen",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8463730",
+          "location": null
+        },
+        {
+          "title": "Ocean Operations AssociateOcean Gateway OperationsOcean Gateway OperationsBangkok",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7273081",
+          "location": null
+        },
+        {
+          "title": "Ocean Planning AssociateOcean Gateway OperationsOcean Gateway OperationsTaipei",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7312100",
+          "location": null
+        },
+        {
+          "title": "Global Operations SpecialistOcean Gateway OperationsOcean Gateway OperationsGuadalajara",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7492939",
+          "location": null
+        },
+        {
+          "title": "Ocean Operations AssociateOcean Gateway OperationsOcean Gateway OperationsKuala Lumpur",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7702522",
+          "location": null
+        },
+        {
+          "title": "Ocean Operations AssociateOcean Gateway OperationsOcean Gateway OperationsPhnom Penh",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7774352",
+          "location": null
+        },
+        {
+          "title": "Assistant Manager, Ocean Operations (Gurugram)Ocean Gateway OperationsOcean Gateway OperationsNew Delhi",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7953585",
+          "location": null
+        },
+        {
+          "title": "Air and Ocean Operations AssociateOcean Gateway OperationsOcean Gateway OperationsTokyo",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7981646",
+          "location": null
+        },
+        {
+          "title": "Ocean Operations SpecialistOcean Gateway OperationsOcean Gateway OperationsTaipei",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7994556",
+          "location": null
+        },
+        {
+          "title": "Ocean and Air Operations AssociateOcean Gateway OperationsOcean Gateway OperationsMelbourne",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8040751",
+          "location": null
+        },
+        {
+          "title": "Senior Ocean Operations AssociateOcean Gateway OperationsOcean Gateway OperationsKuala Lumpur",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8063944",
+          "location": null
+        },
+        {
+          "title": "Ocean Operations Associate, MumbaiOcean Gateway OperationsOcean Gateway OperationsMumbai",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8484649",
+          "location": null
+        },
+        {
+          "title": "Business Operations Manager, Office of the CEOOffice of CEOOffice of CEOSan Francisco",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7166036",
+          "location": null
+        },
+        {
+          "title": "Operations AssociateOperationsOperationsGuadalajara",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8021749",
+          "location": null
+        },
+        {
+          "title": "Global Operations SpecialistOperationsOperationsAmsterdam",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8208042",
+          "location": null
+        },
+        {
+          "title": "Global Operations AssociateOperationsOperationsAmsterdam",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8378837",
+          "location": null
+        },
+        {
+          "title": "Ocean Operations AssociateOperationsOperationsQingdao",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8401429",
+          "location": null
+        },
+        {
+          "title": "Senior Ocean Operations Associate OperationsOperationsQingdao",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8401457",
+          "location": null
+        },
+        {
+          "title": "Ocean Operations AssociateOperationsOperationsQingdao",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8415957",
+          "location": null
+        },
+        {
+          "title": "Vendor Procurement ManagerOperationsOperationsBangkok",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8419892",
+          "location": null
+        },
+        {
+          "title": "Senior Global Operations AssociateOperationsOperationsAmsterdam",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8433408",
+          "location": null
+        },
+        {
+          "title": "Senior Ocean Procurement Manager, ISCOperationsOperationsMumbai",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8491306",
+          "location": null
+        },
+        {
+          "title": "Country Manager, Mexico PartnershipsPartnershipsGuadalajara",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7651413",
+          "location": null
+        },
+        {
+          "title": "Account ManagerPartnershipsPartnershipsSao Paulo",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8224875",
+          "location": null
+        },
+        {
+          "title": "Operations AssociatePartnershipsPartnershipsSao Paulo",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8225605",
+          "location": null
+        },
+        {
+          "title": "Analista de OperaçõesPartnershipsPartnershipsSao Paulo",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8274173",
+          "location": null
+        },
+        {
+          "title": "Payroll Manager, APACPeoplePeopleShanghai",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8269181",
+          "location": null
+        },
+        {
+          "title": "RecruiterPeoplePeopleChicago, Los Angeles",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8432559",
+          "location": null
+        },
+        {
+          "title": "Technical RecruiterPeoplePeopleLos Angeles",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8432561",
+          "location": null
+        },
+        {
+          "title": "Technical RecruiterPeoplePeopleSan Francisco",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8438077",
+          "location": null
+        },
+        {
+          "title": "Senior Product Manager - FulfillmentProduct ManagementProduct ManagementBeijing, Shanghai",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8194418",
+          "location": null
+        },
+        {
+          "title": "Senior Product Manager, FulfillmentProduct ManagementProduct ManagementBellevue",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8337555",
+          "location": null
+        },
+        {
+          "title": "Senior Technical RecruiterRecruitingRecruitingAmsterdam",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8446431",
+          "location": null
+        },
+        {
+          "title": "Inbound Sales Development Representative - New GradSalesSalesChicago",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/5850324",
+          "location": null
+        },
+        {
+          "title": "Sales Development RepresentativeSalesSalesFrankfurt, Hamburg",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7242880",
+          "location": null
+        },
+        {
+          "title": "Account Executive, EnterpriseSalesSalesAmsterdam",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7372929",
+          "location": null
+        },
+        {
+          "title": "Account Executive, EnterpriseSalesSalesGermany Remote",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7564336",
+          "location": null
+        },
+        {
+          "title": "Account Executive, EnterpriseSalesSalesSwitzerland Remote",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7564342",
+          "location": null
+        },
+        {
+          "title": "Sales Development Representative (Flemish speaking)SalesSalesAmsterdam",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7735332",
+          "location": null
+        },
+        {
+          "title": "Sales Development Representative (Dutch speaking)SalesSalesAmsterdam",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7735336",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive SalesSalesDallas",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7896356",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account ExecutiveSalesSalesSalt Lake City",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/7954920",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account ExecutiveSalesSalesPhoenix",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8031531",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account ExecutiveSalesSalesLos Angeles",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8044066",
+          "location": null
+        },
+        {
+          "title": "Sales Development Representative (Danish speaking)SalesSalesKøbenhavn",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8050576",
+          "location": null
+        },
+        {
+          "title": "Sales Development Representative (Flemish speaking)SalesSalesAntwerpen",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8080155",
+          "location": null
+        },
+        {
+          "title": "Sales Development RepresentativeSalesSalesChicago",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8084123",
+          "location": null
+        },
+        {
+          "title": "Inbound Sales Development RepresentativeSalesSalesChicago",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8084124",
+          "location": null
+        },
+        {
+          "title": "Sales Development Representative - New GradSalesSalesChicago",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8084127",
+          "location": null
+        },
+        {
+          "title": "Sales Manager, Mumbai SalesSalesMumbai",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8110783",
+          "location": null
+        },
+        {
+          "title": "Founding Account ExecutiveSalesSalesWarsaw",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8147315",
+          "location": null
+        },
+        {
+          "title": "Account Executive, EnterpriseSalesSalesDublin",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8164060",
+          "location": null
+        },
+        {
+          "title": "Sales ManagerSalesSalesBangkok",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8169010",
+          "location": null
+        },
+        {
+          "title": "Sales ManagerSalesSalesPhnom Penh",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8172867",
+          "location": null
+        },
+        {
+          "title": "Sales Manager (Chinese Speaking) SalesSalesPhnom Penh",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8172875",
+          "location": null
+        },
+        {
+          "title": "Sales ManagerSalesSalesShanghai",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8184563",
+          "location": null
+        },
+        {
+          "title": "Sales ManagerSalesSalesQingdao",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8203251",
+          "location": null
+        },
+        {
+          "title": "Sales Development RepresentativeSalesSalesBarcelona",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8211206",
+          "location": null
+        },
+        {
+          "title": "Sales Manager, New DelhiSalesSalesNew Delhi",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8212958",
+          "location": null
+        },
+        {
+          "title": "Sales ManagerSalesSalesHo Chi Minh City",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8229684",
+          "location": null
+        },
+        {
+          "title": "Account Executive IIISalesSalesChicago",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8275333",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Enterprise SalesSalesLondon",
+          "url": "https://job-boards.greenhouse.io/flexport/jobs/8383190",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T00:51:17.222Z",
+      "note": "200 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Frontier Airlines",
+      "careers_url": "https://www.flyfrontier.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Pilots",
+          "url": "https://www.flyfrontier.com/careers/pilot/",
+          "location": null
+        },
+        {
+          "title": "Corporate",
+          "url": "https://www.flyfrontier.com/careers/corporate/",
+          "location": null
+        },
+        {
+          "title": "Flight",
+          "url": "https://www.flyfrontier.com/careers/flight-attendant/",
+          "location": null
+        },
+        {
+          "title": "Technical Operations",
+          "url": "https://www.flyfrontier.com/careers/technical-operations/",
+          "location": null
+        },
+        {
+          "title": "Airport",
+          "url": "https://www.flyfrontier.com/careers/airport-operations/",
+          "location": null
+        },
+        {
+          "title": "All Careers",
+          "url": "https://recruiting2.ultipro.com/FRO1003FTAIR/JobBoard/1efcf859-1b48-4a31-b014-ef62bdcab988/?q=&o=postedDateDesc",
+          "location": null
+        },
+        {
+          "title": "Follow Crew Careers",
+          "url": "https://www.facebook.com/CrewCareersatFrontier/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T00:51:25.196Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}
