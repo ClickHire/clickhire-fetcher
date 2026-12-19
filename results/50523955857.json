@@ -1,0 +1,2369 @@
+{
+  "summary": {
+    "run_id": "50523955857",
+    "run_at": "2026-12-19T18:35:21.052Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 20,
+    "needs_review": 5,
+    "failed": 0,
+    "raw_found": 412,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1481
+  },
+  "results": [
+    {
+      "company": "Hamden Public Schools",
+      "careers_url": "https://www.hamden.org/job-postings",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 14,
+      "jobs": [
+        {
+          "title": "First Student Jobs",
+          "url": "https://www.hamden.org/first-student-jobs",
+          "location": null
+        },
+        {
+          "title": "Whitsons School Lunch Jobs",
+          "url": "https://www.hamden.org/whitsons-school-lunch-jobs",
+          "location": null
+        },
+        {
+          "title": "Employment Opportunities",
+          "url": "https://www.hamden.org/departments/human-resources/job-postings",
+          "location": null
+        },
+        {
+          "title": "School Psychologist (2 Positions) - TBD",
+          "url": "https://www.applitrack.com/hamden/onlineapp/JobPostings/view.asp?FromAdmin=true&AppliTrackJobId=979",
+          "location": null
+        },
+        {
+          "title": "Speech and Language Pathologist",
+          "url": "https://www.applitrack.com/hamden/onlineapp/JobPostings/view.asp?FromAdmin=true&AppliTrackJobId=1019",
+          "location": null
+        },
+        {
+          "title": "Special Education Hourly Teacher",
+          "url": "https://www.applitrack.com/hamden/onlineapp/JobPostings/view.asp?FromAdmin=true&AppliTrackJobId=1020",
+          "location": null
+        },
+        {
+          "title": "Special Education Teacher",
+          "url": "https://www.applitrack.com/hamden/onlineapp/JobPostings/view.asp?FromAdmin=true&AppliTrackJobId=1021",
+          "location": null
+        },
+        {
+          "title": "Paraprofessionals",
+          "url": "https://www.applitrack.com/hamden/onlineapp/JobPostings/view.asp?FromAdmin=true&AppliTrackJobId=953",
+          "location": null
+        },
+        {
+          "title": "Family Resource Center Program Coordinator",
+          "url": "https://www.applitrack.com/hamden/onlineapp/JobPostings/view.asp?FromAdmin=true&AppliTrackJobId=1018",
+          "location": null
+        },
+        {
+          "title": "Early Learning Lead and Assistant Teachers",
+          "url": "https://www.applitrack.com/Hamden/onlineapp/JobPostings/view.asp?Category=Early+Learning+Program&AppliTrackJobId=844&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1",
+          "location": null
+        },
+        {
+          "title": "Job Coach",
+          "url": "https://www.applitrack.com/hamden/onlineapp/JobPostings/view.asp?Category=Student+Support+Services&AppliTrackJobId=928&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1",
+          "location": null
+        },
+        {
+          "title": "Tutors",
+          "url": "https://www.applitrack.com/Hamden/onlineapp/JobPostings/view.asp?Category=Tutors&AppliTrackJobId=662&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1",
+          "location": null
+        },
+        {
+          "title": "SRBI Tutors",
+          "url": "https://www.applitrack.com/hamden/onlineapp/JobPostings/view.asp?all=1&AppliTrackJobId=945&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1",
+          "location": null
+        },
+        {
+          "title": "Security Guard",
+          "url": "https://www.applitrack.com/hamden/onlineapp/JobPostings/view.asp?FromAdmin=true&AppliTrackJobId=1016",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T18:31:49.425Z",
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Harnham",
+      "careers_url": "https://www.harnham.com/careers-at-harnham/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 12,
+      "jobs": [
+        {
+          "title": "Search Data & AI Jobs",
+          "url": "https://www.harnham.com/job-search/",
+          "location": null
+        },
+        {
+          "title": "Career Paths",
+          "url": "https://www.harnham.com/career-paths/",
+          "location": null
+        },
+        {
+          "title": "Submit a Vacancy",
+          "url": "https://www.harnham.com/submit-a-vacancy/",
+          "location": null
+        },
+        {
+          "title": "Wimbledon Office",
+          "url": "https://www.harnham.com/wimbledon-recruitment-careers/",
+          "location": null
+        },
+        {
+          "title": "New York Office",
+          "url": "https://www.harnham.com/new-york-recruitment-careers/",
+          "location": null
+        },
+        {
+          "title": "San Francisco Office",
+          "url": "https://www.harnham.com/san-francisco-recruitment-careers/",
+          "location": null
+        },
+        {
+          "title": "Phoenix AZ Office",
+          "url": "https://www.harnham.com/phoenix-recruitment-careers/",
+          "location": null
+        },
+        {
+          "title": "Amsterdam Office",
+          "url": "https://www.harnham.com/amsterdam-recruitment-careers/",
+          "location": null
+        },
+        {
+          "title": "View Jobs",
+          "url": "https://harnham.pinpointhq.com/en/postings/3c60ae1d-ca53-4113-aa11-e1200729d601",
+          "location": null
+        },
+        {
+          "title": "View Jobs",
+          "url": "https://harnham.pinpointhq.com/en/postings/ea5126b3-f046-4bdc-b3d8-8754655aa2dc",
+          "location": null
+        },
+        {
+          "title": "View Jobs",
+          "url": "https://harnham.pinpointhq.com/en/postings/87e668e2-38f4-4d9d-a699-6fec6c5b3c21",
+          "location": null
+        },
+        {
+          "title": "View Jobs",
+          "url": "https://harnham.pinpointhq.com/en/postings/a4a3385b-267a-4562-bff3-3fbec7906af3",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T18:31:56.849Z",
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Harvey",
+      "careers_url": "https://www.harvey.ai/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 200,
+      "jobs": [
+        {
+          "title": "The Ultimate Guide to Landing a Job at Harvey",
+          "url": "https://www.harvey.ai/blog/landing-a-job-at-harvey",
+          "location": null
+        },
+        {
+          "title": "Account Executive - EnterpriseNew YorkApply",
+          "url": "https://www.harvey.ai/company/careers/d1132fc6-8da7-48df-93f9-fef31c68dc7f",
+          "location": null
+        },
+        {
+          "title": "Account Executive, DACHMunichApply",
+          "url": "https://www.harvey.ai/company/careers/c34ee114-fd2d-4507-9888-711397e037bd",
+          "location": null
+        },
+        {
+          "title": "Account Executive, EnterpriseDubai, Mexico, São PauloApply",
+          "url": "https://www.harvey.ai/company/careers/f4ee0ed6-e759-4f38-8e61-0831bccfaadd",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Enterprise, EMEALondonApply",
+          "url": "https://www.harvey.ai/company/careers/787fe815-2f6d-4a9a-8c1e-6205bd105389",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Mid MarketMilan, ParisApply",
+          "url": "https://www.harvey.ai/company/careers/77d6a3d7-8704-4cd6-8d00-cdb269575c34",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Mid Market - MunichMunichApply",
+          "url": "https://www.harvey.ai/company/careers/9ab52bf5-0d83-418a-bf03-e7dd75359473",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Mid Market (French Speaking)Dublin, TorontoApply",
+          "url": "https://www.harvey.ai/company/careers/5b1cbabb-61c5-45c0-94f9-daa677e36c73",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Mid Market (Italian Speaking)DublinApply",
+          "url": "https://www.harvey.ai/company/careers/669bf81e-3f34-406a-bfe5-07f45dc66839",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Mid Market (Language Speakers)DublinApply",
+          "url": "https://www.harvey.ai/company/careers/758d43a5-eb76-4ca6-b79c-6607415a7e86",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Mid Market, EMEALondonApply",
+          "url": "https://www.harvey.ai/company/careers/1207bcdf-6186-4f54-ac4d-d0575ed6459a",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Mid-MarketBoston, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/3240924a-de11-45c5-aabe-980474f8b0a8",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Mid-Market - ANZSydneyApply",
+          "url": "https://www.harvey.ai/company/careers/ba1dd03d-f8fa-4097-8aa1-757fe17b2166",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Mid-Market - MexicoMexicoApply",
+          "url": "https://www.harvey.ai/company/careers/37050642-ee74-457a-829c-ea7e77ec3cfc",
+          "location": null
+        },
+        {
+          "title": "Account Executive, SMB (German Speaking)DublinApply",
+          "url": "https://www.harvey.ai/company/careers/023ab8da-243b-44bd-860d-f4ca5d0b1678",
+          "location": null
+        },
+        {
+          "title": "Account Executive, SMB, EMEALondonApply",
+          "url": "https://www.harvey.ai/company/careers/80de9204-db5f-4ed9-95f6-014d33994a75",
+          "location": null
+        },
+        {
+          "title": "Associate Commercial CounselMunichApply",
+          "url": "https://www.harvey.ai/company/careers/95d7c087-8283-4e17-937d-2ee363ec95ef",
+          "location": null
+        },
+        {
+          "title": "Associate Legal EngineerSydneyApply",
+          "url": "https://www.harvey.ai/company/careers/4d3751fa-6080-431c-a431-6ac85ce713a8",
+          "location": null
+        },
+        {
+          "title": "Business RecruiterBoston, New York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/10ba250b-a308-4033-b0de-96119dd4f3f7",
+          "location": null
+        },
+        {
+          "title": "Compliance AnalystSan FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/2f35e50f-2978-44c3-a495-7cbfc1f512d4",
+          "location": null
+        },
+        {
+          "title": "Content & Programming Senior Manager, Global EventsNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/a270eb52-ef1c-41f5-9821-5e50de50c19c",
+          "location": null
+        },
+        {
+          "title": "Corporate Business Development ManagerSydneyApply",
+          "url": "https://www.harvey.ai/company/careers/94bcfafb-4059-42f6-ae9c-3c9cd4f0d629",
+          "location": null
+        },
+        {
+          "title": "Corporate Business Development Manager, Legal DataNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/6825190c-0cbe-4b53-976a-26afb3734c04",
+          "location": null
+        },
+        {
+          "title": "Corporate Business Development Manager, ProductNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/9fe1324c-8eeb-4138-ab85-f4d75968e48a",
+          "location": null
+        },
+        {
+          "title": "Creative AI EngineerNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/a42047fc-fbd1-4e14-bf10-15207ae2d060",
+          "location": null
+        },
+        {
+          "title": "Customer Success Leader, EnterpriseChicago, New York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/9c5e56f7-6262-45f4-9268-6f933cac17aa",
+          "location": null
+        },
+        {
+          "title": "Customer Success Leader, MajorsNew YorkApply",
+          "url": "https://www.harvey.ai/company/careers/905454df-38a7-44bb-8ea0-b93b1d85b04c",
+          "location": null
+        },
+        {
+          "title": "Customer Success Leader, SingaporeSingaporeApply",
+          "url": "https://www.harvey.ai/company/careers/0078cf37-4076-47ac-acaa-37a83334b43c",
+          "location": null
+        },
+        {
+          "title": "Customer Success Manager, EnterpriseDubai, Munich, ParisApply",
+          "url": "https://www.harvey.ai/company/careers/305328e1-8924-4a79-a77b-1242045e529e",
+          "location": null
+        },
+        {
+          "title": "Customer Success Manager, Enterprise, DusseldorfGermanyApply",
+          "url": "https://www.harvey.ai/company/careers/6eac1a4e-6143-4b38-ad7e-b3f2d8c0a629",
+          "location": null
+        },
+        {
+          "title": "Customer Success Manager, Enterprise, EMEALondonApply",
+          "url": "https://www.harvey.ai/company/careers/e22b1e1c-2d67-469b-b112-729132215d62",
+          "location": null
+        },
+        {
+          "title": "Customer Success Manager, Enterprise, FrankfurtGermanyApply",
+          "url": "https://www.harvey.ai/company/careers/9f52cc35-17a3-4ec2-9ff6-f8e28e0e1cf5",
+          "location": null
+        },
+        {
+          "title": "Customer Success Manager, Enterprise, Law FirmsMilanApply",
+          "url": "https://www.harvey.ai/company/careers/20aa22e7-8508-4a4f-8809-965a48bc826b",
+          "location": null
+        },
+        {
+          "title": "Customer Success Manager, Enterprise, Law Firms, EMEALondonApply",
+          "url": "https://www.harvey.ai/company/careers/29d8945b-dbc8-48d1-b7fe-5a9f0b7517ed",
+          "location": null
+        },
+        {
+          "title": "Customer Success Manager, LATAMMexicoApply",
+          "url": "https://www.harvey.ai/company/careers/a01c42fc-fdbf-46c7-a736-618240b3d25c",
+          "location": null
+        },
+        {
+          "title": "Customer Success Manager, Mid MarketMunichApply",
+          "url": "https://www.harvey.ai/company/careers/1b3f54bd-0681-4fe2-be79-830e7c001544",
+          "location": null
+        },
+        {
+          "title": "Customer Success Manager, Mid Market, EMEALondonApply",
+          "url": "https://www.harvey.ai/company/careers/e04146f6-f79a-4023-9523-fe691038b330",
+          "location": null
+        },
+        {
+          "title": "Customer Success Manager, Mid-MarketParisApply",
+          "url": "https://www.harvey.ai/company/careers/8e7419d0-216b-4cfe-b60c-90eaafd6c03d",
+          "location": null
+        },
+        {
+          "title": "Customer Success Manager, Mid-Market - Asset ManagementNew YorkApply",
+          "url": "https://www.harvey.ai/company/careers/e021f3ef-1be5-4d4c-b92b-030ae70f2327",
+          "location": null
+        },
+        {
+          "title": "Data Scientist, ProductSan FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/1321b20d-d6f8-4bdb-b2de-ec33c0948b53",
+          "location": null
+        },
+        {
+          "title": "Deal Operations AnalystChicago, Dallas, New York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/16b67976-02a3-4179-9eca-afc86c551b8a",
+          "location": null
+        },
+        {
+          "title": "Director, Product DesignNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/0fee5b72-c326-40ad-b33e-24521cb3aabe",
+          "location": null
+        },
+        {
+          "title": "Employee Relations Business PartnerNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/239a5672-24da-4a1d-946f-f69bcaaef81b",
+          "location": null
+        },
+        {
+          "title": "Engineering ManagerBengaluruApply",
+          "url": "https://www.harvey.ai/company/careers/78d412a6-d63a-4475-802b-934aa0e12ccb",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager, Agents - SFSan FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/491934a4-50ce-4df0-971c-a9aa7b2c2deb",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager, AI PlatformSan FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/5a27de6d-c40e-4504-92f3-e116cd3518b0",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager, API PlatformSan FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/77255e27-8439-4a3a-8338-b02fa929a617",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager, Applied AI — NYCNew YorkApply",
+          "url": "https://www.harvey.ai/company/careers/f2ac5239-c7a1-4b0a-bbf3-c8f6b836a2d6",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager, Data & Storage InfrastructureSan FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/fae2f3df-b785-4aaa-b11d-2bc328a47a48",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager, EnterpriseTorontoApply",
+          "url": "https://www.harvey.ai/company/careers/e2976ecf-f785-4524-8545-bbd519ffdaae",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager, ProductNew YorkApply",
+          "url": "https://www.harvey.ai/company/careers/e59f9b06-f863-446e-9022-61034004b69a",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager, Product - SFSan FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/92c7241b-1e79-404d-a79d-e19756630f77",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager, Production EngineeringSan FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/8e420b36-6711-49dd-8a64-f246270af7d3",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account ExecutiveSingaporeApply",
+          "url": "https://www.harvey.ai/company/careers/00490dce-ffff-44f8-a28e-fc6b27d17b1c",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive, ANZSydneyApply",
+          "url": "https://www.harvey.ai/company/careers/859b90d6-a371-42ba-a5a2-a4a4ca2ab4a7",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive, Public SectorSydneyApply",
+          "url": "https://www.harvey.ai/company/careers/633df5f6-fd69-4066-96c8-7c5c06d9ba33",
+          "location": null
+        },
+        {
+          "title": "Enterprise Customer Success ManagerNew York, São PauloApply",
+          "url": "https://www.harvey.ai/company/careers/0d750bf9-d3f2-4816-9e28-23d12a0ef2e2",
+          "location": null
+        },
+        {
+          "title": "Enterprise Customer Success Manager, EMEA (Arabic Speaking)LondonApply",
+          "url": "https://www.harvey.ai/company/careers/d911b15e-29e4-453e-b192-4201c7937e1f",
+          "location": null
+        },
+        {
+          "title": "Enterprise Customer Success Manager, KoreaSeoulApply",
+          "url": "https://www.harvey.ai/company/careers/1040ff3a-6802-4c0d-bd58-2ddff482d8f8",
+          "location": null
+        },
+        {
+          "title": "Enterprise Customer Success Manager, TokyoTokyoApply",
+          "url": "https://www.harvey.ai/company/careers/044ffdc6-2823-41bf-a71d-679e5b9f601c",
+          "location": null
+        },
+        {
+          "title": "Environmental Sustainability Manager, LondonLondonApply",
+          "url": "https://www.harvey.ai/company/careers/429323d1-6fb0-4b98-a954-2b5443441c03",
+          "location": null
+        },
+        {
+          "title": "Executive AssistantNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/f855afb3-74d9-43f3-b7ff-964ea387db37",
+          "location": null
+        },
+        {
+          "title": "Field Marketing CoordinatorSan FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/78a901c0-e6be-4b02-aea6-093b701a84cf",
+          "location": null
+        },
+        {
+          "title": "Field Marketing ManagerChicagoApply",
+          "url": "https://www.harvey.ai/company/careers/c8a58117-489a-4797-8ea7-bb383cd7815b",
+          "location": null
+        },
+        {
+          "title": "Forward Deployed Finance Engineer, BuyoutNew YorkApply",
+          "url": "https://www.harvey.ai/company/careers/fb3ecf9e-9379-4839-817c-f620a3e6034d",
+          "location": null
+        },
+        {
+          "title": "Forward Deployed Finance Engineer, Real EstateNew YorkApply",
+          "url": "https://www.harvey.ai/company/careers/576271e5-a578-40de-8706-b8d932b5788c",
+          "location": null
+        },
+        {
+          "title": "Forward Deployed Investment Professional, Private CreditLondonApply",
+          "url": "https://www.harvey.ai/company/careers/8407b840-8645-471b-8bbf-f4c6c8861a2d",
+          "location": null
+        },
+        {
+          "title": "Global CX Workforce ManagerDublin, London, New York, Remote, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/ddba7b8c-d44b-48f5-982f-c4ca651f5ab3",
+          "location": null
+        },
+        {
+          "title": "Global Head of Sales DevelopmentNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/fac76eec-27d8-4556-ab6f-a4ee372504d5",
+          "location": null
+        },
+        {
+          "title": "GTM Enablement Program Manager, Legal EngineeringNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/10fe4390-382b-4e13-b8a4-ca812f1957dc",
+          "location": null
+        },
+        {
+          "title": "GTM Onboarding LeadNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/e1a075aa-509b-4b6f-b19f-269f38df5fc1",
+          "location": null
+        },
+        {
+          "title": "GTM Product Enablement ManagerNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/ec3d3b54-226c-450f-ac0a-842126d91309",
+          "location": null
+        },
+        {
+          "title": "GTM Strategy & Operations, EMEALondonApply",
+          "url": "https://www.harvey.ai/company/careers/0eeba998-e84a-4f37-a8f5-2ddd7399bd50",
+          "location": null
+        },
+        {
+          "title": "GTM Systems Administrator, EMEADublin, LondonApply",
+          "url": "https://www.harvey.ai/company/careers/953b710f-3c48-4409-ad30-6416da8ed043",
+          "location": null
+        },
+        {
+          "title": "GTM Technology Product Owner - Quote to CashChicago, Dallas, New York, Remote, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/ca7b2332-c32f-4d68-b8d6-16ce3de9efb9",
+          "location": null
+        },
+        {
+          "title": "Head of Commercial Sales, APACSydneyApply",
+          "url": "https://www.harvey.ai/company/careers/eaa58e64-f64e-4c80-850f-c0bb9972a90b",
+          "location": null
+        },
+        {
+          "title": "Head of Corporate DevelopmentSan FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/d2ae7e11-ca56-4101-ad8e-af786fe19faf",
+          "location": null
+        },
+        {
+          "title": "Head of Global BenefitsNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/c9432042-1f8c-4de0-82c0-9a4ecce71cf6",
+          "location": null
+        },
+        {
+          "title": "Head of Legal Engineering, APACSingapore, SydneyApply",
+          "url": "https://www.harvey.ai/company/careers/b139a717-23d8-4637-9ac2-310c135a7ef6",
+          "location": null
+        },
+        {
+          "title": "Head of Legal Engineering, JapanTokyoApply",
+          "url": "https://www.harvey.ai/company/careers/90446359-99f5-4fbf-afe9-417285baaa77",
+          "location": null
+        },
+        {
+          "title": "Head of Mid-Market Sales, EMEALondonApply",
+          "url": "https://www.harvey.ai/company/careers/460bcd61-c6a2-4b50-8e2c-4085046790f0",
+          "location": null
+        },
+        {
+          "title": "Head of Partner MarketingSan FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/b148313f-ed64-422c-8222-a33896f8d42e",
+          "location": null
+        },
+        {
+          "title": "Incident HandlerNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/7046c0a2-6fd0-47e1-a6b3-e340a2db8885",
+          "location": null
+        },
+        {
+          "title": "Lead CopywriterNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/63439ab1-eceb-40fc-9326-476335db26fb",
+          "location": null
+        },
+        {
+          "title": "Lead Product Owner, Finance ApplicationsNew York, Remote, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/b09bcd2f-cf92-49d7-a23b-c5051ae5f40d",
+          "location": null
+        },
+        {
+          "title": "Lead Research Engineer / Scientist, Data & EvalsLondonApply",
+          "url": "https://www.harvey.ai/company/careers/6708bb0c-e466-44e4-a992-486ad3300fd6",
+          "location": null
+        },
+        {
+          "title": "Lead Research Engineer / Scientist, Reinforcement LearningLondonApply",
+          "url": "https://www.harvey.ai/company/careers/f0e47659-1727-4fd6-af14-4dffe07b6342",
+          "location": null
+        },
+        {
+          "title": "Lead Research Engineer, InfrastructureLondonApply",
+          "url": "https://www.harvey.ai/company/careers/4fc070c5-99be-459c-b5ef-63e5f4d68f8b",
+          "location": null
+        },
+        {
+          "title": "Learning Experience Designer, Agentic ContentNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/fb47e267-ce85-4fcd-9bbe-bda79afd341b",
+          "location": null
+        },
+        {
+          "title": "Legal EngineerDubai, Milan, São Paulo, Seoul, Stockholm, Tokyo, TorontoApply",
+          "url": "https://www.harvey.ai/company/careers/52e78f41-06f6-4204-9d95-0d2e882b4efe",
+          "location": null
+        },
+        {
+          "title": "Legal Engineer (Asset Management)Boston, Chicago, New YorkApply",
+          "url": "https://www.harvey.ai/company/careers/cd88164d-613a-4e99-9f73-edeedcf2cc3a",
+          "location": null
+        },
+        {
+          "title": "Legal Engineer (In-House)Chicago, Dallas, New York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/f4e343c0-a7c9-491b-b330-3ca74fc75351",
+          "location": null
+        },
+        {
+          "title": "Legal Engineer (Law Firm, Corporate)Chicago, Dallas, New York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/c3b9e500-dc27-4afe-9b8a-31223c6b18fe",
+          "location": null
+        },
+        {
+          "title": "Legal Engineer (Law Firm, Litigation/Regulatory)Chicago, Dallas, New York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/7e7261f2-307d-43ff-a339-cbd2e26d70cd",
+          "location": null
+        },
+        {
+          "title": "Legal Engineer (Transactional or In-house)Germany, MunichApply",
+          "url": "https://www.harvey.ai/company/careers/811bcdd3-8f87-4f7e-9550-3f47ce3698a9",
+          "location": null
+        },
+        {
+          "title": "Legal Engineer ManagerMadridApply",
+          "url": "https://www.harvey.ai/company/careers/1b76856d-c427-43f2-8c47-7d8f8727c86f",
+          "location": null
+        },
+        {
+          "title": "Legal Engineer Manager, GermanyGermanyApply",
+          "url": "https://www.harvey.ai/company/careers/e8696182-927b-4a66-a058-be39ab583e7b",
+          "location": null
+        },
+        {
+          "title": "Legal Engineer Manager, MunichMunichApply",
+          "url": "https://www.harvey.ai/company/careers/799df8d8-2d4c-459a-884b-61a7c9824ad8",
+          "location": null
+        },
+        {
+          "title": "Legal Engineer Manager, Product SpecialistLondonApply",
+          "url": "https://www.harvey.ai/company/careers/ae840d4c-40bb-41a5-9157-435d648482f6",
+          "location": null
+        },
+        {
+          "title": "Legal Engineer Manager, Product Specialist, ParisParisApply",
+          "url": "https://www.harvey.ai/company/careers/2d109d85-fce6-4633-9233-4ac6007da981",
+          "location": null
+        },
+        {
+          "title": "Legal Engineer, Custom SolutionsLondon, SingaporeApply",
+          "url": "https://www.harvey.ai/company/careers/1d279004-4491-4baa-b95c-1a3b374dc4db",
+          "location": null
+        },
+        {
+          "title": "Legal Engineer, EMEALondonApply",
+          "url": "https://www.harvey.ai/company/careers/4154ddf4-99e3-4863-9509-826a6faddeea",
+          "location": null
+        },
+        {
+          "title": "Legal Engineer, MexicoMexicoApply",
+          "url": "https://www.harvey.ai/company/careers/f292e181-fc41-4e9b-b860-2893ea15da41",
+          "location": null
+        },
+        {
+          "title": "Legal Engineer, Product SpecialistDubai, London, Munich, Seoul, Singapore, Stockholm, Sydney, TokyoApply",
+          "url": "https://www.harvey.ai/company/careers/5f11f3f5-1437-446d-a4b7-d91d40e5adb8",
+          "location": null
+        },
+        {
+          "title": "Legal Engineer, SydneySydneyApply",
+          "url": "https://www.harvey.ai/company/careers/42e57a87-9dcb-4858-b840-ed607003d8fc",
+          "location": null
+        },
+        {
+          "title": "Legal Engineering Manager, Custom SolutionsNew YorkApply",
+          "url": "https://www.harvey.ai/company/careers/701eaa6e-926e-4d23-8c1e-7d8f3f25b085",
+          "location": null
+        },
+        {
+          "title": "Legal Engineering Manager, In-House (Corporate)Chicago, Dallas, New York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/ab6790b4-11b5-4a1f-8e92-c572eb18a9f0",
+          "location": null
+        },
+        {
+          "title": "Legal Engineering Manager, In-House (Litigation/Regulatory)New York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/73abccb8-edc9-410a-a3b1-7d80d88f1c56",
+          "location": null
+        },
+        {
+          "title": "Legal Engineering Manager, Product SpecialistDallasApply",
+          "url": "https://www.harvey.ai/company/careers/1b468ce7-37a6-4fd4-89a0-d706cc051190",
+          "location": null
+        },
+        {
+          "title": "Legal Engineering Manager, Product Specialist (Law Firm, Litigation/Regulatory)New YorkApply",
+          "url": "https://www.harvey.ai/company/careers/377fcb88-cbf6-493f-8440-92708f4c9931",
+          "location": null
+        },
+        {
+          "title": "Legal Engineering Manager, Product Specialist (Law Firm)ChicagoApply",
+          "url": "https://www.harvey.ai/company/careers/8818f7ee-d58d-48b4-bf81-d9e0ba372130",
+          "location": null
+        },
+        {
+          "title": "Legal Engineering Manager, TorontoTorontoApply",
+          "url": "https://www.harvey.ai/company/careers/07e11761-f414-41e9-8597-dfb5b101549a",
+          "location": null
+        },
+        {
+          "title": "Legal Innovation Partner, MunichMunichApply",
+          "url": "https://www.harvey.ai/company/careers/32c8c5a3-115b-4f7c-b0de-db785967a094",
+          "location": null
+        },
+        {
+          "title": "Legal Product ArchitectNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/ec074cbf-8d48-4661-b26c-1fdfb01df783",
+          "location": null
+        },
+        {
+          "title": "M&A CounselNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/ae1111f2-f6ff-4923-a5ef-d3f2710b54d9",
+          "location": null
+        },
+        {
+          "title": "Majors Customer Success ManagerNew YorkApply",
+          "url": "https://www.harvey.ai/company/careers/a8a0c22a-fb05-4eb0-85c2-8ea334058324",
+          "location": null
+        },
+        {
+          "title": "Manager, GTM Platform EngineeringDublin, LondonApply",
+          "url": "https://www.harvey.ai/company/careers/bc479bb5-445f-4e9f-a0bc-d2e1bab03947",
+          "location": null
+        },
+        {
+          "title": "Marketing Coordinator, Brand PartnershipsNew YorkApply",
+          "url": "https://www.harvey.ai/company/careers/ba8a6b0a-f791-4d06-8f1a-b960825cd7f8",
+          "location": null
+        },
+        {
+          "title": "Mid-Market Customer Success ManagerNew YorkApply",
+          "url": "https://www.harvey.ai/company/careers/c2e8772a-ca9c-44ee-95fb-bbd64f57e7c4",
+          "location": null
+        },
+        {
+          "title": "Mid-Market Customer Success Manager (Dallas)DallasApply",
+          "url": "https://www.harvey.ai/company/careers/7fb5282c-dab3-4b5e-9171-9ebc7e35fdbe",
+          "location": null
+        },
+        {
+          "title": "Mid-Market Customer Success Manager (LATAM - Portuguese Speaking)Boston, Chicago, Dallas, New York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/5c95d264-44d9-40cd-86be-2257266f47be",
+          "location": null
+        },
+        {
+          "title": "Mid-Market Customer Success Manager (LATAM - Spanish Speaking)MexicoApply",
+          "url": "https://www.harvey.ai/company/careers/8eae5589-ecad-496e-9163-ef8611320afa",
+          "location": null
+        },
+        {
+          "title": "Mid-Market Customer Success Manager (San Francisco)San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/dcacb8c5-d91b-4f8f-a444-d8c86cb606c9",
+          "location": null
+        },
+        {
+          "title": "Order to Cash ManagerDublinApply",
+          "url": "https://www.harvey.ai/company/careers/eae3945d-6d94-4872-8d8e-b7a2669ec839",
+          "location": null
+        },
+        {
+          "title": "People Business Partner, Customer SuccessNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/6ede5e0d-4aef-42bc-b087-7b93b5aeb8c2",
+          "location": null
+        },
+        {
+          "title": "Pricing Operations LeadSan FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/c1921f5d-a25c-4524-8eac-aa4283a85948",
+          "location": null
+        },
+        {
+          "title": "Product Marketing Manager, CoreNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/48513477-81ca-40c5-b099-0f587fd4e7fc",
+          "location": null
+        },
+        {
+          "title": "Program Manager, Customer EducationNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/8933bce6-f85b-4a74-9530-d5c8916af055",
+          "location": null
+        },
+        {
+          "title": "Program Manager, Product Systems and InsightsNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/aa5babaa-bd03-45d2-beea-c159a8bec305",
+          "location": null
+        },
+        {
+          "title": "Recruiter, ProductSan FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/45f16834-5b6a-469d-b7ac-94e4e0773e0a",
+          "location": null
+        },
+        {
+          "title": "Recruiting CoordinatorSan FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/b63348d7-af4f-4030-83d7-663b495bfacc",
+          "location": null
+        },
+        {
+          "title": "Recruiting Coordinator, EMEALondonApply",
+          "url": "https://www.harvey.ai/company/careers/1303e364-9491-482c-b70f-7bc7f6c6a7e2",
+          "location": null
+        },
+        {
+          "title": "Research Engineer / Scientist, Data & EvalsNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/46912896-5a97-4955-ae27-1b110b3487ec",
+          "location": null
+        },
+        {
+          "title": "Research Engineer / Scientist, Reinforcement LearningNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/db7a2623-bc3c-4db9-b1e3-500c2622d194",
+          "location": null
+        },
+        {
+          "title": "Research Engineer, InfrastructureNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/7d5946ab-9b70-4c33-9e0f-cadbf0b892aa",
+          "location": null
+        },
+        {
+          "title": "Sales Compensation AnalystDublinApply",
+          "url": "https://www.harvey.ai/company/careers/817fb895-ce20-4711-afd5-aec1ed1edc6d",
+          "location": null
+        },
+        {
+          "title": "Sales Development RepresentativeNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/a009e4a8-518e-4d92-a0f4-92f2e2dcee7a",
+          "location": null
+        },
+        {
+          "title": "Sales Manager - SMBChicago, New YorkApply",
+          "url": "https://www.harvey.ai/company/careers/22c49c02-8ab1-4aeb-9022-2fc624b7a0cb",
+          "location": null
+        },
+        {
+          "title": "Sales Manager, EnterpriseSingaporeApply",
+          "url": "https://www.harvey.ai/company/careers/637d5f7d-759d-40f3-868d-f3a45d37ff10",
+          "location": null
+        },
+        {
+          "title": "Sales Manager, Enterprise, IndiaBengaluruApply",
+          "url": "https://www.harvey.ai/company/careers/710bcb7e-c80d-4f38-99e9-5e9704a54aaf",
+          "location": null
+        },
+        {
+          "title": "Sales Manager, Enterprise, Law FirmsLondonApply",
+          "url": "https://www.harvey.ai/company/careers/0c5471bf-f296-4eaa-8f8b-700296387157",
+          "location": null
+        },
+        {
+          "title": "Sales Manager, Mid-MarketMunichApply",
+          "url": "https://www.harvey.ai/company/careers/a149e6ed-68b4-450c-801b-56c77f71793f",
+          "location": null
+        },
+        {
+          "title": "Sales Manager, SMBSan FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/3ab624f1-3f4f-4a48-a2f5-153a64c9aede",
+          "location": null
+        },
+        {
+          "title": "Scaled Customer Success Manager (SMB)Chicago, New York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/9dc1583b-83f5-4073-9c7c-cf1b4bb49f0e",
+          "location": null
+        },
+        {
+          "title": "Senior Analyst, Recruiting OperationsSan FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/e0d05322-1dd6-4271-bd15-825108273807",
+          "location": null
+        },
+        {
+          "title": "Senior Analytics Engineer, FinanceNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/cf7b6b62-44c6-40ae-ac94-7f903370dcd5",
+          "location": null
+        },
+        {
+          "title": "Senior Analytics Engineer, ProductNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/754bb046-a622-40dd-8416-0af87f1f0301",
+          "location": null
+        },
+        {
+          "title": "Senior Business Recruiter, G&ABoston, Chicago, New York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/d6b3e03b-1b9d-453a-a5d9-7e47ef749218",
+          "location": null
+        },
+        {
+          "title": "Senior Customer Marketing Manager, EMEALondonApply",
+          "url": "https://www.harvey.ai/company/careers/613a1bee-fe4f-493b-9afd-6a119155faa7",
+          "location": null
+        },
+        {
+          "title": "Senior Deal Desk Analyst, APACSydneyApply",
+          "url": "https://www.harvey.ai/company/careers/39d6ae01-e28c-441c-9593-5b1d2923b075",
+          "location": null
+        },
+        {
+          "title": "Senior Engineering Manager, BackendBengaluruApply",
+          "url": "https://www.harvey.ai/company/careers/235f1793-7b5a-470b-b6ee-4f0f0249623c",
+          "location": null
+        },
+        {
+          "title": "Senior Engineering Manager, Backend PlatformNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/de1d9fbe-c7a9-49ac-b5c0-aaaa606325b2",
+          "location": null
+        },
+        {
+          "title": "Senior International Payroll AnalystDublinApply",
+          "url": "https://www.harvey.ai/company/careers/f236e6fb-ba9b-4c46-9d99-777a87e96790",
+          "location": null
+        },
+        {
+          "title": "Senior or Staff Product Designer, Design SystemsNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/9814b9ca-5917-43f8-8f76-6df7aa7e2be3",
+          "location": null
+        },
+        {
+          "title": "Senior Producer, VideoSan FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/af541529-f9c6-468c-9b39-9087f9e2c259",
+          "location": null
+        },
+        {
+          "title": "Senior Product DesignerNew York, San Francisco, TorontoApply",
+          "url": "https://www.harvey.ai/company/careers/93268ee0-0192-45e2-aa68-e2eccd9f8459",
+          "location": null
+        },
+        {
+          "title": "Senior Product Manager, Embedded ExperiencesSan FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/bc94becd-102e-49a1-abdc-5ce42076a68d",
+          "location": null
+        },
+        {
+          "title": "Senior Product Operations ManagerNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/dc967ec2-5fd8-4a92-9c81-513265cec47e",
+          "location": null
+        },
+        {
+          "title": "Senior Product Operations Manager, Evaluation QualitySan FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/f0e4e24a-2a7a-4fc4-8872-9a8a762fecf5",
+          "location": null
+        },
+        {
+          "title": "Senior Product Security EngineerNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/e791e8a0-10dc-4f6e-bcbd-8945c6884ed3",
+          "location": null
+        },
+        {
+          "title": "Senior Research RecruiterNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/da713961-ca51-4b13-a744-d089058cc9c5",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, AI PlatformNew YorkApply",
+          "url": "https://www.harvey.ai/company/careers/d00dc18e-862b-4391-a3f1-5cd49c07f8e7",
+          "location": null
+        },
+        {
+          "title": "Senior Solutions ArchitectChicago, New York, TorontoApply",
+          "url": "https://www.harvey.ai/company/careers/bf9dffdb-be7e-40b0-a8cb-8073a6fa02a1",
+          "location": null
+        },
+        {
+          "title": "Senior Staff Product Manager, SpacesNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/4a7a598a-2dff-4c13-96e4-be39ec32bbd1",
+          "location": null
+        },
+        {
+          "title": "Senior Staff Software Engineer, BackendBengaluruApply",
+          "url": "https://www.harvey.ai/company/careers/8b16bcf7-9255-4859-8416-a7ff921032e6",
+          "location": null
+        },
+        {
+          "title": "Senior Technical RecruiterNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/db612e13-892d-45c1-b21d-97ca29ab7fa8",
+          "location": null
+        },
+        {
+          "title": "Senior/ Staff Product Manager, User ExperienceSan FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/68bb5519-f4a5-4fa4-ba47-886f0abc36d8",
+          "location": null
+        },
+        {
+          "title": "Senior/Staff Product Manager, Billing and InsightsSan FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/bff108ca-2ed3-4893-bec3-eadb2c7ead87",
+          "location": null
+        },
+        {
+          "title": "SMB Account ExecutiveChicago, New YorkApply",
+          "url": "https://www.harvey.ai/company/careers/2a05532b-4746-45ee-965a-ba423efb62fb",
+          "location": null
+        },
+        {
+          "title": "Sr. People Systems Analyst, Advanced CompChicago, Dallas, New York, Remote, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/f35bede4-366e-4da6-832f-616917c95605",
+          "location": null
+        },
+        {
+          "title": "Staff Content DesignerNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/1e198178-a4db-4587-a024-f8171ce0e8fd",
+          "location": null
+        },
+        {
+          "title": "Staff Frontend Platform EngineerNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/19db4c0a-8883-43c3-b667-60463098feb2",
+          "location": null
+        },
+        {
+          "title": "Staff Infrastructure Security EngineerNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/90421e4b-77d2-40a4-bb7f-80d2a0a9b5b3",
+          "location": null
+        },
+        {
+          "title": "Staff Product Brand DesignerNew YorkApply",
+          "url": "https://www.harvey.ai/company/careers/1d43719f-da4a-4cb8-8865-d971107bd1f2",
+          "location": null
+        },
+        {
+          "title": "Staff Product DesignerNew York, San Francisco, TorontoApply",
+          "url": "https://www.harvey.ai/company/careers/d527a336-24e3-46ef-8d05-1da557c7bff4",
+          "location": null
+        },
+        {
+          "title": "Staff Product ManagerSan FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/8d092528-2554-42e4-a68b-67307b48e6aa",
+          "location": null
+        },
+        {
+          "title": "Staff Product Security EngineerNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/17c2e1da-6d41-42b8-80c6-3043685209ee",
+          "location": null
+        },
+        {
+          "title": "Staff Security Software Engineer, IAMSan FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/d16bd223-cb68-46f3-8bf6-41267b9770cb",
+          "location": null
+        },
+        {
+          "title": "Staff Software EngineerBengaluruApply",
+          "url": "https://www.harvey.ai/company/careers/4a82c276-1113-41f6-baf9-a5be27e5c78f",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, AgentsNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/879d9051-0f20-4fcf-8e73-7293044dd7a2",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, AI PlatformNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/ebf00b72-4693-4894-b540-5f82a60fdbdc",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Applied AINew YorkApply",
+          "url": "https://www.harvey.ai/company/careers/00e4fffc-b066-4f5b-a829-2aa0b1061614",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, BackendBengaluru, San Francisco, TorontoApply",
+          "url": "https://www.harvey.ai/company/careers/bd54cfd8-933d-46a8-9796-e249b82cef7f",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Backend - NYCNew YorkApply",
+          "url": "https://www.harvey.ai/company/careers/b774c88e-5d8f-48d3-aed7-948f2e4292b7",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Backend PlatformNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/66a13783-3073-4474-8dad-90f4146885ef",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Core InfrastructureNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/6cb0809d-923f-4119-a0d1-babb0c9289c4",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Developer ExperienceSan FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/9cc08902-8916-47a8-a849-eec2c67ab3bd",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, FrontendNew York, San Francisco, TorontoApply",
+          "url": "https://www.harvey.ai/company/careers/3931a1b7-573d-4bd8-8fed-3fa8132c3201",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Full StackSan Francisco, TorontoApply",
+          "url": "https://www.harvey.ai/company/careers/22635945-1052-45e7-9b13-f94aabce8e9b",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Full Stack (Frontend)San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/d18248c2-06dc-4e04-9ba6-965cfa9ba72b",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Fullstack (Backend Leaning) - NYCNew YorkApply",
+          "url": "https://www.harvey.ai/company/careers/8e513820-55f8-4cbd-8bdd-28a67992469c",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Model InfrastructureSan FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/3ae2aecf-16c4-4e6e-a8fd-0db33ebeb16c",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, OfficeJSNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/8c07cb74-765a-46ea-a0f1-795f45597d79",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Postgres Database ReliabilitySan FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/313d5aa8-bfc9-4057-b9a3-b73b4894f6a7",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Production EngineeringNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/11571c63-2fc5-41ce-b855-c949ead5efca",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Site Reliability EngineerSan FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/4d661139-19ad-42af-9f6c-a68c71263e14",
+          "location": null
+        },
+        {
+          "title": "Staff User ResearcherSan FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/7aecc883-f979-43fa-afbb-65def674f556",
+          "location": null
+        },
+        {
+          "title": "Staff Web EngineerNew YorkApply",
+          "url": "https://www.harvey.ai/company/careers/812cdf8b-1702-460e-84b4-ffbfb2088ceb",
+          "location": null
+        },
+        {
+          "title": "Staff/Sr. Staff Software Engineer, Product EngineeringNew York, San FranciscoApply",
+          "url": "https://www.harvey.ai/company/careers/2efd8803-3b24-4271-9c86-98a8b35be9ed",
+          "location": null
+        },
+        {
+          "title": "Strategic Account Executive, Law FirmLondonApply",
+          "url": "https://www.harvey.ai/company/careers/ee7c465d-cd2f-4678-963a-8bf578fbb0c1",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T18:32:12.973Z",
+      "note": "200 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Harvey Nash Inc.",
+      "careers_url": "https://www.harveynashusa.com/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Find Tech Jobs",
+          "url": "https://careers.harveynashusa.com/",
+          "location": null
+        },
+        {
+          "title": "Submit an opening",
+          "url": "https://www.harveynashusa.com/submit-vacancy",
+          "location": null
+        },
+        {
+          "title": "Search Tech Jobs",
+          "url": "https://careers.harveynashusa.com/jobsearch/#|||1",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T18:32:19.892Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "HashiCorp",
+      "careers_url": "https://www.hashicorp.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-19T18:32:28.550Z",
+      "note": "bot-guard: HTTP 429"
+    },
+    {
+      "company": "Hawaiian Telcom",
+      "careers_url": "https://www.hawaiiantel.com/About-Us/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-19T18:32:33.704Z",
+      "note": "bot-guard: block wording found on page"
+    },
+    {
+      "company": "Veredus (Hays US)",
+      "careers_url": "https://www.hays.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 17,
+      "jobs": [
+        {
+          "title": "Job Search",
+          "url": "https://www.hays.com/en-US/job-search",
+          "location": null
+        },
+        {
+          "title": "Permanent Roles",
+          "url": "https://www.hays.com/en-US/job-search?q=&location=&specialismId=&subSpecialismId=&locationf=&industryf=&sortType=0&jobType=0&flexiWorkType=-1&payTypefacet=-1&minPay=-1&maxPay=-1&jobSource=HaysGCJ&searchPageTitle=Jobs%20in%20US%20%7C%20Hays%20Recruitment%20US&searchPageDesc=Searching%20for%20a%20new%20job%20in%20US%3F%20Hays%20Recruitment%20can%20help%20you%20to%20find%20the%20perfect%20role.%20Explore%20our%20latest%20jobs%20in%20US%20now%20and%20apply%20today!&distancef=",
+          "location": null
+        },
+        {
+          "title": "Temporary Roles",
+          "url": "https://www.hays.com/en-US/job-search?q=&location=&specialismId=&subSpecialismId=&locationf=&industryf=&sortType=0&jobType=1&flexiWorkType=-1&payTypefacet=-1&minPay=-1&maxPay=-1&jobSource=HaysGCJ&searchPageTitle=Jobs%20in%20US%20%7C%20Hays%20Recruitment%20US&searchPageDesc=Searching%20for%20a%20new%20job%20in%20US%3F%20Hays%20Recruitment%20can%20help%20you%20to%20find%20the%20perfect%20role.%20Explore%20our%20latest%20jobs%20in%20US%20now%20and%20apply%20today!&distancef=",
+          "location": null
+        },
+        {
+          "title": "Contract Roles",
+          "url": "https://www.hays.com/en-US/job-search?q=&location=&specialismId=&subSpecialismId=&locationf=&industryf=&sortType=0&jobType=2&flexiWorkType=-1&payTypefacet=-1&minPay=-1&maxPay=-1&jobSource=HaysGCJ&searchPageTitle=Jobs%20in%20US%20%7C%20Hays%20Recruitment%20US&searchPageDesc=Searching%20for%20a%20new%20job%20in%20US%3F%20Hays%20Recruitment%20can%20help%20you%20to%20find%20the%20perfect%20role.%20Explore%20our%20latest%20jobs%20in%20US%20now%20and%20apply%20today!&distancef=",
+          "location": null
+        },
+        {
+          "title": "Why Hays",
+          "url": "https://www.hays.com/en-US/jobs/why-hays",
+          "location": null
+        },
+        {
+          "title": "Contractor Hub",
+          "url": "https://www.hays.com/en-US/jobs/contractors",
+          "location": null
+        },
+        {
+          "title": "Read article about",
+          "url": "https://www.hays.com/en-US/insights/reports/jobseeker-toolkit-2026",
+          "location": null
+        },
+        {
+          "title": "Life at Hays",
+          "url": "https://www.hays.com/en-US/careers/life-at-hays",
+          "location": null
+        },
+        {
+          "title": "What we Offer",
+          "url": "https://www.hays.com/en-US/careers/what-we-offer",
+          "location": null
+        },
+        {
+          "title": "View internal roles",
+          "url": "https://recruiting.ultipro.com/HAY1004HAUS/JobBoard/bebb31cb-327e-46b6-80a7-e0033ffa4653?q=&o=postedDateDes",
+          "location": null
+        },
+        {
+          "title": "Job Alert(s)",
+          "url": "https://www.hays.com/en-US/jobs/job-alerts",
+          "location": null
+        },
+        {
+          "title": "My Job Alerts",
+          "url": "https://www.hays.com/en-US/my-account/job-alerts",
+          "location": null
+        },
+        {
+          "title": "My Saved jobs",
+          "url": "https://www.hays.com/en-US/account/saved-jobs",
+          "location": null
+        },
+        {
+          "title": "Search current opportunities",
+          "url": "https://recruiting.ultipro.com/HAY1004HAUS/JobBoard/bebb31cb-327e-46b6-80a7-e0033ffa4653?q=&o=postedDateDesc",
+          "location": null
+        },
+        {
+          "title": "Learning & Development",
+          "url": "https://www.hays.com/en-US/careers/learning-and-development",
+          "location": null
+        },
+        {
+          "title": "Early Careers",
+          "url": "https://www.hays.com/en-US/careers/early-careers",
+          "location": null
+        },
+        {
+          "title": "Experienced Careers",
+          "url": "https://www.hays.com/en-US/careers/experienced-careers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T18:32:39.345Z",
+      "note": "17 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "HealthEquity",
+      "careers_url": "https://www.healthequity.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-19T18:32:52.437Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "HealthPartners",
+      "careers_url": "https://www.healthpartners.com/hp/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 16,
+      "jobs": [
+        {
+          "title": "HealthPartners",
+          "url": "https://www.healthpartners.com/careers/ghi/",
+          "location": null
+        },
+        {
+          "title": "Park Nicollet",
+          "url": "https://www.healthpartners.com/careers/park-nicollet/",
+          "location": null
+        },
+        {
+          "title": "Regions Hospital/RHSC Inc.",
+          "url": "https://www.healthpartners.com/careers/regions/",
+          "location": null
+        },
+        {
+          "title": "Methodist Hospital",
+          "url": "https://www.healthpartners.com/careers/methodist/",
+          "location": null
+        },
+        {
+          "title": "TRIA Orthopedics",
+          "url": "https://www.healthpartners.com/careers/tria-orthopedics/",
+          "location": null
+        },
+        {
+          "title": "Lakeview Hospital",
+          "url": "https://www.healthpartners.com/careers/lakeview/",
+          "location": null
+        },
+        {
+          "title": "Hudson Hospital & Clinic",
+          "url": "https://www.healthpartners.com/careers/hudson/",
+          "location": null
+        },
+        {
+          "title": "Hutchinson Health",
+          "url": "https://www.healthpartners.com/careers/hutchinson/",
+          "location": null
+        },
+        {
+          "title": "Westfields Hospital & Clinic",
+          "url": "https://www.healthpartners.com/careers/westfields/",
+          "location": null
+        },
+        {
+          "title": "Amery Hospital & Clinic",
+          "url": "https://www.healthpartners.com/careers/amery/",
+          "location": null
+        },
+        {
+          "title": "Olivia Hospital & Clinic",
+          "url": "https://www.healthpartners.com/careers/olivia/",
+          "location": null
+        },
+        {
+          "title": "North Suburban Family Physicians",
+          "url": "https://www.healthpartners.com/careers/north-suburban-family-physicians/",
+          "location": null
+        },
+        {
+          "title": "Capitol View Transitional Care Center",
+          "url": "https://www.healthpartners.com/careers/capitol-view-tcc/",
+          "location": null
+        },
+        {
+          "title": "HealthPartners Riverway Clinics",
+          "url": "https://www.healthpartners.com/careers/riverway/",
+          "location": null
+        },
+        {
+          "title": "Dental careers",
+          "url": "https://www.healthpartners.com/careers/dental/",
+          "location": null
+        },
+        {
+          "title": "Nursing careers",
+          "url": "https://www.healthpartners.com/careers/nursing-jobs/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T18:32:57.603Z",
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Help Scout",
+      "careers_url": "https://www.helpscout.com/company/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 9,
+      "jobs": [
+        {
+          "title": "Industry Job BoardFind your next role helping customers",
+          "url": "https://www.helpscout.com/industry-job-board/",
+          "location": null
+        },
+        {
+          "title": "VP of People$227K – $250K. 100% remote. US only.",
+          "url": "https://www.helpscout.com/company/careers/320931c6-e9c5-4b28-91f1-c6b0c1811fb8/?ashby_jid=320931c6-e9c5-4b28-91f1-c6b0c1811fb8",
+          "location": null
+        },
+        {
+          "title": "Director of Demand Generation$198K – $228K • Offers Equity. 100% remote. US only.",
+          "url": "https://www.helpscout.com/company/careers/f1a634e9-da17-47cd-82c1-827712c19da6/?ashby_jid=f1a634e9-da17-47cd-82c1-827712c19da6",
+          "location": null
+        },
+        {
+          "title": "Director of Product Design$226K – $242K • Offers Equity. 100% remote. US only.",
+          "url": "https://www.helpscout.com/company/careers/439356f7-9766-40ce-8e34-3e85620451bf/?ashby_jid=439356f7-9766-40ce-8e34-3e85620451bf",
+          "location": null
+        },
+        {
+          "title": "Head of Product, Conversations$263K – $290K • Offers Equity • Offers Bonus. 100% remote. US only.",
+          "url": "https://www.helpscout.com/company/careers/a8437e9c-7510-4322-9eaa-c0599f039091/?ashby_jid=a8437e9c-7510-4322-9eaa-c0599f039091",
+          "location": null
+        },
+        {
+          "title": "SEO / AEO Lead$138K – $150K • Offers Equity. 100% remote. US only.",
+          "url": "https://www.helpscout.com/company/careers/124fc642-1462-413e-9999-526ccf717752/?ashby_jid=124fc642-1462-413e-9999-526ccf717752",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Mid Market$100K • Offers Equity • $100K Commission. 100% remote. US only.",
+          "url": "https://www.helpscout.com/company/careers/6e273e8a-17ca-4c40-8ee3-20a462126c24/?ashby_jid=6e273e8a-17ca-4c40-8ee3-20a462126c24",
+          "location": null
+        },
+        {
+          "title": "Business Development Representative$71K – $77K • Offers Commission • OTE: $102K-$111K. 100% remote. US only.",
+          "url": "https://www.helpscout.com/company/careers/39814760-0b27-4c07-b06b-5438fcff5ede/?ashby_jid=39814760-0b27-4c07-b06b-5438fcff5ede",
+          "location": null
+        },
+        {
+          "title": "Future OpeningsSubmit your resume to keep in touch.",
+          "url": "https://jobs.ashbyhq.com/helpscout/form/future-openings",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T18:33:04.980Z",
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Henderson Engineers",
+      "careers_url": "https://www.hendersonengineers.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-19T18:33:12.876Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Henkel (US)",
+      "careers_url": "https://www.henkel-northamerica.com/careers/jobs-and-application",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 75,
+      "jobs": [
+        {
+          "title": "Send this page via email",
+          "url": "mailto:?subject=Find%20Your%20Job%20&%20Apply&body=",
+          "location": null
+        },
+        {
+          "title": "Share on Facebook",
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.henkel-northamerica.com%2Fcareers%2Ffind-your-job-apply",
+          "location": null
+        },
+        {
+          "title": "Share on LinkedIn",
+          "url": "https://www.linkedin.com/shareArticle?mini=true&summary=Ready%20to%20craft%20your%20career%3F%20Join%20a%20global%20team%20that%20dares%20to%20make%20an%20impact%20-%20driving%20innovation%2C%20leading%20digital%20transformation%2C%20and%20improving%20everyday%20life%20for%20millions%20worldwide.%20At%20Henkel%2C%20you%20will%20collaborate%2C%20learn%2C%20and%20grow%20as%20your%20potential%20turns%20into%20impact.%0AOn%20our%20job%20portal%2C%20you%20can%20find%20all%20current%20vacancies%20and%20job%20offers%20worldwide.%20We%20are%20looking%20forward%20to%20receiving%20your%20online%20application.%20&title=%0AFind%20Your%20Job%20%26%20Apply%0A&url=https%3A%2F%2Fwww.henkel-northamerica.com%2Fcareers%2Ffind-your-job-apply",
+          "location": null
+        },
+        {
+          "title": "Share on Telegram",
+          "url": "https://t.me/share/url?url=https%3A%2F%2Fwww.henkel-northamerica.com%2Fcareers%2Ffind-your-job-apply",
+          "location": null
+        },
+        {
+          "title": "Careers FAQ",
+          "url": "https://www.henkel-northamerica.com/careers/careers-faq",
+          "location": null
+        },
+        {
+          "title": "Why Henkel",
+          "url": "https://www.henkel-northamerica.com/careers/why-henkel",
+          "location": null
+        },
+        {
+          "title": "Life at Henkel",
+          "url": "https://www.henkel-northamerica.com/careers/life-at-henkel",
+          "location": null
+        },
+        {
+          "title": "Career Opportunities",
+          "url": "https://www.henkel-northamerica.com/careers/career-opportunities",
+          "location": null
+        },
+        {
+          "title": "Internships",
+          "url": "https://www.henkel-northamerica.com/careers/internships",
+          "location": null
+        },
+        {
+          "title": "Talent Programs",
+          "url": "https://www.henkel-northamerica.com/careers/talent-programs",
+          "location": null
+        },
+        {
+          "title": "Application Process",
+          "url": "https://www.henkel-northamerica.com/careers/application-process",
+          "location": null
+        },
+        {
+          "title": "Territory Sales Engineer - Dallas",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2300664-2300664",
+          "location": null
+        },
+        {
+          "title": "Warehouse Supervisor-Second Shift",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2300652-2300652",
+          "location": null
+        },
+        {
+          "title": "Mixer Operator - 2nd Shift",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2300654-2300654",
+          "location": null
+        },
+        {
+          "title": "Chemical Processor Lvl 1",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2300422-2300422",
+          "location": null
+        },
+        {
+          "title": "LEAD Rotational Program Finance & Business Controlling",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2300420-2300420",
+          "location": null
+        },
+        {
+          "title": "Small to Medium Sized Enterprise Inside Sales",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2300418-2300418",
+          "location": null
+        },
+        {
+          "title": "Henkel Hiring Event - Production Opportunities (Elgin, IL) - January 8, 2027",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2300416-2300416",
+          "location": null
+        },
+        {
+          "title": "Epoxy Chemist",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2300414-2300414",
+          "location": null
+        },
+        {
+          "title": "3rd Shift Material Handler",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2300406-2300406",
+          "location": null
+        },
+        {
+          "title": "Filling Operator - Weekend Shift",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2299806-2299806",
+          "location": null
+        },
+        {
+          "title": "Manufacturing Mechanic--12 Hour Days",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2299804-2299804",
+          "location": null
+        },
+        {
+          "title": "Senior Project Manager",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2299802-2299802",
+          "location": null
+        },
+        {
+          "title": "Benefits Senior Analyst",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2299800-2299800",
+          "location": null
+        },
+        {
+          "title": "Lab Technician, Application Engineering",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2299792-2299792",
+          "location": null
+        },
+        {
+          "title": "Market & Application Development Manager",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2299782-2299782",
+          "location": null
+        },
+        {
+          "title": "Order Picking & Packaging",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2299768-2299768",
+          "location": null
+        },
+        {
+          "title": "Mechanical Engineering Intern- Summer 2027",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2299608-2299608",
+          "location": null
+        },
+        {
+          "title": "Global Pilot Plant Intern – Summer 2027",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2299606-2299606",
+          "location": null
+        },
+        {
+          "title": "HR Manager",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2299604-2299604",
+          "location": null
+        },
+        {
+          "title": "Quality Manager",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2299600-2299600",
+          "location": null
+        },
+        {
+          "title": "Shipping and Receiving Lead",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2299070-2299070",
+          "location": null
+        },
+        {
+          "title": "Scientist – Dial Formulation",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2299068-2299068",
+          "location": null
+        },
+        {
+          "title": "Technical Operator",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2299066-2299066",
+          "location": null
+        },
+        {
+          "title": "Senior Analyst - Business Intelligence & Sales Support (Bilingual)",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2299062-2299062",
+          "location": null
+        },
+        {
+          "title": "Market Strategy Manager",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2299060-2299060",
+          "location": null
+        },
+        {
+          "title": "Senior Application Engineer Thermal",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2299058-2299058",
+          "location": null
+        },
+        {
+          "title": "Packaging Operator - 3rd Shift",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2299056-2299056",
+          "location": null
+        },
+        {
+          "title": "Packaging Operator - 1st Shift",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2299054-2299054",
+          "location": null
+        },
+        {
+          "title": "Packaging Operator - 2nd Shift",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2299052-2299052",
+          "location": null
+        },
+        {
+          "title": "Quality Technician - Mechanical Assembly",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2299046-2299046",
+          "location": null
+        },
+        {
+          "title": "Central Weigh Technician I - 12 Hr Days",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2298842-2298842",
+          "location": null
+        },
+        {
+          "title": "Central Weigh Technician I - 1st Shift",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2298840-2298840",
+          "location": null
+        },
+        {
+          "title": "Business Planning Intern - Summer 2027",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2298838-2298838",
+          "location": null
+        },
+        {
+          "title": "Business Development Leader - West",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2298568-2298568",
+          "location": null
+        },
+        {
+          "title": "Warehouse Supervisor",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2298564-2298564",
+          "location": null
+        },
+        {
+          "title": "Maintenance Technician - 2nd Shift",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2298562-2298562",
+          "location": null
+        },
+        {
+          "title": "Commercial Sales Intern, Value Channel- Summer 2027",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2298512-2298512",
+          "location": null
+        },
+        {
+          "title": "Production Operator",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2298460-2298460",
+          "location": null
+        },
+        {
+          "title": "Regional Education Manager",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2298454-2298454",
+          "location": null
+        },
+        {
+          "title": "Project Engineer",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2298452-2298452",
+          "location": null
+        },
+        {
+          "title": "Market Strategy Manager",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2298448-2298448",
+          "location": null
+        },
+        {
+          "title": "Innovation Program Manager, Data & Telecom",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2298444-2298444",
+          "location": null
+        },
+        {
+          "title": "Principal Application Engineer Electronics",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2298446-2298446",
+          "location": null
+        },
+        {
+          "title": "Industrial Maintenance Intern - Spring/Summer 2027",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2298442-2298442",
+          "location": null
+        },
+        {
+          "title": "2nd Shift Material Handler",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2298256-2298256",
+          "location": null
+        },
+        {
+          "title": "Product Development Intern, Packaging and Labeling Adhesives – Summer 2027",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2298070-2298070",
+          "location": null
+        },
+        {
+          "title": "Engineering Co-Op / Intern Spring/Summer 2027",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2298052-2298052",
+          "location": null
+        },
+        {
+          "title": "Market & Application Development Manager",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2298056-2298056",
+          "location": null
+        },
+        {
+          "title": "Territory Sales Manager - Automotive Aftermarket",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2295854-2295854",
+          "location": null
+        },
+        {
+          "title": "Product development Intern - Summer/Fall 2027",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2295850-2295850",
+          "location": null
+        },
+        {
+          "title": "Resource Technician",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2295842-2295842",
+          "location": null
+        },
+        {
+          "title": "Continuous Improvement Technician",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2294606-2294606",
+          "location": null
+        },
+        {
+          "title": "Sr Technician",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2283444-2283444",
+          "location": null
+        },
+        {
+          "title": "Sr. Continuous Improvement Specialist",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2283442-2283442",
+          "location": null
+        },
+        {
+          "title": "National Business Manager-Target Beauty",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2283438-2283438",
+          "location": null
+        },
+        {
+          "title": "Senior Process Engineer",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2283440-2283440",
+          "location": null
+        },
+        {
+          "title": "Maintenance Mechanic First Shift",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2283434-2283434",
+          "location": null
+        },
+        {
+          "title": "Production Manager",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2283426-2283426",
+          "location": null
+        },
+        {
+          "title": "AI Strategy & Enablement Intern – Summer 2027",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2283404-2283404",
+          "location": null
+        },
+        {
+          "title": "Supply Chain Manager",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply/2283398-2283398",
+          "location": null
+        },
+        {
+          "title": "recruiting.atp-na.com",
+          "url": "https://recruiting.paylocity.com/recruiting/jobs/All/d1ba3cb1-71a9-48a7-996c-a3a76abbeadd/ATP-NORTH-AMERICA-LLC",
+          "location": null
+        },
+        {
+          "title": "careers.stahl.com",
+          "url": "https://careers.stahl.com/search/?q=&locationsearch=&searchResultView=LIST",
+          "location": null
+        },
+        {
+          "title": "???label.social.share.channels.ariaLabel.en???",
+          "url": "https://www.facebook.com/henkelcareers/",
+          "location": null
+        },
+        {
+          "title": "Find Your Job & Apply",
+          "url": "https://www.henkel-northamerica.com/careers/find-your-job-apply?pageID=",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T18:33:18.220Z",
+      "note": "75 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Hennessey Special Vehicles",
+      "careers_url": "https://www.hennesseyperformance.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Vehicle Systems Manager",
+          "url": "https://www.indeed.com/viewjob?jk=1f0973a3fdcefe68",
+          "location": null
+        },
+        {
+          "title": "Chief Engineer",
+          "url": "https://www.indeed.com/viewjob?jk=a6d573eaedbd1280",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T18:33:44.490Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Hertz Global Holdings",
+      "careers_url": "https://www.hertz.com/us/en/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-19T18:33:52.038Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "St. Vincent's Medical Center",
+      "careers_url": "https://www.hhccareers.org",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 33,
+      "jobs": [
+        {
+          "title": "Cookie Settings",
+          "url": "https://www.hhccareers.org/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Teams Main",
+          "url": "https://www.hhccareers.org/us/en/teams",
+          "location": null
+        },
+        {
+          "title": "Locations Main",
+          "url": "https://www.hhccareers.org/us/en/locations-main",
+          "location": null
+        },
+        {
+          "title": "Benefits Main",
+          "url": "https://www.hhccareers.org/us/en/benefits-main",
+          "location": null
+        },
+        {
+          "title": "Life At HHC Main",
+          "url": "https://www.hhccareers.org/us/en/life-at-hhc-main",
+          "location": null
+        },
+        {
+          "title": "Current HHC Employees",
+          "url": "https://internal.hhccareers.org/",
+          "location": null
+        },
+        {
+          "title": "Join Our Talent Community",
+          "url": "https://www.hhccareers.org/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "Events",
+          "url": "https://www.hhccareers.org/us/en/events",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://www.hhccareers.org/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "click here",
+          "url": "https://www.hhccareers.org/us/en/recruitment-fraud",
+          "location": null
+        },
+        {
+          "title": "Nursing 677 Jobs Available",
+          "url": "https://www.hhccareers.org/us/en/c/nursing-jobs",
+          "location": null
+        },
+        {
+          "title": "Health Professionals 602 Jobs Available",
+          "url": "https://www.hhccareers.org/us/en/c/health-professionals-jobs",
+          "location": null
+        },
+        {
+          "title": "Nursing Support 267 Jobs Available",
+          "url": "https://www.hhccareers.org/us/en/c/nursing-support-jobs",
+          "location": null
+        },
+        {
+          "title": "Physician 183 Jobs Available",
+          "url": "https://www.hhccareers.org/us/en/c/physician-jobs",
+          "location": null
+        },
+        {
+          "title": "Backus Hospital,",
+          "url": "https://www.hhccareers.org/us/en/backus-hospital-location",
+          "location": null
+        },
+        {
+          "title": "Hartford Hospital",
+          "url": "https://www.hhccareers.org/us/en/hartford-hospital-location",
+          "location": null
+        },
+        {
+          "title": "The Hospital of Central Connecticut",
+          "url": "https://www.hhccareers.org/us/en/hospital-of-central-connecticut-location",
+          "location": null
+        },
+        {
+          "title": "MidState Medical Center",
+          "url": "https://www.hhccareers.org/us/en/midstate-medical-center-location",
+          "location": null
+        },
+        {
+          "title": "Windham Hospital",
+          "url": "https://www.hhccareers.org/us/en/windham-hospital-location",
+          "location": null
+        },
+        {
+          "title": "Charlotte Hungerford Hospital",
+          "url": "https://www.hhccareers.org/us/en/charlotte-hungerford-hospital-location",
+          "location": null
+        },
+        {
+          "title": "St. Vincent's Medical Center",
+          "url": "https://www.hhccareers.org/us/en/st.-vincents-medical-center-location",
+          "location": null
+        },
+        {
+          "title": "Manchester Memorial Hospital",
+          "url": "https://www.hhccareers.org/us/en/manchester-memorial-hospital",
+          "location": null
+        },
+        {
+          "title": "Institute of Living",
+          "url": "https://www.hhccareers.org/us/en/institute-of-living-location",
+          "location": null
+        },
+        {
+          "title": "Natchaug Hospital",
+          "url": "https://www.hhccareers.org/us/en/natchaug-hospital-location",
+          "location": null
+        },
+        {
+          "title": "Rushford",
+          "url": "https://www.hhccareers.org/us/en/rushford-location",
+          "location": null
+        },
+        {
+          "title": "HHC Medical Group",
+          "url": "https://www.hhccareers.org/us/en/hartford-healthcare-medical-group-location",
+          "location": null
+        },
+        {
+          "title": "HHC Rehab Network",
+          "url": "https://www.hhccareers.org/us/en/hartford-healthcare-rehabilitation-network-location",
+          "location": null
+        },
+        {
+          "title": "HHC Senior Services",
+          "url": "https://www.hhccareers.org/us/en/hartford-healthcare-senior-services-location",
+          "location": null
+        },
+        {
+          "title": "HHC at Home",
+          "url": "https://www.hhccareers.org/us/en/hartford-healthcare-at-home-location",
+          "location": null
+        },
+        {
+          "title": "Independence at Home",
+          "url": "https://www.hhccareers.org/us/en/independence-at-home-location",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://www.hhccareers.org/us/en/emailpersonalinfo",
+          "location": null
+        },
+        {
+          "title": "Search Current Openings",
+          "url": "https://www.hhccareers.org/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "E-Verify & Right to Work Information",
+          "url": "https://cdn.phenompeople.com/CareerConnectResources/HHKHHEUS/documents/E-VerifyPostersCombined-1787762519587.pdf",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T18:33:59.061Z",
+      "note": "33 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Highspot",
+      "careers_url": "https://www.highspot.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-19T18:34:06.515Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Hippo Insurance",
+      "careers_url": "https://www.hippo.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-19T18:34:14.882Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Hormel Foods",
+      "careers_url": "https://www.hormelfoods.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Our Culture",
+          "url": "https://www.hormelfoods.com/careers/our-culture/",
+          "location": null
+        },
+        {
+          "title": "Working at Hormel Foods",
+          "url": "https://www.hormelfoods.com/careers/career-center/",
+          "location": null
+        },
+        {
+          "title": "Military Recruitment",
+          "url": "https://www.hormelfoods.com/careers/our-culture/military-recruitment/",
+          "location": null
+        },
+        {
+          "title": "Internship Opportunities",
+          "url": "https://www.hormelfoods.com/careers/career-center/internship-opportunities/",
+          "location": null
+        },
+        {
+          "title": "Meet Our Recruiting Team",
+          "url": "https://www.hormelfoods.com/careers/your-candidate-journey/meet-our-recruiting-team/",
+          "location": null
+        },
+        {
+          "title": "More Info",
+          "url": "https://www.hormelfoods.com/careers/career-center/our-locations/",
+          "location": null
+        },
+        {
+          "title": "More Info",
+          "url": "https://www.hormelfoods.com/careers/your-candidate-journey/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T18:34:22.329Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Health Plan of San Joaquin",
+      "careers_url": "https://www.hpsj.com/career-areas/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Careers FAQ’s",
+          "url": "https://www.hpsj.com/careers-faqs/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T18:34:30.111Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Hampden-Sydney College",
+      "careers_url": "https://www.hsc.edu/human-resources/job-openings",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Work at H-SC",
+          "url": "https://www.hsc.edu/human-resources/job-openings/work-at-h-sc",
+          "location": null
+        },
+        {
+          "title": "Faculty Openings",
+          "url": "https://www.hsc.edu/faculty-and-staff/dean-of-faculty/faculty-positions-available",
+          "location": null
+        },
+        {
+          "title": "Career Center",
+          "url": "https://www.hsc.edu/academics/career-center",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T18:34:37.394Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "HubSpot",
+      "careers_url": "https://www.hubspot.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Saved Jobs",
+          "url": "https://careers.hubspot.com/en/jobs/saved-jobs/",
+          "location": null
+        },
+        {
+          "title": "Principal Software Engineer- Observability",
+          "url": "https://careers.hubspot.com/en/jobs/8098253/principal-software-engineer-observability/",
+          "location": null
+        },
+        {
+          "title": "Principal Software Engineer, Release Engineering",
+          "url": "https://careers.hubspot.com/en/jobs/7988809/principal-software-engineer-release-engineering/",
+          "location": null
+        },
+        {
+          "title": "Principal Software Engineer",
+          "url": "https://careers.hubspot.com/en/jobs/8112940/principal-software-engineer/",
+          "location": null
+        },
+        {
+          "title": "Principal Software Engineer",
+          "url": "https://careers.hubspot.com/en/jobs/8195046/principal-software-engineer/",
+          "location": null
+        },
+        {
+          "title": "Account Executive - Enterprise",
+          "url": "https://careers.hubspot.com/en/jobs/5990250/account-executive-enterprise/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T18:34:44.612Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Hudson River Trading",
+      "careers_url": "https://www.hudsonrivertrading.com/work-at-hrt/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-19T18:34:51.913Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Huntington National Bank (Tech)",
+      "careers_url": "https://www.huntington.com/About-Us/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "College & Career",
+          "url": "https://www.huntington.com/learn/college-career",
+          "location": null
+        },
+        {
+          "title": "Is College Debt Worth It?",
+          "url": "https://www.huntington.com/learn/college-career/how-much-college-debt",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T18:34:57.329Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Hyland",
+      "careers_url": "https://www.hyland.com/en/company/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Join our team",
+          "url": "https://careers-hyland.icims.com/jobs/search?ss=1&hashed=-435679902",
+          "location": null
+        },
+        {
+          "title": "Join our team",
+          "url": "https://careers-hyland.icims.com/jobs/intro?hashed=-435679902&mobile=false&width=1110&height=500&bga=true&needsRedirect=false&jan1offset=-300&jun1offset=-240",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T18:35:04.644Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "IBM Corporation",
+      "careers_url": "https://www.ibm.com/employment/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "Search Jobs",
+          "url": "https://www.ibm.com/careers/search",
+          "location": null
+        },
+        {
+          "title": "Explore our Career Areas",
+          "url": "https://www.ibm.com/careers/areas",
+          "location": null
+        },
+        {
+          "title": "Explore Entry Level Opportunities",
+          "url": "https://www.ibm.com/careers/career-opportunities",
+          "location": null
+        },
+        {
+          "title": "Explore our Application Steps and Tips",
+          "url": "https://www.ibm.com/careers/application-process",
+          "location": null
+        },
+        {
+          "title": "Explore our Culture",
+          "url": "https://www.ibm.com/careers/culture",
+          "location": null
+        },
+        {
+          "title": "Explore our Careers Blog",
+          "url": "https://www.ibm.com/careers/blog",
+          "location": null
+        },
+        {
+          "title": "Explore our Locations",
+          "url": "https://www.ibm.com/careers/locations",
+          "location": null
+        },
+        {
+          "title": "Learn more about Alumni program",
+          "url": "https://www.ibm.com/careers/blog/once-an-ibmer-always-an-ibmer",
+          "location": null
+        },
+        {
+          "title": "Join our Talent Network",
+          "url": "https://careers.ibm.com/en_US/globalform?source=WEB_Search_NA",
+          "location": null
+        },
+        {
+          "title": "Turn on Job Alerts",
+          "url": "https://careers.ibm.com/en_US/careers/JobAlerts?source=WEB_Search_NA",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T18:35:11.985Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}
