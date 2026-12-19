@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1011,
-    "needs_review": 105,
+    "done": 1035,
+    "needs_review": 106,
     "failed": 3
   },
-  "last_run_id": "50420593084",
-  "run_count": 41,
+  "last_run_id": "50455777507",
+  "run_count": 42,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -7839,8 +7839,183 @@
       "fetched_at": "2026-12-19T00:51:25.196Z",
       "jobs_found": 7,
       "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Food City": {
+      "status": "done",
+      "run_id": "50455777507",
+      "fetched_at": "2026-12-19T06:43:11.114Z",
+      "jobs_found": 14,
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Forbes": {
+      "status": "done",
+      "run_id": "50455777507",
+      "fetched_at": "2026-12-19T06:43:25.720Z",
+      "jobs_found": 9,
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Fortegra Group": {
+      "status": "done",
+      "run_id": "50455777507",
+      "fetched_at": "2026-12-19T06:43:33.229Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Fortinet": {
+      "status": "done",
+      "run_id": "50455777507",
+      "fetched_at": "2026-12-19T06:43:47.739Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Fossil Group": {
+      "status": "done",
+      "run_id": "50455777507",
+      "fetched_at": "2026-12-19T06:43:55.630Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "FourKites": {
+      "status": "done",
+      "run_id": "50455777507",
+      "fetched_at": "2026-12-19T06:44:02.776Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Fox Corporation": {
+      "status": "done",
+      "run_id": "50455777507",
+      "fetched_at": "2026-12-19T06:44:10.817Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Franklin Templeton (Technology)": {
+      "status": "done",
+      "run_id": "50455777507",
+      "fetched_at": "2026-12-19T06:44:21.449Z",
+      "jobs_found": 30,
+      "note": "30 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Freshworks": {
+      "status": "done",
+      "run_id": "50455777507",
+      "fetched_at": "2026-12-19T06:44:32.339Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Cullen/Frost Bankers": {
+      "status": "done",
+      "run_id": "50455777507",
+      "fetched_at": "2026-12-19T06:44:40.190Z",
+      "jobs_found": 18,
+      "note": "18 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "FTI Consulting": {
+      "status": "done",
+      "run_id": "50455777507",
+      "fetched_at": "2026-12-19T06:44:52.021Z",
+      "jobs_found": 8,
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Fulton Financial": {
+      "status": "done",
+      "run_id": "50455777507",
+      "fetched_at": "2026-12-19T06:44:59.221Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Fusion Medical Staffing": {
+      "status": "done",
+      "run_id": "50455777507",
+      "fetched_at": "2026-12-19T06:45:07.850Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "General Atomics Aeronautical Systems": {
+      "status": "done",
+      "run_id": "50455777507",
+      "fetched_at": "2026-12-19T06:45:22.122Z",
+      "jobs_found": 10,
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "GameStop": {
+      "status": "done",
+      "run_id": "50455777507",
+      "fetched_at": "2026-12-19T06:45:29.509Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Gap Inc. (GapTech)": {
+      "status": "done",
+      "run_id": "50455777507",
+      "fetched_at": "2026-12-19T06:45:37.662Z",
+      "jobs_found": 20,
+      "note": "20 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "GCI": {
+      "status": "done",
+      "run_id": "50455777507",
+      "fetched_at": "2026-12-19T06:45:45.114Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "General Dynamics (Defense Tech)": {
+      "status": "done",
+      "run_id": "50455777507",
+      "fetched_at": "2026-12-19T06:45:59.838Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Genentech (Roche)": {
+      "status": "done",
+      "run_id": "50455777507",
+      "fetched_at": "2026-12-19T06:46:06.812Z",
+      "jobs_found": 23,
+      "note": "23 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Genesys": {
+      "status": "done",
+      "run_id": "50455777507",
+      "fetched_at": "2026-12-19T06:46:26.289Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Genpact (US)": {
+      "status": "done",
+      "run_id": "50455777507",
+      "fetched_at": "2026-12-19T06:46:34.066Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "General Re": {
+      "status": "done",
+      "run_id": "50455777507",
+      "fetched_at": "2026-12-19T06:46:49.181Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "dbt Labs": {
+      "status": "done",
+      "run_id": "50455777507",
+      "fetched_at": "2026-12-19T06:47:03.775Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "GE Vernova (Digital & Grid Software)": {
+      "status": "done",
+      "run_id": "50455777507",
+      "fetched_at": "2026-12-19T06:47:11.598Z",
+      "jobs_found": 17,
+      "note": "17 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Giant Food": {
+      "status": "needs-review",
+      "run_id": "50455777507",
+      "fetched_at": "2026-12-19T06:47:19.300Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
     }
   },
-  "updated_at": "2026-12-19T00:51:33.941Z",
+  "updated_at": "2026-12-19T06:47:24.504Z",
   "version": 1
 }
