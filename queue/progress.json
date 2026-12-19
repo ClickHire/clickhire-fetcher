@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1035,
-    "needs_review": 106,
+    "done": 1057,
+    "needs_review": 109,
     "failed": 3
   },
-  "last_run_id": "50455777507",
-  "run_count": 42,
+  "last_run_id": "50488311721",
+  "run_count": 43,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -8014,8 +8014,183 @@
       "fetched_at": "2026-12-19T06:47:19.300Z",
       "jobs_found": 0,
       "note": "bot-guard: HTTP 403"
+    },
+    "Gilead Sciences (Information Technology)": {
+      "status": "done",
+      "run_id": "50488311721",
+      "fetched_at": "2026-12-19T12:38:56.811Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "GitBook": {
+      "status": "done",
+      "run_id": "50488311721",
+      "fetched_at": "2026-12-19T12:39:04.149Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Glacier Bancorp": {
+      "status": "done",
+      "run_id": "50488311721",
+      "fetched_at": "2026-12-19T12:39:11.578Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Glean": {
+      "status": "done",
+      "run_id": "50488311721",
+      "fetched_at": "2026-12-19T12:39:19.028Z",
+      "jobs_found": 112,
+      "note": "112 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Global Aerospace": {
+      "status": "needs-review",
+      "run_id": "50488311721",
+      "fetched_at": "2026-12-19T12:39:26.484Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Global X": {
+      "status": "needs-review",
+      "run_id": "50488311721",
+      "fetched_at": "2026-12-19T12:39:31.901Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 429"
+    },
+    "Goldman Sachs (Engineering)": {
+      "status": "done",
+      "run_id": "50488311721",
+      "fetched_at": "2026-12-19T12:39:37.110Z",
+      "jobs_found": 14,
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "GoNetspeed": {
+      "status": "done",
+      "run_id": "50488311721",
+      "fetched_at": "2026-12-19T12:39:44.650Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Gong": {
+      "status": "done",
+      "run_id": "50488311721",
+      "fetched_at": "2026-12-19T12:39:59.597Z",
+      "jobs_found": 9,
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Mandiant (Google Cloud Security)": {
+      "status": "done",
+      "run_id": "50488311721",
+      "fetched_at": "2026-12-19T12:40:14.275Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Gorton's": {
+      "status": "done",
+      "run_id": "50488311721",
+      "fetched_at": "2026-12-19T12:40:21.305Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "V2X (Vectrus / Vertex)": {
+      "status": "done",
+      "run_id": "50488311721",
+      "fetched_at": "2026-12-19T12:40:28.243Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Gold Coast Health Plan": {
+      "status": "done",
+      "run_id": "50488311721",
+      "fetched_at": "2026-12-19T12:40:35.454Z",
+      "jobs_found": 22,
+      "note": "22 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Powhatan County VA": {
+      "status": "done",
+      "run_id": "50488311721",
+      "fetched_at": "2026-12-19T12:40:43.244Z",
+      "jobs_found": 19,
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "City of Sanford": {
+      "status": "done",
+      "run_id": "50488311721",
+      "fetched_at": "2026-12-19T12:40:50.874Z",
+      "jobs_found": 19,
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "City of Toledo": {
+      "status": "done",
+      "run_id": "50488311721",
+      "fetched_at": "2026-12-19T12:40:59.828Z",
+      "jobs_found": 18,
+      "note": "18 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Grab": {
+      "status": "done",
+      "run_id": "50488311721",
+      "fetched_at": "2026-12-19T12:41:08.518Z",
+      "jobs_found": 21,
+      "note": "21 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Grammarly (Superhuman)": {
+      "status": "done",
+      "run_id": "50488311721",
+      "fetched_at": "2026-12-19T12:41:19.836Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Gray Media": {
+      "status": "done",
+      "run_id": "50488311721",
+      "fetched_at": "2026-12-19T12:41:27.301Z",
+      "jobs_found": 200,
+      "note": "200 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Grayscale": {
+      "status": "needs-review",
+      "run_id": "50488311721",
+      "fetched_at": "2026-12-19T12:41:35.364Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 429"
+    },
+    "Greenhouse Software": {
+      "status": "done",
+      "run_id": "50488311721",
+      "fetched_at": "2026-12-19T12:41:40.572Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Grocery Outlet": {
+      "status": "done",
+      "run_id": "50488311721",
+      "fetched_at": "2026-12-19T12:41:48.567Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Genesee & Wyoming": {
+      "status": "done",
+      "run_id": "50488311721",
+      "fetched_at": "2026-12-19T12:41:58.180Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "HabtNu": {
+      "status": "done",
+      "run_id": "50488311721",
+      "fetched_at": "2026-12-19T12:42:12.947Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Haemonetics": {
+      "status": "done",
+      "run_id": "50488311721",
+      "fetched_at": "2026-12-19T12:42:20.002Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-19T06:47:24.504Z",
+  "updated_at": "2026-12-19T12:42:27.533Z",
   "version": 1
 }

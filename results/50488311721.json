@@ -1,0 +1,2655 @@
+{
+  "summary": {
+    "run_id": "50488311721",
+    "run_at": "2026-12-19T12:42:27.533Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 22,
+    "needs_review": 3,
+    "failed": 0,
+    "raw_found": 469,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1506
+  },
+  "results": [
+    {
+      "company": "Gilead Sciences (Information Technology)",
+      "careers_url": "https://www.gilead.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 11,
+      "jobs": [
+        {
+          "title": "Life at Gilead",
+          "url": "https://www.gilead.com/careers/life-at-gilead",
+          "location": null
+        },
+        {
+          "title": "Life at Gilead",
+          "url": "https://www.gilead.com/careers/life-at-gilead/overview",
+          "location": null
+        },
+        {
+          "title": "Inclusion and Diversity in Hiring",
+          "url": "https://www.gilead.com/careers/life-at-gilead/inclusion-and-diversity-in-hiring",
+          "location": null
+        },
+        {
+          "title": "Opportunities",
+          "url": "https://www.gilead.com/careers/opportunities",
+          "location": null
+        },
+        {
+          "title": "Opportunities",
+          "url": "https://www.gilead.com/careers/opportunities/overview",
+          "location": null
+        },
+        {
+          "title": "Early Career Opportunities",
+          "url": "https://www.gilead.com/careers/opportunities/early-career-opportunities",
+          "location": null
+        },
+        {
+          "title": "Early Career Opportunities",
+          "url": "https://www.gilead.com/careers/opportunities/early-career-opportunities/overview",
+          "location": null
+        },
+        {
+          "title": "Gilead Internship Program",
+          "url": "https://www.gilead.com/careers/opportunities/early-career-opportunities/gilead-internship-program",
+          "location": null
+        },
+        {
+          "title": "Postdoctoral fellowships",
+          "url": "https://www.gilead.com/careers/opportunities/early-career-opportunities/postdoctoral-fellowships",
+          "location": null
+        },
+        {
+          "title": "Global Workforce",
+          "url": "https://www.gilead.com/careers/global-workforce",
+          "location": null
+        },
+        {
+          "title": "Search for Jobs",
+          "url": "https://gilead.wd1.myworkdayjobs.com/gileadcareers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T12:38:56.811Z",
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "GitBook",
+      "careers_url": "https://www.gitbook.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-19T12:39:04.149Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Glacier Bancorp",
+      "careers_url": "https://www.glacierbank.com/about/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-19T12:39:11.578Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Glean",
+      "careers_url": "https://www.glean.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 112,
+      "jobs": [
+        {
+          "title": "Accounting Apprentice (4PM to 1AM IST Shift) Bangalore, India",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4759914005",
+          "location": null
+        },
+        {
+          "title": "General Accountant Bangalore, India",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4755669005",
+          "location": null
+        },
+        {
+          "title": "AI Data Analyst Bangalore, India",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4739203005",
+          "location": null
+        },
+        {
+          "title": "Quality Assurance Engineer Bangalore, India",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4012824005",
+          "location": null
+        },
+        {
+          "title": "AI Engineer - Data and Evals San Francisco Bay Area",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4746908005",
+          "location": null
+        },
+        {
+          "title": "AI Engineer - Quality and Post-Training San Francisco Bay Area",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4746915005",
+          "location": null
+        },
+        {
+          "title": "Application Security Engineer Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4728513005",
+          "location": null
+        },
+        {
+          "title": "Machine Learning Engineer, Assistant Quality San Francisco, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4711484005",
+          "location": null
+        },
+        {
+          "title": "Machine Learning Engineer, Enterprise Brain Mountain View, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4744818005",
+          "location": null
+        },
+        {
+          "title": "Machine Learning Engineer, Search Quality Mountain View, CA; San Francisco, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4006735005",
+          "location": null
+        },
+        {
+          "title": "Platform Security Engineer Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4728507005",
+          "location": null
+        },
+        {
+          "title": "Senior Site Reliability Engineer Mountain View, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4747393005",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Agentic Runtime Mountain View, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4742953005",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, AI & Security Mountain View, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4605446005",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, APIs & Context Platform Mountain View, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4696752005",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Backend Bangalore, India",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4006731005",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Billing & Revenue Platform Mountain View, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4656281005",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Cloud Infrastructure & Automation San Francisco, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4709327005",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Data Foundations Mountain View, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4637208005",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Developer Productivity Mountain View, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4614706005",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Frontend Mountain View, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4006733005",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Fullstack Mountain View, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4006734005",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Machine Learning Bangalore, India",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4012745005",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Native Mobile San Francisco Bay Area",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4746685005",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Product Backend Mountain View, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4428090005",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Storage Mountain View, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4610281005",
+          "location": null
+        },
+        {
+          "title": "Tech Lead Manager, AI Evaluations Mountain View, CA; San Francisco, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4742957005",
+          "location": null
+        },
+        {
+          "title": "Tech Lead Manager, Product Growth Mountain View, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4749623005",
+          "location": null
+        },
+        {
+          "title": "AI Success Manager (US East Customer Hours) Bangalore, India",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4705011005",
+          "location": null
+        },
+        {
+          "title": "AI Success Manager (US West Customer Hours) Bangalore, India",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4705017005",
+          "location": null
+        },
+        {
+          "title": "Manager, AIOL Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4633420005",
+          "location": null
+        },
+        {
+          "title": "Manager, AIOL (Automotive & Manufacturing) Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4765705005",
+          "location": null
+        },
+        {
+          "title": "Manager, AIOL (Financial Services) Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4765701005",
+          "location": null
+        },
+        {
+          "title": "Manager, AIOL (Healthcare & Life Sciences) Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4765703005",
+          "location": null
+        },
+        {
+          "title": "Manager, AIOL (Retail & CPG) Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4765704005",
+          "location": null
+        },
+        {
+          "title": "Manager, AIOL (Tech, Media & Telecom) Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4765706005",
+          "location": null
+        },
+        {
+          "title": "Resident Solutions Architect Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4717716005",
+          "location": null
+        },
+        {
+          "title": "Solutions Architect Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4508312005",
+          "location": null
+        },
+        {
+          "title": "AI transformation Lead Mountain View, CA; San Francisco, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4530062005",
+          "location": null
+        },
+        {
+          "title": "Content Systems Engineer, Technical Documentation Bangalore, India",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4739466005",
+          "location": null
+        },
+        {
+          "title": "Product Management Lead Mountain View, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4559476005",
+          "location": null
+        },
+        {
+          "title": "Product Manager, Agent Security & Governance Mountain View, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4579657005",
+          "location": null
+        },
+        {
+          "title": "Product Manager, Agent Security & Governance San Francisco, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4694761005",
+          "location": null
+        },
+        {
+          "title": "Product Manager, AI San Francisco Bay Area",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4525519005",
+          "location": null
+        },
+        {
+          "title": "Product Manager, AI Mountain View, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4694764005",
+          "location": null
+        },
+        {
+          "title": "Product Manager, Core Experience Mountain View, CA; San Francisco, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4702147005",
+          "location": null
+        },
+        {
+          "title": "Product Manager, Enterprise Intelligence San Francisco Bay Area",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4701913005",
+          "location": null
+        },
+        {
+          "title": "Product Manager, Growth Mountain View, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4702367005",
+          "location": null
+        },
+        {
+          "title": "Product Manager, Growth San Francisco, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4702151005",
+          "location": null
+        },
+        {
+          "title": "Senior Technical Program Manager Mountain View, CA; San Francisco, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4628879005",
+          "location": null
+        },
+        {
+          "title": "Senior Technical Program Manager, Infrastructure Mountain View, CA; San Francisco, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4628714005",
+          "location": null
+        },
+        {
+          "title": "Commercial Account Executive Sydney, Australia",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4765721005",
+          "location": null
+        },
+        {
+          "title": "Commercial Sales Manager, West San Francisco, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4753534005",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive Mountain View, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4695585005",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive San Francisco, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4619072005",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive, Japan Remote - Japan",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4672064005",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive, Miami Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4746809005",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive, Mid-Atlantic Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4724264005",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive, New York City Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4615117005",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive, Ohio Valley Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4615635005",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive, Oregon Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4707231005",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive, Sacramento Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4693862005",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive, Southeast Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4719454005",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive, Texas Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4725320005",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive, UKI London, UK",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4753321005",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive, Washington Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4694661005",
+          "location": null
+        },
+        {
+          "title": "Lead Salesforce Developer, GTM Systems Bangalore, India",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4737533005",
+          "location": null
+        },
+        {
+          "title": "Mid-Market Account Executive, Central Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4735493005",
+          "location": null
+        },
+        {
+          "title": "Partner Solutions Engineer Remote - Japan",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4549192005",
+          "location": null
+        },
+        {
+          "title": "Regional Vice President, Mid Atlantic Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4762674005",
+          "location": null
+        },
+        {
+          "title": "Regional Vice President, New York City New York, NY",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4669911005",
+          "location": null
+        },
+        {
+          "title": "Regional Vice President, TOLA Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4762637005",
+          "location": null
+        },
+        {
+          "title": "Sales Development Representative Nashville, TN",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4740475005",
+          "location": null
+        },
+        {
+          "title": "Salesforce Developer Bangalore, India",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4746981005",
+          "location": null
+        },
+        {
+          "title": "Strategic Account Executive San Francisco, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4706212005",
+          "location": null
+        },
+        {
+          "title": "Strategic Account Executive Remote - Canada",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4761944005",
+          "location": null
+        },
+        {
+          "title": "Strategic Federal Account Executive, SLED Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4736294005",
+          "location": null
+        },
+        {
+          "title": "Enterprise Solutions Engineer, East Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4755859005",
+          "location": null
+        },
+        {
+          "title": "Enterprise Solutions Engineer, Texas Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4755877005",
+          "location": null
+        },
+        {
+          "title": "Enterprise Solutions Engineer, West San Francisco Bay Area",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4755916005",
+          "location": null
+        },
+        {
+          "title": "Solutions Engineer, Canada Remote - Canada",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4765525005",
+          "location": null
+        },
+        {
+          "title": "Solutions Engineer (EMEA Shift) Bangalore, India",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4747460005",
+          "location": null
+        },
+        {
+          "title": "Solutions Engineering Manager, Central Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4743056005",
+          "location": null
+        },
+        {
+          "title": "Strategic Solutions Engineer, East Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4761392005",
+          "location": null
+        },
+        {
+          "title": "Strategic Solutions Engineer, West Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4759908005",
+          "location": null
+        },
+        {
+          "title": "Strategic Solutions Engineer, West Mountain View, CA; San Francisco, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4757440005",
+          "location": null
+        },
+        {
+          "title": "Field Marketing Manager, Central Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4755120005",
+          "location": null
+        },
+        {
+          "title": "Principal Product Marketing Manager, Enterprise Context Mountain View, CA; San Francisco, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4736348005",
+          "location": null
+        },
+        {
+          "title": "Principal Product Marketing Manager, Enterprise Context San Francisco, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4736358005",
+          "location": null
+        },
+        {
+          "title": "Principal Product Marketing Manager, Glean Agents Mountain View, CA; San Francisco, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4731850005",
+          "location": null
+        },
+        {
+          "title": "Principal Product Marketing Manager, Glean Intelligence Mountain View, CA; San Francisco, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4729392005",
+          "location": null
+        },
+        {
+          "title": "Forward Deployed Product Manager Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4651950005",
+          "location": null
+        },
+        {
+          "title": "Forward Deployed Product Manager, Consumer & Retail Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4760899005",
+          "location": null
+        },
+        {
+          "title": "Forward Deployed Product Manager, Financial Services Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4760897005",
+          "location": null
+        },
+        {
+          "title": "Forward Deployed Product Manager, Healthcare Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4659407005",
+          "location": null
+        },
+        {
+          "title": "Forward Deployed Product Manager, Life Sciences Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4760878005",
+          "location": null
+        },
+        {
+          "title": "Forward Deployed Product Manager, Manufacturing Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4761010005",
+          "location": null
+        },
+        {
+          "title": "Founding Forward Deployed Engineer Mountain View, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4651990005",
+          "location": null
+        },
+        {
+          "title": "Founding Forward Deployed Engineer Remote - US",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4651991005",
+          "location": null
+        },
+        {
+          "title": "Founding Forward Deployed Engineer New York, NY",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4659412005",
+          "location": null
+        },
+        {
+          "title": "Head of Product Design Mountain View, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4506459005",
+          "location": null
+        },
+        {
+          "title": "Lead Technical GTM Recruiter Mountain View, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4756901005",
+          "location": null
+        },
+        {
+          "title": "Product Finance Analyst Bangalore, India",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4702832005",
+          "location": null
+        },
+        {
+          "title": "Sr. Technical GTM Recruiter Mountain View, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4756476005",
+          "location": null
+        },
+        {
+          "title": "Sr. Technical GTM Recruiter Nashville, TN",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4756521005",
+          "location": null
+        },
+        {
+          "title": "Technical GTM Recruiter Nashville, TN",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4756360005",
+          "location": null
+        },
+        {
+          "title": "Technical GTM Recruiter Mountain View, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4756358005",
+          "location": null
+        },
+        {
+          "title": "Procurement Counsel Bangalore, India",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4762047005",
+          "location": null
+        },
+        {
+          "title": "Senior Data Scientist, Growth Mountain View, CA; San Francisco, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4723427005",
+          "location": null
+        },
+        {
+          "title": "Senior/Staff Applied Scientist Mountain View, CA; San Francisco, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4740088005",
+          "location": null
+        },
+        {
+          "title": "Software Engineer - Support Tools Bangalore, India",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4536272005",
+          "location": null
+        },
+        {
+          "title": "Technical Program Manager, LLM Infrastructure Mountain View, CA",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4757997005",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T12:39:19.028Z",
+      "note": "112 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Global Aerospace",
+      "careers_url": "https://www.global-aero.com/about/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-19T12:39:26.484Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Global X",
+      "careers_url": "https://www.globalxetfs.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-19T12:39:31.901Z",
+      "note": "bot-guard: HTTP 429"
+    },
+    {
+      "company": "Goldman Sachs (Engineering)",
+      "careers_url": "https://www.goldmansachs.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 14,
+      "jobs": [
+        {
+          "title": "Students",
+          "url": "https://www.goldmansachs.com/careers/students",
+          "location": null
+        },
+        {
+          "title": "Life at GS",
+          "url": "https://www.goldmansachs.com/careers/life-at-goldman-sachs",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.goldmansachs.com/careers/benefits",
+          "location": null
+        },
+        {
+          "title": "Featured Offices",
+          "url": "https://www.goldmansachs.com/careers/featured-offices",
+          "location": null
+        },
+        {
+          "title": "\"Goldman puts trust in the people that work here.\"George, Executive Director/Vice President, Wealth Management, New York",
+          "url": "https://www.goldmansachs.com/careers/blog/meet-our-people-george-o",
+          "location": null
+        },
+        {
+          "title": "Internships and Programs",
+          "url": "https://www.goldmansachs.com/careers/students/programs-and-internships",
+          "location": null
+        },
+        {
+          "title": "Programs for Professionals",
+          "url": "https://www.goldmansachs.com/careers/programs-for-professionals",
+          "location": null
+        },
+        {
+          "title": "Advice and Tips",
+          "url": "https://www.goldmansachs.com/careers/students/prepare",
+          "location": null
+        },
+        {
+          "title": "Explore Internships",
+          "url": "https://www.goldmansachs.com/careers/students/programs-and-internships/americas/2028-summer-analyst-program",
+          "location": null
+        },
+        {
+          "title": "Explore Our Firm",
+          "url": "https://www.goldmansachs.com/careers/our-firm",
+          "location": null
+        },
+        {
+          "title": "EngineeringEnvisions, builds, and deploys industry-leading innovations that drive our business and extend boundaries.",
+          "url": "https://www.goldmansachs.com/careers/our-firm/engineering",
+          "location": null
+        },
+        {
+          "title": "Disability Accommodation",
+          "url": "https://www.goldmansachs.com/careers/disability-statement",
+          "location": null
+        },
+        {
+          "title": "Statement on Equal Employment Opportunities",
+          "url": "https://www.goldmansachs.com/careers/statements/diversity-global",
+          "location": null
+        },
+        {
+          "title": "Recruiting Scams Alert",
+          "url": "https://www.goldmansachs.com/careers/recruiting-scams",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T12:39:37.110Z",
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "GoNetspeed",
+      "careers_url": "https://www.gonetspeed.com/about/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "here",
+          "url": "https://consumer.ftc.gov/articles/job-scams",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T12:39:44.650Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Gong",
+      "careers_url": "https://www.gong.io/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 9,
+      "jobs": [
+        {
+          "title": "Enterprise Account Executive, FoundationsSalesSalt Lake City",
+          "url": "https://job-boards.greenhouse.io/gongio/jobs/4717487006",
+          "location": null
+        },
+        {
+          "title": "GTM Enablement ManagerSalesSalt Lake City | San Francisco",
+          "url": "https://job-boards.greenhouse.io/gongio/jobs/4729604006",
+          "location": null
+        },
+        {
+          "title": "IX Commercial Account Executive, FoundationsSalesSalt Lake City",
+          "url": "https://job-boards.greenhouse.io/gongio/jobs/4730288006",
+          "location": null
+        },
+        {
+          "title": "IX Mid-Market Account Executive, FoundationsSalesSalt Lake City",
+          "url": "https://job-boards.greenhouse.io/gongio/jobs/4730286006",
+          "location": null
+        },
+        {
+          "title": "Lead Data EngineerFinanceAustin | Chicago | New York City | Salt Lake City | San Francisco",
+          "url": "https://job-boards.greenhouse.io/gongio/jobs/4734736006",
+          "location": null
+        },
+        {
+          "title": "Manager, IX Mid-Market Sales, FoundationsSalesSalt Lake City",
+          "url": "https://job-boards.greenhouse.io/gongio/jobs/4715343006",
+          "location": null
+        },
+        {
+          "title": "Manager, Mid-Market SalesSalesAustin",
+          "url": "https://job-boards.greenhouse.io/gongio/jobs/4724060006",
+          "location": null
+        },
+        {
+          "title": "Manager, Mid-Market Sales, FoundationsSalesChicago | Salt Lake City",
+          "url": "https://job-boards.greenhouse.io/gongio/jobs/4714036006",
+          "location": null
+        },
+        {
+          "title": "Mid-Market Account ExecutiveSalesChicago",
+          "url": "https://job-boards.greenhouse.io/gongio/jobs/4627236006",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T12:39:59.597Z",
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Mandiant (Google Cloud Security)",
+      "careers_url": "https://www.google.com/about/careers/applications/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Jobs navigation item",
+          "url": "https://www.google.com/about/careers/applications/jobs/results",
+          "location": null
+        },
+        {
+          "title": "Help link",
+          "url": "https://support.google.com/googlecareers",
+          "location": null
+        },
+        {
+          "title": "Google's EEO Policy",
+          "url": "https://www.google.com/about/careers/applications/eeo/",
+          "location": null
+        },
+        {
+          "title": "Know your rights: workplace discrimination is illegal",
+          "url": "https://careers.google.com/jobs/dist/legal/EEOC_KnowYourRights_10_20.pdf",
+          "location": null
+        },
+        {
+          "title": "How we hire",
+          "url": "https://careers.google.com/how-we-hire/",
+          "location": null
+        },
+        {
+          "title": "Help (opens in a new tab)",
+          "url": "https://support.google.com/googlecareers/#topic=6095159",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T12:40:14.275Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Gorton's",
+      "careers_url": "https://www.gortons.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Explore Opportunities",
+          "url": "https://recruiting.ultipro.com/GOR1001GORT/JobBoard/394357f8-6c0b-3c95-be6b-725e517d882f/?q=&o=postedDateDesc&w=&wc=&we=&wpst=",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T12:40:21.305Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "V2X (Vectrus / Vertex)",
+      "careers_url": "https://www.gov2x.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Open Positions. Opens in a new window.",
+          "url": "https://careers.gov2x.com/why-gov2x",
+          "location": null
+        },
+        {
+          "title": "Careers portal",
+          "url": "https://careers-gov2x.icims.com/connect?_sp=7a1f23e0-ef5e-48c6-890c-e6c605b29682.1774016243287&_jsqid=undefined&_ga=2.21014651.1789978992.1774016238-1288469688.1771520415&_gl=1*1ntfgmi*_ga*MTI4ODQ2OTY4OC4xNzcxNTIwNDE1*_ga_5Y2BYGL910*czE3NzQwMTYyMzgkbzYkZzAkdDE3NzQwMTYyMzgkajYwJGwwJGgw&mobile=false&width=1370&height=500&bga=true&needsRedirect=false&jan1offset=-300&jun1offset=-240",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T12:40:28.243Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Gold Coast Health Plan",
+      "careers_url": "https://www.governmentjobs.com/careers/goldchp",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 22,
+      "jobs": [
+        {
+          "title": "Privacy Policy",
+          "url": "https://www.governmentjobs.com/home/privacypolicy",
+          "location": null
+        },
+        {
+          "title": "Applications",
+          "url": "https://www.governmentjobs.com/careers/goldchp/applications/submitted",
+          "location": null
+        },
+        {
+          "title": "Inbox",
+          "url": "https://www.governmentjobs.com/careers/goldchp/inbox",
+          "location": null
+        },
+        {
+          "title": "Profile",
+          "url": "https://www.governmentjobs.com/careers/goldchp/profilesettings",
+          "location": null
+        },
+        {
+          "title": "Account",
+          "url": "https://www.governmentjobs.com/careers/goldchp/applications/accountsettings",
+          "location": null
+        },
+        {
+          "title": "Claims Analyst II Link will be opened in a flyout.",
+          "url": "https://www.governmentjobs.com/careers/goldchp/jobs/1202521/claims-analyst-ii",
+          "location": null
+        },
+        {
+          "title": "Health Education Program Supervisor Link will be opened in a flyout.",
+          "url": "https://www.governmentjobs.com/careers/goldchp/jobs/1085039/health-education-program-supervisor",
+          "location": null
+        },
+        {
+          "title": "Health Navigator (Bilingual-Spanish) Link will be opened in a flyout.",
+          "url": "https://www.governmentjobs.com/careers/goldchp/jobs/1168837/health-navigator-bilingual-spanish",
+          "location": null
+        },
+        {
+          "title": "Senior Decision Support Analyst Link will be opened in a flyout.",
+          "url": "https://www.governmentjobs.com/careers/goldchp/jobs/1128162/senior-decision-support-analyst",
+          "location": null
+        },
+        {
+          "title": "Utilization Review Nurse Link will be opened in a flyout.",
+          "url": "https://www.governmentjobs.com/careers/goldchp/jobs/1187568/utilization-review-nurse",
+          "location": null
+        },
+        {
+          "title": "Privacy Policy",
+          "url": "https://www.governmentjobs.com/careers/goldchp/privacypolicy",
+          "location": null
+        },
+        {
+          "title": "Terms Of Use",
+          "url": "https://www.governmentjobs.com/careers/goldchp/termsofuse",
+          "location": null
+        },
+        {
+          "title": "Accessibility Statement (opens in new tab)",
+          "url": "https://www.governmentjobs.com/careers/goldchp/accessibilitystatement",
+          "location": null
+        },
+        {
+          "title": "Promotional Jobs",
+          "url": "https://www.governmentjobs.com/careers/goldchp/promotionaljobs",
+          "location": null
+        },
+        {
+          "title": "Transfer Jobs",
+          "url": "https://www.governmentjobs.com/careers/goldchp/transferjobs",
+          "location": null
+        },
+        {
+          "title": "Class Specifications",
+          "url": "https://www.governmentjobs.com/careers/goldchp/classspecs",
+          "location": null
+        },
+        {
+          "title": "Job Categories",
+          "url": "https://www.governmentjobs.com/careers/goldchp/jobInterestCards/categories",
+          "location": null
+        },
+        {
+          "title": "Help & Support",
+          "url": "https://www.governmentjobs.com/careers/goldchp/helpandsupport/applicationguide",
+          "location": null
+        },
+        {
+          "title": "www.governmentjobs.com",
+          "url": "https://www.governmentjobs.com/",
+          "location": null
+        },
+        {
+          "title": "www.schooljobs.com",
+          "url": "https://www.schooljobs.com/",
+          "location": null
+        },
+        {
+          "title": "support@GovernmentJobs.com",
+          "url": "mailto:support@GovernmentJobs.com",
+          "location": null
+        },
+        {
+          "title": "customersupport@GovernmentJobs.com",
+          "url": "mailto:customersupport@GovernmentJobs.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T12:40:35.454Z",
+      "note": "22 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Powhatan County VA",
+      "careers_url": "https://www.governmentjobs.com/careers/powhatanva",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 19,
+      "jobs": [
+        {
+          "title": "Privacy Policy",
+          "url": "https://www.governmentjobs.com/home/privacypolicy",
+          "location": null
+        },
+        {
+          "title": "Applications",
+          "url": "https://www.governmentjobs.com/careers/powhatanva/applications/submitted",
+          "location": null
+        },
+        {
+          "title": "Inbox",
+          "url": "https://www.governmentjobs.com/careers/powhatanva/inbox",
+          "location": null
+        },
+        {
+          "title": "Profile",
+          "url": "https://www.governmentjobs.com/careers/powhatanva/profilesettings",
+          "location": null
+        },
+        {
+          "title": "Account",
+          "url": "https://www.governmentjobs.com/careers/powhatanva/applications/accountsettings",
+          "location": null
+        },
+        {
+          "title": "Certified Firefighter-EMT New Job Link will be opened in a flyout.",
+          "url": "https://www.governmentjobs.com/careers/powhatanva/jobs/5582315/certified-firefighter-emt",
+          "location": null
+        },
+        {
+          "title": "Office Manager Link will be opened in a flyout.",
+          "url": "https://www.governmentjobs.com/careers/powhatanva/jobs/5550476/office-manager",
+          "location": null
+        },
+        {
+          "title": "Permit Center Tech I/II Link will be opened in a flyout.",
+          "url": "https://www.governmentjobs.com/careers/powhatanva/jobs/5550068/permit-center-tech-i-ii",
+          "location": null
+        },
+        {
+          "title": "Powhatan County Internship Program Link will be opened in a flyout.",
+          "url": "https://www.governmentjobs.com/careers/powhatanva/jobs/5294891/powhatan-county-internship-program",
+          "location": null
+        },
+        {
+          "title": "Privacy Policy",
+          "url": "https://www.governmentjobs.com/careers/powhatanva/privacypolicy",
+          "location": null
+        },
+        {
+          "title": "Terms Of Use",
+          "url": "https://www.governmentjobs.com/careers/powhatanva/termsofuse",
+          "location": null
+        },
+        {
+          "title": "Accessibility Statement (opens in new tab)",
+          "url": "https://www.governmentjobs.com/careers/powhatanva/accessibilitystatement",
+          "location": null
+        },
+        {
+          "title": "Class Specifications",
+          "url": "https://www.governmentjobs.com/careers/powhatanva/classspecs",
+          "location": null
+        },
+        {
+          "title": "Job Categories",
+          "url": "https://www.governmentjobs.com/careers/powhatanva/jobInterestCards/categories",
+          "location": null
+        },
+        {
+          "title": "Help & Support",
+          "url": "https://www.governmentjobs.com/careers/powhatanva/helpandsupport/applicationguide",
+          "location": null
+        },
+        {
+          "title": "www.governmentjobs.com",
+          "url": "https://www.governmentjobs.com/",
+          "location": null
+        },
+        {
+          "title": "www.schooljobs.com",
+          "url": "https://www.schooljobs.com/",
+          "location": null
+        },
+        {
+          "title": "support@GovernmentJobs.com",
+          "url": "mailto:support@GovernmentJobs.com",
+          "location": null
+        },
+        {
+          "title": "customersupport@GovernmentJobs.com",
+          "url": "mailto:customersupport@GovernmentJobs.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T12:40:43.244Z",
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "City of Sanford",
+      "careers_url": "https://www.governmentjobs.com/careers/sanford",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 19,
+      "jobs": [
+        {
+          "title": "Privacy Policy",
+          "url": "https://www.governmentjobs.com/home/privacypolicy",
+          "location": null
+        },
+        {
+          "title": "Applications",
+          "url": "https://www.governmentjobs.com/careers/sanford/applications/submitted",
+          "location": null
+        },
+        {
+          "title": "Inbox",
+          "url": "https://www.governmentjobs.com/careers/sanford/inbox",
+          "location": null
+        },
+        {
+          "title": "Profile",
+          "url": "https://www.governmentjobs.com/careers/sanford/profilesettings",
+          "location": null
+        },
+        {
+          "title": "Account",
+          "url": "https://www.governmentjobs.com/careers/sanford/applications/accountsettings",
+          "location": null
+        },
+        {
+          "title": "Police Records Supervisor Link will be opened in a flyout.",
+          "url": "https://www.governmentjobs.com/careers/sanford/jobs/5574679/police-records-supervisor",
+          "location": null
+        },
+        {
+          "title": "Police Officer Link will be opened in a flyout.",
+          "url": "https://www.governmentjobs.com/careers/sanford/jobs/4806223/police-officer",
+          "location": null
+        },
+        {
+          "title": "Privacy Policy",
+          "url": "https://www.governmentjobs.com/careers/sanford/privacypolicy",
+          "location": null
+        },
+        {
+          "title": "Terms Of Use",
+          "url": "https://www.governmentjobs.com/careers/sanford/termsofuse",
+          "location": null
+        },
+        {
+          "title": "Accessibility Statement (opens in new tab)",
+          "url": "https://www.governmentjobs.com/careers/sanford/accessibilitystatement",
+          "location": null
+        },
+        {
+          "title": "Promotional Jobs",
+          "url": "https://www.governmentjobs.com/careers/sanford/promotionaljobs",
+          "location": null
+        },
+        {
+          "title": "Transfer Jobs",
+          "url": "https://www.governmentjobs.com/careers/sanford/transferjobs",
+          "location": null
+        },
+        {
+          "title": "Class Specifications",
+          "url": "https://www.governmentjobs.com/careers/sanford/classspecs",
+          "location": null
+        },
+        {
+          "title": "Job Categories",
+          "url": "https://www.governmentjobs.com/careers/sanford/jobInterestCards/categories",
+          "location": null
+        },
+        {
+          "title": "Help & Support",
+          "url": "https://www.governmentjobs.com/careers/sanford/helpandsupport/applicationguide",
+          "location": null
+        },
+        {
+          "title": "www.governmentjobs.com",
+          "url": "https://www.governmentjobs.com/",
+          "location": null
+        },
+        {
+          "title": "www.schooljobs.com",
+          "url": "https://www.schooljobs.com/",
+          "location": null
+        },
+        {
+          "title": "support@GovernmentJobs.com",
+          "url": "mailto:support@GovernmentJobs.com",
+          "location": null
+        },
+        {
+          "title": "customersupport@GovernmentJobs.com",
+          "url": "mailto:customersupport@GovernmentJobs.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T12:40:50.874Z",
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "City of Toledo",
+      "careers_url": "https://www.governmentjobs.com/careers/toledooh",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 18,
+      "jobs": [
+        {
+          "title": "Privacy Policy",
+          "url": "https://www.governmentjobs.com/home/privacypolicy",
+          "location": null
+        },
+        {
+          "title": "Applications",
+          "url": "https://www.governmentjobs.com/careers/toledooh/applications/submitted",
+          "location": null
+        },
+        {
+          "title": "Inbox",
+          "url": "https://www.governmentjobs.com/careers/toledooh/inbox",
+          "location": null
+        },
+        {
+          "title": "Profile",
+          "url": "https://www.governmentjobs.com/careers/toledooh/profilesettings",
+          "location": null
+        },
+        {
+          "title": "Account",
+          "url": "https://www.governmentjobs.com/careers/toledooh/applications/accountsettings",
+          "location": null
+        },
+        {
+          "title": "Privacy Policy",
+          "url": "https://www.governmentjobs.com/careers/toledooh/privacypolicy",
+          "location": null
+        },
+        {
+          "title": "Terms Of Use",
+          "url": "https://www.governmentjobs.com/careers/toledooh/termsofuse",
+          "location": null
+        },
+        {
+          "title": "Accessibility Statement (opens in new tab)",
+          "url": "https://www.governmentjobs.com/careers/toledooh/accessibilitystatement",
+          "location": null
+        },
+        {
+          "title": "Promotional Jobs",
+          "url": "https://www.governmentjobs.com/careers/toledooh/promotionaljobs",
+          "location": null
+        },
+        {
+          "title": "Transfer Jobs",
+          "url": "https://www.governmentjobs.com/careers/toledooh/transferjobs",
+          "location": null
+        },
+        {
+          "title": "Internships",
+          "url": "https://www.governmentjobs.com/careers/toledooh/internships",
+          "location": null
+        },
+        {
+          "title": "Class Specifications",
+          "url": "https://www.governmentjobs.com/careers/toledooh/classspecs",
+          "location": null
+        },
+        {
+          "title": "Job Categories",
+          "url": "https://www.governmentjobs.com/careers/toledooh/jobInterestCards/categories",
+          "location": null
+        },
+        {
+          "title": "Help & Support",
+          "url": "https://www.governmentjobs.com/careers/toledooh/helpandsupport/applicationguide",
+          "location": null
+        },
+        {
+          "title": "www.governmentjobs.com",
+          "url": "https://www.governmentjobs.com/",
+          "location": null
+        },
+        {
+          "title": "www.schooljobs.com",
+          "url": "https://www.schooljobs.com/",
+          "location": null
+        },
+        {
+          "title": "support@GovernmentJobs.com",
+          "url": "mailto:support@GovernmentJobs.com",
+          "location": null
+        },
+        {
+          "title": "customersupport@GovernmentJobs.com",
+          "url": "mailto:customersupport@GovernmentJobs.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T12:40:59.828Z",
+      "note": "18 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Grab",
+      "careers_url": "https://www.grab.careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 21,
+      "jobs": [
+        {
+          "title": "0 Your <strong>Saved Jobs</strong>",
+          "url": "https://www.grab.careers/en/jobs/saved-jobs/",
+          "location": null
+        },
+        {
+          "title": "Associate, Merchant Acquisition",
+          "url": "https://www.grab.careers/en/jobs/744000167851924/associate-merchant-acquisition/",
+          "location": null
+        },
+        {
+          "title": "Intern [GIP]- Marketing & Partnership Execution",
+          "url": "https://www.grab.careers/en/jobs/744000167847719/intern-gip-marketing-partnership-execution/",
+          "location": null
+        },
+        {
+          "title": "Intern [GIP] - Marketing & Partnership Execution",
+          "url": "https://www.grab.careers/en/jobs/744000167846979/intern-gip-marketing-partnership-execution/",
+          "location": null
+        },
+        {
+          "title": "Country Head of People Operations, Vietnam",
+          "url": "https://www.grab.careers/en/jobs/744000167836309/country-head-of-people-operations-vietnam/",
+          "location": null
+        },
+        {
+          "title": "Business Excellence Assistant Manager",
+          "url": "https://www.grab.careers/en/jobs/744000167825109/business-excellence-assistant-manager/",
+          "location": null
+        },
+        {
+          "title": "Merchant Growth Manager, Scaled",
+          "url": "https://www.grab.careers/en/jobs/744000167822939/merchant-growth-manager-scaled/",
+          "location": null
+        },
+        {
+          "title": "Data Scientist (Analytics), Financial Services",
+          "url": "https://www.grab.careers/en/jobs/744000167822079/data-scientist-analytics-financial-services/",
+          "location": null
+        },
+        {
+          "title": "Executive Search Talent Partner",
+          "url": "https://www.grab.careers/en/jobs/744000167817909/executive-search-talent-partner/",
+          "location": null
+        },
+        {
+          "title": "Promo & Campaign Operation Team Lead",
+          "url": "https://www.grab.careers/en/jobs/744000167810409/promo-campaign-operation-team-lead/",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Mobile (Android)",
+          "url": "https://www.grab.careers/en/jobs/744000167806159/software-engineer-mobile-android/",
+          "location": null
+        },
+        {
+          "title": "Product Analyst, Grab Support",
+          "url": "https://www.grab.careers/en/jobs/744000167805199/product-analyst-grab-support/",
+          "location": null
+        },
+        {
+          "title": "Senior Data Scientist (Analytics), Mobility",
+          "url": "https://www.grab.careers/en/jobs/744000167804979/senior-data-scientist-analytics-mobility/",
+          "location": null
+        },
+        {
+          "title": "Intern [GIP] - Strategy & Planning (Solo)",
+          "url": "https://www.grab.careers/en/jobs/744000167799665/intern-gip-strategy-planning-solo/",
+          "location": null
+        },
+        {
+          "title": "Intern [GIP] - Offensive Security Engineer",
+          "url": "https://www.grab.careers/en/jobs/744000167800229/intern-gip-offensive-security-engineer/",
+          "location": null
+        },
+        {
+          "title": "Head of People Experience, Operations and Transformation",
+          "url": "https://www.grab.careers/en/jobs/744000167798149/head-of-people-experience-operations-and-transformation/",
+          "location": null
+        },
+        {
+          "title": "Head of People Experience, Operations and Transformation",
+          "url": "https://www.grab.careers/en/jobs/744000167797730/head-of-people-experience-operations-and-transformation/",
+          "location": null
+        },
+        {
+          "title": "Principal Technology Strategist",
+          "url": "https://www.grab.careers/en/jobs/744000167640214/principal-technology-strategist/",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, Backend",
+          "url": "https://www.grab.careers/en/jobs/744000167600669/senior-software-engineer-backend/",
+          "location": null
+        },
+        {
+          "title": "Associate, Commercial Planning - Enterprise",
+          "url": "https://www.grab.careers/en/jobs/744000167595369/associate-commercial-planning-enterprise/",
+          "location": null
+        },
+        {
+          "title": "Intern, Talent Acquisition",
+          "url": "https://www.grab.careers/en/jobs/744000167593819/intern-talent-acquisition/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T12:41:08.518Z",
+      "note": "21 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Grammarly (Superhuman)",
+      "careers_url": "https://www.grammarly.com/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-19T12:41:19.836Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Gray Media",
+      "careers_url": "https://www.graymedia.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 200,
+      "jobs": [
+        {
+          "title": "All Job Openings Gray Media",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/?q=&o=postedDateDesc&w=&wc=&we=&wpst=",
+          "location": null
+        },
+        {
+          "title": "GRAY MEDIA TRAINING PROGRAM WINTER '27 - WHNS Greenville, SC 12/18/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=cc439fa8-6bea-46c5-a197-1998a4a0fa60",
+          "location": null
+        },
+        {
+          "title": "MEDIA EXECUTIVE (ASSO) - KTIV Sioux City, IA 12/18/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=879385b8-9278-4656-96bb-c7a1a0e00b91",
+          "location": null
+        },
+        {
+          "title": "DIGITAL CONTENT MANAGER - KWCH Wichita, KS 12/18/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=41b47208-5010-4b63-aa82-8e8126d4c79f",
+          "location": null
+        },
+        {
+          "title": "NEWS EDITOR - WDRB+WAVE Louisville, KY 12/18/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=5a1d051e-c29a-4efd-b772-fd4026f16a11",
+          "location": null
+        },
+        {
+          "title": "MEDIA EXECUTIVE - KOLN Lincoln, NE 12/18/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=08d67b9f-bf2a-458a-acc8-36f2adfd66c9",
+          "location": null
+        },
+        {
+          "title": "VICE PRESIDENT/GENERAL MANAGER - WEEK East Peoria, IL 12/18/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=c57e7680-1a0a-4d42-814c-157543a6b790",
+          "location": null
+        },
+        {
+          "title": "TECHNICAL MEDIA PRODUCER (F/T ASSO) - WIFR Rockford, IL 12/18/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=c2325be0-1c0d-498f-af27-a3440f3be126",
+          "location": null
+        },
+        {
+          "title": "VICE PRESIDENT/GENERAL MANAGER - WDAM Moselle, MS 12/18/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=165059d3-b62b-443f-b30c-fd8f4956a5c2",
+          "location": null
+        },
+        {
+          "title": "DIGITAL CONTENT PRODUCER/REPORTER - KFVS Cape Girardeau, MO 12/17/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=74027035-0341-4cd5-97f8-3171a3f6c79b",
+          "location": null
+        },
+        {
+          "title": "GRAY MEDIA TRAINING PROGRAM SPRING '27 - WWNY Watertown, NY 12/17/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=f9ee17b3-4af8-4c12-be68-7105c780b79f",
+          "location": null
+        },
+        {
+          "title": "ACCOUNTING MANAGER - SHARED SERVICES Montgomery, AL 12/17/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=e35c21c6-e869-4e3d-a0b8-3fa617a04477",
+          "location": null
+        },
+        {
+          "title": "MULTIMEADIA JOURNALIST (W/END) - DC BUREAU Washington, DC 12/17/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=5ca268d1-08f6-49a5-8f87-ae2f2804df1f",
+          "location": null
+        },
+        {
+          "title": "MASTER CONTROL OPERATOR - KVVU Henderson, NV 12/17/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=db0c3c63-8604-4aad-8e27-141e7ef6da1a",
+          "location": null
+        },
+        {
+          "title": "NEWS PRODUCER (PRIMARY) - WDRB+WAVE Louisville, KY 12/17/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=057228b1-718b-4bc6-985d-06fdf662afc2",
+          "location": null
+        },
+        {
+          "title": "MULTIMEDIA SALES MANAGER - KOLO Reno, NV 12/17/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=cab9ba1a-5bf6-4150-819b-f12d36e37f49",
+          "location": null
+        },
+        {
+          "title": "GRAY MEDIA TRAINING PROGRAM SPRING '27 - WECT Wilmington, NC 12/17/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=321d5b30-44b0-44c7-9a57-4c68a3074449",
+          "location": null
+        },
+        {
+          "title": "EXECUTIVE NEWS PRODUCER - KOLD Tucson, AZ 12/17/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=470aedf2-dbf5-47cb-9830-7251d0108c16",
+          "location": null
+        },
+        {
+          "title": "MEDIA EXECUTIVE - WMTV Madison, WI 12/17/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=9f1b4417-6dfe-43fa-bcd1-1084b420d569",
+          "location": null
+        },
+        {
+          "title": "GRAY MEDIA TRAINING PROGRAM SPRING '27 - KCBD Lubbock, TX 12/17/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=d433d2e6-c1d7-4189-84bf-dd5cc51371e3",
+          "location": null
+        },
+        {
+          "title": "CREATIVE PRODUCER/ VIDEOGRAPHER - WLUC Negaunee, MI 12/17/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=9b870403-6676-4325-a1ca-15e8f5f8ede5",
+          "location": null
+        },
+        {
+          "title": "MEDIA EXECUTIVE (SR) - WWSB Sarasota, FL 12/17/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=ed4fb1ab-7028-4a10-a9f8-c824469df7d8",
+          "location": null
+        },
+        {
+          "title": "MULTIMEDIA JOURNALIST - WDBJ Roanoke, VA 12/17/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=f1f16772-c0d1-467c-888e-0527474276da",
+          "location": null
+        },
+        {
+          "title": "EVENING NEWS PRODUCER - DC BUREAU Washington, DC 12/17/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=c6abfdd7-7697-46e9-9c9e-f2ad86f64a8d",
+          "location": null
+        },
+        {
+          "title": "VIDEOJOURNALIST - KAUZ Wichita Falls, TX 12/17/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=d4fc8ed3-55e7-4e2b-a451-99f566ac2376",
+          "location": null
+        },
+        {
+          "title": "MMJ/ NEWS ANCHOR - KPLC Lake Charles, LA 12/17/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=43ecc1b0-dcad-4853-b064-cd1a4fd702d3",
+          "location": null
+        },
+        {
+          "title": "METEOROLOGIST (WEEKDAY/MORNINGS) - WTVM Columbus, GA 12/17/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=8f590581-1a3c-466a-847c-6996d31b7859",
+          "location": null
+        },
+        {
+          "title": "TECHNICAL MEDIA PRODUCER (ASSO) P/T - WSAW Wausau, WI 12/17/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=be9048ca-7a2f-456f-8771-89da5d216dd9",
+          "location": null
+        },
+        {
+          "title": "GRAY MEDIA TRAINING PROGRAM SPRING '27 - WBNG Johnson City, NY 12/17/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=7d0b5d6e-1834-43b4-bf71-0870467bb066",
+          "location": null
+        },
+        {
+          "title": "TECHNICAL MEDIA PRODUCER (ASSO) F/T - WSAW Wausau, WI 12/17/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=646838fc-d5c6-4d8f-99ce-7d8f48a806db",
+          "location": null
+        },
+        {
+          "title": "DIGITAL CONTENT PRODUCER/ ANCHOR - WHSV Harrisonburg, VA 12/17/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=f8367d0b-9bc9-453f-b48e-8bf057fa9621",
+          "location": null
+        },
+        {
+          "title": "MULTIMEDIA JOURNALIST - WCTV (Tallahassee) Tallahassee, FL 12/17/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=46ec3a64-c517-4bb2-bc1a-93f9f07f4642",
+          "location": null
+        },
+        {
+          "title": "NEWS PRODUCER - KWCH Wichita, KS 12/17/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=2a901e39-4441-44d2-a211-efc27c539f9f",
+          "location": null
+        },
+        {
+          "title": "TECHNICAL MEDIA PRODUCER (PRIMARY) - WILX Lansing, MI 12/17/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=49e773ba-d32b-4ea8-8041-199c9f6a8966",
+          "location": null
+        },
+        {
+          "title": "GRAY MEDIA TRAINING PROGRAM SPRING/SUMMER '27 - WDBJ Roanoke, VA 12/17/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=ae49d131-67ea-4031-bae9-6768140ea82b",
+          "location": null
+        },
+        {
+          "title": "CREATIVE SERVICES SENIOR PRODUCER (Website/Social/On-Air) - WITN Greenville, NC 12/17/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=bd456a94-cd2a-4cdf-9d2c-1996b0f7ddfa",
+          "location": null
+        },
+        {
+          "title": "VICE PRESIDENT/GENERAL MANAGER - KCRG Cedar Rapids, IA 12/16/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=23aad2d0-9581-4776-bfdb-832e2938cb7b",
+          "location": null
+        },
+        {
+          "title": "MEDIA COORDINATOR - WNEM Saginaw, MI 12/16/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=88fe7dc5-2dad-4c6e-ad0b-93a6fbeac617",
+          "location": null
+        },
+        {
+          "title": "SPORTS ANCHOR/MMJ (W/END) - WBKO Bowling Green, KY 12/16/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=c749154c-2deb-40ab-a369-c0593acf5956",
+          "location": null
+        },
+        {
+          "title": "DIGITAL NEWS CONTENT PRODUCER - WTOK Meridian, MS 12/16/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=c1bbc68a-7a63-49b0-bc44-7d8b7169b171",
+          "location": null
+        },
+        {
+          "title": "ADMINISTRATIVE ASSISTANT/FRONT DESK - KBTX Bryan, TX 12/16/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=0cd8dd2c-133b-486b-9229-a09efde9accf",
+          "location": null
+        },
+        {
+          "title": "VIDEOGRAPHER/VIDEO EDITOR - WALA Mobile, AL 12/16/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=8bb5dc21-a06b-4139-a609-0ec8aa2c258c",
+          "location": null
+        },
+        {
+          "title": "BROADCAST SYSTEMS ENGINEER - WANF Atlanta, GA 12/16/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=af680e58-6de4-46dc-b6b1-7af24a184356",
+          "location": null
+        },
+        {
+          "title": "MEDIA EXECUTIVE - KSWO (Lawton) Lawton, OK 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=e66702e3-734f-4338-a1c4-5686cdc21e82",
+          "location": null
+        },
+        {
+          "title": "MEDIA EXECUTIVE (ASSO) - WYMT Hazard, KY 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=6766438d-36d0-4c66-ba3f-70290ec7f5e9",
+          "location": null
+        },
+        {
+          "title": "NEWS ANCHOR/MMJ - KOTA/KEVN Rapid City, SD 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=3021025e-d8a9-4526-8f99-01a3ed8ffcae",
+          "location": null
+        },
+        {
+          "title": "ENGINEER/IT - WBTV Charlotte, NC 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=c84fa85b-9480-4f45-ba6a-807cf617fe5d",
+          "location": null
+        },
+        {
+          "title": "ASSIGNMENT EDITOR - KOTA/KEVN Rapid City, SD 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=b2705b38-7894-428b-8901-64bd794396f2",
+          "location": null
+        },
+        {
+          "title": "EXECUTIVE PRODUCER - WCAX South Burlington, VT 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=d46e8d32-41e8-4931-8ad2-49b9a7ca71b3",
+          "location": null
+        },
+        {
+          "title": "PHOTOGRAPHER/EDITOR - WNEM Saginaw, MI 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=1adaf38e-0881-4544-9d67-0ba8d5521253",
+          "location": null
+        },
+        {
+          "title": "MULTIMEDIA JOURNALIST - KTTC Rochester, MN 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=39e3c7cf-98f8-4721-9052-e9448e01e128",
+          "location": null
+        },
+        {
+          "title": "DIGITAL MARKETING PRODUCER - KTVF Fairbanks, AK 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=485836a3-b34c-4ba7-a6a2-5906f2c379a8",
+          "location": null
+        },
+        {
+          "title": "MMJ/ REPORTER - WMTV Madison, WI 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=7d239e34-21d4-4caa-ab5a-56dfb96d8e56",
+          "location": null
+        },
+        {
+          "title": "DIRECTOR/TECHNICAL MEDIA PRODUCER - WJHG Panama City, FL 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=9fdc2f5e-9cca-488e-9ea1-03eaca638042",
+          "location": null
+        },
+        {
+          "title": "GRAY MEDIA TRAINING PROGRAM SPRING '27 - WILX Lansing, MI 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=f1dd7adc-2d1e-487a-a5a1-8dd43a7608e9",
+          "location": null
+        },
+        {
+          "title": "BROADCAST ENGINEER/IT SUPPORT - KVLY Fargo-Valley City, ND 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=ecf818e0-7747-4e1e-8e2a-4262bd4f90fc",
+          "location": null
+        },
+        {
+          "title": "MEDIA EXECUTIVE - KOSA Odessa, TX 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=4a9126d2-f0fe-4cee-9f9c-5601a8c87cc9",
+          "location": null
+        },
+        {
+          "title": "MULTIMEDIA JOURNALIST - WAFB Baton Rouge, LA 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=8e430682-daf4-4d74-8c90-9116da9ef8cf",
+          "location": null
+        },
+        {
+          "title": "DIGITAL CONTENT PRODUCER (NEWS) - WLOX Biloxi, MS 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=f64547fa-4ea7-454a-9695-00c79cc24f83",
+          "location": null
+        },
+        {
+          "title": "DIGITAL CONTENT CREATOR - WSAW Wausau, WI 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=a4363249-a1d5-4ffe-bb7b-ac00df6ed0c0",
+          "location": null
+        },
+        {
+          "title": "MEDIA EXECUTIVE (ASSO) - WOIO Cleveland, OH 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=61635502-deef-45c8-a9e7-2003b9cde9a5",
+          "location": null
+        },
+        {
+          "title": "PHOTOJOURNALIST (P/T) - KBTX Bryan, TX 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=757e1edc-c2f9-41b4-8910-14a4ef75e813",
+          "location": null
+        },
+        {
+          "title": "DIRECTOR OF SALES - WRDW/WAGT Augusta, GA 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=fbe022c4-874a-44f1-ae37-69160d4f76ec",
+          "location": null
+        },
+        {
+          "title": "MULTIMEDIA SALES MANAGER - KOSA Odessa, TX 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=99e04ce5-687c-460f-8b6b-7519c47b1e88",
+          "location": null
+        },
+        {
+          "title": "METEOROLOGIST - WCAX South Burlington, VT 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=8841fc11-dcf0-4ffb-8a18-1351066f6f21",
+          "location": null
+        },
+        {
+          "title": "SALES ASSISTANT - WLBT Jackson, MS 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=0de0ed1a-038d-4a34-8430-eec50eb44e04",
+          "location": null
+        },
+        {
+          "title": "MEDIA EXECUTIVE BILINGUAL (ENGLISH/SPANISH) - (ASSO) KTIV Sioux City, IA 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=c873b1d7-09dc-42d8-96a6-289b334da95c",
+          "location": null
+        },
+        {
+          "title": "MULTIMEDIA SALES MANAGER - WRDW/WAGT Augusta, GA 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=26f8600c-2d8b-4fe7-8af9-474efda248f0",
+          "location": null
+        },
+        {
+          "title": "MEDIA EXECUTIVE - WIBW Topeka, KS 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=a6d29fa8-30fb-4804-9040-ac49c3a7a8e1",
+          "location": null
+        },
+        {
+          "title": "TECHNICAL MEDIA DIRECTOR - WMTV Madison, WI 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=53613b9a-6d84-4d00-aef0-6cb6ab605786",
+          "location": null
+        },
+        {
+          "title": "TECHNICAL MEDIA PRODUCER/MASTER CONTROL OPERATOR (P/T) - WLFI West Lafayette, IN 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=90320283-8d6b-49b7-b600-b1f0a426e905",
+          "location": null
+        },
+        {
+          "title": "DIGITAL INNOVATION FELLOWSHIP (P/T) - KBTX Bryan, TX 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=1d5438dd-02d3-4033-823a-ee1924d7dc59",
+          "location": null
+        },
+        {
+          "title": "GRAY MEDIA TRAINING PROGRAM SPRING '27 - WIBW Topeka, KS 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=59ef45f7-a3ed-4a37-9cde-fad1e09baeca",
+          "location": null
+        },
+        {
+          "title": "MMJ/REPORTER (ASSO) - KSWO Lawton, OK 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=e36acc64-46d1-4179-b239-e78f023091ff",
+          "location": null
+        },
+        {
+          "title": "MORNING NEWS ANCHOR/REPORTER - WILX Lansing, MI 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=ce5b0b21-0462-45f5-90ab-30b95500a6fc",
+          "location": null
+        },
+        {
+          "title": "GRAY MEDIA TRAINING PROGRAM FALL/WINTER '26 - WNEM Saginaw, MI 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=56339afb-e951-4415-adb2-77fbb957e8a4",
+          "location": null
+        },
+        {
+          "title": "EXECUTIVE NEWS PRODUCER/ANCHOR - WILX Lansing, MI 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=5f46b4e7-7249-4045-a18b-eff94a4d6891",
+          "location": null
+        },
+        {
+          "title": "MORNING NEWS EXECUTIVE PRODUCER/ANCHOR - WILX Lansing, MI 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=e31e3f0a-aee7-46ce-b2ae-589141d0f0af",
+          "location": null
+        },
+        {
+          "title": "GRAY MEDIA TRAINING PROGRAM SPRING '27 - KYTV/KSPR Springfield, MO 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=51ce4877-e7f2-4e05-ab63-2e973ee8905c",
+          "location": null
+        },
+        {
+          "title": "MULTIMEDIA JOURNALIST - WSMV Nashville, TN 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=72383fcc-8dc6-468c-bb69-56a7dcfe5f43",
+          "location": null
+        },
+        {
+          "title": "MULTIMEDIA JOURNALIST - WALA Mobile, AL 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=912837bb-e5e1-4cf5-baef-868a60f4a35c",
+          "location": null
+        },
+        {
+          "title": "GRAY MEDIA SALES TRAINING PROGRAM (FALL '2026) - WLBT Jackson, MS 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=22fb7e75-7375-4ae1-bd88-ffb538f9600c",
+          "location": null
+        },
+        {
+          "title": "MARKETING PRODUCER - KSWO Lawton, OK 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=1e926fb9-d5c5-4d58-98de-ca6513c92b11",
+          "location": null
+        },
+        {
+          "title": "NEWS PRODUCER - WTVA Saltillo, MS 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=90aa8c70-bc18-4efa-834c-5ce7a89820a1",
+          "location": null
+        },
+        {
+          "title": "GRAY MEDIA TRAINING PROGRAM SPRING '27 - WNDU South Bend, IN 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=9268a1d2-ebb1-46c0-80f7-0f372d59cede",
+          "location": null
+        },
+        {
+          "title": "PHP LARAVEL DEVELOPER (REMOTE/USA) - GDM Nationwide 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=cb7998cd-db7c-46af-9bc3-3d885aacd737",
+          "location": null
+        },
+        {
+          "title": "NEWS PRODUCER (ASSO) - WDBJ Roanoke, VA 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=e8cb91b7-a21f-4b86-a65c-21f1dcf609e3",
+          "location": null
+        },
+        {
+          "title": "GRAY MEDIA TRAINING PROGRAM WINTER '26/SPRING '27 - KXII Sherman, TX 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=2c2d40a7-e8b4-4a4b-b4d1-a79293b155c7",
+          "location": null
+        },
+        {
+          "title": "DIGITAL CONTENT MANAGER - WNEM Saginaw, MI 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=ad6341ba-6aa3-4a53-931f-b6c971f0155e",
+          "location": null
+        },
+        {
+          "title": "MEDIA EXECUTIVE - KSFY/KDLT (SIOUX FALLS) Sioux Falls, SD 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=88bb3260-26dd-418d-bb11-402c0f2df78d",
+          "location": null
+        },
+        {
+          "title": "DIGITAL & SOCIAL MEDIA PRODUCER/PHOTOGRAPHER - WCSC Charleston, SC 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=05c698e7-2c32-4635-a23b-82ac7afcd17f",
+          "location": null
+        },
+        {
+          "title": "DIGITAL CONTENT PRODUCER (P/T) - WKYT Lexington, KY 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=97c468f1-924b-4d21-b54c-2aca3af91c40",
+          "location": null
+        },
+        {
+          "title": "MULTIMEDIA JOURNALIST (ASSO) - WIFR Rockford, IL 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=55bd8483-8819-4dff-b6c6-fdbb583856b5",
+          "location": null
+        },
+        {
+          "title": "GRAY MEDIA TRAINING PROGRAM WINTER '27 - KTUU Anchorage, AK 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=4ea2fe04-5158-4c8f-a0b4-cc67d0dc5e2d",
+          "location": null
+        },
+        {
+          "title": "VIDEOGRAPHER - WTOC Savannah, GA 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=3c1f18a8-8afe-4e52-b9c1-da9ae8f71b23",
+          "location": null
+        },
+        {
+          "title": "MEDIA EXECUTIVE - (SOUTHWEST KANSAS RESIDENT) - KWCH Wichita, KS 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=5d85e0c4-babb-4dfd-b4a8-593b4ecf9cbf",
+          "location": null
+        },
+        {
+          "title": "DIGITAL MEDIA EXECUTIVE - (REMOTE/DES MOINES) KWQC Davenport, IA 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=16d14205-6bbb-425f-b433-6bbe0d4a9ca8",
+          "location": null
+        },
+        {
+          "title": "GRAY MEDIA TRAINING PROGRAM FALL '26 - WSMV Nashville, TN 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=3c6dcb5a-52e7-41cd-9872-6745ca700bbf",
+          "location": null
+        },
+        {
+          "title": "GRAY MEDIA SALES TRAINING PROGRAM - FALL '26 - WSMV Nashville, TN 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=2511e306-c250-48b0-83b8-48a82d91ddfd",
+          "location": null
+        },
+        {
+          "title": "NEWS REPORTER/MMJ - WANF Atlanta, GA 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=4286d6b7-d487-4c33-94be-a210e9a72bbe",
+          "location": null
+        },
+        {
+          "title": "MEDIA EXECUTIVE - WTVM Columbus, GA 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=5984f7a3-ae52-4659-b2e1-4ce85df9a612",
+          "location": null
+        },
+        {
+          "title": "GRAY MEDIA TRAINING PROGRAM - SUMMER '27 - KPHO/KTVK Phoenix, AZ 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=e317e880-1185-4b1b-b8b0-f962c39a03ed",
+          "location": null
+        },
+        {
+          "title": "NEWS PRODUCER (PRIMARY) - KTIV Sioux City, IA 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=7dbaf95d-155d-4f45-804a-ced7b5df139d",
+          "location": null
+        },
+        {
+          "title": "IT ENGINEER - KCBD Lubbock, TX 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=60f3b2c2-3b52-40b6-93ba-4f0ee9e06643",
+          "location": null
+        },
+        {
+          "title": "GRAY MEDIA TRAINING PROGRAM FALL '26 - WOWT Omaha, NE 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=737dd2fb-224e-4f9f-a7cf-4eba9d2ad154",
+          "location": null
+        },
+        {
+          "title": "DIGITAL MEDIA EXECUTIVE (REMOTE CHICAGO) - KWQC Davenport, IA 12/15/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=304a3d51-c5df-4677-a1b0-cbec9c1b7847",
+          "location": null
+        },
+        {
+          "title": "MULTIMEDIA JOURNALIST/DIGITAL PRODUCER - WBAY Green Bay, WI 12/14/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=21caeee7-734c-4c2a-84ab-dcf3f7f7c876",
+          "location": null
+        },
+        {
+          "title": "SALES ASSISTANT - WALA Mobile, AL 12/14/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=55ef1ecb-b5f4-48d5-ab03-97760aee1af4",
+          "location": null
+        },
+        {
+          "title": "NEWSCAST PRODUCER - WBAY Green Bay, WI 12/14/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=ad19effe-7f70-4186-97ff-63de18bb7880",
+          "location": null
+        },
+        {
+          "title": "NEWS ANCHOR (MORNING)- WPTA Fort Wayne, IN 12/14/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=c1002fd8-d35f-4e4a-8d79-b1e0cc49a0ca",
+          "location": null
+        },
+        {
+          "title": "CONTENT EDITOR - KPTV Beaverton, OR 12/14/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=30b81246-ae17-489c-a272-daa6c7c81ac2",
+          "location": null
+        },
+        {
+          "title": "NEWS ANCHOR/PRODUCER (MORNING) - WLIO Lima, OH 12/14/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=ddebfb1e-54d3-4d7d-a0be-c59d7b88d0e6",
+          "location": null
+        },
+        {
+          "title": "MEDIA EXECUTIVE (ASSO) - KCRG Cedar Rapids, IA 12/14/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=21681295-0e87-45e6-9603-bb4365163382",
+          "location": null
+        },
+        {
+          "title": "NEWS PRODUCER (MORNING) - KOLO Reno, NV 12/14/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=1a7ad10e-cd35-47c5-ae73-c84bb81b5b88",
+          "location": null
+        },
+        {
+          "title": "LOCAL SALES COORDINATOR - KOLO Reno, NV 12/14/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=632b5ebc-aab3-4462-bfcd-4ccb9983fc71",
+          "location": null
+        },
+        {
+          "title": "MANAGING EDITOR - KCTV Fairway, KS 12/14/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=a528cb78-87d8-44a2-a7cf-48d60cbfee53",
+          "location": null
+        },
+        {
+          "title": "NEWS REPORTER/ MMJ - WECT Wilmington, NC 12/14/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=ba778007-1572-4a08-8255-bd5bca699845",
+          "location": null
+        },
+        {
+          "title": "SENIOR VIDEOGRAPHER/EDITOR - KTUU Anchorage, AK 12/14/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=99094315-db7f-422d-8279-d19bd2ee1e8e",
+          "location": null
+        },
+        {
+          "title": "MULTIMEDIA JOURNALIST - WLOX Biloxi, MS 12/14/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=495a9316-6d57-4054-a668-df9261132eaa",
+          "location": null
+        },
+        {
+          "title": "MEDIA EXECUTIVE - WJHG Panama City, FL 12/11/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=37ad6758-6975-4ab3-9b7d-2a0a4554da94",
+          "location": null
+        },
+        {
+          "title": "LIVE MASTER CONTROL PIVOT OPERATOR - TECH Atlanta, GA 12/11/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=85da69c9-86f2-46cc-81f1-4c80ac880ddd",
+          "location": null
+        },
+        {
+          "title": "DIGITAL CONTENT ANCHOR - WSAZ Huntington, WV 12/11/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=6c689bea-4896-450a-9438-cb6e3c5cdcf6",
+          "location": null
+        },
+        {
+          "title": "DIGITAL MEDIA EDITOR/VIDEOGRAPHER - KTIV Sioux City, IA 12/11/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=b6995615-79dc-4adb-ac5a-bee73e0f7777",
+          "location": null
+        },
+        {
+          "title": "MULTIMEDIA SALES MANAGER (DIGITAL SPECIALIST) - WLIO Lima, OH 12/11/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=916e1a19-4cc5-4c21-8326-cffdb730bae5",
+          "location": null
+        },
+        {
+          "title": "CREATIVE SERVICES PRODUCER - WBBJ Jackson, TN 12/11/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=69b864e5-f0b2-4f56-9970-f32fadba09e1",
+          "location": null
+        },
+        {
+          "title": "NEWS REPORTER/MMJ - WBRC Birmingham, AL 12/11/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=897212ea-d565-4004-aa24-e4e402d09b03",
+          "location": null
+        },
+        {
+          "title": "GRAY MEDIA TRAINING PROGRAM SPRING '27 - KBTX Bryan, TX 12/11/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=65d10c58-4c08-4a22-9a45-9f6e71fff6c8",
+          "location": null
+        },
+        {
+          "title": "DIRECTOR OF SALES - WITN Greenville, NC 12/11/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=c9c9b0d9-5304-41a5-80d0-0f7993d8d808",
+          "location": null
+        },
+        {
+          "title": "IT MANAGER/ASSISTANT CHIEF ENGINEER - WFSB Rocky Hill, CT 12/11/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=179b1a35-1e27-405e-8076-f928a664a71a",
+          "location": null
+        },
+        {
+          "title": "METEOROLOGIST/WEATHER FORECASTER - KOSA Odessa, TX 12/11/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=ab7462ab-2c1d-4274-a74c-359a7857eb4d",
+          "location": null
+        },
+        {
+          "title": "MULTIMEDIA JOURNALIST (AM) - KCTV Fairway, KS 12/11/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=d81f9257-29b4-408a-8624-cfc63bdbc62f",
+          "location": null
+        },
+        {
+          "title": "INVESTIGATIVE REPORTER - KSLA Shreveport, LA 12/11/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=42e94285-22e2-4908-b0a1-159562992834",
+          "location": null
+        },
+        {
+          "title": "MULTIMEDIA JOURNALIST - KSLA Shreveport, LA 12/11/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=fa72ce90-884c-41f5-afd8-23e8a9d5323e",
+          "location": null
+        },
+        {
+          "title": "FIRST ALERT METEOROLOGIST - KSLA Shreveport, LA 12/11/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=e1ed4336-ef06-454a-af15-105b24d8444f",
+          "location": null
+        },
+        {
+          "title": "ANCHOR/CONSUMER REPORTER - KSLA Shreveport, LA 12/11/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=151b3325-0bc1-4ed5-9d06-3cb7b4dda51d",
+          "location": null
+        },
+        {
+          "title": "TECHNICAL MEDIA PRODUCER - KYTV/KSPR Springfield, MO 12/11/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=80ee9f53-a833-4f7b-b3a6-5396da669a90",
+          "location": null
+        },
+        {
+          "title": "MEDIA EXECUTIVE - KYTV/KSPR Springfield, MO 12/11/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=560c073a-c9d4-455a-bfd7-d3f087935056",
+          "location": null
+        },
+        {
+          "title": "GRAY MEDIA TRAINING PROGRAM SPRING '27 - WCAX South Burlington, VT 12/11/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=d0c41cf7-dd6c-47ed-90af-23a7f85bd947",
+          "location": null
+        },
+        {
+          "title": "PHOTOGRAPHER/EDITOR - WCAX South Burlington, VT 12/11/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=a7c05843-50d4-46ac-930f-504aab345b70",
+          "location": null
+        },
+        {
+          "title": "NEWS ANCHOR/REPORTER (EVENING) - WHNS Greenville, SC 12/11/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=f86710cc-1a4a-4853-97bb-1f793e0cc1fc",
+          "location": null
+        },
+        {
+          "title": "SPORTS ANCHOR/REPORTER - WAVE+WDRB Louisville, KY 12/11/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=8ab6cecb-d1eb-4068-9cf0-4d1867ddc593",
+          "location": null
+        },
+        {
+          "title": "MULTIMEDIA JOURNALIST - WLFI West Lafayette, IN 12/11/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=4d419f57-60e4-4487-aa18-3541c0a4427e",
+          "location": null
+        },
+        {
+          "title": "MULTIMEDIA JOURNALIST (Albany) - WALB Albany, GA 12/11/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=13ab08fe-fd2b-46bc-adf1-7657b732f872",
+          "location": null
+        },
+        {
+          "title": "DIGITAL CONTENT MANAGER - WLFI West Lafayette, IN 12/11/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=dd46ccfa-d23a-44af-81c6-aaa766ef36d9",
+          "location": null
+        },
+        {
+          "title": "CHIEF PHOTOGRAPHER - WTVM Columbus, GA 12/11/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=75324fe4-dd46-47f0-88a6-30d195ad081a",
+          "location": null
+        },
+        {
+          "title": "DIGITAL CONTENT PRODUCER - WTVM Columbus, GA 12/11/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=5bfc2f1a-245d-4256-82ea-b124c42d5d0d",
+          "location": null
+        },
+        {
+          "title": "NEWS PRODUCER/REPORTER - KFDA (TELEMUNDO) Amarillo, TX 12/11/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=804bbab9-d339-4a8e-98e7-9745eb6243b2",
+          "location": null
+        },
+        {
+          "title": "GRAY MEDIA SALES TRAINING PROGRAM SPRING '27 - WECT Wilmington, NC 12/10/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=8d8898d6-774f-4eb6-8fb4-790ea60ef71d",
+          "location": null
+        },
+        {
+          "title": "ACCOUNTS RECEIVABLE REPRESENTATIVE - SHARED SERVICES Tallahassee, FL 12/10/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=706f4c8d-0fc9-4e6c-bb15-dac3be6e627c",
+          "location": null
+        },
+        {
+          "title": "Senior Vice President, Sports Revenue and Partnerships Atlanta, GA 12/10/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=2cac2e8d-93d2-45f6-ab10-e0748e2f55cb",
+          "location": null
+        },
+        {
+          "title": "BROADCAST/ DIGITAL PRODUCER - WCSC Charleston, SC 12/9/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=bcecc880-ac80-4066-955c-e10595177036",
+          "location": null
+        },
+        {
+          "title": "GRAY MEDIA TRAINING PROGRAM SPRING '27 (PRODUCTION/TMP) - WWSB Sarasota, FL 12/9/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=60b46977-364b-45b1-b9ac-a4fbffd48530",
+          "location": null
+        },
+        {
+          "title": "MEDIA EXECUTIVE (ADVERTISING SALES) - KSLA Shreveport, LA 12/9/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=644e79ea-52a6-4c76-ba73-572f43367f57",
+          "location": null
+        },
+        {
+          "title": "NEWS CO-ANCHOR - (PRIMARY EVENING) -WLUC Negaunee, MI 12/9/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=a4440733-c2ab-4c97-a7cc-1a069c10b9df",
+          "location": null
+        },
+        {
+          "title": "NEWS PRODUCER - WLUC Negaunee, MI 12/9/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=34f165dd-bfe7-4bd5-aae1-ab5bdab00878",
+          "location": null
+        },
+        {
+          "title": "NEWS ANCHOR/ MULTIMEDIA JOURNALIST (W/END) - WLUC Negaunee, MI 12/9/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=47dfc6ca-b25a-4dc0-bf86-03caf0099aff",
+          "location": null
+        },
+        {
+          "title": "ACCOUNTING CLERK - WSAZ (HUNTINGTON) Huntington, WV 12/9/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=abc1990e-3929-4ea1-a9fc-1841207cd7f7",
+          "location": null
+        },
+        {
+          "title": "GRAY MEDIA SALES TRAINING PROGRAM (WINTER '2027) - KTUU Anchorage, AK 12/9/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=ab5fbd3a-6751-4101-be00-d14254c4b881",
+          "location": null
+        },
+        {
+          "title": "NEWS ANCHOR/MMJ (EVENING) - KTUU Anchorage, AK 12/9/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=ea57fb1b-bd11-4fe0-927e-1aac1f4426ed",
+          "location": null
+        },
+        {
+          "title": "DIGITAL NEWS PRODUCER/REPORTER - KTUU Anchorage, AK 12/9/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=b7955612-31e0-4924-980a-743c4ab29d27",
+          "location": null
+        },
+        {
+          "title": "ASSIGNMENT EDITOR - WAND Decatur, IL 12/9/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=7ec9128c-6e6b-4401-a6a9-24a1052ed561",
+          "location": null
+        },
+        {
+          "title": "PHOTOGRAPHER/ EDITOR (F/T) - KMOV Maryland Heights, MO 12/8/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=9a28c2af-3242-4153-a671-449fa5420bd4",
+          "location": null
+        },
+        {
+          "title": "LOCAL SALES ASSISTANT/TRAFFIC COORDINATOR - KMOV Maryland Heights, MO 12/8/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=9ab16871-9634-49b5-ab3c-ba35a73a5250",
+          "location": null
+        },
+        {
+          "title": "METEOROLOGIST - KFVS Cape Girardeau, MO 12/8/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=834b738a-93ec-46b2-9d49-c9552aeca77b",
+          "location": null
+        },
+        {
+          "title": "NEWS ANCHOR/MMJ (W/END-PM) - KCTV Fairway, KS 12/8/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=f2e67898-b332-4867-8376-5674bf3d10e5",
+          "location": null
+        },
+        {
+          "title": "NEWS PRODUCER (PRIMARY) - WSMV Nashville, TN 12/8/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=0a593fd8-6bc2-4134-b93b-318a1482d5f6",
+          "location": null
+        },
+        {
+          "title": "NEWS ANCHOR/MULTIMEDIA JOURNALIST (W/END MORNING) - WWBT Richmond, VA 12/8/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=e5e742ca-310b-4787-8600-b9d109dbbb6d",
+          "location": null
+        },
+        {
+          "title": "GRAY MEDIA SALES TRAINING PROGRAM SPRING '27 - WGGB Springfield, MA 12/8/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=c3c658ad-fae2-42f9-a7ac-0b4f501eaee7",
+          "location": null
+        },
+        {
+          "title": "GRAY MEDIA TRAINING PROGRAM SPRING '27 - WVUE New Orleans, LA 12/7/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=8f9f8627-83f4-4087-b738-cc65926cb4b4",
+          "location": null
+        },
+        {
+          "title": "CHIEF METEOROLOGIST - WNDU South Bend, IN 12/7/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=945b3435-a0bd-4837-8da4-81b6c4303e27",
+          "location": null
+        },
+        {
+          "title": "CONTENT PRODUCER/MMJ - WGGB Springfield, MA 12/7/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=1403b585-7a84-4ece-b64a-7856d6e0a80e",
+          "location": null
+        },
+        {
+          "title": "NEWS ANCHOR/REPORTER - KWQC Davenport, IA 12/7/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=49db3a76-b340-470f-9a0b-10d1925cbd14",
+          "location": null
+        },
+        {
+          "title": "GRAY MEDIA TRAINING PROGRAM WINTER/SPRING '27 (PALMETTO SPORTS NETWORK/DIGITAL) - WHNS Greenville, SC 12/7/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=987a55bc-21c5-4d75-9731-ed10058e22bc",
+          "location": null
+        },
+        {
+          "title": "METEOROLOGIST - KAIT Jonesboro, AR 12/7/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=a2a35a4b-3963-4c41-a690-5a4025132cc4",
+          "location": null
+        },
+        {
+          "title": "GRAY MEDIA TRAINING PROGRAM SPRING '27 - WLBT Jackson, MS 12/7/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=1d3e9f5a-1c88-4482-babd-d99678f1a802",
+          "location": null
+        },
+        {
+          "title": "NEWS ANCHOR/STREAMING ANCHOR (MORNING/MIDDAY) - KOLN/KSNB Hastings, NE 12/7/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=42e8307d-e238-4e2c-825a-f40705da78fe",
+          "location": null
+        },
+        {
+          "title": "NEWS PRODUCER (PRIMARY) - WECT Wilmington, NC 12/7/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=62e663d9-6697-47ab-81da-e1103c70d332",
+          "location": null
+        },
+        {
+          "title": "NEWS REPORTER/PRODUCER (MORNING/MIDDAY)- KCRG Cedar Rapids, IA 12/7/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=b4492f10-ba3e-4998-baee-8aa258470f23",
+          "location": null
+        },
+        {
+          "title": "NEWSCAST PRODUCER -KCRG Cedar Rapids, IA 12/7/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=34b96e5e-1f7a-4124-b6c2-7fa939ec3ff4",
+          "location": null
+        },
+        {
+          "title": "MEDIA EXECUTIVE - WIS Columbia, SC 12/7/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=0d225ba1-1704-46c8-bdf0-dc6df94066c9",
+          "location": null
+        },
+        {
+          "title": "WIS NEWSROOM \"CRAIG MELVIN INTERNSHIP\" SPRING '27 - WIS-TV Columbia, SC 12/7/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=89cb7e6d-b345-49e3-810d-d44041be29b8",
+          "location": null
+        },
+        {
+          "title": "GRAY MEDIA TRAINING PROGRAM SPRING '27 - KLTV Tyler, TX 12/7/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=7bf3fcc4-47ec-4751-88e9-efcf49e1e20a",
+          "location": null
+        },
+        {
+          "title": "GRAY MEDIA TRAINING PROGRAM SPRING '27 - KWCH Wichita, KS 12/7/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=a88ba4ad-e186-493b-802f-ce72a0155969",
+          "location": null
+        },
+        {
+          "title": "SEO STRATEGIST (REMOTE/USA) - GDM (GRAY MEDIA GROUP) Nationwide 12/7/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=95aa1cc8-f7cd-408a-847f-4a2a4aafac14",
+          "location": null
+        },
+        {
+          "title": "TECHNICAL MEDIA PRODUCER/NEWSCAST DIRECTOR - KNOE Monroe, LA 12/7/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=c0ede73b-6d3f-46b0-a2e1-89d199cf6ba1",
+          "location": null
+        },
+        {
+          "title": "GRAY MEDIA SALES TRAINING PROGRAM SPRING '27 - KNOE Monroe, LA 12/7/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=dbe61263-80cb-4a77-a814-d30938aca6df",
+          "location": null
+        },
+        {
+          "title": "MULTIMEDIA SALES MANAGER - KVLY Fargo-Valley City, ND 12/4/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=4b7c46f1-9a40-4f5c-8ad8-680d91187b12",
+          "location": null
+        },
+        {
+          "title": "MEDIA EXECUTIVE - KOLO Reno, NV 12/4/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=04030d9b-61ce-4939-8eff-21a1c9eb3ad0",
+          "location": null
+        },
+        {
+          "title": "DIGITAL SALES OPERATIONS MANAGER - WAND Decatur, IL 12/4/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=e840e979-6a08-4b8d-8764-9cb9bd57eb5d",
+          "location": null
+        },
+        {
+          "title": "DIRECTOR OF SALES - WLIO Lima, OH 12/4/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=716e7ecc-3561-4278-b2bb-713f654d9a31",
+          "location": null
+        },
+        {
+          "title": "MEDIA EXECUTIVE - KAIT Jonesboro, AR 12/4/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=76320a22-1ea3-4b4e-b280-95f841d9d97f",
+          "location": null
+        },
+        {
+          "title": "GRAY MEDIA SALES TRAINING PROGRAM SUMMER '27 - KWCH Wichita, KS 12/4/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=7f278473-6bb3-441a-b299-980aad129003",
+          "location": null
+        },
+        {
+          "title": "NEWS PRODUCER (PRIMARY) - WIS Columbia, SC 12/4/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=ac028409-692a-404e-b809-0b11e8555b7e",
+          "location": null
+        },
+        {
+          "title": "ACCOUNT PAYABLE REPRESENTATIVE - SHARED SERVICES Tallahassee, FL 12/4/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=58cea756-6ff8-4489-a2c4-930c3d5fee40",
+          "location": null
+        },
+        {
+          "title": "CO-ANCHOR/MMJ (AM) - WBBJ Jackson, TN 12/4/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=20c97bb9-3876-423d-8cd2-f7aa11814ae0",
+          "location": null
+        },
+        {
+          "title": "MEDIA EXECUTIVE - WCSC Charleston, SC 12/4/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=9b0de469-4007-41f7-a247-ee85643e06f1",
+          "location": null
+        },
+        {
+          "title": "SPORTS PHOTOGRAPHER/EDITOR (P/T) - KWTX Waco, TX 12/4/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=6d59772a-96b7-49a0-806b-1e1dc1bd6d4c",
+          "location": null
+        },
+        {
+          "title": "CREATIVE SERVICES MANAGER - WBNG Johnson City, NY 12/4/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=8f7740f6-31b4-40b0-aa78-aae2a4088e29",
+          "location": null
+        },
+        {
+          "title": "ASSISTANT NEWS DIRECTOR - WAFB Baton Rouge, LA 12/4/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=9d9a6f1d-a978-44af-998e-ff8fc54ec413",
+          "location": null
+        },
+        {
+          "title": "LEAD REPORTER/MMJ - KWTX Waco, TX 12/4/2026",
+          "url": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=8af98802-0a24-4d3d-82c7-f33c4ab769e2",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T12:41:27.301Z",
+      "note": "200 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Grayscale",
+      "careers_url": "https://www.grayscale.com/company/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-19T12:41:35.364Z",
+      "note": "bot-guard: HTTP 429"
+    },
+    {
+      "company": "Greenhouse Software",
+      "careers_url": "https://www.greenhouse.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "For job seekers",
+          "url": "https://www.greenhouse.com/for-job-seekers",
+          "location": null
+        },
+        {
+          "title": "Open roles",
+          "url": "https://www.greenhouse.com/careers/opportunities",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T12:41:40.572Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Grocery Outlet",
+      "careers_url": "https://www.groceryoutlet.com/careers/work-in-a-store",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-19T12:41:48.567Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Genesee & Wyoming",
+      "careers_url": "https://www.gwrr.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Employment & Application Process",
+          "url": "https://www.gwrr.com/careers/employment-and-application-process",
+          "location": null
+        },
+        {
+          "title": "Open Positions (opens in a new window)",
+          "url": "https://recruiting.ultipro.com/GEN1025/JobBoard/37481dc2-ddb2-1941-a0f9-befbbf45ab11/?q=&o=postedDateDesc&w=&wc=&we=&wpst=",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T12:41:58.180Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "HabtNu",
+      "careers_url": "https://www.habitnu.in/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Job Details",
+          "url": "https://www.habitnu.com/careers/copy-communications-writer",
+          "location": null
+        },
+        {
+          "title": "Job Details",
+          "url": "https://www.habitnu.com/careers/graphic-motion-designer",
+          "location": null
+        },
+        {
+          "title": "Job Details",
+          "url": "https://www.habitnu.com/careers/qa-engineer",
+          "location": null
+        },
+        {
+          "title": "Job Details",
+          "url": "https://www.habitnu.com/careers/full-stack-developer",
+          "location": null
+        },
+        {
+          "title": "Job Details",
+          "url": "https://www.habitnu.com/careers/customer-success-specialist",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T12:42:12.947Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Haemonetics",
+      "careers_url": "https://www.haemonetics.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Search and Apply",
+          "url": "https://haemonetics.wd5.myworkdayjobs.com/HAE",
+          "location": null
+        },
+        {
+          "title": "Equal Employment Opportunity (EEO) and Affirmative Action Policy Statement",
+          "url": "https://www.haemonetics.com/careers/equal-employment-opportunity-and-affirmative-action-policy-statement",
+          "location": null
+        },
+        {
+          "title": "Notice to external recruiters and placement firms",
+          "url": "https://www.haemonetics.com/careers/notice-to-external-recruiters-and-placement-firms",
+          "location": null
+        },
+        {
+          "title": "Haemonetics Statement of Pay Transparency",
+          "url": "https://www.haemonetics.com/careers/haemonetics-statement-of-pay-transparency",
+          "location": null
+        },
+        {
+          "title": "Haemonetics California Privacy Rights Notice",
+          "url": "https://www.haemonetics.com/careers/privacy-rights-afforded-to-california-haemonetics-corporation",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-19T12:42:20.002Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}
