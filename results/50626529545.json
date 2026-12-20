@@ -1,0 +1,774 @@
+{
+  "summary": {
+    "run_id": "50626529545",
+    "run_at": "2026-12-20T12:46:49.047Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 22,
+    "needs_review": 3,
+    "failed": 0,
+    "raw_found": 93,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1406
+  },
+  "results": [
+    {
+      "company": "LensCrafters",
+      "careers_url": "https://www.lenscrafters.com/lc-us/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-20T12:43:02.473Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Liberty Mutual Insurance (Tech)",
+      "careers_url": "https://www.libertymutualgroup.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-20T12:43:07.675Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "LivePerson",
+      "careers_url": "https://www.liveperson.com/company/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "See open roles",
+          "url": "https://careers.liveperson.com/?q=Sales&gh_src=",
+          "location": null
+        },
+        {
+          "title": "See open roles",
+          "url": "https://careers.liveperson.com/?q=customer%20success&gh_src=",
+          "location": null
+        },
+        {
+          "title": "See open roles",
+          "url": "https://careers.liveperson.com/?q=engineering&gh_src=",
+          "location": null
+        },
+        {
+          "title": "See open roles",
+          "url": "https://careers.liveperson.com/?q=data%20science%20%26%20ml&gh_src=",
+          "location": null
+        },
+        {
+          "title": "See open roles",
+          "url": "https://careers.liveperson.com/?q=Product+%26+Program+Management&gh_src=",
+          "location": null
+        },
+        {
+          "title": "See open roles",
+          "url": "https://careers.liveperson.com/?q=marketing%20%26%20comms&gh_src=",
+          "location": null
+        },
+        {
+          "title": "Search all jobs",
+          "url": "https://careers.liveperson.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T12:43:14.448Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "LMI (Logistics Management Institute)",
+      "careers_url": "https://www.lmi.org/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Explore opportunities",
+          "url": "https://careers-lmi.icims.com/jobs/intro",
+          "location": null
+        },
+        {
+          "title": "Explore careers",
+          "url": "https://www.lmisolutions.com/careers/opportunities",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T12:43:29.792Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Lockheed Martin",
+      "careers_url": "https://www.lockheedmartinjobs.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 14,
+      "jobs": [
+        {
+          "title": "Our Culture",
+          "url": "https://www.lockheedmartin.com/en-us/careers/life-at-lm.html",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://www.lockheedmartin.com/en-us/careers/locations.html",
+          "location": null
+        },
+        {
+          "title": "Military Community",
+          "url": "https://www.lockheedmartin.com/en-us/careers/candidates/military-veterans.html",
+          "location": null
+        },
+        {
+          "title": "Student & Early Careers",
+          "url": "https://www.lockheedmartin.com/en-us/careers/candidates/students-early-careers.html",
+          "location": null
+        },
+        {
+          "title": "Experienced Professionals",
+          "url": "https://www.lockheedmartin.com/en-us/careers/candidates/ex-pro.html",
+          "location": null
+        },
+        {
+          "title": "Why LM?",
+          "url": "https://www.lockheedmartin.com/en-us/careers/why-lm.html",
+          "location": null
+        },
+        {
+          "title": "Explore open jobs",
+          "url": "https://www.lockheedmartin.com/en-us/careers/locations/marietta-georgia.html",
+          "location": null
+        },
+        {
+          "title": "Explore open jobs",
+          "url": "https://www.lockheedmartin.com/en-us/careers/locations/king-of-prussia-pennsylvania.html",
+          "location": null
+        },
+        {
+          "title": "Explore open jobs",
+          "url": "https://www.lockheedmartin.com/en-us/careers/locations/colorado.html",
+          "location": null
+        },
+        {
+          "title": "Explore open jobs",
+          "url": "https://www.lockheedmartin.com/en-us/careers/locations/florida.html",
+          "location": null
+        },
+        {
+          "title": "Explore open jobs",
+          "url": "https://www.lockheedmartin.com/en-us/careers/locations/texas.html",
+          "location": null
+        },
+        {
+          "title": "Training the Next Generation of F-35 Pilots",
+          "url": "https://www.lockheedmartin.com/en-us/careers/life-at-lm/2024/next-generation-of-f35-pilots.html",
+          "location": null
+        },
+        {
+          "title": "Leading the Way in Lunar Architecture",
+          "url": "https://www.lockheedmartin.com/en-us/careers/life-at-lm/2024/leading-the-way-in-lunar-architecture.html",
+          "location": null
+        },
+        {
+          "title": "Sign Up Now",
+          "url": "https://lockheedmartin.eightfold.ai/careers/join",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T12:43:37.196Z",
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Lone Star College",
+      "careers_url": "https://www.lonestar.edu/employment",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Job Search",
+          "url": "https://hcm.lonestar.edu/hcmjob.jsp",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T12:43:44.614Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Lovesac",
+      "careers_url": "https://www.lovesac.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-20T12:43:53.588Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "LPL Financial",
+      "careers_url": "https://www.lpl.com/about-us/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "LPL Corporate Office Locations",
+          "url": "https://www.lpl.com/about-us/careers/locations.html",
+          "location": null
+        },
+        {
+          "title": "Click here to explore careers at LPL Financial",
+          "url": "https://career.lpl.com/",
+          "location": null
+        },
+        {
+          "title": "click here to get involved with community involvement",
+          "url": "https://career.lpl.com/our-community-impact",
+          "location": null
+        },
+        {
+          "title": "click here to learn more about lpl careers",
+          "url": "https://career.lpl.com/Culture-Inclusion",
+          "location": null
+        },
+        {
+          "title": "click here for lpl financial technology jobs",
+          "url": "https://career.lpl.com/tech",
+          "location": null
+        },
+        {
+          "title": "click here to learn about lpl career benefits",
+          "url": "https://www.lpl.com/about-us/careers/employee-compensation-program.html",
+          "location": null
+        },
+        {
+          "title": "click here for explore benefits of a career at lpl",
+          "url": "https://career.lpl.com/benefits-and-perks",
+          "location": null
+        },
+        {
+          "title": "recruitment fraud notice",
+          "url": "https://www.lpl.com/about-Us/careers/lpl-financial-recruitment-fraud-notice.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T12:44:08.461Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "LTIMindtree (US)",
+      "careers_url": "https://www.ltimindtree.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Apply here",
+          "url": "https://ltimindtree.ripplehire.com/candidate/?token=xviyQvbnyYZdGtozXoNm&lang=en&source=CAREERSITE#list/geo=India&location=Kolkata",
+          "location": null
+        },
+        {
+          "title": "01 India",
+          "url": "https://ltm.ripplehire.com/candidate/?token=xviyQvbnyYZdGtozXoNm&lang=en&source=CAREERSITE#list/geo=India",
+          "location": null
+        },
+        {
+          "title": "01 United States",
+          "url": "https://ltm.ripplehire.com/candidate/?token=nP1GISU2A024qt3otg3V&lang=en&source=CAREERSITE#list/geo=Canada%2CUnited%20States",
+          "location": null
+        },
+        {
+          "title": "03 Canada",
+          "url": "https://ltm.ripplehire.com/candidate/?token=nP1GISU2A024qt3otg3V&lang=en&source=CAREERSITE#list/geo=Canada",
+          "location": null
+        },
+        {
+          "title": "04 Europe",
+          "url": "https://ltm.ripplehire.com/candidate/?token=xviyQvbnyYZdGtozXoNm&lang=en&source=CAREERSITE#list/geo=Denmark%2CFinland%2CIreland%2CLuxembourg%2CNetherlands%2CNorway%2CSweden%2CSwitzerland",
+          "location": null
+        },
+        {
+          "title": "06 Everywhere else",
+          "url": "https://careers.ltm.com/search/",
+          "location": null
+        },
+        {
+          "title": "Get in touch",
+          "url": "mailto:%20ask.careers@ltm.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T12:44:16.501Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "LTI",
+      "careers_url": "https://www.ltm.com/us-careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "US Careers Home",
+          "url": "https://www.ltm.com/us-careers/index.html",
+          "location": null
+        },
+        {
+          "title": "Opportunities in the US",
+          "url": "https://ltimindtree.ripplehire.com/candidate/?token=nP1GISU2A024qt3otg3V&lang=en&source=CAREERSITE#list/geo=Canada%2CUnited%20States",
+          "location": null
+        },
+        {
+          "title": "employee benefits",
+          "url": "https://www.ltm.com/content/dam/ltimcorporatewebsite/careers/us-careers/pdf/us-employees-benefits-overview-2022.pdf",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://ltimindtree.ripplehire.com/candidate/?token=xviyQvbnyYZdGtozXoNm&lang=en&source=CAREERSITE#list/search=Data%20and%20Analytics&geo=Canada%2CUnited%20States",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://ltimindtree.ripplehire.com/candidate/?token=xviyQvbnyYZdGtozXoNm&lang=en&source=CAREERSITE#list/search=Cloud&geo=Canada%2CUnited%20States",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://ltimindtree.ripplehire.com/candidate/?token=xviyQvbnyYZdGtozXoNm&lang=en&source=CAREERSITE#list/search=Digital&geo=Canada%2CUnited%20States",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://ltimindtree.ripplehire.com/candidate/?token=xviyQvbnyYZdGtozXoNm&lang=en&source=CAREERSITE#list/search=Fullstack&geo=Canada%2CUnited%20States",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T12:44:35.025Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "L&T Technology Services (LTTS)",
+      "careers_url": "https://www.ltts.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-20T12:44:45.739Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Long Way Home, Inc.",
+      "careers_url": "https://www.lwhome.org/internships",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-20T12:44:50.844Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Lyft",
+      "careers_url": "https://www.lyft.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Life at Lyft",
+          "url": "https://www.lyft.com/careers/life-at-lyft",
+          "location": null
+        },
+        {
+          "title": "Early Talent Programs",
+          "url": "https://www.lyft.com/careers/early-talent",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T12:44:58.262Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Mack Trucks",
+      "careers_url": "https://www.macktrucks.com/about-mack/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "View all other open jobs available",
+          "url": "https://jobs.volvogroup.com/?locale=en_US",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T12:45:05.502Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Macy's, Inc. (Macy's Technology)",
+      "careers_url": "https://www.macysjobs.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 9,
+      "jobs": [
+        {
+          "title": "Current Colleagues",
+          "url": "https://ebwh.fa.us2.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_SEARCH_RESP",
+          "location": null
+        },
+        {
+          "title": "FCRA",
+          "url": "https://employeeconnection.net/CareerSiteMedia/ucmfa45163882.pdf",
+          "location": null
+        },
+        {
+          "title": "Current Colleagues",
+          "url": "https://ebwh.fa.us2.oraclecloud.com/fndSetup/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_SEARCH_RESP",
+          "location": null
+        },
+        {
+          "title": "here",
+          "url": "https://employeeconnection.net/CareerSiteMedia/ucmfa46989141.pdf",
+          "location": null
+        },
+        {
+          "title": "here",
+          "url": "https://employeeconnection.net/CareerSiteMedia/ucmfa46988945.pdf",
+          "location": null
+        },
+        {
+          "title": "here",
+          "url": "https://employeeconnection.net/CareerSiteMedia/ucmfa46989064.pdf",
+          "location": null
+        },
+        {
+          "title": "Facebook",
+          "url": "http://www.facebook.com/MacysJobs",
+          "location": null
+        },
+        {
+          "title": "Twitter",
+          "url": "http://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=macysJOBS",
+          "location": null
+        },
+        {
+          "title": "YouTube",
+          "url": "http://www.youtube.com/c/macysjobs?sub_confirmation=1",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T12:45:11.519Z",
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "MailerLite",
+      "careers_url": "https://www.mailerlite.com/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Legal Counsel",
+          "url": "https://www.mailerlite.com/jobs/legalcounsel",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager",
+          "url": "https://www.mailerlite.com/jobs/engineering-manager",
+          "location": null
+        },
+        {
+          "title": "Senior Technical Recruiter",
+          "url": "https://www.mailerlite.com/jobs/sr-technical-recruiter",
+          "location": null
+        },
+        {
+          "title": "Senior Database Reliability Engineer",
+          "url": "https://www.mailerlite.com/jobs/senior-dbre",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T12:45:19.561Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Mainfreight",
+      "careers_url": "https://www.mainfreight.com/americas/mainfreight-careers/available-opportunities/current-opportunities-usa",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "Mainfreight Careers",
+          "url": "https://www.mainfreight.com/americas/mainfreight-careers",
+          "location": null
+        },
+        {
+          "title": "Mainfreight Development Program",
+          "url": "https://www.mainfreight.com/americas/mainfreight-careers/mainfreight-development-program",
+          "location": null
+        },
+        {
+          "title": "Drive for Us",
+          "url": "https://www.mainfreight.com/americas/mainfreight-careers/drivers",
+          "location": null
+        },
+        {
+          "title": "Available Opportunities",
+          "url": "https://www.mainfreight.com/americas/mainfreight-careers/available-opportunities",
+          "location": null
+        },
+        {
+          "title": "Learn more about the role: Sales / Account Executive",
+          "url": "https://www.mainfreight.com/americas/mainfreight-careers/available-opportunities/role-description-sales-account-executive",
+          "location": null
+        },
+        {
+          "title": "Learn more about the role: Operations Team",
+          "url": "https://www.mainfreight.com/americas/mainfreight-careers/available-opportunities/role-description-operations-team",
+          "location": null
+        },
+        {
+          "title": "Learn more about the role: Account Champion",
+          "url": "https://www.mainfreight.com/americas/mainfreight-careers/available-opportunities/role-description-account-champion",
+          "location": null
+        },
+        {
+          "title": "Click here for more information: Open Application",
+          "url": "https://www.mainfreight.com/americas/mainfreight-careers/open-application",
+          "location": null
+        },
+        {
+          "title": "Career Opportunities",
+          "url": "https://www.mainfreight.com/americas/mainfreight-careers/career-opportunities",
+          "location": null
+        },
+        {
+          "title": "Available Opportunities in Dallas",
+          "url": "https://www.mainfreight.com/americas/mainfreight-careers/current-opportunities-usa-dallas",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T12:45:26.374Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Man Group",
+      "careers_url": "https://www.man.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "View open roles",
+          "url": "https://job-boards.eu.greenhouse.io/mangroup",
+          "location": null
+        },
+        {
+          "title": "Career Returners",
+          "url": "https://careerreturners.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T12:45:34.216Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "ManTech International",
+      "careers_url": "https://www.mantech.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Overview Link",
+          "url": "https://www.mantech.com/careers/career-areas/",
+          "location": null
+        },
+        {
+          "title": "Frequently Asked Questions Link",
+          "url": "https://www.mantech.com/careers/frequently-asked-questions/",
+          "location": null
+        },
+        {
+          "title": "Overview Link",
+          "url": "https://www.mantech.com/careers/growth/",
+          "location": null
+        },
+        {
+          "title": "Overview Link",
+          "url": "https://www.mantech.com/careers/benefits/",
+          "location": null
+        },
+        {
+          "title": "Join Now",
+          "url": "https://careers.mantech.com/talentcommunity",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T12:45:49.592Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Marchon Eyewear",
+      "careers_url": "https://www.marchon.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "view openings",
+          "url": "https://vspglobal.com/cms/careers.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T12:46:04.613Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Marcolin USA",
+      "careers_url": "https://www.marcolin.com/en/people/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-20T12:46:11.965Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Marlabs LLC",
+      "careers_url": "https://www.marlabs.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-20T12:46:21.385Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Marvell Technology",
+      "careers_url": "https://www.marvell.com/company/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 12,
+      "jobs": [
+        {
+          "title": "EMPLOYEE STORIES",
+          "url": "https://www.marvell.com/company/careers/what-makes-marvell.html",
+          "location": null
+        },
+        {
+          "title": "Design Engineering Job",
+          "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers?jobFamilyGroup=65dea26481d0016bd6c014dd98175a01",
+          "location": null
+        },
+        {
+          "title": "Software Engineering",
+          "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers?jobFamilyGroup=65dea26481d001fb93160edd98173001",
+          "location": null
+        },
+        {
+          "title": "Physical Design & Layout",
+          "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers?jobFamilyGroup=65dea26481d001dd99420ddd98172c01",
+          "location": null
+        },
+        {
+          "title": "Hardware Engineering",
+          "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers?jobFamilyGroup=65dea26481d0011d9f4e14dd98175801",
+          "location": null
+        },
+        {
+          "title": "EEO is the Law",
+          "url": "https://www.marvell.com/content/dam/marvell/en/company/career/documents/poster-eeo-is-the-law.pdf",
+          "location": null
+        },
+        {
+          "title": "EEO is the Law Supplement",
+          "url": "https://www.marvell.com/content/dam/marvell/en/company/career/documents/poster-eeo-is-the-law-supplement.pdf",
+          "location": null
+        },
+        {
+          "title": "E-Verify Document",
+          "url": "https://www.marvell.com/content/dam/marvell/en/company/career/documents/poster-e-verify-participation-poster.pdf",
+          "location": null
+        },
+        {
+          "title": "Pay Transparency Nondiscrimination",
+          "url": "https://www.marvell.com/content/dam/marvell/en/company/career/documents/poster-pay-transparency-nondiscrimination-provision.pdf",
+          "location": null
+        },
+        {
+          "title": "Right to Work",
+          "url": "https://www.marvell.com/content/dam/marvell/en/company/career/documents/poster-right-to-work.pdf",
+          "location": null
+        },
+        {
+          "title": "Important Notice about Employee Rights to Organize and Bargain Collectively with Their Employers.",
+          "url": "https://www.marvell.com/content/dam/marvell/en/company/career/documents/poster-employee-rights.pdf",
+          "location": null
+        },
+        {
+          "title": "University Recruiting",
+          "url": "https://www.marvell.com/company/careers/university-recruiting.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T12:46:29.430Z",
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Mastech Digital",
+      "careers_url": "https://www.mastechdigital.com/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Consultant Jobs Connecting exceptional talent with leading companies and meaningful work.",
+          "url": "https://jobs.mastech.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T12:46:36.347Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "MathWorks",
+      "careers_url": "https://www.mathworks.com/company/jobs/opportunities.html",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-20T12:46:43.911Z",
+      "note": "bot-guard: HTTP 403"
+    }
+  ]
+}

@@ -1,0 +1,4559 @@
+{
+  "summary": {
+    "run_id": "aggregators-50626529545",
+    "run_at": "2026-12-20T12:42:33.332Z",
+    "dry_run": false,
+    "sources": {
+      "arbeitnow": {
+        "status": "done",
+        "raw": 900,
+        "filtered": 0,
+        "note": "",
+        "new_unique": 0
+      },
+      "jobicy": {
+        "status": "done",
+        "raw": 500,
+        "filtered": 152,
+        "note": "",
+        "new_unique": 152
+      },
+      "himalayas": {
+        "status": "done",
+        "raw": 300,
+        "filtered": 76,
+        "note": "",
+        "new_unique": 72
+      },
+      "remoteok": {
+        "status": "done",
+        "raw": 99,
+        "filtered": 11,
+        "note": "",
+        "new_unique": 11
+      }
+    },
+    "raw_found": 1799,
+    "filtered": 239,
+    "duplicates_dropped": 4,
+    "new_unique": 235,
+    "attribution": "Arbeitnow: link back to Arbeitnow.com. Jobicy: credit Jobicy, apply links stay on Jobicy. Himalayas: visible credit + applicationLink. Remote OK: followed link back + name as source."
+  },
+  "results": [
+    {
+      "company": "Elevenlabs",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
+          "url": "https://jobicy.com/jobs/170151-full-stack-engineer-backend-leaning-payments-engineering-2",
+          "location": "Remote (Europe,  USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/170151-full-stack-engineer-backend-leaning-payments-engineering-2",
+          "verify_first": true
+        },
+        {
+          "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
+          "url": "https://jobicy.com/jobs/170131-full-stack-engineer-backend-leaning-platform-engineering-2",
+          "location": "Remote (Europe,  USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/170131-full-stack-engineer-backend-leaning-platform-engineering-2",
+          "verify_first": true
+        },
+        {
+          "title": "Developer Experience Engineer",
+          "url": "https://jobicy.com/jobs/155936-developer-experience-engineer",
+          "location": "Remote (Europe,  USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/155936-developer-experience-engineer",
+          "verify_first": true
+        },
+        {
+          "title": "Forward Deployed Engineer - Software Engineer - USA",
+          "url": "https://jobicy.com/jobs/155802-forward-deployed-engineer-software-engineer-usa",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/155802-forward-deployed-engineer-software-engineer-usa",
+          "verify_first": true
+        },
+        {
+          "title": "Full-Stack Engineer - ElevenMusic",
+          "url": "https://jobicy.com/jobs/163113-full-stack-engineer-elevenmusic",
+          "location": "Remote (Denmark,  France,  Netherlands,  Poland,  UK,  USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/163113-full-stack-engineer-elevenmusic",
+          "verify_first": true
+        },
+        {
+          "title": "Site Reliability Engineer",
+          "url": "https://jobicy.com/jobs/169480-site-reliability-engineer-8",
+          "location": "Remote (Bulgaria,  Hungary,  Ireland,  Italy,  Poland,  Spain,  Switzerland,  UK,  USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169480-site-reliability-engineer-8",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Conveo.ai",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Product Data Scientist - New York",
+          "url": "https://jobicy.com/jobs/170146-product-data-scientist-new-york",
+          "location": "Remote (Belgium,  UK,  USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/170146-product-data-scientist-new-york",
+          "verify_first": true
+        },
+        {
+          "title": "Product Manager - New york",
+          "url": "https://jobicy.com/jobs/170120-product-manager-new-york",
+          "location": "Remote (Belgium,  UK,  USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/170120-product-manager-new-york",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Testlio",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Principal Software Architect",
+          "url": "https://jobicy.com/jobs/170135-principal-software-architect-3",
+          "location": "Remote (EMEA,  USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/170135-principal-software-architect-3",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Hopper",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Forward Deployed Engineer, AI Trust and Reliability",
+          "url": "https://jobicy.com/jobs/170118-forward-deployed-engineer-ai-trust-and-reliability",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/170118-forward-deployed-engineer-ai-trust-and-reliability",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "OpenAI",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Threat Detection and Response Engineering Manager",
+          "url": "https://jobicy.com/jobs/170112-threat-detection-and-response-engineering-manager",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/170112-threat-detection-and-response-engineering-manager",
+          "verify_first": true
+        },
+        {
+          "title": "Security Incident Response Team Manager",
+          "url": "https://jobicy.com/jobs/170108-security-incident-response-team-manager",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/170108-security-incident-response-team-manager",
+          "verify_first": true
+        },
+        {
+          "title": "Incident Commander, Detection & Response - US",
+          "url": "https://jobicy.com/jobs/170103-incident-commander-detection-response-us",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/170103-incident-commander-detection-response-us",
+          "verify_first": true
+        },
+        {
+          "title": "Field Service Engineer",
+          "url": "https://jobicy.com/jobs/170088-field-service-engineer-2",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/170088-field-service-engineer-2",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Pika",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Senior/Staff Software Engineer, Product",
+          "url": "https://jobicy.com/jobs/170100-senior-staff-software-engineer-product",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/170100-senior-staff-software-engineer-product",
+          "verify_first": true
+        },
+        {
+          "title": "Head of Engineer, Product",
+          "url": "https://jobicy.com/jobs/170094-head-of-engineer-product",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/170094-head-of-engineer-product",
+          "verify_first": true
+        },
+        {
+          "title": "Principal Software Engineer, Product",
+          "url": "https://jobicy.com/jobs/170085-principal-software-engineer-product",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/170085-principal-software-engineer-product",
+          "verify_first": true
+        },
+        {
+          "title": "Product Manager",
+          "url": "https://jobicy.com/jobs/170076-product-manager-21",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/170076-product-manager-21",
+          "verify_first": true
+        },
+        {
+          "title": "Product Designer (AI Native)",
+          "url": "https://jobicy.com/jobs/170065-product-designer-ai-native",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/170065-product-designer-ai-native",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Mom&#8217;s Meals",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior Data Engineer",
+          "url": "https://jobicy.com/jobs/170096-senior-data-engineer-14",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/170096-senior-data-engineer-14",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Nira Energy",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Product Manager",
+          "url": "https://jobicy.com/jobs/170084-product-manager-22",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/170084-product-manager-22",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Manifest Cyber",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior Backend Application Engineer",
+          "url": "https://jobicy.com/jobs/170082-senior-backend-application-engineer",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/170082-senior-backend-application-engineer",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Smartsheet",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Software Engineer II - Full Stack (Remote Eligible)",
+          "url": "https://jobicy.com/jobs/163358-software-engineer-ii-full-stack-remote-eligible",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/163358-software-engineer-ii-full-stack-remote-eligible",
+          "verify_first": true
+        },
+        {
+          "title": "Senior Product Manager, Field Systems (Salesforce)",
+          "url": "https://jobicy.com/jobs/162562-senior-product-manager-field-systems-salesforce",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/162562-senior-product-manager-field-systems-salesforce",
+          "verify_first": true
+        },
+        {
+          "title": "Principal Software Engineer - Observability & Telemetry Data",
+          "url": "https://jobicy.com/jobs/162553-principal-software-engineer-observability-telemetry-data",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/162553-principal-software-engineer-observability-telemetry-data",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "AcuTech Group, Inc.",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Fire Protection Engineer",
+          "url": "https://jobicy.com/jobs/163342-fire-protection-engineer",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/163342-fire-protection-engineer",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Valdera",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Chemical Data Scientist",
+          "url": "https://jobicy.com/jobs/163333-chemical-data-scientist",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/163333-chemical-data-scientist",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Fieldguide",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Principal/Staff Product Manager, Risk Advisory",
+          "url": "https://jobicy.com/jobs/163272-principal-staff-product-manager-risk-advisory",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/163272-principal-staff-product-manager-risk-advisory",
+          "verify_first": true
+        },
+        {
+          "title": "Senior Software Engineer, Production Support",
+          "url": "https://jobicy.com/jobs/163277-senior-software-engineer-production-support",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/163277-senior-software-engineer-production-support",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "1Password",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Staff GTM Engineer",
+          "url": "https://jobicy.com/jobs/163269-staff-gtm-engineer",
+          "location": "Remote (Canada,  USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/163269-staff-gtm-engineer",
+          "verify_first": true
+        },
+        {
+          "title": "Senior Developer, Machine Identity",
+          "url": "https://jobicy.com/jobs/170009-senior-developer-machine-identity",
+          "location": "Remote (Canada,  UK,  USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/170009-senior-developer-machine-identity",
+          "verify_first": true
+        },
+        {
+          "title": "Senior Director, Product Security",
+          "url": "https://jobicy.com/jobs/169497-senior-director-product-security",
+          "location": "Remote (Canada,  USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169497-senior-director-product-security",
+          "verify_first": true
+        },
+        {
+          "title": "Senior Developer, Device Trust",
+          "url": "https://jobicy.com/jobs/169486-senior-developer-device-trust",
+          "location": "Remote (Canada,  USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169486-senior-developer-device-trust",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "MKS2 Technologies",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior Java Developer",
+          "url": "https://jobicy.com/jobs/163255-senior-java-developer",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/163255-senior-java-developer",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Neuroscale AI",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Founding Staff Software Engineer • Python/FastAPI",
+          "url": "https://jobicy.com/jobs/163249-founding-staff-software-engineer-python-fastapi",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/163249-founding-staff-software-engineer-python-fastapi",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Plaid",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Security Analyst, Third-Party Ecosystem Risk Management",
+          "url": "https://jobicy.com/jobs/163227-security-analyst-third-party-ecosystem-risk-management",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/163227-security-analyst-third-party-ecosystem-risk-management",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Sigma Computing",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Enterprise Solution Engineer - Mid-Atlantic",
+          "url": "https://jobicy.com/jobs/163215-enterprise-solution-engineer-mid-atlantic",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/163215-enterprise-solution-engineer-mid-atlantic",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Automox",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Go-To-Market Engineer",
+          "url": "https://jobicy.com/jobs/163223-go-to-market-engineer",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/163223-go-to-market-engineer",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "DataGrail",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Staff Software Engineer",
+          "url": "https://jobicy.com/jobs/163221-staff-software-engineer-16",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/163221-staff-software-engineer-16",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Safe Security",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Solution Architect (North America)",
+          "url": "https://jobicy.com/jobs/155913-solution-architect-north-america",
+          "location": "Remote (Canada,  USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/155913-solution-architect-north-america",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Fanatics",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Staff Engineer - Mobile/Kotlin",
+          "url": "https://jobicy.com/jobs/155839-staff-engineer-mobile-kotlin",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/155839-staff-engineer-mobile-kotlin",
+          "verify_first": true
+        },
+        {
+          "title": "Staff Engineer - Backend/Kotlin",
+          "url": "https://jobicy.com/jobs/155835-staff-engineer-backend-kotlin",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/155835-staff-engineer-backend-kotlin",
+          "verify_first": true
+        },
+        {
+          "title": "Software Engineering Manager",
+          "url": "https://jobicy.com/jobs/155824-software-engineering-manager",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/155824-software-engineering-manager",
+          "verify_first": true
+        },
+        {
+          "title": "Staff Engineer - Full Stack (Java/Kotlin) REMOTE",
+          "url": "https://jobicy.com/jobs/169399-staff-engineer-full-stack-java-kotlin-remote",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169399-staff-engineer-full-stack-java-kotlin-remote",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Roboflow",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Forward Deployed Engineer",
+          "url": "https://jobicy.com/jobs/155803-forward-deployed-engineer-7",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/155803-forward-deployed-engineer-7",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Softgic",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Atlassian Administrator 1726",
+          "url": "https://jobicy.com/jobs/146254-atlassian-administrator-1726",
+          "location": "Remote (Anywhere)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/146254-atlassian-administrator-1726",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "CentralReach",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Senior Software Engineer (Mobile)",
+          "url": "https://jobicy.com/jobs/170043-senior-software-engineer-mobile",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/170043-senior-software-engineer-mobile",
+          "verify_first": true
+        },
+        {
+          "title": "Senior Software Engineer (Education)",
+          "url": "https://jobicy.com/jobs/170036-senior-software-engineer-education",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/170036-senior-software-engineer-education",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Life360",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior Firmware Engineer II (AI Native)",
+          "url": "https://jobicy.com/jobs/169996-senior-firmware-engineer-ii-ai-native",
+          "location": "Remote (Canada,  USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169996-senior-firmware-engineer-ii-ai-native",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Simbe Robotics",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Staff/Senior Data Engineer",
+          "url": "https://jobicy.com/jobs/169992-staff-senior-data-engineer",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169992-staff-senior-data-engineer",
+          "verify_first": true
+        },
+        {
+          "title": "Staff/Senior Analytics Engineer, Data Science & Analytics (DSA)",
+          "url": "https://jobicy.com/jobs/169987-staff-senior-analytics-engineer-data-science-analytics-dsa",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169987-staff-senior-analytics-engineer-data-science-analytics-dsa",
+          "verify_first": true
+        },
+        {
+          "title": "Enterprise Solutions Engineer - Retail Tech",
+          "url": "https://jobicy.com/jobs/169982-enterprise-solutions-engineer-retail-tech",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169982-enterprise-solutions-engineer-retail-tech",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "hatch I.T.",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Sr. Full Stack Developer",
+          "url": "https://jobicy.com/jobs/169990-sr-full-stack-developer",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169990-sr-full-stack-developer",
+          "verify_first": true
+        },
+        {
+          "title": "Senior Software Engineer",
+          "url": "https://jobicy.com/jobs/169985-senior-software-engineer-40",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169985-senior-software-engineer-40",
+          "verify_first": true
+        },
+        {
+          "title": "Engineering Manager - Secure Access",
+          "url": "https://jobicy.com/jobs/169969-engineering-manager-secure-access",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169969-engineering-manager-secure-access",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Motive",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Field Engineer",
+          "url": "https://jobicy.com/jobs/169983-field-engineer",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169983-field-engineer",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Chainguard",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Adversary Emulation Manager",
+          "url": "https://jobicy.com/jobs/169966-adversary-emulation-manager",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169966-adversary-emulation-manager",
+          "verify_first": true
+        },
+        {
+          "title": "Senior Software Engineer, Containers",
+          "url": "https://jobicy.com/jobs/169649-senior-software-engineer-containers-2",
+          "location": "Remote (Canada,  Germany,  UK,  USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169649-senior-software-engineer-containers-2",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "YipitData",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "IAM Engineer",
+          "url": "https://jobicy.com/jobs/169944-iam-engineer",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169944-iam-engineer",
+          "verify_first": true
+        },
+        {
+          "title": "Data Scientist, Corporate",
+          "url": "https://jobicy.com/jobs/169939-data-scientist-corporate-2",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169939-data-scientist-corporate-2",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Zuora",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Solutions Engineer",
+          "url": "https://jobicy.com/jobs/169937-solutions-engineer-6",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169937-solutions-engineer-6",
+          "verify_first": true
+        },
+        {
+          "title": "Customer Solutions Engineer – Payments",
+          "url": "https://jobicy.com/jobs/149199-customer-solutions-engineer-payments",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/149199-customer-solutions-engineer-payments",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Branch",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Technical Writer",
+          "url": "https://jobicy.com/jobs/165490-technical-writer-2",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/165490-technical-writer-2",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "EDB",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Platform Engineer-Kubernetes Operators",
+          "url": "https://jobicy.com/jobs/163175-platform-engineer-kubernetes-operators",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/163175-platform-engineer-kubernetes-operators",
+          "verify_first": true
+        },
+        {
+          "title": "Director of Security Operations and Engineering",
+          "url": "https://jobicy.com/jobs/155742-director-of-security-operations-and-engineering",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/155742-director-of-security-operations-and-engineering",
+          "verify_first": true
+        },
+        {
+          "title": "Senior IT Infrastructure Architect",
+          "url": "https://jobicy.com/jobs/169628-senior-it-infrastructure-architect",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169628-senior-it-infrastructure-architect",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Sayari",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Forward Deployed Engineer II (Remote, US)",
+          "url": "https://jobicy.com/jobs/163168-forward-deployed-engineer-ii-remote-us",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/163168-forward-deployed-engineer-ii-remote-us",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Consensys",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Senior Product Manager – Universal KYC (MetaMask Passport)",
+          "url": "https://jobicy.com/jobs/163125-senior-product-manager-universal-kyc-metamask-passport",
+          "location": "Remote (EMEA,  USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/163125-senior-product-manager-universal-kyc-metamask-passport",
+          "verify_first": true
+        },
+        {
+          "title": "Senior Systems Administrator",
+          "url": "https://jobicy.com/jobs/162679-senior-systems-administrator-2",
+          "location": "Remote (EMEA,  LATAM,  Canada,  USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/162679-senior-systems-administrator-2",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "CoinTracker",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Product Engineer, Nino",
+          "url": "https://jobicy.com/jobs/163092-product-engineer-nino",
+          "location": "Remote (Canada,  USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/163092-product-engineer-nino",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Quilter",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Senior Full Stack Engineer",
+          "url": "https://jobicy.com/jobs/163077-senior-full-stack-engineer-11",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/163077-senior-full-stack-engineer-11",
+          "verify_first": true
+        },
+        {
+          "title": "Senior/Staff Platform Engineer, Enterprise Deployments",
+          "url": "https://jobicy.com/jobs/162517-senior-staff-platform-engineer-enterprise-deployments",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/162517-senior-staff-platform-engineer-enterprise-deployments",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Proof",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Principal Product Manager, Fraud and Risk",
+          "url": "https://jobicy.com/jobs/163076-principal-product-manager-fraud-and-risk",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/163076-principal-product-manager-fraud-and-risk",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Homebound",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior Product Designer, Mobile",
+          "url": "https://jobicy.com/jobs/163073-senior-product-designer-mobile-2",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/163073-senior-product-designer-mobile-2",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Candid Intelligence",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Senior Mechanical Engineer (Power Generation / Gas-to-Power)",
+          "url": "https://jobicy.com/jobs/163070-senior-mechanical-engineer-power-generation-gas-to-power",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/163070-senior-mechanical-engineer-power-generation-gas-to-power",
+          "verify_first": true
+        },
+        {
+          "title": "Senior Piping Engineer (Power Generation / Gas-to-Power)",
+          "url": "https://jobicy.com/jobs/163068-senior-piping-engineer-power-generation-gas-to-power",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/163068-senior-piping-engineer-power-generation-gas-to-power",
+          "verify_first": true
+        },
+        {
+          "title": "Senior Process Engineer (Power Generation / Gas-to-Power)",
+          "url": "https://jobicy.com/jobs/163066-senior-process-engineer-power-generation-gas-to-power",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/163066-senior-process-engineer-power-generation-gas-to-power",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Cantina Labs",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior Staff Software Engineer, Search & Recommendation",
+          "url": "https://jobicy.com/jobs/163064-senior-staff-software-engineer-search-recommendation",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/163064-senior-staff-software-engineer-search-recommendation",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Carrot",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Director, Information Security",
+          "url": "https://jobicy.com/jobs/155508-director-information-security",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/155508-director-information-security",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Airtm",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior QA Engineer",
+          "url": "https://jobicy.com/jobs/155766-senior-qa-engineer-3",
+          "location": "Remote (LATAM,  Canada,  USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/155766-senior-qa-engineer-3",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Flex",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Senior IT & Corporate Engineering",
+          "url": "https://jobicy.com/jobs/155773-senior-it-corporate-engineering",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/155773-senior-it-corporate-engineering",
+          "verify_first": true
+        },
+        {
+          "title": "Senior Security Engineer, Application Security",
+          "url": "https://jobicy.com/jobs/169897-senior-security-engineer-application-security-2",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169897-senior-security-engineer-application-security-2",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Kong Inc.",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior SRE, Managed Gateways",
+          "url": "https://jobicy.com/jobs/155629-senior-sre-managed-gateways",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/155629-senior-sre-managed-gateways",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Recorded Future, Inc.",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior Product Manager, Digital Risk Protection Takedowns",
+          "url": "https://jobicy.com/jobs/153444-senior-product-manager-digital-risk-protection-takedowns",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/153444-senior-product-manager-digital-risk-protection-takedowns",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Five9",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior DevOps Engineer - Storage Platforms",
+          "url": "https://jobicy.com/jobs/153466-senior-devops-engineer-storage-platforms",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/153466-senior-devops-engineer-storage-platforms",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Supabase",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Software Engineer - Auth",
+          "url": "https://jobicy.com/jobs/153449-software-engineer-auth",
+          "location": "Remote (Anywhere)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/153449-software-engineer-auth",
+          "verify_first": true
+        },
+        {
+          "title": "Platform Engineer - Compute",
+          "url": "https://jobicy.com/jobs/162979-platform-engineer-compute",
+          "location": "Remote (Anywhere)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/162979-platform-engineer-compute",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Storyblok",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Developer Relations Engineer - USA",
+          "url": "https://jobicy.com/jobs/169904-developer-relations-engineer-usa",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169904-developer-relations-engineer-usa",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Butterfly Network, Inc.",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Staff Software Engineer, Android",
+          "url": "https://jobicy.com/jobs/169903-staff-software-engineer-android-2",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169903-staff-software-engineer-android-2",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Keebo",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior Data Engineer",
+          "url": "https://jobicy.com/jobs/169901-senior-data-engineer-13",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169901-senior-data-engineer-13",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Alvys",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior Engineering Manager, Data & AI",
+          "url": "https://jobicy.com/jobs/169893-senior-engineering-manager-data-ai",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169893-senior-engineering-manager-data-ai",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "SeatGeek",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Lead Product Manager, Fan Experience",
+          "url": "https://jobicy.com/jobs/169788-lead-product-manager-fan-experience-2",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169788-lead-product-manager-fan-experience-2",
+          "verify_first": true
+        },
+        {
+          "title": "Engineering Manager, SupportX",
+          "url": "https://jobicy.com/jobs/169781-engineering-manager-supportx-3",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169781-engineering-manager-supportx-3",
+          "verify_first": true
+        },
+        {
+          "title": "Engineering Manager, Core Engineering",
+          "url": "https://jobicy.com/jobs/169774-engineering-manager-core-engineering-2",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169774-engineering-manager-core-engineering-2",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "TeamSnap",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Product Designer, Scheduling",
+          "url": "https://jobicy.com/jobs/169785-product-designer-scheduling",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169785-product-designer-scheduling",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Civis Analytics",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Software Engineer (Contract)",
+          "url": "https://jobicy.com/jobs/169772-software-engineer-contract",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169772-software-engineer-contract",
+          "verify_first": true
+        },
+        {
+          "title": "Lead, Applied Data Scientist",
+          "url": "https://jobicy.com/jobs/169757-lead-applied-data-scientist",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169757-lead-applied-data-scientist",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Close",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Full Stack Data Analyst - GTM (USA Only, 100% Remote)",
+          "url": "https://jobicy.com/jobs/169768-full-stack-data-analyst-gtm-usa-only-100-remote",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169768-full-stack-data-analyst-gtm-usa-only-100-remote",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Help Scout",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Sr. Solutions Engineer",
+          "url": "https://jobicy.com/jobs/169767-sr-solutions-engineer",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169767-sr-solutions-engineer",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Banyan Software",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Forward Deployed Product Designer",
+          "url": "https://jobicy.com/jobs/169764-forward-deployed-product-designer",
+          "location": "Remote (Belgium,  Germany,  Netherlands,  UK,  USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169764-forward-deployed-product-designer",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "NetDocuments",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Staff Software Engineer - OCR / Text Extraction",
+          "url": "https://jobicy.com/jobs/169763-staff-software-engineer-ocr-text-extraction-2",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169763-staff-software-engineer-ocr-text-extraction-2",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Tendo",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Principal Data Analyst",
+          "url": "https://jobicy.com/jobs/169750-principal-data-analyst",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169750-principal-data-analyst",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Vanilla Technologies",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior Product Manager",
+          "url": "https://jobicy.com/jobs/169747-senior-product-manager-25",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169747-senior-product-manager-25",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Rillet",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Head of Security",
+          "url": "https://jobicy.com/jobs/169744-head-of-security-2",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169744-head-of-security-2",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "ArmorCode Inc.",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Forward Deployed Engineer (US)",
+          "url": "https://jobicy.com/jobs/169696-forward-deployed-engineer-us",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169696-forward-deployed-engineer-us",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Ultima Genomics",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Sr. Software Integration Engineer",
+          "url": "https://jobicy.com/jobs/169677-sr-software-integration-engineer",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169677-sr-software-integration-engineer",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Qualia",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Senior Software Engineer II, Cloud Security",
+          "url": "https://jobicy.com/jobs/163013-senior-software-engineer-ii-cloud-security",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/163013-senior-software-engineer-ii-cloud-security",
+          "verify_first": true
+        },
+        {
+          "title": "Engineering Manager II, Cloud Security",
+          "url": "https://jobicy.com/jobs/162996-engineering-manager-ii-cloud-security",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/162996-engineering-manager-ii-cloud-security",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Maze",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Security Advocate",
+          "url": "https://jobicy.com/jobs/163007-security-advocate",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/163007-security-advocate",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Xebia",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Principal Consultant (DevOps)",
+          "url": "https://jobicy.com/jobs/162995-principal-consultant-devops",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/162995-principal-consultant-devops",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Reddit",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Principal Software Engineer, Infrastructure",
+          "url": "https://jobicy.com/jobs/162977-principal-software-engineer-infrastructure",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/162977-principal-software-engineer-infrastructure",
+          "verify_first": true
+        },
+        {
+          "title": "Engineering Manager, Ranking Platform",
+          "url": "https://jobicy.com/jobs/162970-engineering-manager-ranking-platform",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/162970-engineering-manager-ranking-platform",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "PlusAI",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Software Integration Engineer",
+          "url": "https://jobicy.com/jobs/162959-software-integration-engineer",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/162959-software-integration-engineer",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Vultr",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior Security Engineer",
+          "url": "https://jobicy.com/jobs/162952-senior-security-engineer-5",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/162952-senior-security-engineer-5",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "A Place For Mom",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior Software Engineer - Lead Platform",
+          "url": "https://jobicy.com/jobs/162947-senior-software-engineer-lead-platform",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/162947-senior-software-engineer-lead-platform",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Allen Integrated Solutions",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior Remote Sensing OPIR Engineer - #896",
+          "url": "https://jobicy.com/jobs/162958-senior-remote-sensing-opir-engineer-896",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/162958-senior-remote-sensing-opir-engineer-896",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Mythic",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Compiler Engineer - Algorithmic Workloads Compilation",
+          "url": "https://jobicy.com/jobs/162747-compiler-engineer-algorithmic-workloads-compilation",
+          "location": "Remote (Canada,  USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/162747-compiler-engineer-algorithmic-workloads-compilation",
+          "verify_first": true
+        },
+        {
+          "title": "AI Algorithms/Software Engineer",
+          "url": "https://jobicy.com/jobs/162740-ai-algorithms-software-engineer",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/162740-ai-algorithms-software-engineer",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Quest Defense Systems &#038; Solutions, Inc.",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Software Verification Engineer",
+          "url": "https://jobicy.com/jobs/162734-software-verification-engineer",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/162734-software-verification-engineer",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Quantum Metric",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Solutions Engineer - US",
+          "url": "https://jobicy.com/jobs/153333-solutions-engineer-us",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/153333-solutions-engineer-us",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Kalshi",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "IT Administrator",
+          "url": "https://jobicy.com/jobs/150748-it-administrator",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/150748-it-administrator",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Meta",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Critical Facility Engineer",
+          "url": "https://jobicy.com/jobs/150664-critical-facility-engineer",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/150664-critical-facility-engineer",
+          "verify_first": true
+        },
+        {
+          "title": "Product Manager",
+          "url": "https://jobicy.com/jobs/150668-product-manager-2",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/150668-product-manager-2",
+          "verify_first": true
+        },
+        {
+          "title": "Data Scientist, Product Analytics",
+          "url": "https://jobicy.com/jobs/150667-data-scientist-product-analytics",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/150667-data-scientist-product-analytics",
+          "verify_first": true
+        },
+        {
+          "title": "Data Engineer, Product Analytics",
+          "url": "https://jobicy.com/jobs/150666-data-engineer-product-analytics",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/150666-data-engineer-product-analytics",
+          "verify_first": true
+        },
+        {
+          "title": "Software Engineer (Technical Leadership)",
+          "url": "https://jobicy.com/jobs/150665-software-engineer-technical-leadership",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/150665-software-engineer-technical-leadership",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Babylist",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior Product Manager, Shopping",
+          "url": "https://jobicy.com/jobs/169626-senior-product-manager-shopping-2",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169626-senior-product-manager-shopping-2",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Keyfactor, Inc.",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior Data Analyst, RevOps (GTM)",
+          "url": "https://jobicy.com/jobs/169613-senior-data-analyst-revops-gtm",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169613-senior-data-analyst-revops-gtm",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Headway.co",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "Staff Software Engineer, Provider",
+          "url": "https://jobicy.com/jobs/169609-staff-software-engineer-provider",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169609-staff-software-engineer-provider",
+          "verify_first": true
+        },
+        {
+          "title": "Senior Engineering Manager (Infrastructure)",
+          "url": "https://jobicy.com/jobs/169442-senior-engineering-manager-infrastructure",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169442-senior-engineering-manager-infrastructure",
+          "verify_first": true
+        },
+        {
+          "title": "Security Engineer (Product)",
+          "url": "https://jobicy.com/jobs/169440-security-engineer-product",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169440-security-engineer-product",
+          "verify_first": true
+        },
+        {
+          "title": "Senior Engineering Manager (Patient New Verticals)",
+          "url": "https://jobicy.com/jobs/169438-senior-engineering-manager-patient-new-verticals",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169438-senior-engineering-manager-patient-new-verticals",
+          "verify_first": true
+        },
+        {
+          "title": "Senior Security Engineer (Infrastructure)",
+          "url": "https://jobicy.com/jobs/169433-senior-security-engineer-infrastructure",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169433-senior-security-engineer-infrastructure",
+          "verify_first": true
+        },
+        {
+          "title": "Senior Software Engineer - Infrastructure",
+          "url": "https://jobicy.com/jobs/169431-senior-software-engineer-infrastructure",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169431-senior-software-engineer-infrastructure",
+          "verify_first": true
+        },
+        {
+          "title": "Staff Product Manager, Provider Activation",
+          "url": "https://jobicy.com/jobs/169429-staff-product-manager-provider-activation",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169429-staff-product-manager-provider-activation",
+          "verify_first": true
+        },
+        {
+          "title": "Senior / Staff / Principal Product Manager",
+          "url": "https://jobicy.com/jobs/169402-senior-staff-principal-product-manager",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169402-senior-staff-principal-product-manager",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Contentstack",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Sr. Product Manager",
+          "url": "https://jobicy.com/jobs/169560-sr-product-manager-3",
+          "location": "Remote (Europe,  USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169560-sr-product-manager-3",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Mercury",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Engineering Manager - Payroll",
+          "url": "https://jobicy.com/jobs/169544-engineering-manager-payroll",
+          "location": "Remote (Canada,  USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169544-engineering-manager-payroll",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "BlackCloak",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior Software Engineer",
+          "url": "https://jobicy.com/jobs/169539-senior-software-engineer-39",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169539-senior-software-engineer-39",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "FreeBalance",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "R&D Global Director",
+          "url": "https://jobicy.com/jobs/169524-r-d-global-director",
+          "location": "Remote (Canada,  USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169524-r-d-global-director",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "RFA",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Automation Engineer",
+          "url": "https://jobicy.com/jobs/169517-automation-engineer",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169517-automation-engineer",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "NerdWallet",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Senior Software Engineer, Consumer Facing Web Products",
+          "url": "https://jobicy.com/jobs/164119-senior-software-engineer-consumer-facing-web-products",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/164119-senior-software-engineer-consumer-facing-web-products",
+          "verify_first": true
+        },
+        {
+          "title": "Staff Software Engineer, CKD",
+          "url": "https://jobicy.com/jobs/162653-staff-software-engineer-ckd",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/162653-staff-software-engineer-ckd",
+          "verify_first": true
+        },
+        {
+          "title": "Senior Product Manager (Credit Cards)",
+          "url": "https://jobicy.com/jobs/162659-senior-product-manager-credit-cards",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/162659-senior-product-manager-credit-cards",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Temporal Technologies",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Staff Product Manager, Self-Hosted and Connected Temporal",
+          "url": "https://jobicy.com/jobs/162622-staff-product-manager-self-hosted-and-connected-temporal",
+          "location": "Remote (Canada,  USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/162622-staff-product-manager-self-hosted-and-connected-temporal",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Cologix, Inc.",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "NetSuite Developer",
+          "url": "https://jobicy.com/jobs/162552-netsuite-developer",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/162552-netsuite-developer",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Rush Street Interactive",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Product Manager, Casino",
+          "url": "https://jobicy.com/jobs/162518-product-manager-casino",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/162518-product-manager-casino",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "AutoFi",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior/Staff Product Manager - Automotive Commerce & Fintech",
+          "url": "https://jobicy.com/jobs/162516-senior-staff-product-manager-automotive-commerce-fintech",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/162516-senior-staff-product-manager-automotive-commerce-fintech",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "CertiK",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Security Research Internship",
+          "url": "https://jobicy.com/jobs/155448-security-research-internship",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/155448-security-research-internship",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Cresta",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior Software Engineer, Backend - Platform Team",
+          "url": "https://jobicy.com/jobs/146081-senior-software-engineer-backend-platform-team",
+          "location": "Remote (Canada,  USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/146081-senior-software-engineer-backend-platform-team",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Actian",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Platform Engineering Lead [gn] – Data Intelligence Platform",
+          "url": "https://jobicy.com/jobs/169462-platform-engineering-lead-gn-data-intelligence-platform",
+          "location": "Remote (France,  Germany,  Spain,  UK,  USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169462-platform-engineering-lead-gn-data-intelligence-platform",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Taptap Send",
+      "careers_url": "https://jobicy.com",
+      "ats_hint": "jobicy",
+      "status": "done",
+      "method": "aggregator",
+      "source": "jobicy",
+      "source_name": "Jobicy",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Lead Engineer, Security",
+          "url": "https://jobicy.com/jobs/169403-lead-engineer-security",
+          "location": "Remote (USA)",
+          "source": "jobicy",
+          "source_name": "Jobicy",
+          "source_url": "https://jobicy.com/jobs/169403-lead-engineer-security",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Jobicy free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "lemon.io",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Infrastructure Security Engineer",
+          "url": "https://himalayas.app/companies/lemon-io/jobs/infrastructure-security-engineer",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/lemon-io/jobs/infrastructure-security-engineer",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Concentrix",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "GTM Engineer",
+          "url": "https://himalayas.app/companies/concentrix/jobs/gtm-engineer",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/concentrix/jobs/gtm-engineer",
+          "verify_first": true
+        },
+        {
+          "title": "Senior Product Owner",
+          "url": "https://himalayas.app/companies/concentrix/jobs/senior-product-owner",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/concentrix/jobs/senior-product-owner",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "DNAnexus",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Identity & DevOps Engineer",
+          "url": "https://himalayas.app/companies/dnanexus/jobs/identity-devops-engineer",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/dnanexus/jobs/identity-devops-engineer",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Oklo",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior Instrumentation and Control Engineer - Recycling",
+          "url": "https://himalayas.app/companies/oklo/jobs/senior-instrumentation-and-control-engineer-recycling",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/oklo/jobs/senior-instrumentation-and-control-engineer-recycling",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Starlims Corporation",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Engineering Manager, AI",
+          "url": "https://himalayas.app/companies/starlims-corporation/jobs/engineering-manager-ai",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/starlims-corporation/jobs/engineering-manager-ai",
+          "verify_first": true
+        },
+        {
+          "title": "Agentic DevOps Lead",
+          "url": "https://himalayas.app/companies/starlims-corporation/jobs/agentic-devops-lead",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/starlims-corporation/jobs/agentic-devops-lead",
+          "verify_first": true
+        },
+        {
+          "title": "Software Engineer - Agentic Systems",
+          "url": "https://himalayas.app/companies/starlims-corporation/jobs/software-engineer-agentic-systems",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/starlims-corporation/jobs/software-engineer-agentic-systems",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Shipium",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior Data Scientist",
+          "url": "https://himalayas.app/companies/shipium/jobs/senior-data-scientist",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/shipium/jobs/senior-data-scientist",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Pyramid Systems, Inc.",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Information Systems Security Officer (ISSO) I",
+          "url": "https://himalayas.app/companies/pyramid-systems-inc/jobs/information-systems-security-officer-isso-i",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/pyramid-systems-inc/jobs/information-systems-security-officer-isso-i",
+          "verify_first": true
+        },
+        {
+          "title": "Information Systems Security Officer (ISSO) II",
+          "url": "https://himalayas.app/companies/pyramid-systems-inc/jobs/information-systems-security-officer-isso-ii",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/pyramid-systems-inc/jobs/information-systems-security-officer-isso-ii",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "T-Rex Solutions, LLC",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Azure Cloud Administrator",
+          "url": "https://himalayas.app/companies/t-rex-solutions-llc/jobs/azure-cloud-administrator",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/t-rex-solutions-llc/jobs/azure-cloud-administrator",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Semper Valens Solutions",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "SQL / Power BI Developer - TIS",
+          "url": "https://himalayas.app/companies/semper-valens-solutions/jobs/sql-power-bi-developer-tis",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/semper-valens-solutions/jobs/sql-power-bi-developer-tis",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Dynanet Corporation",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Data Scientist",
+          "url": "https://himalayas.app/companies/dynanet-corporation/jobs/data-scientist",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/dynanet-corporation/jobs/data-scientist",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "LTS Corporation",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Scrum Master",
+          "url": "https://himalayas.app/companies/lts-corporation/jobs/scrum-master",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/lts-corporation/jobs/scrum-master",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Cyber Centaurs",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Cyber Forensics & Incident Response Analyst",
+          "url": "https://himalayas.app/companies/cyber-centaurs/jobs/cyber-forensics-incident-response-analyst",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/cyber-centaurs/jobs/cyber-forensics-incident-response-analyst",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "BDR Solutions, LLC",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": ".NET Developer",
+          "url": "https://himalayas.app/companies/bdr-solutions-llc/jobs/net-developer",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/bdr-solutions-llc/jobs/net-developer",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Bixal",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Senior AI Ops Engineer",
+          "url": "https://himalayas.app/companies/bixal/jobs/senior-ai-ops-engineer",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/bixal/jobs/senior-ai-ops-engineer",
+          "verify_first": true
+        },
+        {
+          "title": "Product Manager",
+          "url": "https://himalayas.app/companies/bixal/jobs/product-manager",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/bixal/jobs/product-manager",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "AppGate Cybersecurity, Inc.",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Director of AI Operations",
+          "url": "https://himalayas.app/companies/appgate-cybersecurity-inc/jobs/director-of-ai-operations",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/appgate-cybersecurity-inc/jobs/director-of-ai-operations",
+          "verify_first": true
+        },
+        {
+          "title": "Chief Technologist, Federal Civilian and IC",
+          "url": "https://himalayas.app/companies/appgate-cybersecurity-inc/jobs/chief-technologist-federal-civilian-and-ic",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/appgate-cybersecurity-inc/jobs/chief-technologist-federal-civilian-and-ic",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Bold Penguin",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior Agentic AI/LLM Engineer, Coverage Intelligence",
+          "url": "https://himalayas.app/companies/bold-penguin/jobs/senior-agentic-ai-llm-engineer-coverage-intelligence",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/bold-penguin/jobs/senior-agentic-ai-llm-engineer-coverage-intelligence",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Exodigo",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Director of Engineering",
+          "url": "https://himalayas.app/companies/exodigo/jobs/director-of-engineering",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/exodigo/jobs/director-of-engineering",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Client First Technologies",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Full Stack Developer",
+          "url": "https://himalayas.app/companies/client-first-technologies/jobs/full-stack-developer",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/client-first-technologies/jobs/full-stack-developer",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "ReBuild Manufacturing",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Application and Cloud Security Engineer",
+          "url": "https://himalayas.app/companies/rebuild-manufacturing/jobs/application-and-cloud-security-engineer",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/rebuild-manufacturing/jobs/application-and-cloud-security-engineer",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Gainwell Technologies",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Associate Professional Quality Remote U.S. (Any city, NV, US, 99999)",
+          "url": "https://himalayas.app/companies/gainwell-technologies/jobs/associate-professional-quality-remote-u-s-any-city-nv-us-99999",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/gainwell-technologies/jobs/associate-professional-quality-remote-u-s-any-city-nv-us-99999",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Prointegrate",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Engineering Manager, AI Platforms",
+          "url": "https://himalayas.app/companies/prointegrate/jobs/engineering-manager-ai-platforms",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/prointegrate/jobs/engineering-manager-ai-platforms",
+          "verify_first": true
+        },
+        {
+          "title": "GRC Engineer",
+          "url": "https://himalayas.app/companies/prointegrate/jobs/grc-engineer",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/prointegrate/jobs/grc-engineer",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "GitLab",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
+          "url": "https://himalayas.app/companies/gitlab-com/jobs/staff-backend-engineer-python-ai-platform-evaluations",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/gitlab-com/jobs/staff-backend-engineer-python-ai-platform-evaluations",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "10Pearls",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior Software Developer",
+          "url": "https://himalayas.app/companies/10pearls/jobs/senior-software-developer",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/10pearls/jobs/senior-software-developer",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Revenova",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Product Owner",
+          "url": "https://himalayas.app/companies/revenova/jobs/product-owner",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/revenova/jobs/product-owner",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Doordash",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior Security Engineer, Proactive Security - Platform",
+          "url": "https://himalayas.app/companies/doordash/jobs/senior-security-engineer-proactive-security-platform-2515787549",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/doordash/jobs/senior-security-engineer-proactive-security-platform-2515787549",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Affirm",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Staff Product Manager, Open Banking",
+          "url": "https://himalayas.app/companies/affirm/jobs/staff-product-manager-open-banking",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/affirm/jobs/staff-product-manager-open-banking",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "IonQ",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Staff Technical Program Manager, IT & AI Integration",
+          "url": "https://himalayas.app/companies/ionq-com/jobs/staff-technical-program-manager-it-ai-integration",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/ionq-com/jobs/staff-technical-program-manager-it-ai-integration",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "IREN",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Network Security Architect",
+          "url": "https://himalayas.app/companies/iren/jobs/network-security-architect",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/iren/jobs/network-security-architect",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "NetVendor",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Engineering Lead",
+          "url": "https://himalayas.app/companies/netvendor/jobs/engineering-lead",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/netvendor/jobs/engineering-lead",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Xanadu",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Metrology Engineer - Remote - USA",
+          "url": "https://himalayas.app/companies/xanadu/jobs/metrology-engineer-remote-usa",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/xanadu/jobs/metrology-engineer-remote-usa",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "WiredPeople, Inc.",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Software Engineer II",
+          "url": "https://himalayas.app/companies/wiredpeople-inc/jobs/software-engineer-ii",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/wiredpeople-inc/jobs/software-engineer-ii",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Angel Studios",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior Software Engineer",
+          "url": "https://himalayas.app/companies/angel-studios/jobs/senior-software-engineer",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/angel-studios/jobs/senior-software-engineer",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "DeVry University",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "AI Platform Engineer",
+          "url": "https://himalayas.app/companies/devry-university/jobs/ai-platform-engineer",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/devry-university/jobs/ai-platform-engineer",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "BetterHelp",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior Cloud Security Engineer",
+          "url": "https://himalayas.app/companies/betterhelp/jobs/senior-cloud-security-engineer",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/betterhelp/jobs/senior-cloud-security-engineer",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "MKS2 Technologies",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "AI/ML Data Scientist",
+          "url": "https://himalayas.app/companies/mks2-technologies/jobs/ai-ml-data-scientist",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/mks2-technologies/jobs/ai-ml-data-scientist",
+          "verify_first": true
+        },
+        {
+          "title": "Business Analyst/Scrum Master",
+          "url": "https://himalayas.app/companies/mks2-technologies/jobs/business-analyst-scrum-master",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/mks2-technologies/jobs/business-analyst-scrum-master",
+          "verify_first": true
+        },
+        {
+          "title": "Data Analyst",
+          "url": "https://himalayas.app/companies/mks2-technologies/jobs/data-analyst",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/mks2-technologies/jobs/data-analyst",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Elliott Davis",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Director of Quality Engineering",
+          "url": "https://himalayas.app/companies/elliott-davis/jobs/director-of-quality-engineering",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/elliott-davis/jobs/director-of-quality-engineering",
+          "verify_first": true
+        },
+        {
+          "title": "Digital Business Systems Consulting Manager - NetSuite Optimization",
+          "url": "https://himalayas.app/companies/elliott-davis/jobs/digital-business-systems-consulting-manager-netsuite-optimization",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/elliott-davis/jobs/digital-business-systems-consulting-manager-netsuite-optimization",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "USA The Nature Conservancy",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Sr. Application Development and Support Engineer",
+          "url": "https://himalayas.app/companies/usa-the-nature-conservancy/jobs/sr-application-development-and-support-engineer",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/usa-the-nature-conservancy/jobs/sr-application-development-and-support-engineer",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Solventum",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Commercial Platforms & Solutions Leader",
+          "url": "https://himalayas.app/companies/solventum/jobs/commercial-platforms-solutions-leader",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/solventum/jobs/commercial-platforms-solutions-leader",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Upstart",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Infrastructure Security Engineer",
+          "url": "https://himalayas.app/companies/upstart/jobs/infrastructure-security-engineer",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/upstart/jobs/infrastructure-security-engineer",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Avaya",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Software Engineer - Shipboard Systems, Secure Applications & AI (Virtual, US)",
+          "url": "https://himalayas.app/companies/avaya/jobs/software-engineer-shipboard-systems-secure-applications-ai-virtual-us",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/avaya/jobs/software-engineer-shipboard-systems-secure-applications-ai-virtual-us",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.331Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "R1 RCM",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Knowledge Engineer (R37)",
+          "url": "https://himalayas.app/companies/r1-rcm/jobs/knowledge-engineer-r37",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/r1-rcm/jobs/knowledge-engineer-r37",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.332Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Penn Mutual",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior Manager, Quality Engineering",
+          "url": "https://himalayas.app/companies/penn-mutual/jobs/senior-manager-quality-engineering",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/penn-mutual/jobs/senior-manager-quality-engineering",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.332Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Prominence Advisors",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Bridges Integration Engineer",
+          "url": "https://himalayas.app/companies/prominence-advisors/jobs/bridges-integration-engineer",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/prominence-advisors/jobs/bridges-integration-engineer",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.332Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "CDW",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Principal Security Engineer – Threat Detection & Response",
+          "url": "https://himalayas.app/companies/cdw/jobs/principal-security-engineer-threat-detection-response",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/cdw/jobs/principal-security-engineer-threat-detection-response",
+          "verify_first": true
+        },
+        {
+          "title": "Senior Engineer - Managed Services - Mainframe z/OS ISV",
+          "url": "https://himalayas.app/companies/cdw/jobs/senior-engineer-managed-services-mainframe-z-os-isv",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/cdw/jobs/senior-engineer-managed-services-mainframe-z-os-isv",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.332Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Nextpower",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "EMS SCADA Engineer",
+          "url": "https://himalayas.app/companies/nextpower/jobs/ems-scada-engineer",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/nextpower/jobs/ems-scada-engineer",
+          "verify_first": true
+        },
+        {
+          "title": "EMS SCADA OT-CS Product Owner",
+          "url": "https://himalayas.app/companies/nextpower/jobs/ems-scada-ot-cs-product-owner",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/nextpower/jobs/ems-scada-ot-cs-product-owner",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.332Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Empower",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Admin Cloud Database",
+          "url": "https://himalayas.app/companies/empower-com/jobs/admin-cloud-database",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/empower-com/jobs/admin-cloud-database",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.332Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "SHI International Corp.",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Presales Solutions Specialist - Service Provider",
+          "url": "https://himalayas.app/companies/shi-international-corp/jobs/presales-solutions-specialist-service-provider",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/shi-international-corp/jobs/presales-solutions-specialist-service-provider",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.332Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Step Up For Students",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior Designer, UI/UX",
+          "url": "https://himalayas.app/companies/sufs/jobs/senior-designer-ui-ux",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/sufs/jobs/senior-designer-ui-ux",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.332Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Myriad Genetics",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Validation Engineer II",
+          "url": "https://himalayas.app/companies/myriad-genetics/jobs/validation-engineer-ii",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/myriad-genetics/jobs/validation-engineer-ii",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.332Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Premier Inc.",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Product Designer",
+          "url": "https://himalayas.app/companies/premier-inc/jobs/product-designer-8397483472",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/premier-inc/jobs/product-designer-8397483472",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.332Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Abbott",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Product Manager",
+          "url": "https://himalayas.app/companies/abbott/jobs/product-manager",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/abbott/jobs/product-manager",
+          "verify_first": true
+        },
+        {
+          "title": "Sr. Technical Writer",
+          "url": "https://himalayas.app/companies/abbott/jobs/sr-technical-writer",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/abbott/jobs/sr-technical-writer",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.332Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "MRI Software",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Senior Product Manager - Public Housing",
+          "url": "https://himalayas.app/companies/mri-software/jobs/senior-product-manager-public-housing",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/mri-software/jobs/senior-product-manager-public-housing",
+          "verify_first": true
+        },
+        {
+          "title": "Senior Product Manager - Affordable Housing",
+          "url": "https://himalayas.app/companies/mri-software/jobs/senior-product-manager-affordable-housing",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/mri-software/jobs/senior-product-manager-affordable-housing",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.332Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Resideo",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Business Systems Analyst II",
+          "url": "https://himalayas.app/companies/resideo/jobs/business-systems-analyst-ii",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/resideo/jobs/business-systems-analyst-ii",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.332Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Northrop Grumman",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Systems Software Analyst",
+          "url": "https://himalayas.app/companies/northrop-grumman/jobs/systems-software-analyst",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/northrop-grumman/jobs/systems-software-analyst",
+          "verify_first": true
+        },
+        {
+          "title": "Software Development Analyst",
+          "url": "https://himalayas.app/companies/northrop-grumman/jobs/software-development-analyst",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/northrop-grumman/jobs/software-development-analyst",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.332Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "BigCommerce, Inc.",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Lead Software Engineer-Billing Platform Team",
+          "url": "https://himalayas.app/companies/bigcommerce-inc/jobs/lead-software-engineer-billing-platform-team",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/bigcommerce-inc/jobs/lead-software-engineer-billing-platform-team",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.332Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Live Nation International",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Director, Data Platform Engineering",
+          "url": "https://himalayas.app/companies/live-nation-international/jobs/director-data-platform-engineering",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/live-nation-international/jobs/director-data-platform-engineering",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.332Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Jabil",
+      "careers_url": "https://himalayas.app",
+      "ats_hint": "himalayas",
+      "status": "done",
+      "method": "aggregator",
+      "source": "himalayas",
+      "source_name": "Himalayas",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Director, Technical Business Unit Development",
+          "url": "https://himalayas.app/companies/jabil/jobs/director-technical-business-unit-development",
+          "location": "Remote (United States)",
+          "source": "himalayas",
+          "source_name": "Himalayas",
+          "source_url": "https://himalayas.app/companies/jabil/jobs/director-technical-business-unit-development",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.332Z",
+      "note": "via Himalayas free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "CDW",
+      "careers_url": "https://remoteok.com",
+      "ats_hint": "remoteok",
+      "status": "done",
+      "method": "aggregator",
+      "source": "remoteok",
+      "source_name": "Remote OK",
+      "verify_first": true,
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Principal Security Engineer â Threat Detection & Response",
+          "url": "https://remoteok.com/remote-jobs/remote-principal-security-engineer-threat-detection-response-cdw-1139278",
+          "location": "US Only",
+          "source": "remoteok",
+          "source_name": "Remote OK",
+          "source_url": "https://remoteok.com/remote-jobs/remote-principal-security-engineer-threat-detection-response-cdw-1139278",
+          "verify_first": true
+        },
+        {
+          "title": "Senior Engineer - Managed Services - Mainframe z/OS ISV",
+          "url": "https://remoteok.com/remote-jobs/remote-senior-engineer-managed-services-mainframe-z-os-isv-cdw-1139232",
+          "location": "US Only",
+          "source": "remoteok",
+          "source_name": "Remote OK",
+          "source_url": "https://remoteok.com/remote-jobs/remote-senior-engineer-managed-services-mainframe-z-os-isv-cdw-1139232",
+          "verify_first": true
+        },
+        {
+          "title": "Senior Product Manager - AI Services",
+          "url": "https://remoteok.com/remote-jobs/remote-senior-product-manager-ai-services-cdw-1139108",
+          "location": "US Only",
+          "source": "remoteok",
+          "source_name": "Remote OK",
+          "source_url": "https://remoteok.com/remote-jobs/remote-senior-product-manager-ai-services-cdw-1139108",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.332Z",
+      "note": "via Remote OK free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "CrowdStrike",
+      "careers_url": "https://remoteok.com",
+      "ats_hint": "remoteok",
+      "status": "done",
+      "method": "aggregator",
+      "source": "remoteok",
+      "source_name": "Remote OK",
+      "verify_first": true,
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Software Engineer III - AI SDLC Engineer (Remote)",
+          "url": "https://remoteok.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
+          "location": "US Only",
+          "source": "remoteok",
+          "source_name": "Remote OK",
+          "source_url": "https://remoteok.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
+          "verify_first": true
+        },
+        {
+          "title": "Full Stack Engineer III - Infrastructure team (Remote)",
+          "url": "https://remoteok.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237",
+          "location": "US Only",
+          "source": "remoteok",
+          "source_name": "Remote OK",
+          "source_url": "https://remoteok.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.332Z",
+      "note": "via Remote OK free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Reddit",
+      "careers_url": "https://remoteok.com",
+      "ats_hint": "remoteok",
+      "status": "done",
+      "method": "aggregator",
+      "source": "remoteok",
+      "source_name": "Remote OK",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior Business Engineer - Ads",
+          "url": "https://remoteok.com/remote-jobs/remote-senior-business-engineer-ads-reddit-1139255",
+          "location": "US Only",
+          "source": "remoteok",
+          "source_name": "Remote OK",
+          "source_url": "https://remoteok.com/remote-jobs/remote-senior-business-engineer-ads-reddit-1139255",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.332Z",
+      "note": "via Remote OK free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "AppGate Cybersecurity, Inc.",
+      "careers_url": "https://remoteok.com",
+      "ats_hint": "remoteok",
+      "status": "done",
+      "method": "aggregator",
+      "source": "remoteok",
+      "source_name": "Remote OK",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Director of AI Operations",
+          "url": "https://remoteok.com/remote-jobs/remote-director-of-ai-operations-appgate-cybersecurity-inc-1139215",
+          "location": "US Only",
+          "source": "remoteok",
+          "source_name": "Remote OK",
+          "source_url": "https://remoteok.com/remote-jobs/remote-director-of-ai-operations-appgate-cybersecurity-inc-1139215",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.332Z",
+      "note": "via Remote OK free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Red Hat",
+      "careers_url": "https://remoteok.com",
+      "ats_hint": "remoteok",
+      "status": "done",
+      "method": "aggregator",
+      "source": "remoteok",
+      "source_name": "Remote OK",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Strategic Accounts Manager 3",
+          "url": "https://remoteok.com/remote-jobs/remote-strategic-accounts-manager-3-red-hat-1139102",
+          "location": "US Only",
+          "source": "remoteok",
+          "source_name": "Remote OK",
+          "source_url": "https://remoteok.com/remote-jobs/remote-strategic-accounts-manager-3-red-hat-1139102",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.332Z",
+      "note": "via Remote OK free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "Unisys",
+      "careers_url": "https://remoteok.com",
+      "ats_hint": "remoteok",
+      "status": "done",
+      "method": "aggregator",
+      "source": "remoteok",
+      "source_name": "Remote OK",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior Teamcenter Application Support Engineer",
+          "url": "https://remoteok.com/remote-jobs/remote-senior-teamcenter-application-support-engineer-unisys-1139098",
+          "location": "US Only",
+          "source": "remoteok",
+          "source_name": "Remote OK",
+          "source_url": "https://remoteok.com/remote-jobs/remote-senior-teamcenter-application-support-engineer-unisys-1139098",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.332Z",
+      "note": "via Remote OK free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "NVIDIA",
+      "careers_url": "https://remoteok.com",
+      "ats_hint": "remoteok",
+      "status": "done",
+      "method": "aggregator",
+      "source": "remoteok",
+      "source_name": "Remote OK",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Staff Software Engineer, Full Stack",
+          "url": "https://remoteok.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093",
+          "location": "US Only",
+          "source": "remoteok",
+          "source_name": "Remote OK",
+          "source_url": "https://remoteok.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.332Z",
+      "note": "via Remote OK free API — verify-first, credit/link-back required"
+    },
+    {
+      "company": "VetsEZ",
+      "careers_url": "https://remoteok.com",
+      "ats_hint": "remoteok",
+      "status": "done",
+      "method": "aggregator",
+      "source": "remoteok",
+      "source_name": "Remote OK",
+      "verify_first": true,
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "HealthShare Engineer (Remote Opportunity)",
+          "url": "https://remoteok.com/remote-jobs/remote-healthshare-engineer-remote-opportunity-vetsez-1139034",
+          "location": "US Only",
+          "source": "remoteok",
+          "source_name": "Remote OK",
+          "source_url": "https://remoteok.com/remote-jobs/remote-healthshare-engineer-remote-opportunity-vetsez-1139034",
+          "verify_first": true
+        }
+      ],
+      "fetched_at": "2026-12-20T12:42:33.332Z",
+      "note": "via Remote OK free API — verify-first, credit/link-back required"
+    }
+  ]
+}
