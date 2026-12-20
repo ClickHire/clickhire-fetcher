@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1077,
-    "needs_review": 114,
+    "done": 1099,
+    "needs_review": 117,
     "failed": 3
   },
-  "last_run_id": "50523955857",
-  "run_count": 44,
+  "last_run_id": "50560635645",
+  "run_count": 45,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -8364,8 +8364,183 @@
       "fetched_at": "2026-12-19T18:35:11.985Z",
       "jobs_found": 10,
       "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "ICE (Intercontinental Exchange)": {
+      "status": "done",
+      "run_id": "50560635645",
+      "fetched_at": "2026-12-20T00:41:48.865Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "ICF International (Digital & Tech)": {
+      "status": "done",
+      "run_id": "50560635645",
+      "fetched_at": "2026-12-20T00:41:59.465Z",
+      "jobs_found": 19,
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "ICONMA": {
+      "status": "done",
+      "run_id": "50560635645",
+      "fetched_at": "2026-12-20T00:42:14.424Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "ICU Medical": {
+      "status": "done",
+      "run_id": "50560635645",
+      "fetched_at": "2026-12-20T00:42:22.373Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "IDEXCEL Inc.": {
+      "status": "done",
+      "run_id": "50560635645",
+      "fetched_at": "2026-12-20T00:42:29.557Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "IGT Solutions": {
+      "status": "done",
+      "run_id": "50560635645",
+      "fetched_at": "2026-12-20T00:42:43.851Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "IKEA": {
+      "status": "done",
+      "run_id": "50560635645",
+      "fetched_at": "2026-12-20T00:42:54.925Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Illumio": {
+      "status": "done",
+      "run_id": "50560635645",
+      "fetched_at": "2026-12-20T00:43:20.182Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Impact Makers, Inc.": {
+      "status": "done",
+      "run_id": "50560635645",
+      "fetched_at": "2026-12-20T00:43:27.645Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Infogain Corporation": {
+      "status": "done",
+      "run_id": "50560635645",
+      "fetched_at": "2026-12-20T00:43:35.410Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Informatica": {
+      "status": "needs-review",
+      "run_id": "50560635645",
+      "fetched_at": "2026-12-20T00:43:43.205Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Infosys Limited (US)": {
+      "status": "needs-review",
+      "run_id": "50560635645",
+      "fetched_at": "2026-12-20T00:43:48.850Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Integra LifeSciences": {
+      "status": "done",
+      "run_id": "50560635645",
+      "fetched_at": "2026-12-20T00:43:54.023Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Intelliswift Software": {
+      "status": "needs-review",
+      "run_id": "50560635645",
+      "fetched_at": "2026-12-20T00:44:03.440Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Interactive Brokers": {
+      "status": "done",
+      "run_id": "50560635645",
+      "fetched_at": "2026-12-20T00:44:08.651Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "iRhythm Technologies": {
+      "status": "done",
+      "run_id": "50560635645",
+      "fetched_at": "2026-12-20T00:44:17.120Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Iridium Communications": {
+      "status": "done",
+      "run_id": "50560635645",
+      "fetched_at": "2026-12-20T00:44:25.105Z",
+      "jobs_found": 9,
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Illinois Tool Works (ITW Tech)": {
+      "status": "done",
+      "run_id": "50560635645",
+      "fetched_at": "2026-12-20T00:44:32.673Z",
+      "jobs_found": 23,
+      "note": "23 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "IXL Learning": {
+      "status": "done",
+      "run_id": "50560635645",
+      "fetched_at": "2026-12-20T00:44:40.102Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Jamf": {
+      "status": "done",
+      "run_id": "50560635645",
+      "fetched_at": "2026-12-20T00:44:54.631Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Janel Group": {
+      "status": "done",
+      "run_id": "50560635645",
+      "fetched_at": "2026-12-20T00:45:02.562Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Jane Street": {
+      "status": "done",
+      "run_id": "50560635645",
+      "fetched_at": "2026-12-20T00:45:09.863Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Janus Henderson": {
+      "status": "done",
+      "run_id": "50560635645",
+      "fetched_at": "2026-12-20T00:45:16.746Z",
+      "jobs_found": 8,
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "JB Import Automotive": {
+      "status": "done",
+      "run_id": "50560635645",
+      "fetched_at": "2026-12-20T00:45:24.212Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "J.Crew Group": {
+      "status": "done",
+      "run_id": "50560635645",
+      "fetched_at": "2026-12-20T00:45:33.237Z",
+      "jobs_found": 9,
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-19T18:35:21.052Z",
+  "updated_at": "2026-12-20T00:45:42.917Z",
   "version": 1
 }

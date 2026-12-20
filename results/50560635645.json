@@ -1,0 +1,845 @@
+{
+  "summary": {
+    "run_id": "50560635645",
+    "run_at": "2026-12-20T00:45:42.917Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 22,
+    "needs_review": 3,
+    "failed": 0,
+    "raw_found": 107,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1456
+  },
+  "results": [
+    {
+      "company": "ICE (Intercontinental Exchange)",
+      "careers_url": "https://www.ice.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Analyze with ChatGPT",
+          "url": "https://chat.openai.com/?q=Summarize+the+content+at+https%3A%2F%2Fwww.ice.com%2Fcareers%2Fintern",
+          "location": null
+        },
+        {
+          "title": "Summarize with Claude",
+          "url": "https://claude.ai/new?q=Read+and+summarize+https%3A%2F%2Fwww.ice.com%2Fcareers%2Fintern",
+          "location": null
+        },
+        {
+          "title": "See the brief in Gemini",
+          "url": "https://www.google.com/search?udm=50&aep=11&q=Analyze+and+summarize+the+key+insights+from+https%3A%2F%2Fwww.ice.com%2Fcareers%2Fintern",
+          "location": null
+        },
+        {
+          "title": "Get Insights via Grok",
+          "url": "https://x.com/i/grok?text=Please+summarize+this+article%3A+https%3A%2F%2Fwww.ice.com%2Fcareers%2Fintern",
+          "location": null
+        },
+        {
+          "title": "Explore with Perplexity",
+          "url": "https://www.perplexity.ai/search/new?q=Provide+a+comprehensive+summary+of+https%3A%2F%2Fwww.ice.com%2Fcareers%2Fintern",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T00:41:48.865Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "ICF International (Digital & Tech)",
+      "careers_url": "https://www.icf.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 19,
+      "jobs": [
+        {
+          "title": "Company Logo",
+          "url": "https://careers.icf.com/us/en/",
+          "location": null
+        },
+        {
+          "title": "Home",
+          "url": "https://careers.icf.com/us/en/home",
+          "location": null
+        },
+        {
+          "title": "Military and veterans",
+          "url": "https://careers.icf.com/us/en/military-and-veterans",
+          "location": null
+        },
+        {
+          "title": "Life at ICF",
+          "url": "https://careers.icf.com/us/en/life-at-icf",
+          "location": null
+        },
+        {
+          "title": "Early career & internships",
+          "url": "https://careers.icf.com/us/en/early-career-and-internships",
+          "location": null
+        },
+        {
+          "title": "Career blog",
+          "url": "https://careers.icf.com/us/en/blog",
+          "location": null
+        },
+        {
+          "title": "FAQ",
+          "url": "https://careers.icf.com/us/en/job-seeker-faqs",
+          "location": null
+        },
+        {
+          "title": "Search for jobs",
+          "url": "https://careers.icf.com/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.icf.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Digital modernization",
+          "url": "https://careers.icf.com/us/en/digital-modernization-jobs",
+          "location": null
+        },
+        {
+          "title": "Resilience & adaptation",
+          "url": "https://careers.icf.com/us/en/resilience-and-adaptation",
+          "location": null
+        },
+        {
+          "title": "Energy",
+          "url": "https://careers.icf.com/us/en/energy",
+          "location": null
+        },
+        {
+          "title": "Federal health",
+          "url": "https://careers.icf.com/us/en/federal-health",
+          "location": null
+        },
+        {
+          "title": "Disaster management",
+          "url": "https://careers.icf.com/us/en/disaster-management",
+          "location": null
+        },
+        {
+          "title": "Infrastructure",
+          "url": "https://careers.icf.com/us/en/infrastructure",
+          "location": null
+        },
+        {
+          "title": "Find remote roles",
+          "url": "https://careers.icf.com/us/en/remote-and-hybrid-jobs-at-icf",
+          "location": null
+        },
+        {
+          "title": "​​​​​​​CONNECT WITH US",
+          "url": "https://careers.icf.com/us/en/jointalentcommunity#jtcForm",
+          "location": null
+        },
+        {
+          "title": "Career Site Cookie Settings",
+          "url": "https://careers.icf.com/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://careers.icf.com/us/en/emailpersonalinfo",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T00:41:59.465Z",
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "ICONMA",
+      "careers_url": "https://www.iconma.com/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Career",
+          "url": "https://www.iconma.com/career",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T00:42:14.424Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "ICU Medical",
+      "careers_url": "https://www.icumed.com/about-us/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Careers: Locations",
+          "url": "https://www.icumed.com/about-us/careers/locations/",
+          "location": null
+        },
+        {
+          "title": "Careers: Meet Some of Us",
+          "url": "https://www.icumed.com/about-us/careers/featured-employees/",
+          "location": null
+        },
+        {
+          "title": "Careers: Investing in Your Future",
+          "url": "https://www.icumed.com/about-us/careers/investing-in-your-future/",
+          "location": null
+        },
+        {
+          "title": "Download",
+          "url": "https://www.icumed.com/media/1qwexl5a/icu-medical-job-applicant-privacy-notice-october-2024.pdf",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T00:42:22.373Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "IDEXCEL Inc.",
+      "careers_url": "https://www.idexcel.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Recruitment Fraud Awareness",
+          "url": "https://www.idexcel.com/careers/recruitment-fraud-awareness",
+          "location": null
+        },
+        {
+          "title": "Medical, Dental & Vision Insurance Coverage",
+          "url": "https://www.idexcel.com/careers/we-care-about-our-employees",
+          "location": null
+        },
+        {
+          "title": "Current Openings - USA",
+          "url": "https://www.idexcel.com/careers/current-opening",
+          "location": null
+        },
+        {
+          "title": "Current Openings - India",
+          "url": "https://www.idexcel.com/careers/job-listings",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T00:42:29.557Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "IGT Solutions",
+      "careers_url": "https://www.igtsolutions.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-20T00:42:43.851Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "IKEA",
+      "careers_url": "https://www.ikea.com/us/en/this-is-ikea/work-with-us/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-20T00:42:54.925Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Illumio",
+      "careers_url": "https://www.illumio.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Open positions",
+          "url": "https://www.illumio.com/company/job-listing",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T00:43:20.182Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Impact Makers, Inc.",
+      "careers_url": "https://www.impactmakers.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Enterprise Data Steward",
+          "url": "https://careers.impactmakers.com/jobs/Careers/209553000000460005/Enterprise-Data-Steward?source=CareerSite",
+          "location": null
+        },
+        {
+          "title": "AI Engineer",
+          "url": "https://careers.impactmakers.com/jobs/Careers/209553000000581001/AI-Engineer?source=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Recruiting test position",
+          "url": "https://careers.impactmakers.com/jobs/Careers/209553000000609108/Recruiting-test-position?source=CareerSite",
+          "location": null
+        },
+        {
+          "title": "AI Data Scientist",
+          "url": "https://careers.impactmakers.com/jobs/Careers/209553000000609086/AI-Data-Scientist?source=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Full Stack Developer",
+          "url": "https://careers.impactmakers.com/jobs/Careers/209553000003213029/Full-Stack-Developer?source=CareerSite",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T00:43:27.645Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Infogain Corporation",
+      "careers_url": "https://www.infogain.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-20T00:43:35.410Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Informatica",
+      "careers_url": "https://www.informatica.com/about-us/careers.html",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-20T00:43:43.205Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Infosys Limited (US)",
+      "careers_url": "https://www.infosys.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-20T00:43:48.850Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Integra LifeSciences",
+      "careers_url": "https://www.integralife.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Career Areas",
+          "url": "https://www.integralife.com/careers/career-areas",
+          "location": null
+        },
+        {
+          "title": "Find A Job",
+          "url": "https://www.integralife.com/careers/job-search",
+          "location": null
+        },
+        {
+          "title": "Why Choose Integra",
+          "url": "https://www.integralife.com/careers/why-choose-integra",
+          "location": null
+        },
+        {
+          "title": "Total Rewards",
+          "url": "https://www.integralife.com/careers/total-rewards",
+          "location": null
+        },
+        {
+          "title": "Employment Scam Warning",
+          "url": "https://www.integralife.com/careers/employment-scam-warning",
+          "location": null
+        },
+        {
+          "title": "A Career Built on Purpose and Growth October 26, 2026",
+          "url": "https://www.integralife.com/news/a-career-built-on-purpose-and-growth",
+          "location": null
+        },
+        {
+          "title": "careers@integralife.com",
+          "url": "mailto:careers@integralife.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T00:43:54.023Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Intelliswift Software",
+      "careers_url": "https://www.intelliswift.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-20T00:44:03.440Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Interactive Brokers",
+      "careers_url": "https://www.interactivebrokers.com/en/general/about/careers-splash.php?menu=B",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "CareersInnovators wanted",
+          "url": "https://www.interactivebrokers.com/en/general/about/careers-splash.php",
+          "location": null
+        },
+        {
+          "title": "Explore Opportunities",
+          "url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL",
+          "location": null
+        },
+        {
+          "title": "Listen Now",
+          "url": "https://ibkrcampus.com/podcasts/ibkr-podcasts/inside-ibkrs-internship-program-keys-to-a-successful-career-part-1/",
+          "location": null
+        },
+        {
+          "title": "Listen Now",
+          "url": "https://ibkrcampus.com/podcasts/ibkr-podcasts/inside-ibkrs-internship-program-keys-to-a-successful-career-part-2/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T00:44:08.651Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "iRhythm Technologies",
+      "careers_url": "https://www.irhythmtech.com/gb/en/who-we-are/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "View Current Job Openings opens in a new tab",
+          "url": "https://irhythmtech.wd5.myworkdayjobs.com/irhythm",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T00:44:17.120Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Iridium Communications",
+      "careers_url": "https://www.iridium.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 9,
+      "jobs": [
+        {
+          "title": "Behind the Network",
+          "url": "https://www.iridium.com/company/careers/behind-network",
+          "location": null
+        },
+        {
+          "title": "Iridium Orbit Program",
+          "url": "https://www.iridium.com/company/careers/iridium-orbit-program",
+          "location": null
+        },
+        {
+          "title": "Internships",
+          "url": "https://www.iridium.com/company/careers/internships",
+          "location": null
+        },
+        {
+          "title": "Explore job openings",
+          "url": "https://careers-iridium.icims.com/",
+          "location": null
+        },
+        {
+          "title": "Jacob Leaskey",
+          "url": "https://www.iridium.com/company/careers/behind-network/behind-network-jacob-leaskey",
+          "location": null
+        },
+        {
+          "title": "Omid Nia",
+          "url": "https://www.iridium.com/company/careers/behind-network/behind-network-omid-nia",
+          "location": null
+        },
+        {
+          "title": "Kalina Leiling",
+          "url": "https://www.iridium.com/company/careers/behind-network/behind-network-kalina-leiling",
+          "location": null
+        },
+        {
+          "title": "Ahsen Abbasi",
+          "url": "https://www.iridium.com/company/careers/behind-network/behind-network-ahsen-abbasi",
+          "location": null
+        },
+        {
+          "title": "See Benefits",
+          "url": "https://careers-iridium.icims.com/jobs/search?hashed=-435596479",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T00:44:25.105Z",
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Illinois Tool Works (ITW Tech)",
+      "careers_url": "https://www.itw.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 23,
+      "jobs": [
+        {
+          "title": "Cookie Settings",
+          "url": "https://careers.itw.com/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "WORKING AT ITW",
+          "url": "https://careers.itw.com/us/en/working-at-itw",
+          "location": null
+        },
+        {
+          "title": "VETERANS",
+          "url": "https://careers.itw.com/us/en/veterans",
+          "location": null
+        },
+        {
+          "title": "Students",
+          "url": "https://careers.itw.com/us/en/students",
+          "location": null
+        },
+        {
+          "title": "BENEFITS & COMPENSATION",
+          "url": "https://careers.itw.com/us/en/benefits",
+          "location": null
+        },
+        {
+          "title": "DIVERSITY",
+          "url": "https://careers.itw.com/us/en/diversity-inclusion",
+          "location": null
+        },
+        {
+          "title": "BLOG",
+          "url": "https://careers.itw.com/us/en/blog",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.itw.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Transcript",
+          "url": "https://assets.phenompeople.com/CareerConnectResources/prod/PMCNUS/documents/W3C_INTRO_SFHI1-1688724067716.pdf",
+          "location": null
+        },
+        {
+          "title": "Join Our Talent Community",
+          "url": "https://careers.itw.com/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "Food Equipment",
+          "url": "https://careers.itw.com/us/en/food-equipment",
+          "location": null
+        },
+        {
+          "title": "Polymers & Fluids",
+          "url": "https://careers.itw.com/us/en/polymers-fluids",
+          "location": null
+        },
+        {
+          "title": "Specialty Products",
+          "url": "https://careers.itw.com/us/en/specialty-products",
+          "location": null
+        },
+        {
+          "title": "Test & Measurement and Electronics",
+          "url": "https://careers.itw.com/us/en/test-measurement-electronics",
+          "location": null
+        },
+        {
+          "title": "Welding",
+          "url": "https://careers.itw.com/us/en/welding",
+          "location": null
+        },
+        {
+          "title": "Corporate",
+          "url": "https://careers.itw.com/us/en/corporate",
+          "location": null
+        },
+        {
+          "title": "Automotive OEM",
+          "url": "https://careers.itw.com/us/en/automotive-oem",
+          "location": null
+        },
+        {
+          "title": "Construction Products",
+          "url": "https://careers.itw.com/us/en/construction",
+          "location": null
+        },
+        {
+          "title": "Financial Controller",
+          "url": "https://careers.itw.com/us/en/job/JR3447/Financial-Controller",
+          "location": null
+        },
+        {
+          "title": "Apply Now Financial Controller",
+          "url": "https://careers.itw.com/us/en/apply?jobSeqNo=ITWITWUSJR3447EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "SERVICETECHNIKER (m/w/d) im Außendienst vom Homeoffice - Raum Mannheim und Umgebung",
+          "url": "https://careers.itw.com/us/en/job/JR4433/SERVICETECHNIKER-m-w-d-im-Au%C3%9Fendienst-vom-Homeoffice-Raum-Mannheim-und-Umgebung",
+          "location": null
+        },
+        {
+          "title": "Apply Now SERVICETECHNIKER (m/w/d) im Außendienst vom Homeoffice - Raum Mannheim und Umgebung",
+          "url": "https://careers.itw.com/us/en/apply?jobSeqNo=ITWITWUSJR4433EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://careers.itw.com/us/en/emailpersonalinfo",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T00:44:32.673Z",
+      "note": "23 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "IXL Learning",
+      "careers_url": "https://www.ixl.com/company/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Share your resume!",
+          "url": "https://www.ixl.com/company/careers/ixl-network",
+          "location": null
+        },
+        {
+          "title": "Email",
+          "url": "mailto:careers@ixl.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T00:44:40.102Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Jamf",
+      "careers_url": "https://www.jamf.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Our Teams",
+          "url": "https://www.jamf.com/about/careers/teams/",
+          "location": null
+        },
+        {
+          "title": "Inclusion and Diversity",
+          "url": "https://www.jamf.com/about/careers/inclusion-and-diversity/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T00:44:54.631Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Janel Group",
+      "careers_url": "https://www.janelgroup.com/employment-opportunities",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Overview",
+          "url": "https://www.janelgroup.com/careers-overview",
+          "location": null
+        },
+        {
+          "title": "Current Openings",
+          "url": "https://recruitingbypaycor.com/career/CareerHome.action?clientId=8a7883c68584007b0185a7eaf94e146f",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T00:45:02.562Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Jane Street",
+      "careers_url": "https://www.janestreet.com/join-jane-street/open-roles/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "jobs@janestreet.com",
+          "url": "mailto:jobs@janestreet.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T00:45:09.863Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Janus Henderson",
+      "careers_url": "https://www.janushenderson.com/corporate/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "Foundation",
+          "url": "https://www.janushenderson.com/corporate/careers/foundation/",
+          "location": null
+        },
+        {
+          "title": "Purpose",
+          "url": "https://www.janushenderson.com/corporate/careers/purpose-that-matters",
+          "location": null
+        },
+        {
+          "title": "Belonging",
+          "url": "https://www.janushenderson.com/corporate/careers/culture-of-belonging",
+          "location": null
+        },
+        {
+          "title": "Performance",
+          "url": "https://www.janushenderson.com/corporate/careers/performance-thats-rewarded",
+          "location": null
+        },
+        {
+          "title": "Growth",
+          "url": "https://www.janushenderson.com/corporate/careers/growth-thats-real",
+          "location": null
+        },
+        {
+          "title": "Flexibility",
+          "url": "https://www.janushenderson.com/corporate/careers/flexibility-with-trust/",
+          "location": null
+        },
+        {
+          "title": "View open roles",
+          "url": "https://jobs.janushenderson.com/",
+          "location": null
+        },
+        {
+          "title": "View early careers",
+          "url": "https://www.janushenderson.com/corporate/careers/early-careers/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T00:45:16.746Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "JB Import Automotive",
+      "careers_url": "https://www.jbimportauto.com/employment",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-20T00:45:24.212Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "J.Crew Group",
+      "careers_url": "https://www.jcrew.com/company/careers-about-jcrew",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 9,
+      "jobs": [
+        {
+          "title": "J.Crew",
+          "url": "https://jcrew.wd1.myworkdayjobs.com/JCrewCareers?CF_-_Job_Category__LRV__Extended=6aae2974c436100564bb105a3a5d0000&CF_-_Associate_Type__LRV__Extended=6aae2974c43610055f8bb512150c0001&CF_-_Custom_Org_Extended=6aae2974c4361005652c70c1c5af0000",
+          "location": null
+        },
+        {
+          "title": "J.Crew Factory",
+          "url": "https://jcrew.wd1.myworkdayjobs.com/JCrewCareers?CF_-_Job_Category__LRV__Extended=6aae2974c436100564bb105a3a5d0000&CF_-_Associate_Type__LRV__Extended=6aae2974c43610055f8bb512150c0001&CF_-_Custom_Org_Extended=6aae2974c4361005652c73c3553e0000",
+          "location": null
+        },
+        {
+          "title": "Madewell",
+          "url": "https://jcrew.wd1.myworkdayjobs.com/en-US/MadewellCareers?CF_-_Associate_Type__LRV__Extended=6aae2974c43610055f8bb512150c0001&CF_-_Job_Category__LRV__Extended=6aae2974c436100564bb105a3a5d0000",
+          "location": null
+        },
+        {
+          "title": "Work here",
+          "url": "https://jcrew.wd1.myworkdayjobs.com/JCrewCareers?locations=6aae2974c436100563c17934b9db0000",
+          "location": null
+        },
+        {
+          "title": "Work here",
+          "url": "https://jcrew.wd1.myworkdayjobs.com/JCrewCareers?CF_-_Job_Category__LRV__Extended=6aae2974c436100564bb105a3a5d0000&CF_-_Custom_Org_Extended=6aae2974c4361005652c73c3553e0000&CF_-_Custom_Org_Extended=6aae2974c4361005652c70c1c5af0000",
+          "location": null
+        },
+        {
+          "title": "Work here",
+          "url": "https://jcrew.wd1.myworkdayjobs.com/JCrewCareers?locations=73df8f52d1331000f2c39b2c453c0000&locations=73df8f52d1331000f2db0546f4c90000",
+          "location": null
+        },
+        {
+          "title": "Work here",
+          "url": "https://jcrew.wd1.myworkdayjobs.com/JCrewCareers?CF_-_Job_Category__LRV__Extended=6aae2974c436100564bb0fbfe4190000",
+          "location": null
+        },
+        {
+          "title": "Find your dream job",
+          "url": "https://jcrew.wd1.myworkdayjobs.com/JCrewCareers",
+          "location": null
+        },
+        {
+          "title": "SIGN UP FOR JOB ALERTS",
+          "url": "https://jcrew.wd1.myworkdayjobs.com/en-US/JCrewCareers/introduceYourself",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-20T00:45:33.237Z",
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}
