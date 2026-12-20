@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1145,
-    "needs_review": 121,
+    "done": 1161,
+    "needs_review": 130,
     "failed": 3
   },
-  "last_run_id": "50626529545",
-  "run_count": 47,
+  "last_run_id": "50664737987",
+  "run_count": 48,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -8889,8 +8889,183 @@
       "fetched_at": "2026-12-20T12:46:43.911Z",
       "jobs_found": 0,
       "note": "bot-guard: HTTP 403"
+    },
+    "Mattress Firm": {
+      "status": "needs-review",
+      "run_id": "50664737987",
+      "fetched_at": "2026-12-20T18:43:00.877Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "MaxLinear": {
+      "status": "done",
+      "run_id": "50664737987",
+      "fetched_at": "2026-12-20T18:43:06.129Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Maxonic Inc.": {
+      "status": "done",
+      "run_id": "50664737987",
+      "fetched_at": "2026-12-20T18:43:13.728Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "McDermott International": {
+      "status": "done",
+      "run_id": "50664737987",
+      "fetched_at": "2026-12-20T18:43:27.143Z",
+      "jobs_found": 24,
+      "note": "24 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "McLane Company": {
+      "status": "done",
+      "run_id": "50664737987",
+      "fetched_at": "2026-12-20T18:43:42.183Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Meadows Farms Nurseries": {
+      "status": "done",
+      "run_id": "50664737987",
+      "fetched_at": "2026-12-20T18:43:50.534Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Medidata (Dassault Systèmes)": {
+      "status": "done",
+      "run_id": "50664737987",
+      "fetched_at": "2026-12-20T18:43:57.264Z",
+      "jobs_found": 9,
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Medline": {
+      "status": "needs-review",
+      "run_id": "50664737987",
+      "fetched_at": "2026-12-20T18:44:11.528Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Medtronic (Digital & Technology)": {
+      "status": "done",
+      "run_id": "50664737987",
+      "fetched_at": "2026-12-20T18:44:16.687Z",
+      "jobs_found": 15,
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Mercor": {
+      "status": "done",
+      "run_id": "50664737987",
+      "fetched_at": "2026-12-20T18:44:24.063Z",
+      "jobs_found": 94,
+      "note": "94 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Merlin Solutions LLC": {
+      "status": "needs-review",
+      "run_id": "50664737987",
+      "fetched_at": "2026-12-20T18:44:31.556Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Meta Platforms (Facebook)": {
+      "status": "done",
+      "run_id": "50664737987",
+      "fetched_at": "2026-12-20T18:44:36.741Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "MetLife (Global Technology)": {
+      "status": "done",
+      "run_id": "50664737987",
+      "fetched_at": "2026-12-20T18:45:02.811Z",
+      "jobs_found": 49,
+      "note": "49 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "MetroNet": {
+      "status": "needs-review",
+      "run_id": "50664737987",
+      "fetched_at": "2026-12-20T18:45:11.819Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Micro Center": {
+      "status": "needs-review",
+      "run_id": "50664737987",
+      "fetched_at": "2026-12-20T18:45:17.023Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "MicroStrategy (Strategy)": {
+      "status": "needs-review",
+      "run_id": "50664737987",
+      "fetched_at": "2026-12-20T18:45:22.146Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Midjourney": {
+      "status": "needs-review",
+      "run_id": "50664737987",
+      "fetched_at": "2026-12-20T18:45:27.286Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Millennial Consulting Inc.": {
+      "status": "needs-review",
+      "run_id": "50664737987",
+      "fetched_at": "2026-12-20T18:45:32.437Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Mindlance Inc.": {
+      "status": "done",
+      "run_id": "50664737987",
+      "fetched_at": "2026-12-20T18:45:37.605Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Mitchell Martin Inc.": {
+      "status": "done",
+      "run_id": "50664737987",
+      "fetched_at": "2026-12-20T18:45:46.015Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "RingCentral / Mitel (US)": {
+      "status": "needs-review",
+      "run_id": "50664737987",
+      "fetched_at": "2026-12-20T18:45:52.755Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "ModalAI": {
+      "status": "done",
+      "run_id": "50664737987",
+      "fetched_at": "2026-12-20T18:45:57.960Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Mode Transportation (MODE Global)": {
+      "status": "done",
+      "run_id": "50664737987",
+      "fetched_at": "2026-12-20T18:46:05.379Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Moderna (Digital & AI)": {
+      "status": "done",
+      "run_id": "50664737987",
+      "fetched_at": "2026-12-20T18:46:12.581Z",
+      "jobs_found": 21,
+      "note": "21 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Modern Woodmen of America": {
+      "status": "done",
+      "run_id": "50664737987",
+      "fetched_at": "2026-12-20T18:46:19.344Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
     }
   },
-  "updated_at": "2026-12-20T12:46:49.047Z",
+  "updated_at": "2026-12-20T18:46:27.321Z",
   "version": 1
 }
