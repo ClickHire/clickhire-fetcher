@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1099,
-    "needs_review": 117,
+    "done": 1123,
+    "needs_review": 118,
     "failed": 3
   },
-  "last_run_id": "50560635645",
-  "run_count": 45,
+  "last_run_id": "50592698180",
+  "run_count": 46,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -8539,8 +8539,183 @@
       "fetched_at": "2026-12-20T00:45:33.237Z",
       "jobs_found": 9,
       "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "UPS (UPS Technology)": {
+      "status": "done",
+      "run_id": "50592698180",
+      "fetched_at": "2026-12-20T06:45:20.929Z",
+      "jobs_found": 26,
+      "note": "26 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Abbott Laboratories (IT)": {
+      "status": "done",
+      "run_id": "50592698180",
+      "fetched_at": "2026-12-20T06:45:31.963Z",
+      "jobs_found": 16,
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "LKQ Corporation": {
+      "status": "done",
+      "run_id": "50592698180",
+      "fetched_at": "2026-12-20T06:45:39.314Z",
+      "jobs_found": 100,
+      "note": "100 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Sutherland Global Services": {
+      "status": "done",
+      "run_id": "50592698180",
+      "fetched_at": "2026-12-20T06:45:46.245Z",
+      "jobs_found": 16,
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "University of Pittsburgh": {
+      "status": "done",
+      "run_id": "50592698180",
+      "fetched_at": "2026-12-20T06:46:00.722Z",
+      "jobs_found": 14,
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Judge Group": {
+      "status": "done",
+      "run_id": "50592698180",
+      "fetched_at": "2026-12-20T06:46:08.894Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Kaiser Permanente (Technology)": {
+      "status": "done",
+      "run_id": "50592698180",
+      "fetched_at": "2026-12-20T06:46:34.054Z",
+      "jobs_found": 34,
+      "note": "34 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Kforce Inc.": {
+      "status": "done",
+      "run_id": "50592698180",
+      "fetched_at": "2026-12-20T06:46:51.406Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Khan Academy": {
+      "status": "done",
+      "run_id": "50592698180",
+      "fetched_at": "2026-12-20T06:46:58.679Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Hovnanian Enterprises": {
+      "status": "done",
+      "run_id": "50592698180",
+      "fetched_at": "2026-12-20T06:47:05.450Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Kinaxis": {
+      "status": "done",
+      "run_id": "50592698180",
+      "fetched_at": "2026-12-20T06:47:13.490Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Kioxia": {
+      "status": "done",
+      "run_id": "50592698180",
+      "fetched_at": "2026-12-20T06:47:20.425Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "KKR": {
+      "status": "done",
+      "run_id": "50592698180",
+      "fetched_at": "2026-12-20T06:47:27.973Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "KLA Corporation": {
+      "status": "done",
+      "run_id": "50592698180",
+      "fetched_at": "2026-12-20T06:47:35.225Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Klarna": {
+      "status": "done",
+      "run_id": "50592698180",
+      "fetched_at": "2026-12-20T06:47:42.318Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Klaviyo": {
+      "status": "done",
+      "run_id": "50592698180",
+      "fetched_at": "2026-12-20T06:48:08.303Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "K&L Wine Merchants": {
+      "status": "needs-review",
+      "run_id": "50592698180",
+      "fetched_at": "2026-12-20T06:48:15.768Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "KnowBe4": {
+      "status": "done",
+      "run_id": "50592698180",
+      "fetched_at": "2026-12-20T06:48:21.080Z",
+      "jobs_found": 20,
+      "note": "20 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Koniag Government Services": {
+      "status": "done",
+      "run_id": "50592698180",
+      "fetched_at": "2026-12-20T06:48:35.906Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "KORE1": {
+      "status": "done",
+      "run_id": "50592698180",
+      "fetched_at": "2026-12-20T06:48:46.721Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "KPIT Technologies (US)": {
+      "status": "done",
+      "run_id": "50592698180",
+      "fetched_at": "2026-12-20T06:49:01.012Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Keystone Pacific Property Management": {
+      "status": "done",
+      "run_id": "50592698180",
+      "fetched_at": "2026-12-20T06:49:10.147Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Kraken": {
+      "status": "done",
+      "run_id": "50592698180",
+      "fetched_at": "2026-12-20T06:49:17.136Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Food 4 Less": {
+      "status": "done",
+      "run_id": "50592698180",
+      "fetched_at": "2026-12-20T06:49:24.175Z",
+      "jobs_found": 38,
+      "note": "38 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Lazard": {
+      "status": "done",
+      "run_id": "50592698180",
+      "fetched_at": "2026-12-20T06:49:32.346Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-20T00:45:42.917Z",
+  "updated_at": "2026-12-20T06:49:40.243Z",
   "version": 1
 }
