@@ -1,0 +1,1566 @@
+{
+  "summary": {
+    "run_id": "50705566315",
+    "run_at": "2026-12-21T01:14:00.825Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 19,
+    "needs_review": 6,
+    "failed": 0,
+    "raw_found": 252,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1356
+  },
+  "results": [
+    {
+      "company": "Moloco",
+      "careers_url": "https://www.moloco.com/company/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 47,
+      "jobs": [
+        {
+          "title": "apply now: Data Scientist II, Product - Moloco Commerce Media",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/7985823003",
+          "location": null
+        },
+        {
+          "title": "apply now: Senior Applied Scientist, Product",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/8080231003",
+          "location": null
+        },
+        {
+          "title": "apply now: Expression of Interest: Machine Learning Engineer",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/7655058003",
+          "location": null
+        },
+        {
+          "title": "apply now: Machine Learning Engineer (머신러닝 엔지니어)",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/5820201003",
+          "location": null
+        },
+        {
+          "title": "apply now: Machine Learning Engineer Intern (2027 Summer U.S.)",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/8220103003",
+          "location": null
+        },
+        {
+          "title": "apply now: Machine Learning Engineer Intern (3-month Internship)",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/8235022003",
+          "location": null
+        },
+        {
+          "title": "apply now: Machine Learning Engineer-Technical Research Personnel (머신러닝 엔지니어-전문연구요원)",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/6245366003",
+          "location": null
+        },
+        {
+          "title": "apply now: Senior Software Engineer - Applied Data",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/7519526003",
+          "location": null
+        },
+        {
+          "title": "apply now: Senior Software Engineer - Experiment Platform",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/7717799003",
+          "location": null
+        },
+        {
+          "title": "apply now: Senior Software Engineer, Ads Quality",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/7790487003",
+          "location": null
+        },
+        {
+          "title": "apply now: Senior Software Engineer, Common Infrastructure",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/7982204003",
+          "location": null
+        },
+        {
+          "title": "apply now: Senior/Staff Applied Scientist (시니어/스태프 응용 과학자)",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/7452525003",
+          "location": null
+        },
+        {
+          "title": "apply now: Software Engineer - Ads Experience (소프트웨어 엔지니어)",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/7720325003",
+          "location": null
+        },
+        {
+          "title": "apply now: Software Engineer Intern (2027 Summer U.S.)",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/8220100003",
+          "location": null
+        },
+        {
+          "title": "apply now: Software Engineer Intern (3 months)",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/8007407003",
+          "location": null
+        },
+        {
+          "title": "apply now: Staff Software Engineer - AI Applications",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/7982507003",
+          "location": null
+        },
+        {
+          "title": "apply now: Staff Software Engineer (소프트웨어 엔지니어)",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/8002090003",
+          "location": null
+        },
+        {
+          "title": "apply now: 채용관심등록 Expression of Interest: Software Engineer - Korea",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/7711666003",
+          "location": null
+        },
+        {
+          "title": "apply now: Director, Global Equity Operations",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/8201593003",
+          "location": null
+        },
+        {
+          "title": "apply now: Senior Financial Analyst",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/8196071003",
+          "location": null
+        },
+        {
+          "title": "apply now: Senior Manager, Strategic Finance",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/8206160003",
+          "location": null
+        },
+        {
+          "title": "apply now: GTM Program Manager",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/7820007003",
+          "location": null
+        },
+        {
+          "title": "apply now: GTM Strategy Manager, Moloco Ads",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/8016196003",
+          "location": null
+        },
+        {
+          "title": "apply now: Regional Product Lead, EMEA",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/8201862003",
+          "location": null
+        },
+        {
+          "title": "apply now: Senior Marketing Insights Analyst",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/8016125003",
+          "location": null
+        },
+        {
+          "title": "apply now: Staff Security Engineer - Identity",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/8232139003",
+          "location": null
+        },
+        {
+          "title": "apply now: Staff Security Engineer - Incident Response",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/8232176003",
+          "location": null
+        },
+        {
+          "title": "apply now: Director, Thought Leadership & Content",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/8208306003",
+          "location": null
+        },
+        {
+          "title": "apply now: Growth Marketing Manager",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/8231718003",
+          "location": null
+        },
+        {
+          "title": "apply now: Manager, Social Media",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/8208293003",
+          "location": null
+        },
+        {
+          "title": "apply now: VP, Product Marketing",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/7981801003",
+          "location": null
+        },
+        {
+          "title": "apply now: Head of People Technology",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/8015066003",
+          "location": null
+        },
+        {
+          "title": "apply now: Director of Product Management, Ads Quality and Performance - Moloco Commerce Media",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/7824490003",
+          "location": null
+        },
+        {
+          "title": "apply now: Director of Product Management, Advertiser Experience",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/8180326003",
+          "location": null
+        },
+        {
+          "title": "apply now: Director of Product Management, Consumer",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/7489635003",
+          "location": null
+        },
+        {
+          "title": "apply now: Group Product Manager, GenAI Creatives",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/7805176003",
+          "location": null
+        },
+        {
+          "title": "apply now: Group Product Manager, Retargeting",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/8038077003",
+          "location": null
+        },
+        {
+          "title": "apply now: Group Product Manager, Supply",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/8234959003",
+          "location": null
+        },
+        {
+          "title": "apply now: Senior Product Designer, Mobile Ad Experiences",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/8234693003",
+          "location": null
+        },
+        {
+          "title": "apply now: Senior Technical Program Manager - CTV",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/7985098003",
+          "location": null
+        },
+        {
+          "title": "apply now: Staff Technical Program Manager - Creatives",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/7983508003",
+          "location": null
+        },
+        {
+          "title": "apply now: Staff Technical Program Manager - E-Commerce and CTV",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/7650912003",
+          "location": null
+        },
+        {
+          "title": "apply now: Expression of Interest: Senior Growth Manager (Ad Sales)",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/5687340003",
+          "location": null
+        },
+        {
+          "title": "apply now: Growth Director",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/7728195003",
+          "location": null
+        },
+        {
+          "title": "apply now: Growth Manager",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/6021399003",
+          "location": null
+        },
+        {
+          "title": "apply now: Senior Growth Director - Moloco Ads",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/7609316003",
+          "location": null
+        },
+        {
+          "title": "apply now: Senior New Business Manager",
+          "url": "https://job-boards.greenhouse.io/moloco/jobs/8042407003",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T01:10:27.337Z",
+      "note": "47 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Monash University",
+      "careers_url": "https://www.monash.edu/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 19,
+      "jobs": [
+        {
+          "title": "Why work at Monash",
+          "url": "https://www.monash.edu/jobs/why-work-at-monash",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.monash.edu/jobs/why-work-at-monash/benefits",
+          "location": null
+        },
+        {
+          "title": "Healthy Workplace",
+          "url": "https://www.monash.edu/jobs/why-work-at-monash/healthy-workplace",
+          "location": null
+        },
+        {
+          "title": "Campus life",
+          "url": "https://www.monash.edu/jobs/why-work-at-monash/campus-life",
+          "location": null
+        },
+        {
+          "title": "Job search at Monash",
+          "url": "https://www.monash.edu/jobs/jobs-at-monash",
+          "location": null
+        },
+        {
+          "title": "How to apply",
+          "url": "https://www.monash.edu/jobs/how-to-apply",
+          "location": null
+        },
+        {
+          "title": "International applicants",
+          "url": "https://www.monash.edu/jobs/how-to-apply/information-for-international-applicants",
+          "location": null
+        },
+        {
+          "title": "Career reflection",
+          "url": "https://www.monash.edu/jobs/how-to-apply/career-reflection",
+          "location": null
+        },
+        {
+          "title": "Searching for a job",
+          "url": "https://www.monash.edu/jobs/how-to-apply/search-for-a-job",
+          "location": null
+        },
+        {
+          "title": "Applying for a job",
+          "url": "https://www.monash.edu/jobs/how-to-apply/applying-for-the-job",
+          "location": null
+        },
+        {
+          "title": "What to expect",
+          "url": "https://www.monash.edu/jobs/how-to-apply/what-to-expect",
+          "location": null
+        },
+        {
+          "title": "Preparing for an interview",
+          "url": "https://www.monash.edu/jobs/how-to-apply/interview-preparation",
+          "location": null
+        },
+        {
+          "title": "FAQs",
+          "url": "https://www.monash.edu/jobs/how-to-apply/faqs",
+          "location": null
+        },
+        {
+          "title": "Trans and Gender Diverse Applicants",
+          "url": "https://www.monash.edu/jobs/how-to-apply/tgd-applicants",
+          "location": null
+        },
+        {
+          "title": "Inclusive workplace",
+          "url": "https://www.monash.edu/jobs/inclusive-workplace",
+          "location": null
+        },
+        {
+          "title": "Policies & Procedures",
+          "url": "https://www.monash.edu/jobs/policies-And-procedures",
+          "location": null
+        },
+        {
+          "title": "Contact Us",
+          "url": "https://www.monash.edu/jobs/contact-us",
+          "location": null
+        },
+        {
+          "title": "Monash Wellbeing",
+          "url": "https://www.monash.edu/jobs/home/wellbeing-at-monash",
+          "location": null
+        },
+        {
+          "title": "Website feedback",
+          "url": "https://www.monash.edu/jobs/support-form",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T01:10:52.390Z",
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Mondelez International (MDS / IT)",
+      "careers_url": "https://www.mondelezinternational.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 14,
+      "jobs": [
+        {
+          "title": "https://www.mondelezinternational.com/careers/fraud warning/",
+          "url": "https://www.mondelezinternational.com/careers/fraud-warning/",
+          "location": null
+        },
+        {
+          "title": "know more about Our Positions",
+          "url": "https://www.mondelezinternational.com/snacking-made-right/our-positions/",
+          "location": null
+        },
+        {
+          "title": "Explore Early Career Opportunities",
+          "url": "https://www.mondelezinternational.com/careers/early-careers/",
+          "location": null
+        },
+        {
+          "title": "Explore Early Career Opportunities in Australia and New Zealand",
+          "url": "https://www.mondelezinternational.com/careers/early-careers/australia-and-new-zealand/",
+          "location": null
+        },
+        {
+          "title": "Explore Early Career Opportunities in Central Europe",
+          "url": "https://www.mondelezinternational.com/careers/early-careers/central-europe/",
+          "location": null
+        },
+        {
+          "title": "Explore Early Career Opportunities in the United Kingdom",
+          "url": "https://www.mondelezinternational.com/careers/early-careers/united-kingdom/",
+          "location": null
+        },
+        {
+          "title": "Explore Early Career Opportunities in the United States",
+          "url": "https://www.mondelezinternational.com/careers/early-careers/united-states/",
+          "location": null
+        },
+        {
+          "title": "Explore Our Career Areas",
+          "url": "https://www.mondelezinternational.com/careers/career-areas/",
+          "location": null
+        },
+        {
+          "title": "Careers and People Stories",
+          "url": "https://www.mondelezinternational.com/careers/stories/",
+          "location": null
+        },
+        {
+          "title": "Explore Our World at Mondelēz International",
+          "url": "https://www.mondelezinternational.com/careers/our-world/",
+          "location": null
+        },
+        {
+          "title": "Full-time Nabisco Merchandiser/Order Writer",
+          "url": "https://hourlyjobs-us.mondelezinternational.com/job-reference/job/R-184991",
+          "location": null
+        },
+        {
+          "title": "Full-time Nabisco Merchandiser/Order Writer",
+          "url": "https://hourlyjobs-us.mondelezinternational.com/job-reference/job/R-184896",
+          "location": null
+        },
+        {
+          "title": "Driver CDL/Warehouse Associate",
+          "url": "https://hourlyjobs-us.mondelezinternational.com/job-reference/job/R-184877",
+          "location": null
+        },
+        {
+          "title": "Driver CDL",
+          "url": "https://hourlyjobs-us.mondelezinternational.com/job-reference/job/R-184862",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T01:10:59.594Z",
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "MongoDB",
+      "careers_url": "https://www.mongodb.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "See Open Jobs",
+          "url": "https://www.mongodb.com/company/careers/see-jobs",
+          "location": null
+        },
+        {
+          "title": "See how our teams make all the difference",
+          "url": "https://www.mongodb.com/careers/departments",
+          "location": null
+        },
+        {
+          "title": "Start your career here",
+          "url": "https://www.mongodb.com/careers/departments/campus",
+          "location": null
+        },
+        {
+          "title": "Why inclusion matters",
+          "url": "https://www.mongodb.com/company/careers/inclusion",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T01:11:10.333Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Monolithic Power Systems (MPS)",
+      "careers_url": "https://www.monolithicpower.com/en/about-mps/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "See Current Openings",
+          "url": "https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers",
+          "location": null
+        },
+        {
+          "title": "Explore Careers",
+          "url": "https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers?jobFamily=c03938445bf410018615d4ae21430000&jobFamily=c03938445bf410018615c8a727250000&jobFamily=c03938445bf410018615ce1100ec0000&jobFamily=c03938445bf410018615c6da534b0000&jobFamily=c03938445bf410018615c640bf370000&jobFamily=b533fcfbdc8c100162b91b7f7d5a0000&jobFamily=c03938445bf410018615d8e3841f0000",
+          "location": null
+        },
+        {
+          "title": "Explore Careers",
+          "url": "https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers?jobFamily=c03938445bf410018615d0788f870000&jobFamily=c03938445bf410018615c3d98fdf0001&jobFamily=c03938445bf410018615c47335d30001&jobFamily=c03938445bf410018615d2e120dc0000&jobFamily=c03938445bf410018615cf45678b0001&jobFamily=c03938445bf410018615d1acc4120000&jobFamily=c03938445bf410018615c6da534b0000",
+          "location": null
+        },
+        {
+          "title": "Explore Early Careers",
+          "url": "https://www.monolithicpower.com/en/about-mps/careers/early-careers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T01:11:18.197Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Monster Energy",
+      "careers_url": "https://www.monsterenergy.com/en-us/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T01:11:25.037Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Morgan Stanley (Technology)",
+      "careers_url": "https://www.morganstanley.com/people/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T01:11:30.169Z",
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.morganstanley.com/people/)"
+    },
+    {
+      "company": "Morningstar, Inc.",
+      "careers_url": "https://www.morningstar.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T01:11:31.325Z",
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    {
+      "company": "Motorola Solutions",
+      "careers_url": "https://www.motorolasolutions.com/en_us/about/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T01:11:36.690Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Moxa",
+      "careers_url": "https://www.moxa.com/en/about-us/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Explore Careers",
+          "url": "https://tas-moxa.taleo.net/careersection/mx_ext/jobsearch.ftl?lang=en",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T01:11:44.939Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "MResult Corporation",
+      "careers_url": "https://www.mresult.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T01:11:52.864Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "MSC Industrial Supply",
+      "careers_url": "https://www.mscdirect.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Early Careers",
+          "url": "https://jobs.mscdirect.com/content/Early-Careers/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "View All Jobs",
+          "url": "https://mscdirect-jobs.dzconnex.com/#/jobs",
+          "location": null
+        },
+        {
+          "title": "Privacy Policy",
+          "url": "https://cdn.mscdirect.com/global/media/pdf/corporate/careers/msc-privacy-policy.pdf",
+          "location": null
+        },
+        {
+          "title": "EVerify",
+          "url": "https://www.mscdirect.com/global/media/pdf/corporate/careers/eVerify.pdf",
+          "location": null
+        },
+        {
+          "title": "Pay Transparency",
+          "url": "https://cdn.mscdirect.com/global/media/pdf/corporate/careers/msc-pay-transparency.pdf",
+          "location": null
+        },
+        {
+          "title": "Visit our Facebook page",
+          "url": "https://www.facebook.com/MSCIndustrialSupplyCareers/",
+          "location": null
+        },
+        {
+          "title": "Follow us on Instagram",
+          "url": "https://www.instagram.com/msccareers/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T01:12:05.369Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Msys Technologies",
+      "careers_url": "https://www.msystechnologies.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T01:12:16.359Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "MVP Consulting Plus, Inc.",
+      "careers_url": "https://www.mvpconsultingplus.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T01:12:23.352Z",
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.mvpconsultingplus.com/careers/)"
+    },
+    {
+      "company": "Rocket Companies (Rocket Tech)",
+      "careers_url": "https://www.myrocketcareer.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T01:12:24.610Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Nagarro Inc.",
+      "careers_url": "https://www.nagarro.com/en/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 36,
+      "jobs": [
+        {
+          "title": "China",
+          "url": "https://www.nagarro.com/en/careers/china?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "India",
+          "url": "https://www.nagarro.com/en/careers/india?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Japan",
+          "url": "https://www.nagarro.com/en/careers/japan?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Philippines",
+          "url": "https://www.nagarro.com/en/careers/philippines?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Singapore",
+          "url": "https://www.nagarro.com/en/careers/singapore?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "South Africa",
+          "url": "https://www.nagarro.com/en/careers/south-africa?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Sri Lanka",
+          "url": "https://www.nagarro.com/en/careers/sri-lanka?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Thailand",
+          "url": "https://www.nagarro.com/en/careers/thailand?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Colombia",
+          "url": "https://www.nagarro.com/en/careers/colombia?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Ecuador",
+          "url": "https://www.nagarro.com/en/careers/ecuador?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Austria",
+          "url": "https://www.nagarro.com/en/careers/austria?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Denmark",
+          "url": "https://www.nagarro.com/en/careers/denmark?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Finland",
+          "url": "https://www.nagarro.com/en/careers/finland?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "France",
+          "url": "https://www.nagarro.com/en/careers/france?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Germany",
+          "url": "https://www.nagarro.com/en/careers/germany?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Hungary",
+          "url": "https://www.nagarro.com/en/careers/hungary?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Norway",
+          "url": "https://www.nagarro.com/en/careers/norway?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Poland",
+          "url": "https://www.nagarro.com/en/careers/poland?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Portugal",
+          "url": "https://www.nagarro.com/en/careers/portugal?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Romania",
+          "url": "https://www.nagarro.com/en/careers/romania?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Spain",
+          "url": "https://www.nagarro.com/en/careers/spain?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Sweden",
+          "url": "https://www.nagarro.com/en/careers/sweden?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Switzerland",
+          "url": "https://www.nagarro.com/en/careers/switzerland?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "United Kingdom",
+          "url": "https://www.nagarro.com/en/careers/united-kingdom?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "UAE",
+          "url": "https://www.nagarro.com/en/careers/uae?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Canada",
+          "url": "https://www.nagarro.com/en/careers/canada?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Mexico",
+          "url": "https://www.nagarro.com/en/careers/mexico?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "United States",
+          "url": "https://www.nagarro.com/en/careers/us?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "See all technologies",
+          "url": "https://www.nagarro.com/en/careers/tech?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Engineering",
+          "url": "https://www.nagarro.com/en/careers/job-search?expertise=engineering&hsLang=en",
+          "location": null
+        },
+        {
+          "title": "SAP / Intelligent Enterprise",
+          "url": "https://www.nagarro.com/en/careers/job-search?expertise=sap-development-and-consulting&hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Experience & Design",
+          "url": "https://www.nagarro.com/en/careers/job-search?keyword=design&hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Quality Engineering",
+          "url": "https://www.nagarro.com/en/careers/job-search?expertise=quality-and-testing&hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Consulting & Delivery",
+          "url": "https://www.nagarro.com/en/careers/job-search?keyword=consulting&hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Your journey at Nagarro",
+          "url": "https://www.nagarro.com/en/careers/benefits?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Your Momentum",
+          "url": "https://www.nagarro.com/en/careers/momentum?hsLang=en",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T01:12:30.345Z",
+      "note": "36 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "National Airlines",
+      "careers_url": "https://www.nationalairlines.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 16,
+      "jobs": [
+        {
+          "title": "Senior AMOS Solution Architect & Systems Administrator (opens in a new tab)",
+          "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/4741181/National-Air-Cargo-Group-Inc/Senior-AMOS-Solution-Architect-Systems-Administrator",
+          "location": null
+        },
+        {
+          "title": "Stores Clerk - MCO (opens in a new tab)",
+          "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/4461891/National-Air-Cargo-Group-Inc/Stores-Clerk---MCO",
+          "location": null
+        },
+        {
+          "title": "Crew Coordinator (opens in a new tab)",
+          "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/4053067/National-Air-Cargo-Group-Inc/Crew-Coordinator",
+          "location": null
+        },
+        {
+          "title": "Aircraft Dispatcher (opens in a new tab)",
+          "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/4357348/National-Air-Cargo-Group-Inc/Aircraft-Dispatcher",
+          "location": null
+        },
+        {
+          "title": "Mission Planner (opens in a new tab)",
+          "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/3628466/National-Air-Cargo-Group-Inc/Mission-Planner",
+          "location": null
+        },
+        {
+          "title": "Base Aircraft Maintenance Technician (opens in a new tab)",
+          "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/4704424/National-Air-Cargo-Group-Inc/Base-Aircraft-Maintenance-Technician",
+          "location": null
+        },
+        {
+          "title": "Logistics Coordinator (opens in a new tab)",
+          "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/3589482/National-Air-Cargo-Group-Inc/Logistics-Coordinator",
+          "location": null
+        },
+        {
+          "title": "ETOPS Manager (opens in a new tab)",
+          "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/4608936/National-Air-Cargo-Group-Inc/ETOPS-Manager",
+          "location": null
+        },
+        {
+          "title": "Maintenance Controller (opens in a new tab)",
+          "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/4086371/National-Air-Cargo-Group-Inc/Maintenance-Controller",
+          "location": null
+        },
+        {
+          "title": "Director of Materials (opens in a new tab)",
+          "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/4598259/National-Air-Cargo-Group-Inc/Director-of-Materials",
+          "location": null
+        },
+        {
+          "title": "Stores Clerk - ORD (opens in a new tab)",
+          "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/3875907/National-Air-Cargo-Group-Inc/Stores-Clerk---ORD",
+          "location": null
+        },
+        {
+          "title": "pilotcareers@nationalairlines.com",
+          "url": "mailto:pilotcareers@nationalairlines.com",
+          "location": null
+        },
+        {
+          "title": "First Officer - International (opens in a new tab)",
+          "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/4334844/National-Air-Cargo-Group-Inc/First-Officer---International",
+          "location": null
+        },
+        {
+          "title": "Captain 777 (opens in a new tab)",
+          "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/4197506/National-Air-Cargo-Group-Inc/Captain-777",
+          "location": null
+        },
+        {
+          "title": "First Officer (opens in a new tab)",
+          "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/4197495/National-Air-Cargo-Group-Inc/First-Officer",
+          "location": null
+        },
+        {
+          "title": "Notify me of future openings",
+          "url": "mailto:careers@nationalairlines.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T01:12:46.085Z",
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "National Vision",
+      "careers_url": "https://www.nationalvision.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Benefits",
+          "url": "https://www.nationalvision.com/careers/benefits/",
+          "location": null
+        },
+        {
+          "title": "OD Referral Program",
+          "url": "https://www.nationalvision.com/careers/optometrist-referral/",
+          "location": null
+        },
+        {
+          "title": "Doctor of Optometry",
+          "url": "https://www.nationalvision.com/careers/doctor-optometry/",
+          "location": null
+        },
+        {
+          "title": "Retail",
+          "url": "https://www.nationalvision.com/careers/optical-retail/",
+          "location": null
+        },
+        {
+          "title": "Corporate",
+          "url": "https://www.nationalvision.com/careers/corporate/",
+          "location": null
+        },
+        {
+          "title": "Lab & Distribution Center",
+          "url": "https://www.nationalvision.com/careers/optical-lab-distribution-center/",
+          "location": null
+        },
+        {
+          "title": "Life at National Vision",
+          "url": "https://www.nationalvision.com/careers/benefits/culture-career-growth/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T01:12:55.803Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Nationwide (Technology)",
+      "careers_url": "https://www.nationwide.com/personal/about-us/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 16,
+      "jobs": [
+        {
+          "title": "Explore open positions and your next opportunity. The sky's the limit!",
+          "url": "https://www.nationwide.com/personal/about-us/careers/explore/",
+          "location": null
+        },
+        {
+          "title": "Discover the Nationwide difference: a culture with heart.",
+          "url": "https://www.nationwide.com/personal/about-us/careers/discover-nationwide/",
+          "location": null
+        },
+        {
+          "title": "Nationwide associate benefits",
+          "url": "https://www.nationwide.com/personal/about-us/careers/job-benefits/",
+          "location": null
+        },
+        {
+          "title": "Accommodations for candidates",
+          "url": "https://www.nationwide.com/personal/about-us/careers/accommodations/",
+          "location": null
+        },
+        {
+          "title": "Claims",
+          "url": "https://www.nationwide.com/personal/about-us/careers/types/claims/",
+          "location": null
+        },
+        {
+          "title": "Corporate Finance",
+          "url": "https://www.nationwide.com/personal/about-us/careers/types/finance/",
+          "location": null
+        },
+        {
+          "title": "Customer Service",
+          "url": "https://www.nationwide.com/personal/about-us/careers/types/customer-service/",
+          "location": null
+        },
+        {
+          "title": "Digital, Product & Innovation",
+          "url": "https://www.nationwide.com/personal/about-us/careers/types/innovation/",
+          "location": null
+        },
+        {
+          "title": "Financial Services",
+          "url": "https://www.nationwide.com/personal/about-us/careers/types/financial-services/",
+          "location": null
+        },
+        {
+          "title": "Human Resources",
+          "url": "https://www.nationwide.com/personal/about-us/careers/types/human-resources/",
+          "location": null
+        },
+        {
+          "title": "Internships",
+          "url": "https://www.nationwide.com/personal/about-us/careers/types/college/",
+          "location": null
+        },
+        {
+          "title": "Legal & Regulatory",
+          "url": "https://www.nationwide.com/personal/about-us/careers/types/legalandregulatory/",
+          "location": null
+        },
+        {
+          "title": "Marketing & Communications",
+          "url": "https://www.nationwide.com/personal/about-us/careers/types/marketing/",
+          "location": null
+        },
+        {
+          "title": "Specialty Lines",
+          "url": "https://www.nationwide.com/personal/about-us/careers/types/specialtylines/",
+          "location": null
+        },
+        {
+          "title": "Strategy & Corporate Development",
+          "url": "https://www.nationwide.com/personal/about-us/careers/types/strategyandcorporatedevelopment/",
+          "location": null
+        },
+        {
+          "title": "Technology",
+          "url": "https://www.nationwide.com/personal/about-us/careers/types/it/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T01:13:03.500Z",
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Navitas Business Consulting",
+      "careers_url": "https://www.navitastech.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T01:13:11.450Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Navy Federal Credit Union (ISD)",
+      "careers_url": "https://www.navyfederal.org/about/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 32,
+      "jobs": [
+        {
+          "title": "Join the Talent Community",
+          "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/join-talent-community",
+          "location": null
+        },
+        {
+          "title": "Go to Home Page",
+          "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/",
+          "location": null
+        },
+        {
+          "title": "Military",
+          "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/military-hiring",
+          "location": null
+        },
+        {
+          "title": "Veteran Careers",
+          "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/military-hiring#veteran_careers",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/military-hiring#benefits",
+          "location": null
+        },
+        {
+          "title": "Military Resources",
+          "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/military-hiring#other_programs",
+          "location": null
+        },
+        {
+          "title": "Awards",
+          "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/military-hiring#awards",
+          "location": null
+        },
+        {
+          "title": "Military Hiring",
+          "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/military-hiring#opportunities",
+          "location": null
+        },
+        {
+          "title": "Early Careers",
+          "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/early-careers",
+          "location": null
+        },
+        {
+          "title": "Program Highlights",
+          "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/early-careers#benefits",
+          "location": null
+        },
+        {
+          "title": "Year-Round Interns",
+          "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/early-careers#interns",
+          "location": null
+        },
+        {
+          "title": "Summer Associate Internships",
+          "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/early-careers#associates",
+          "location": null
+        },
+        {
+          "title": "Year Up",
+          "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/early-careers#apprenticeships",
+          "location": null
+        },
+        {
+          "title": "MADE Interns",
+          "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/early-careers#partner_programs",
+          "location": null
+        },
+        {
+          "title": "Explore Our Benefits",
+          "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/employee-benefits",
+          "location": null
+        },
+        {
+          "title": "Discover Our Locations",
+          "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/working-at-navy-federal#locations",
+          "location": null
+        },
+        {
+          "title": "Principal Application Engineer (Core Banking Platform)The Principal Engineer, Core Banking Modernization will provide...",
+          "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32241",
+          "location": null
+        },
+        {
+          "title": "Senior ID & Access Management EngineerWe are seeking a highly skilled Senior ID & Access Management Engineer to...",
+          "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/33082",
+          "location": null
+        },
+        {
+          "title": "Join Now",
+          "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/join-talent-community/",
+          "location": null
+        },
+        {
+          "title": "Our Culture",
+          "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/working-at-navy-federal",
+          "location": null
+        },
+        {
+          "title": "Hiring Fraud",
+          "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/hiring-fraud",
+          "location": null
+        },
+        {
+          "title": "Military",
+          "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/military-hiring/",
+          "location": null
+        },
+        {
+          "title": "Early Careers",
+          "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/early-careers/",
+          "location": null
+        },
+        {
+          "title": "Interview Guidance",
+          "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/interview-guidance",
+          "location": null
+        },
+        {
+          "title": "FAQs",
+          "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/faqs",
+          "location": null
+        },
+        {
+          "title": "Winchester, VA",
+          "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/locations-winchester-va",
+          "location": null
+        },
+        {
+          "title": "Vienna, VA",
+          "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/locations-vienna-va",
+          "location": null
+        },
+        {
+          "title": "Pensacola, FL",
+          "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/locations-pensacola-fl",
+          "location": null
+        },
+        {
+          "title": "San Diego, CA",
+          "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/locations-san-diego-ca",
+          "location": null
+        },
+        {
+          "title": "Remote",
+          "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/locations-remote",
+          "location": null
+        },
+        {
+          "title": "Branches",
+          "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/locations-branches",
+          "location": null
+        },
+        {
+          "title": "Microsites",
+          "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/pages/locations-microsites",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T01:13:19.739Z",
+      "note": "32 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "nCino",
+      "careers_url": "https://www.ncino.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T01:13:29.172Z",
+      "note": "bot-guard: HTTP 429"
+    },
+    {
+      "company": "Ness Digital Engineering",
+      "careers_url": "https://www.ness.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T01:13:34.364Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Nestlé USA",
+      "careers_url": "https://www.nestlejobs.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 29,
+      "jobs": [
+        {
+          "title": "Job Search",
+          "url": "https://www.nestlejobs.com/job-search/",
+          "location": null
+        },
+        {
+          "title": "Administrative & Facilities Management",
+          "url": "https://www.nestlejobs.com/job-search/job-function/administrative-facility-mgmt",
+          "location": null
+        },
+        {
+          "title": "Corporate Communications & Public Relations",
+          "url": "https://www.nestlejobs.com/job-search/job-function/corporate-communications",
+          "location": null
+        },
+        {
+          "title": "Engineering, Packaging, and Quality Assurance",
+          "url": "https://www.nestlejobs.com/job-search/job-function/engineering-packaging-quality",
+          "location": null
+        },
+        {
+          "title": "Finance, Accounting, and Audit",
+          "url": "https://www.nestlejobs.com/job-search/job-function/finance-accounting-audit",
+          "location": null
+        },
+        {
+          "title": "Human Resources",
+          "url": "https://www.nestlejobs.com/job-search/job-function/human-resources",
+          "location": null
+        },
+        {
+          "title": "Information Technology",
+          "url": "https://www.nestlejobs.com/job-search/job-function/information-technology",
+          "location": null
+        },
+        {
+          "title": "Manufacturing and Operations",
+          "url": "https://www.nestlejobs.com/job-search/job-function/manufacturing-operations",
+          "location": null
+        },
+        {
+          "title": "Marketing, Brand Management, and eBusiness",
+          "url": "https://www.nestlejobs.com/job-search/job-function/marketing-branding-ebusiness",
+          "location": null
+        },
+        {
+          "title": "Procurement and Supply Chain",
+          "url": "https://www.nestlejobs.com/job-search/job-function/procurement-supply-chain",
+          "location": null
+        },
+        {
+          "title": "Research & Development",
+          "url": "https://www.nestlejobs.com/job-search/job-function/research-development",
+          "location": null
+        },
+        {
+          "title": "Sales",
+          "url": "https://www.nestlejobs.com/job-search/job-function/sales",
+          "location": null
+        },
+        {
+          "title": "Salaried",
+          "url": "https://www.nestlejobs.com/job-search/job-type/salaried-full-time",
+          "location": null
+        },
+        {
+          "title": "Hourly",
+          "url": "https://www.nestlejobs.com/job-search/job-type/hourly",
+          "location": null
+        },
+        {
+          "title": "Internships",
+          "url": "https://www.nestlejobs.com/early-careers#internships",
+          "location": null
+        },
+        {
+          "title": "Apprenticeships",
+          "url": "https://www.nestlejobs.com/early-careers#apprenticeships",
+          "location": null
+        },
+        {
+          "title": "Management Development Roles",
+          "url": "https://www.nestlejobs.com/early-careers#mdp",
+          "location": null
+        },
+        {
+          "title": "Contract Opportunities",
+          "url": "https://www.nestlejobs.com/job-search/job-type/contractor",
+          "location": null
+        },
+        {
+          "title": "Early Careers",
+          "url": "https://www.nestlejobs.com/early-careers",
+          "location": null
+        },
+        {
+          "title": "Account Login",
+          "url": "https://career2.successfactors.eu/career?company=nestleHRprdBX&site=&lang=en_US&requestParams=&navBarLevel=MY_PROFILE&_ga=2.9614269.925110388.1681914665-280689898.1665460040",
+          "location": null
+        },
+        {
+          "title": "Saved Jobs",
+          "url": "https://www.nestlejobs.com/saved-jobs",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://www.nestlejobs.com/job-search",
+          "location": null
+        },
+        {
+          "title": "Search Jobs by function",
+          "url": "https://www.nestlejobs.com/job-search/job-function",
+          "location": null
+        },
+        {
+          "title": "Search Jobs by type",
+          "url": "https://www.nestlejobs.com/job-search/job-type",
+          "location": null
+        },
+        {
+          "title": "Join Now",
+          "url": "https://nestleus.avature.net/nim?source=Nestle+Career+Site+-+TC+Form&tags=talent.community",
+          "location": null
+        },
+        {
+          "title": "Nestlé Purina Careers",
+          "url": "https://www.facebook.com/NestlePurinaCareers",
+          "location": null
+        },
+        {
+          "title": "Nestlé Purina Careers",
+          "url": "https://www.instagram.com/nestlepurinacareers/",
+          "location": null
+        },
+        {
+          "title": "Nestlé Nutrition",
+          "url": "https://www.nestlejobs.com/nestle-nutrition",
+          "location": null
+        },
+        {
+          "title": "Employment Scams",
+          "url": "https://www.nestlejobs.com/nestle-blog/employment-financial-scam-messages-and-fake-nestle-job",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T01:13:41.311Z",
+      "note": "29 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Net2Source Inc.",
+      "careers_url": "https://www.net2source.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 20,
+      "jobs": [
+        {
+          "title": "Consulting JobsExplore open client roles",
+          "url": "https://www2.jobdiva.com/portal/?a=fyjdnwkqny26xqof9rceu6y6gam6750308agqi8uui1cmk3v9j6duy26aoewnusi&compid=0",
+          "location": null
+        },
+        {
+          "title": "Country Manager",
+          "url": "https://www.net2source.com/in-house-jobs/country-manager-remote-mexico",
+          "location": null
+        },
+        {
+          "title": "Country Manager",
+          "url": "https://www.net2source.com/in-house-jobs/country-manager-remote-colombia",
+          "location": null
+        },
+        {
+          "title": "Country Manager",
+          "url": "https://www.net2source.com/in-house-jobs/country-manager-remote-costa-rica",
+          "location": null
+        },
+        {
+          "title": "Customer Success Manager",
+          "url": "https://www.net2source.com/in-house-jobs/customer-success-manager-noida",
+          "location": null
+        },
+        {
+          "title": "Sales Manager",
+          "url": "https://www.net2source.com/in-house-jobs/sales-manager-uk",
+          "location": null
+        },
+        {
+          "title": "Campus Recruitment Lead",
+          "url": "https://www.net2source.com/in-house-jobs/hiring-campus-recruitment-lead-from-noida-india",
+          "location": null
+        },
+        {
+          "title": "Business Development Executive",
+          "url": "https://www.net2source.com/in-house-jobs/hiring-business-development-executive-from-united-kingdom",
+          "location": null
+        },
+        {
+          "title": "Customer Success Manager",
+          "url": "https://www.net2source.com/in-house-jobs/customer-success-manager-jobs-in-south-africa-at-net2source-apply-today",
+          "location": null
+        },
+        {
+          "title": "Account Manager",
+          "url": "https://www.net2source.com/in-house-jobs/account-manager-job-opportunity-in-noida",
+          "location": null
+        },
+        {
+          "title": "Inside Sales Representative",
+          "url": "https://www.net2source.com/in-house-jobs/inside-sales-representative-jobs-for-freshers-net2source-careers-1",
+          "location": null
+        },
+        {
+          "title": "Inside Sales Representative",
+          "url": "https://www.net2source.com/in-house-jobs/inside-sales-representative-jobs-for-freshers-net2source-careers",
+          "location": null
+        },
+        {
+          "title": "Account Manager – Staffing",
+          "url": "https://www.net2source.com/in-house-jobs/hiring-account-manager-staffing-from-noida-india",
+          "location": null
+        },
+        {
+          "title": "Customer Success Specialist",
+          "url": "https://www.net2source.com/in-house-jobs/customer-success-specialist-job-opportunity-in-san-francisco-net2source",
+          "location": null
+        },
+        {
+          "title": "Customer Success Specialist",
+          "url": "https://www.net2source.com/in-house-jobs/customer-success-specialist-tx",
+          "location": null
+        },
+        {
+          "title": "Customer Success Specialist",
+          "url": "https://www.net2source.com/in-house-jobs/customer-success-specialist",
+          "location": null
+        },
+        {
+          "title": "Business Development Executive",
+          "url": "https://www.net2source.com/in-house-jobs/business-development-executive-singapore",
+          "location": null
+        },
+        {
+          "title": "Business Development Executive",
+          "url": "https://www.net2source.com/in-house-jobs/business-development-executive",
+          "location": null
+        },
+        {
+          "title": "Executive Personal Assistant",
+          "url": "https://www.net2source.com/in-house-jobs/executive-personal-assistant",
+          "location": null
+        },
+        {
+          "title": "Consulting Jobs",
+          "url": "https://www2.jobdiva.com/portal/?a=fyjdnwkqny26xqof9rceu6y6gam6750308agqi8uui1cmk3v9j6duy26aoewnusi&compid=0#/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T01:13:48.449Z",
+      "note": "20 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}

@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1161,
-    "needs_review": 130,
+    "done": 1180,
+    "needs_review": 136,
     "failed": 3
   },
-  "last_run_id": "50664737987",
-  "run_count": 48,
+  "last_run_id": "50705566315",
+  "run_count": 49,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -9064,8 +9064,183 @@
       "fetched_at": "2026-12-20T18:46:19.344Z",
       "jobs_found": 0,
       "note": "board read, no job links found"
+    },
+    "Moloco": {
+      "status": "done",
+      "run_id": "50705566315",
+      "fetched_at": "2026-12-21T01:10:27.337Z",
+      "jobs_found": 47,
+      "note": "47 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Monash University": {
+      "status": "done",
+      "run_id": "50705566315",
+      "fetched_at": "2026-12-21T01:10:52.390Z",
+      "jobs_found": 19,
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Mondelez International (MDS / IT)": {
+      "status": "done",
+      "run_id": "50705566315",
+      "fetched_at": "2026-12-21T01:10:59.594Z",
+      "jobs_found": 14,
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "MongoDB": {
+      "status": "done",
+      "run_id": "50705566315",
+      "fetched_at": "2026-12-21T01:11:10.333Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Monolithic Power Systems (MPS)": {
+      "status": "done",
+      "run_id": "50705566315",
+      "fetched_at": "2026-12-21T01:11:18.197Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Monster Energy": {
+      "status": "needs-review",
+      "run_id": "50705566315",
+      "fetched_at": "2026-12-21T01:11:25.037Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Morgan Stanley (Technology)": {
+      "status": "needs-review",
+      "run_id": "50705566315",
+      "fetched_at": "2026-12-21T01:11:30.169Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.morganstanley.com/people/)"
+    },
+    "Morningstar, Inc.": {
+      "status": "needs-review",
+      "run_id": "50705566315",
+      "fetched_at": "2026-12-21T01:11:31.325Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    "Motorola Solutions": {
+      "status": "done",
+      "run_id": "50705566315",
+      "fetched_at": "2026-12-21T01:11:36.690Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Moxa": {
+      "status": "done",
+      "run_id": "50705566315",
+      "fetched_at": "2026-12-21T01:11:44.939Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "MResult Corporation": {
+      "status": "done",
+      "run_id": "50705566315",
+      "fetched_at": "2026-12-21T01:11:52.864Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "MSC Industrial Supply": {
+      "status": "done",
+      "run_id": "50705566315",
+      "fetched_at": "2026-12-21T01:12:05.369Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Msys Technologies": {
+      "status": "done",
+      "run_id": "50705566315",
+      "fetched_at": "2026-12-21T01:12:16.359Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "MVP Consulting Plus, Inc.": {
+      "status": "needs-review",
+      "run_id": "50705566315",
+      "fetched_at": "2026-12-21T01:12:23.352Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.mvpconsultingplus.com/careers/)"
+    },
+    "Rocket Companies (Rocket Tech)": {
+      "status": "needs-review",
+      "run_id": "50705566315",
+      "fetched_at": "2026-12-21T01:12:24.610Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Nagarro Inc.": {
+      "status": "done",
+      "run_id": "50705566315",
+      "fetched_at": "2026-12-21T01:12:30.345Z",
+      "jobs_found": 36,
+      "note": "36 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "National Airlines": {
+      "status": "done",
+      "run_id": "50705566315",
+      "fetched_at": "2026-12-21T01:12:46.085Z",
+      "jobs_found": 16,
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "National Vision": {
+      "status": "done",
+      "run_id": "50705566315",
+      "fetched_at": "2026-12-21T01:12:55.803Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Nationwide (Technology)": {
+      "status": "done",
+      "run_id": "50705566315",
+      "fetched_at": "2026-12-21T01:13:03.500Z",
+      "jobs_found": 16,
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Navitas Business Consulting": {
+      "status": "done",
+      "run_id": "50705566315",
+      "fetched_at": "2026-12-21T01:13:11.450Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Navy Federal Credit Union (ISD)": {
+      "status": "done",
+      "run_id": "50705566315",
+      "fetched_at": "2026-12-21T01:13:19.739Z",
+      "jobs_found": 32,
+      "note": "32 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "nCino": {
+      "status": "needs-review",
+      "run_id": "50705566315",
+      "fetched_at": "2026-12-21T01:13:29.172Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 429"
+    },
+    "Ness Digital Engineering": {
+      "status": "done",
+      "run_id": "50705566315",
+      "fetched_at": "2026-12-21T01:13:34.364Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Nestlé USA": {
+      "status": "done",
+      "run_id": "50705566315",
+      "fetched_at": "2026-12-21T01:13:41.311Z",
+      "jobs_found": 29,
+      "note": "29 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Net2Source Inc.": {
+      "status": "done",
+      "run_id": "50705566315",
+      "fetched_at": "2026-12-21T01:13:48.449Z",
+      "jobs_found": 20,
+      "note": "20 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-20T18:46:27.321Z",
+  "updated_at": "2026-12-21T01:14:00.825Z",
   "version": 1
 }
