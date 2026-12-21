@@ -1,0 +1,993 @@
+{
+  "summary": {
+    "run_id": "50871784667",
+    "run_at": "2026-12-21T18:45:05.793Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 22,
+    "needs_review": 3,
+    "failed": 0,
+    "raw_found": 137,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1281
+  },
+  "results": [
+    {
+      "company": "Persistent Systems Inc.",
+      "careers_url": "https://www.persistent.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T18:41:28.051Z",
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.persistent.com/careers/)"
+    },
+    {
+      "company": "Petitti Garden Centers",
+      "careers_url": "https://www.petittigardencenter.com/about/employment/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Apply Online",
+          "url": "https://www.paycomonline.net/v4/ats/web.php/portal/8096A74AB5064B8E4BCCE41F439B5D72/career-page",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T18:41:29.520Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Performance Food Group",
+      "careers_url": "https://www.pfgc.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T18:41:37.519Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Procter & Gamble (P&G IT)",
+      "careers_url": "https://www.pgcareers.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 42,
+      "jobs": [
+        {
+          "title": "About Us",
+          "url": "https://www.pgcareers.com/us/en/about-us",
+          "location": null
+        },
+        {
+          "title": "Design",
+          "url": "https://www.pgcareers.com/us/en/design",
+          "location": null
+        },
+        {
+          "title": "Engineering",
+          "url": "https://www.pgcareers.com/us/en/engineering",
+          "location": null
+        },
+        {
+          "title": "Finance and Accounting",
+          "url": "https://www.pgcareers.com/us/en/us-finance",
+          "location": null
+        },
+        {
+          "title": "Human Resources",
+          "url": "https://www.pgcareers.com/us/en/human-resources",
+          "location": null
+        },
+        {
+          "title": "Information Technology",
+          "url": "https://www.pgcareers.com/us/en/information-technology",
+          "location": null
+        },
+        {
+          "title": "Legal and Patent",
+          "url": "https://www.pgcareers.com/us/en/legal-patent",
+          "location": null
+        },
+        {
+          "title": "Manufacturing and Quality Assurance",
+          "url": "https://www.pgcareers.com/us/en/manufacturing-quality-assurance",
+          "location": null
+        },
+        {
+          "title": "Marketing and Brand Management",
+          "url": "https://www.pgcareers.com/us/en/marketing-and-brand-management",
+          "location": null
+        },
+        {
+          "title": "Research and Development",
+          "url": "https://www.pgcareers.com/us/en/research-and-development",
+          "location": null
+        },
+        {
+          "title": "Sales",
+          "url": "https://www.pgcareers.com/us/en/sales",
+          "location": null
+        },
+        {
+          "title": "Supply Chain & Logistics",
+          "url": "https://www.pgcareers.com/us/en/supply-chain-logistics",
+          "location": null
+        },
+        {
+          "title": "Other Careers",
+          "url": "https://www.pgcareers.com/us/en/other-careers",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.pgcareers.com/us/en/benefits",
+          "location": null
+        },
+        {
+          "title": "Culture",
+          "url": "https://www.pgcareers.com/us/en/culture",
+          "location": null
+        },
+        {
+          "title": "Leadership and Development",
+          "url": "https://www.pgcareers.com/us/en/leadership-development",
+          "location": null
+        },
+        {
+          "title": "Our locations Global",
+          "url": "https://www.pgcareers.com/global/en/locations",
+          "location": null
+        },
+        {
+          "title": "Student Programs",
+          "url": "https://www.pgcareers.com/us/en/student-programs",
+          "location": null
+        },
+        {
+          "title": "Internships",
+          "url": "https://www.pgcareers.com/us/en/internships",
+          "location": null
+        },
+        {
+          "title": "Recent Grads/Entry-level",
+          "url": "https://www.pgcareers.com/us/en/recent-grads",
+          "location": null
+        },
+        {
+          "title": "Experienced Professional",
+          "url": "https://www.pgcareers.com/us/en/experienced",
+          "location": null
+        },
+        {
+          "title": "Plant Technicians",
+          "url": "https://www.pgplantjobs.com/",
+          "location": null
+        },
+        {
+          "title": "Veterans",
+          "url": "https://www.pgcareers.com/us/en/veterans-us",
+          "location": null
+        },
+        {
+          "title": "Relaunch",
+          "url": "https://www.pgcareers.com/us/en/relaunch",
+          "location": null
+        },
+        {
+          "title": "Hiring Process - Overview",
+          "url": "https://www.pgcareers.com/us/en/hiring-process",
+          "location": null
+        },
+        {
+          "title": "Application",
+          "url": "https://www.pgcareers.com/us/en/hiring-process#application",
+          "location": null
+        },
+        {
+          "title": "Assessment",
+          "url": "https://www.pgcareers.com/us/en/hiring-process#assessment",
+          "location": null
+        },
+        {
+          "title": "Interviews",
+          "url": "https://www.pgcareers.com/us/en/hiring-process#interviews",
+          "location": null
+        },
+        {
+          "title": "Offer",
+          "url": "https://www.pgcareers.com/us/en/hiring-process#job-offer",
+          "location": null
+        },
+        {
+          "title": "Application Help",
+          "url": "https://www.pgcareers.com/us/en/on-boarding-application-help",
+          "location": null
+        },
+        {
+          "title": "Hiring FAQ",
+          "url": "https://www.pgcareers.com/us/en/hiring-faq",
+          "location": null
+        },
+        {
+          "title": "Disability Accommodation",
+          "url": "https://www.pgcareers.com/us/en/disability-accommodation-request",
+          "location": null
+        },
+        {
+          "title": "Events",
+          "url": "https://www.pgcareers.com/us/en/events",
+          "location": null
+        },
+        {
+          "title": "Stay Informed - Join Talent Community",
+          "url": "https://www.pgcareers.com/global/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://www.pgcareers.com/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://www.pgcareers.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Visit pgplantjobs.com to view plant technician opportunities.",
+          "url": "https://www.pgplantjobs.com/global/en",
+          "location": null
+        },
+        {
+          "title": "Sign Up Now",
+          "url": "https://www.pgcareers.com/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "Follow us on Instagram",
+          "url": "https://www.instagram.com/pgcareers/",
+          "location": null
+        },
+        {
+          "title": "Follow us on Facebook",
+          "url": "https://www.facebook.com/pgcareers/",
+          "location": null
+        },
+        {
+          "title": "My Account",
+          "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/userHome",
+          "location": null
+        },
+        {
+          "title": "facebook",
+          "url": "https://www.pgcareers.com/us/en/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T18:41:44.570Z",
+      "note": "42 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Philadelphia Insurance Companies",
+      "careers_url": "https://www.phly.com/Careers/default.aspx",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "External Candidates Open Positions",
+          "url": "https://phly-jobs.ttcportals.com/",
+          "location": null
+        },
+        {
+          "title": "PHLY Employees Open Positions",
+          "url": "https://internalcareers.phly.com/",
+          "location": null
+        },
+        {
+          "title": "Students and New Grads",
+          "url": "https://www.phly.com/careers/students",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T18:41:53.888Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "University of Phoenix",
+      "careers_url": "https://www.phoenix.edu/jobs/staff-career-areas.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 20,
+      "jobs": [
+        {
+          "title": "University of Phoenix Careers",
+          "url": "https://www.phoenix.edu/jobs.html",
+          "location": null
+        },
+        {
+          "title": "Total Rewards",
+          "url": "https://www.phoenix.edu/jobs/total-rewards.html",
+          "location": null
+        },
+        {
+          "title": "Open Jobs",
+          "url": "https://uop.avature.net/careers/SearchJobs",
+          "location": null
+        },
+        {
+          "title": "Faculty Positions Overview",
+          "url": "https://www.phoenix.edu/jobs/faculty-career-areas.html",
+          "location": null
+        },
+        {
+          "title": "College of Business and Information Technology",
+          "url": "https://www.phoenix.edu/jobs/faculty-career-areas.html#business",
+          "location": null
+        },
+        {
+          "title": "College of Doctoral Studies",
+          "url": "https://www.phoenix.edu/jobs/faculty-career-areas.html#doctoral",
+          "location": null
+        },
+        {
+          "title": "College of Education",
+          "url": "https://www.phoenix.edu/jobs/faculty-career-areas.html#education",
+          "location": null
+        },
+        {
+          "title": "College of General Studies",
+          "url": "https://www.phoenix.edu/jobs/faculty-career-areas.html#general",
+          "location": null
+        },
+        {
+          "title": "College of Health Professionals",
+          "url": "https://www.phoenix.edu/jobs/faculty-career-areas.html#health",
+          "location": null
+        },
+        {
+          "title": "College of Social and Behavioral Sciences",
+          "url": "https://www.phoenix.edu/jobs/faculty-career-areas.html#social",
+          "location": null
+        },
+        {
+          "title": "College of Nursing",
+          "url": "https://www.phoenix.edu/jobs/faculty-career-areas.html#nursing",
+          "location": null
+        },
+        {
+          "title": "View open enrollment jobs",
+          "url": "https://uop.avature.net/careers/SearchJobs/?3_100_3=5703",
+          "location": null
+        },
+        {
+          "title": "View open student advisement and support jobs",
+          "url": "https://uop.avature.net/careers/SearchJobs/?3_100_3=5704",
+          "location": null
+        },
+        {
+          "title": "View open academic affairs jobs",
+          "url": "https://uop.avature.net/careers/SearchJobs/?3_100_3=5700",
+          "location": null
+        },
+        {
+          "title": "View open student financial services jobs",
+          "url": "https://uop.avature.net/careers/SearchJobs/?3_100_3=5705",
+          "location": null
+        },
+        {
+          "title": "View open I T jobs",
+          "url": "https://uop.avature.net/careers/SearchJobs/?3_100_3=5701",
+          "location": null
+        },
+        {
+          "title": "View open marketing jobs",
+          "url": "https://uop.avature.net/careers/SearchJobs/?3_100_3=5708",
+          "location": null
+        },
+        {
+          "title": "View open HR jobs",
+          "url": "https://uop.avature.net/careers/SearchJobs/?3_100_3=5706",
+          "location": null
+        },
+        {
+          "title": "View open legal positions",
+          "url": "https://uop.avature.net/careers/SearchJobs/?3_100_3=5702",
+          "location": null
+        },
+        {
+          "title": "Career Institute",
+          "url": "https://www.phoenix.edu/career-institute.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T18:42:08.101Z",
+      "note": "20 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Pike Nurseries",
+      "careers_url": "https://www.pikenursery.com/about-us/search-jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Search Opportunities",
+          "url": "https://armstronggarden.com/about-us/search-jobs",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T18:42:15.985Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "ForgeRock (Ping Identity)",
+      "careers_url": "https://www.pingidentity.com/en/company/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T18:42:26.661Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Piper Sandler",
+      "careers_url": "https://www.pipersandler.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Students",
+          "url": "https://www.pipersandler.com/careers/students",
+          "location": null
+        },
+        {
+          "title": "Professionals",
+          "url": "https://www.pipersandler.com/careers/professionals",
+          "location": null
+        },
+        {
+          "title": "Open positions",
+          "url": "https://urldefense.com/v3/__https:/pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers__;!!NVlXZax1HunXeA!EUboery8kH6uMakdpjvGq-wJ71B-O2V5wcPz1CFwFN2zkfmkAmXAy-ZbRnMbkGx3pBmKaUbtzXCe_GkOFFu-OLM$",
+          "location": null
+        },
+        {
+          "title": "How we hire",
+          "url": "https://www.pipersandler.com/careers/how-we-hire",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T18:42:36.326Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Polar Air Cargo",
+      "careers_url": "https://www.polaraircargo.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T18:42:43.336Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "PowerSchool",
+      "careers_url": "https://www.powerschool.com/company/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "CCLR (Naviance)",
+          "url": "https://www.powerschool.com/products/college-career-life-readiness/cclr/",
+          "location": null
+        },
+        {
+          "title": "Browse Open Roles",
+          "url": "https://careers-powerschool.icims.com/jobs/search",
+          "location": null
+        },
+        {
+          "title": "College, Career, Life Readiness",
+          "url": "https://www.powerschool.com/products/college-career-life-readiness/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T18:42:50.380Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Powersolv, Inc.",
+      "careers_url": "https://www.powersolv.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T18:42:57.472Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Presidio Networked Solutions",
+      "careers_url": "https://www.presidio.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "See Open Roles",
+          "url": "https://recruiting.ultipro.com/PRE1019PRSD/JobBoard/4c05f321-903e-43d5-a4c0-5d9dd55dc34d/?q=&o=postedDateDesc&w=&wc=&we=&wpst=",
+          "location": null
+        },
+        {
+          "title": "Explore Careers",
+          "url": "https://recruiting.ultipro.com/PRE1019PRSD/JobBoard/4c05f321-903e-43d5-a4c0-5d9dd55dc34d/?q=&o=postedDateDesc&w=&wc=&we=&wpst=&f5=ou7EXmQ2wEqQa-Jp27McFg",
+          "location": null
+        },
+        {
+          "title": "Explore Careers",
+          "url": "https://recruiting.ultipro.com/PRE1019PRSD/JobBoard/4c05f321-903e-43d5-a4c0-5d9dd55dc34d/?q=&o=postedDateDesc&w=&wc=&we=&wpst=&f5=XxJgCnNZWEW8Zn2PjY_8bQ",
+          "location": null
+        },
+        {
+          "title": "Explore Opportunities",
+          "url": "https://recruiting.ultipro.com/PRE1019PRSD/JobBoard/4c05f321-903e-43d5-a4c0-5d9dd55dc34d/?q=&o=postedDateDesc&w=&wc=&we=&wpst=&f5=d0ot1rRXOEKd6dnPpUVCcA",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T18:43:04.205Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Principal Financial Group (Tech)",
+      "careers_url": "https://www.principal.com/about-us/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "careers.principal.com",
+          "url": "https://careers.principal.com/careers-home/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T18:43:15.169Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Prisma",
+      "careers_url": "https://www.prisma.io/company/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "RemoteGeneral Applications: EngineeringView job listing",
+          "url": "https://ats.rippling.com/prisma-careers/jobs/0fbcec57-3012-4271-96bf-12b145cf6dea",
+          "location": null
+        },
+        {
+          "title": "RemoteGeneral Applications: ProductView job listing",
+          "url": "https://ats.rippling.com/prisma-careers/jobs/f055f01a-81c0-4d92-bbe1-6d6e7a8112df",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T18:43:22.517Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Progress Software",
+      "careers_url": "https://www.progress.com/company/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 13,
+      "jobs": [
+        {
+          "title": "Life at Progress",
+          "url": "https://www.progress.com/company/careers/life-at-progress",
+          "location": null
+        },
+        {
+          "title": "How we Hire",
+          "url": "https://www.progress.com/company/careers/how-we-hire",
+          "location": null
+        },
+        {
+          "title": "India",
+          "url": "https://www.progress.com/company/careers/india",
+          "location": null
+        },
+        {
+          "title": "View Open Positions",
+          "url": "https://www.progress.com/company/careers/open-positions",
+          "location": null
+        },
+        {
+          "title": "See Open Positions @ Bulgaria",
+          "url": "https://www.progress.com/company/careers/open-positions?location=Bulgaria",
+          "location": null
+        },
+        {
+          "title": "See Open Positions @ India",
+          "url": "https://www.progress.com/company/careers/open-positions?location=India",
+          "location": null
+        },
+        {
+          "title": "See Open Positions @ Netherlands",
+          "url": "https://www.progress.com/company/careers/open-positions?location=Netherlands",
+          "location": null
+        },
+        {
+          "title": "See Open Positions @ United States",
+          "url": "https://www.progress.com/company/careers/open-positions?location=United+States",
+          "location": null
+        },
+        {
+          "title": "See Open Positions @ Greater Europe",
+          "url": "https://www.progress.com/company/careers/open-positions?location=Germany&location=United%20Kingdom",
+          "location": null
+        },
+        {
+          "title": "See Open Positions @ Asia-Pacific",
+          "url": "https://www.progress.com/company/careers/open-positions?location=Australia&location=Singapore&location=Japan&location=Hong%20Kong",
+          "location": null
+        },
+        {
+          "title": "See Open Positions @ Czechia",
+          "url": "https://www.progress.com/company/careers/open-positions?location=Czechia",
+          "location": null
+        },
+        {
+          "title": "See Open Positions @ Costa Rica",
+          "url": "https://www.progress.com/company/careers/open-positions?location=Costa%20Rica",
+          "location": null
+        },
+        {
+          "title": "See Open Positions @ Japan",
+          "url": "https://www.progress.com/company/careers/open-positions?location=Japan",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T18:43:29.393Z",
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "PROLIM Global Corporation",
+      "careers_url": "https://www.prolim.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T18:43:36.513Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Prometric",
+      "careers_url": "https://www.prometric.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T18:43:43.374Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Prosperity Bancshares",
+      "careers_url": "https://www.prosperitybankusa.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Open an Account",
+          "url": "https://apply.prosperitybankusa.com/#/account-opening",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T18:43:48.542Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Pure Storage",
+      "careers_url": "https://www.purestorage.com/company/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Search Jobs",
+          "url": "https://www.everpuredata.com/company/careers/opportunities.html",
+          "location": null
+        },
+        {
+          "title": "Culture",
+          "url": "https://www.everpuredata.com/company/careers/culture.html",
+          "location": null
+        },
+        {
+          "title": "Teams",
+          "url": "https://www.everpuredata.com/company/careers/teams.html",
+          "location": null
+        },
+        {
+          "title": "Community Engagement",
+          "url": "https://www.everpuredata.com/company/careers/community-engagement.html",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://www.everpuredata.com/company/careers/locations.html",
+          "location": null
+        },
+        {
+          "title": "here",
+          "url": "https://www.everpuredata.com/docs.html?item=/type/pdf/subtype/doc/path/content/dam/pdf/en/legal/job-related-fraud-alert.pdf/context/company/careers.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T18:43:56.019Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "PwC (Technology Consulting)",
+      "careers_url": "https://www.pwc.com/us/en/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 13,
+      "jobs": [
+        {
+          "title": "Why PwC",
+          "url": "https://www.pwc.com/us/en/careers/why-pwc.html",
+          "location": null
+        },
+        {
+          "title": "Benefits & Compensation",
+          "url": "https://www.pwc.com/us/en/careers/why-pwc/employee-benefits.html",
+          "location": null
+        },
+        {
+          "title": "The PwC Professional",
+          "url": "https://www.pwc.com/us/en/careers/why-pwc/pwc-professional.html",
+          "location": null
+        },
+        {
+          "title": "US Careers Podcast hub",
+          "url": "https://www.pwc.com/us/en/careers/careers-podcast-hub.html",
+          "location": null
+        },
+        {
+          "title": "Entry Level Careers",
+          "url": "https://jobs-us.pwc.com/us/en/entry-level",
+          "location": null
+        },
+        {
+          "title": "Recruiting process",
+          "url": "https://www.pwc.com/us/en/careers/entry-level/recruiting.html",
+          "location": null
+        },
+        {
+          "title": "Student Development Programs",
+          "url": "https://www.pwc.com/us/en/careers/entry-level/programs-events.html",
+          "location": null
+        },
+        {
+          "title": "Advance Internship",
+          "url": "https://www.pwc.com/us/en/careers/entry-level/internships.html",
+          "location": null
+        },
+        {
+          "title": "Military and Veterans",
+          "url": "https://www.pwc.com/us/en/careers/why-pwc/military-veterans.html",
+          "location": null
+        },
+        {
+          "title": "Experienced Careers",
+          "url": "https://jobs-us.pwc.com/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "University Relations",
+          "url": "https://www.pwc.com/us/en/careers/university-relations.html",
+          "location": null
+        },
+        {
+          "title": "Search jobs and contract opportunities We're always posting new opportunities",
+          "url": "https://jobs-us.pwc.com/us/en/home",
+          "location": null
+        },
+        {
+          "title": "Join our Talent Community Our Talent Community is a great way to stay connected",
+          "url": "https://www.pwc.com/us/en/careers/talent-community.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T18:44:22.551Z",
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "QBE",
+      "careers_url": "https://www.qbe.com/us/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T18:44:30.026Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Qlik",
+      "careers_url": "https://www.qlik.com/us/company/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T18:44:35.202Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Qualtrics",
+      "careers_url": "https://www.qualtrics.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 21,
+      "jobs": [
+        {
+          "title": "Careers Home",
+          "url": "https://www.qualtrics.com/careers/us/en/home",
+          "location": null
+        },
+        {
+          "title": "Dallas",
+          "url": "https://www.qualtrics.com/careers/us/en/dallas",
+          "location": null
+        },
+        {
+          "title": "Dublin",
+          "url": "https://www.qualtrics.com/careers/us/en/dublin",
+          "location": null
+        },
+        {
+          "title": "Krakow",
+          "url": "https://www.qualtrics.com/careers/us/en/krakow",
+          "location": null
+        },
+        {
+          "title": "London",
+          "url": "https://www.qualtrics.com/careers/us/en/london",
+          "location": null
+        },
+        {
+          "title": "Mexico city",
+          "url": "https://www.qualtrics.com/careers/us/en/mexico-city",
+          "location": null
+        },
+        {
+          "title": "Provo",
+          "url": "https://www.qualtrics.com/careers/us/en/provo",
+          "location": null
+        },
+        {
+          "title": "Seattle",
+          "url": "https://www.qualtrics.com/careers/us/en/seattle",
+          "location": null
+        },
+        {
+          "title": "Sydney",
+          "url": "https://www.qualtrics.com/careers/us/en/sydney",
+          "location": null
+        },
+        {
+          "title": "Tokyo",
+          "url": "https://www.qualtrics.com/careers/us/en/japan",
+          "location": null
+        },
+        {
+          "title": "Early Career",
+          "url": "https://www.qualtrics.com/careers/us/en/Students",
+          "location": null
+        },
+        {
+          "title": "Sales Careers",
+          "url": "https://www.qualtrics.com/careers/us/en/sales-careers",
+          "location": null
+        },
+        {
+          "title": "AI / ML Careers",
+          "url": "https://www.qualtrics.com/careers/us/en/ai-ml",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.qualtrics.com/careers/us/en/benefits",
+          "location": null
+        },
+        {
+          "title": "Recruitment Fraud",
+          "url": "https://www.qualtrics.com/careers/us/en/recruitment-fraud",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://www.qualtrics.com/careers/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Blog",
+          "url": "https://www.qualtrics.com/articles/customer-experience/qualtrics-acquires-press-ganey-forsta/",
+          "location": null
+        },
+        {
+          "title": "Sign Up Now",
+          "url": "https://www.qualtrics.com/careers/us/en/leadpage?formId=t2a6gqkp2ulj0oq6tjqqt4mh7i&eventScheduleId=64c0022975a60337254d6326",
+          "location": null
+        },
+        {
+          "title": "qualtrics life facebook",
+          "url": "https://www.facebook.com/QualtricsLife/?gh_src=b9b97b7d1&creative=QLife",
+          "location": null
+        },
+        {
+          "title": "qualtrics linkedIn",
+          "url": "https://www.linkedin.com/company/qualtrics/?gh_src=dd078df81&creative=QLife",
+          "location": null
+        },
+        {
+          "title": "qualtrics life instagram",
+          "url": "https://www.instagram.com/qualtricslife?gh_src=dd078df81&creative=QLife",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T18:44:50.215Z",
+      "note": "21 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "QuantumScape",
+      "careers_url": "https://www.quantumscape.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "See all current openings",
+          "url": "https://careers.quantumscape.com/",
+          "location": null
+        },
+        {
+          "title": "careers@quantumscape.com",
+          "url": "mailto:careers@quantumscape.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T18:44:57.684Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}

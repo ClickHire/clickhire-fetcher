@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1213,
-    "needs_review": 152,
+    "done": 1235,
+    "needs_review": 155,
     "failed": 4
   },
-  "last_run_id": "50804565757",
-  "run_count": 51,
+  "last_run_id": "50871784667",
+  "run_count": 52,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -9589,8 +9589,183 @@
       "fetched_at": "2026-12-21T12:55:41.120Z",
       "jobs_found": 0,
       "note": "bot-guard: HTTP 403"
+    },
+    "Persistent Systems Inc.": {
+      "status": "needs-review",
+      "run_id": "50871784667",
+      "fetched_at": "2026-12-21T18:41:28.051Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.persistent.com/careers/)"
+    },
+    "Petitti Garden Centers": {
+      "status": "done",
+      "run_id": "50871784667",
+      "fetched_at": "2026-12-21T18:41:29.520Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Performance Food Group": {
+      "status": "done",
+      "run_id": "50871784667",
+      "fetched_at": "2026-12-21T18:41:37.519Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Procter & Gamble (P&G IT)": {
+      "status": "done",
+      "run_id": "50871784667",
+      "fetched_at": "2026-12-21T18:41:44.570Z",
+      "jobs_found": 42,
+      "note": "42 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Philadelphia Insurance Companies": {
+      "status": "done",
+      "run_id": "50871784667",
+      "fetched_at": "2026-12-21T18:41:53.888Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "University of Phoenix": {
+      "status": "done",
+      "run_id": "50871784667",
+      "fetched_at": "2026-12-21T18:42:08.101Z",
+      "jobs_found": 20,
+      "note": "20 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Pike Nurseries": {
+      "status": "done",
+      "run_id": "50871784667",
+      "fetched_at": "2026-12-21T18:42:15.985Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "ForgeRock (Ping Identity)": {
+      "status": "done",
+      "run_id": "50871784667",
+      "fetched_at": "2026-12-21T18:42:26.661Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Piper Sandler": {
+      "status": "done",
+      "run_id": "50871784667",
+      "fetched_at": "2026-12-21T18:42:36.326Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Polar Air Cargo": {
+      "status": "done",
+      "run_id": "50871784667",
+      "fetched_at": "2026-12-21T18:42:43.336Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "PowerSchool": {
+      "status": "done",
+      "run_id": "50871784667",
+      "fetched_at": "2026-12-21T18:42:50.380Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Powersolv, Inc.": {
+      "status": "done",
+      "run_id": "50871784667",
+      "fetched_at": "2026-12-21T18:42:57.472Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Presidio Networked Solutions": {
+      "status": "done",
+      "run_id": "50871784667",
+      "fetched_at": "2026-12-21T18:43:04.205Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Principal Financial Group (Tech)": {
+      "status": "done",
+      "run_id": "50871784667",
+      "fetched_at": "2026-12-21T18:43:15.169Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Prisma": {
+      "status": "done",
+      "run_id": "50871784667",
+      "fetched_at": "2026-12-21T18:43:22.517Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Progress Software": {
+      "status": "done",
+      "run_id": "50871784667",
+      "fetched_at": "2026-12-21T18:43:29.393Z",
+      "jobs_found": 13,
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "PROLIM Global Corporation": {
+      "status": "done",
+      "run_id": "50871784667",
+      "fetched_at": "2026-12-21T18:43:36.513Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Prometric": {
+      "status": "needs-review",
+      "run_id": "50871784667",
+      "fetched_at": "2026-12-21T18:43:43.374Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Prosperity Bancshares": {
+      "status": "done",
+      "run_id": "50871784667",
+      "fetched_at": "2026-12-21T18:43:48.542Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Pure Storage": {
+      "status": "done",
+      "run_id": "50871784667",
+      "fetched_at": "2026-12-21T18:43:56.019Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "PwC (Technology Consulting)": {
+      "status": "done",
+      "run_id": "50871784667",
+      "fetched_at": "2026-12-21T18:44:22.551Z",
+      "jobs_found": 13,
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "QBE": {
+      "status": "needs-review",
+      "run_id": "50871784667",
+      "fetched_at": "2026-12-21T18:44:30.026Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Qlik": {
+      "status": "done",
+      "run_id": "50871784667",
+      "fetched_at": "2026-12-21T18:44:35.202Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Qualtrics": {
+      "status": "done",
+      "run_id": "50871784667",
+      "fetched_at": "2026-12-21T18:44:50.215Z",
+      "jobs_found": 21,
+      "note": "21 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "QuantumScape": {
+      "status": "done",
+      "run_id": "50871784667",
+      "fetched_at": "2026-12-21T18:44:57.684Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-21T12:55:46.278Z",
+  "updated_at": "2026-12-21T18:45:05.793Z",
   "version": 1
 }
