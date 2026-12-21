@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1197,
-    "needs_review": 143,
+    "done": 1213,
+    "needs_review": 152,
     "failed": 4
   },
-  "last_run_id": "50749194019",
-  "run_count": 50,
+  "last_run_id": "50804565757",
+  "run_count": 51,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -9414,8 +9414,183 @@
       "fetched_at": "2026-12-21T07:16:29.858Z",
       "jobs_found": 2,
       "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Olympus Insurance": {
+      "status": "done",
+      "run_id": "50804565757",
+      "fetched_at": "2026-12-21T12:52:00.829Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Omnicell": {
+      "status": "done",
+      "run_id": "50804565757",
+      "fetched_at": "2026-12-21T12:52:26.483Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Omnissa": {
+      "status": "needs-review",
+      "run_id": "50804565757",
+      "fetched_at": "2026-12-21T12:52:34.370Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Oncor Electric Delivery (IT)": {
+      "status": "needs-review",
+      "run_id": "50804565757",
+      "fetched_at": "2026-12-21T12:52:39.497Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.oncor.com/careers)"
+    },
+    "American United Life Insurance Company": {
+      "status": "done",
+      "run_id": "50804565757",
+      "fetched_at": "2026-12-21T12:52:40.666Z",
+      "jobs_found": 14,
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "OneStream Software": {
+      "status": "done",
+      "run_id": "50804565757",
+      "fetched_at": "2026-12-21T12:52:47.637Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "ON Semiconductor (onsemi)": {
+      "status": "done",
+      "run_id": "50804565757",
+      "fetched_at": "2026-12-21T12:52:54.510Z",
+      "jobs_found": 15,
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Optiver": {
+      "status": "done",
+      "run_id": "50804565757",
+      "fetched_at": "2026-12-21T12:53:08.968Z",
+      "jobs_found": 16,
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Organic Valley": {
+      "status": "needs-review",
+      "run_id": "50804565757",
+      "fetched_at": "2026-12-21T12:53:16.186Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block wording found on page"
+    },
+    "OSI Group": {
+      "status": "done",
+      "run_id": "50804565757",
+      "fetched_at": "2026-12-21T12:53:21.614Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Ost, Inc. (Open Systems Technologies)": {
+      "status": "done",
+      "run_id": "50804565757",
+      "fetched_at": "2026-12-21T12:53:32.462Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Outreach": {
+      "status": "done",
+      "run_id": "50804565757",
+      "fetched_at": "2026-12-21T12:53:41.689Z",
+      "jobs_found": 16,
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "PacSun": {
+      "status": "needs-review",
+      "run_id": "50804565757",
+      "fetched_at": "2026-12-21T12:53:52.417Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "PagerDuty": {
+      "status": "done",
+      "run_id": "50804565757",
+      "fetched_at": "2026-12-21T12:53:57.553Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Palantir Technologies": {
+      "status": "done",
+      "run_id": "50804565757",
+      "fetched_at": "2026-12-21T12:54:12.526Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Parker Hannifin (Information Technology)": {
+      "status": "needs-review",
+      "run_id": "50804565757",
+      "fetched_at": "2026-12-21T12:54:19.353Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Patagonia": {
+      "status": "done",
+      "run_id": "50804565757",
+      "fetched_at": "2026-12-21T12:54:24.556Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Paylocity": {
+      "status": "done",
+      "run_id": "50804565757",
+      "fetched_at": "2026-12-21T12:54:31.355Z",
+      "jobs_found": 17,
+      "note": "17 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "PBS": {
+      "status": "done",
+      "run_id": "50804565757",
+      "fetched_at": "2026-12-21T12:54:45.744Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Pegasystems": {
+      "status": "done",
+      "run_id": "50804565757",
+      "fetched_at": "2026-12-21T12:54:54.776Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Pendo": {
+      "status": "done",
+      "run_id": "50804565757",
+      "fetched_at": "2026-12-21T12:55:01.876Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "PepsiCo (Strategy & Transformation / IT)": {
+      "status": "needs-review",
+      "run_id": "50804565757",
+      "fetched_at": "2026-12-21T12:55:09.768Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: Timeout 20000ms exceeded.)"
+    },
+    "Peraton": {
+      "status": "needs-review",
+      "run_id": "50804565757",
+      "fetched_at": "2026-12-21T12:55:30.825Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Perficient": {
+      "status": "needs-review",
+      "run_id": "50804565757",
+      "fetched_at": "2026-12-21T12:55:36.015Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 429"
+    },
+    "Perplexity AI": {
+      "status": "needs-review",
+      "run_id": "50804565757",
+      "fetched_at": "2026-12-21T12:55:41.120Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
     }
   },
-  "updated_at": "2026-12-21T07:16:38.130Z",
+  "updated_at": "2026-12-21T12:55:46.278Z",
   "version": 1
 }

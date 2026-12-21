@@ -1,0 +1,866 @@
+{
+  "summary": {
+    "run_id": "50804565757",
+    "run_at": "2026-12-21T12:55:46.278Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 16,
+    "needs_review": 9,
+    "failed": 0,
+    "raw_found": 112,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1306
+  },
+  "results": [
+    {
+      "company": "Olympus Insurance",
+      "careers_url": "https://www.olympusinsurance.com/about-us/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Hurricane Mitigation DiscountsOpening Protection, wind mitigation, and how they can save you money.",
+          "url": "https://www.olympusinsurance.com/insurance-guide/opening-protection-wind-mitigation",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T12:52:00.829Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Omnicell",
+      "careers_url": "https://www.omnicell.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Career Areas",
+          "url": "https://careers.omnicell.com/career-areas/",
+          "location": null
+        },
+        {
+          "title": "Pharmacy Services",
+          "url": "https://careers.omnicell.com/career-areas/pharmacy/",
+          "location": null
+        },
+        {
+          "title": "Career Blog",
+          "url": "https://careers.omnicell.com/career-blog/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T12:52:26.483Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Omnissa",
+      "careers_url": "https://www.omnissa.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T12:52:34.370Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Oncor Electric Delivery (IT)",
+      "careers_url": "https://www.oncor.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T12:52:39.497Z",
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.oncor.com/careers)"
+    },
+    {
+      "company": "American United Life Insurance Company",
+      "careers_url": "https://www.oneamerica.com/about-us/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 14,
+      "jobs": [
+        {
+          "title": "Early Career Professionals",
+          "url": "https://www.oneamerica.com/about-us/careers/early-career",
+          "location": null
+        },
+        {
+          "title": "Experienced Professionals",
+          "url": "https://www.oneamerica.com/about-us/careers/experienced-professionals",
+          "location": null
+        },
+        {
+          "title": "Internships & Recruitment",
+          "url": "https://www.oneamerica.com/about-us/careers/internships-and-recruitment",
+          "location": null
+        },
+        {
+          "title": "Actuarial Programs",
+          "url": "https://www.oneamerica.com/about-us/careers/actuarial-programs",
+          "location": null
+        },
+        {
+          "title": "Sales",
+          "url": "https://www.oneamerica.com/about-us/careers/sales",
+          "location": null
+        },
+        {
+          "title": "Pathways",
+          "url": "https://www.oneamerica.com/about-us/careers/pathways",
+          "location": null
+        },
+        {
+          "title": "Compensation & Benefits",
+          "url": "https://www.oneamerica.com/about-us/careers/compensation-and-benefits",
+          "location": null
+        },
+        {
+          "title": "Health & Wellbeing",
+          "url": "https://www.oneamerica.com/about-us/careers/health-and-wellbeing",
+          "location": null
+        },
+        {
+          "title": "Search jobs",
+          "url": "https://recruiting.ultipro.com/ONE1003ONEA/JobBoard/02f5e999-587f-441c-83e0-b6effa8094b2/?q=&o=postedDateDesc&w=&wc=&we=&wpst=",
+          "location": null
+        },
+        {
+          "title": "Claims and Underwriting",
+          "url": "https://recruiting.ultipro.com/ONE1003ONEA/JobBoard/02f5e999-587f-441c-83e0-b6effa8094b2/?q=&o=postedDateDesc&w=&wc=&we=&wpst=&f5=j0UUHbdktkqMXg3dpLPvcg",
+          "location": null
+        },
+        {
+          "title": "Finance & Accounting",
+          "url": "https://recruiting.ultipro.com/ONE1003ONEA/JobBoard/02f5e999-587f-441c-83e0-b6effa8094b2/?q=&o=postedDateDesc&w=&wc=&we=&wpst=&f5=idWPR4Dc60qp-b4vbGW58A",
+          "location": null
+        },
+        {
+          "title": "HR & Community Affairs",
+          "url": "https://recruiting.ultipro.com/ONE1003ONEA/JobBoard/02f5e999-587f-441c-83e0-b6effa8094b2/?q=&o=postedDateDesc&w=&wc=&we=&wpst=&f5=hCQ2FN7jeUOwJEiEEvYzug",
+          "location": null
+        },
+        {
+          "title": "Information Technology",
+          "url": "https://recruiting.ultipro.com/ONE1003ONEA/JobBoard/02f5e999-587f-441c-83e0-b6effa8094b2/?q=&o=postedDateDesc&w=&wc=&we=&wpst=&f5=bSmRITtvy0aF2iLgYt_jbA",
+          "location": null
+        },
+        {
+          "title": "Marketing & Communications",
+          "url": "https://recruiting.ultipro.com/ONE1003ONEA/JobBoard/02f5e999-587f-441c-83e0-b6effa8094b2/?q=&o=postedDateDesc&w=&wc=&we=&wpst=&f5=4yXJBoRF9UmDOY3ooUSAIA",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T12:52:40.666Z",
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "OneStream Software",
+      "careers_url": "https://www.onestream.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Privacy policy - opens in a new window",
+          "url": "https://jobster.com/en/privacy-policy/",
+          "location": null
+        },
+        {
+          "title": "Explore Careers",
+          "url": "https://www.onestream.com/careers/current-openings/",
+          "location": null
+        },
+        {
+          "title": "Search Careers",
+          "url": "https://onestream.com/careers/current-openings/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T12:52:47.637Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "ON Semiconductor (onsemi)",
+      "careers_url": "https://www.onsemi.com/company/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 15,
+      "jobs": [
+        {
+          "title": "Material Composition (RoHS)",
+          "url": "https://www.onsemi.com/PowerSolutions/MaterialComposition.do",
+          "location": null
+        },
+        {
+          "title": "Material Composition (China RoHS)",
+          "url": "https://www.onsemi.com/PowerSolutions/MaterialCompositionChina.do",
+          "location": null
+        },
+        {
+          "title": "Start Your Career",
+          "url": "https://www.onsemi.com/careers/start-your-career",
+          "location": null
+        },
+        {
+          "title": "Professionals",
+          "url": "https://www.onsemi.com/careers/professionals",
+          "location": null
+        },
+        {
+          "title": "Career Opportunities",
+          "url": "https://www.onsemi.com/careers/professionals/career-opportunities",
+          "location": null
+        },
+        {
+          "title": "Students",
+          "url": "https://www.onsemi.com/careers/students",
+          "location": null
+        },
+        {
+          "title": "Internship FAQ",
+          "url": "https://www.onsemi.com/careers/students/internship-faq",
+          "location": null
+        },
+        {
+          "title": "University Relations",
+          "url": "https://www.onsemi.com/careers/students/university-relations",
+          "location": null
+        },
+        {
+          "title": "Who We Are",
+          "url": "https://www.onsemi.com/careers/who-we-are",
+          "location": null
+        },
+        {
+          "title": "Our People",
+          "url": "https://www.onsemi.com/careers/who-we-are/our-people",
+          "location": null
+        },
+        {
+          "title": "Careers Locations",
+          "url": "https://www.onsemi.com/careers/who-we-are/careers-locations",
+          "location": null
+        },
+        {
+          "title": "Compensation & Benefits",
+          "url": "https://www.onsemi.com/careers/compensation-benefits",
+          "location": null
+        },
+        {
+          "title": "Asia Pacific Benefits",
+          "url": "https://www.onsemi.com/careers/compensation-benefits/asia-pacific-benefits",
+          "location": null
+        },
+        {
+          "title": "Europe Benefits",
+          "url": "https://www.onsemi.com/careers/compensation-benefits/europe-benefits",
+          "location": null
+        },
+        {
+          "title": "North America Benefits",
+          "url": "https://www.onsemi.com/careers/compensation-benefits/north-america-benefits",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T12:52:54.510Z",
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Optiver",
+      "careers_url": "https://www.optiver.com/join-us/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 16,
+      "jobs": [
+        {
+          "title": "Graduate ASIC Front-End Design Engineer",
+          "url": "https://www.optiver.com/join-us/jobs/technology/amsterdam/graduate-asic-front-end-design-engineer/",
+          "location": null
+        },
+        {
+          "title": "Graduate ASIC Physical Design Engineer",
+          "url": "https://www.optiver.com/join-us/jobs/technology/amsterdam/graduate-asic-physical-design-engineer/",
+          "location": null
+        },
+        {
+          "title": "Production Software Engineering Team Lead",
+          "url": "https://www.optiver.com/join-us/jobs/technology/chicago/production-software-engineering-team-lead/",
+          "location": null
+        },
+        {
+          "title": "Senior Compliance Manager",
+          "url": "https://www.optiver.com/join-us/jobs/risk-finance-and-legal/sydney/senior-compliance-manager/",
+          "location": null
+        },
+        {
+          "title": "Payroll Officer",
+          "url": "https://www.optiver.com/join-us/jobs/risk-finance-and-legal/sydney/payroll-officer/",
+          "location": null
+        },
+        {
+          "title": "Trading Operations Analyst",
+          "url": "https://www.optiver.com/join-us/jobs/trading/sydney/trading-operations-analyst-2/",
+          "location": null
+        },
+        {
+          "title": "Accountant",
+          "url": "https://www.optiver.com/join-us/jobs/risk-finance-and-legal/chicago/accountant/",
+          "location": null
+        },
+        {
+          "title": "QuantFocus: Performance Research (2027)",
+          "url": "https://www.optiver.com/join-us/jobs/events/chicago/quantfocus-performance-research-2027/",
+          "location": null
+        },
+        {
+          "title": "Quantitative Strategist - Systematic US Treasuries",
+          "url": "https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/new-york/quantitative-strategist-systematic-us-treasuries/",
+          "location": null
+        },
+        {
+          "title": "Quantitative Strategist - Systematic Credit & ETF Trading",
+          "url": "https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/new-york/quantitative-strategist-systematic-credit-and-etf-trading/",
+          "location": null
+        },
+        {
+          "title": "Positional Credit Trader",
+          "url": "https://www.optiver.com/join-us/jobs/trading/new-york/positional-credit-trader/",
+          "location": null
+        },
+        {
+          "title": "People Program Manager",
+          "url": "https://www.optiver.com/join-us/jobs/business-operations/chicago/people-program-manager/",
+          "location": null
+        },
+        {
+          "title": "Solution Architect, Network Enablement & Optimisation",
+          "url": "https://www.optiver.com/join-us/jobs/technology/shanghai/solution-architect-network-enablement-and-optimisation/",
+          "location": null
+        },
+        {
+          "title": "Data Center Engineer",
+          "url": "https://www.optiver.com/join-us/jobs/technology/london/data-center-engineer/",
+          "location": null
+        },
+        {
+          "title": "FutureFocus: Quants 2027",
+          "url": "https://www.optiver.com/join-us/jobs/trading/chicago/futurefocus-quants-trading-and-research-2027/",
+          "location": null
+        },
+        {
+          "title": "FutureFocus: Tech 2027",
+          "url": "https://www.optiver.com/join-us/jobs/technology/chicago/futurefocus-tech-2027/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T12:53:08.968Z",
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Organic Valley",
+      "careers_url": "https://www.organicvalley.coop/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T12:53:16.186Z",
+      "note": "bot-guard: block wording found on page"
+    },
+    {
+      "company": "OSI Group",
+      "careers_url": "https://www.osigroup.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Americas",
+          "url": "https://www.osigroup.com/careers-at-osi-group/",
+          "location": null
+        },
+        {
+          "title": "http://career.osieurope.com",
+          "url": "http://career.osieurope.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T12:53:21.614Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Ost, Inc. (Open Systems Technologies)",
+      "careers_url": "https://www.ostglobal.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Explore Our Available Opportunities",
+          "url": "https://ostinc.rec.pro.ukg.net/OST1500STNC/JobBoard/8d5cc3ba-0a8f-4beb-b7d6-d761c38d1aa8/?q=&o=postedDateDesc&w=&wc=&we=&wpst=",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T12:53:32.462Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Outreach",
+      "careers_url": "https://www.outreach.io/company/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 16,
+      "jobs": [
+        {
+          "title": "Sales United States remote Account Executive, Commercial",
+          "url": "https://jobs.lever.co/outreach/c9d67492-439a-4f98-b9a2-89bd3853d95d",
+          "location": null
+        },
+        {
+          "title": "Sales United States remote Account Manager, Commercial",
+          "url": "https://jobs.lever.co/outreach/c169ccd7-bed1-4337-84ec-5ebd659e23cb",
+          "location": null
+        },
+        {
+          "title": "Accounting Hyderabad hybrid Accounting Manager (Shift Hours)",
+          "url": "https://jobs.lever.co/outreach/a1ea3e42-3b7f-4ef0-a588-c34a2ff3a36a",
+          "location": null
+        },
+        {
+          "title": "Accounting Hyderabad hybrid Billing Supervisor (Shift Hours)",
+          "url": "https://jobs.lever.co/outreach/c5e06601-bf7d-4a5d-9a95-8aab54e8f9de",
+          "location": null
+        },
+        {
+          "title": "Finance and Legal Hyderabad hybrid Corporate Counsel (Experience in labour compliances)",
+          "url": "https://jobs.lever.co/outreach/f87e40fd-1b10-4885-a673-5d7498dcef33",
+          "location": null
+        },
+        {
+          "title": "Marketing United States remote Director, Product Marketing - Portfolio",
+          "url": "https://jobs.lever.co/outreach/a78775bd-8238-4f21-b623-a916abeed2c1",
+          "location": null
+        },
+        {
+          "title": "Sales United States remote Global Partner Director, Strategic Alliances",
+          "url": "https://jobs.lever.co/outreach/3359d8d6-26b6-4547-b033-bce24f32a25c",
+          "location": null
+        },
+        {
+          "title": "Sales United States remote Senior Account Executive, Enterprise",
+          "url": "https://jobs.lever.co/outreach/9fbc3919-b949-4978-b3fe-3b69d4e91767",
+          "location": null
+        },
+        {
+          "title": "Professional Services and Education Seattle, WA remote Senior Forward Deployed Engineer, Managed Services",
+          "url": "https://jobs.lever.co/outreach/b7eb292a-f68f-4266-b67a-049c6cafba48",
+          "location": null
+        },
+        {
+          "title": "Customer Success United States remote Senior GTM AI Advisor (Customer Success Manager)",
+          "url": "https://jobs.lever.co/outreach/91b45521-0ad3-499f-8c05-514beb39c2e5",
+          "location": null
+        },
+        {
+          "title": "Product Seattle, WA hybrid Senior Product Manager, Conversation Intelligence",
+          "url": "https://jobs.lever.co/outreach/f1269ea2-0b24-43bb-b3ac-dce85cb0e993",
+          "location": null
+        },
+        {
+          "title": "Engineering Hyderabad remote Staff Software Engineer",
+          "url": "https://jobs.lever.co/outreach/88257b0f-9915-4e5f-96bf-d37b183b6cf6",
+          "location": null
+        },
+        {
+          "title": "Engineering Hyderabad remote Staff Software Engineer (Backend)",
+          "url": "https://jobs.lever.co/outreach/75b437e3-8c71-4df7-905b-fddf7c68fd19",
+          "location": null
+        },
+        {
+          "title": "Engineering Hyderabad hybrid Staff Software Engineer (Frontend)",
+          "url": "https://jobs.lever.co/outreach/f0ebb3b4-fddb-40f5-931c-a1d90044c929",
+          "location": null
+        },
+        {
+          "title": "Engineering Hyderabad hybrid Staff Software Engineer (Fullstack)",
+          "url": "https://jobs.lever.co/outreach/09ae1407-d2b8-4633-9e20-380b8b595bcb",
+          "location": null
+        },
+        {
+          "title": "Engineering Seattle, WA hybrid Staff Software Engineer, Identity and Access Platform",
+          "url": "https://jobs.lever.co/outreach/4b20d94b-ecae-4761-86ae-4f474d091adc",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T12:53:41.689Z",
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "PacSun",
+      "careers_url": "https://www.pacsun.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T12:53:52.417Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "PagerDuty",
+      "careers_url": "https://www.pagerduty.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Take a video tour of our new Atlanta office! 🏢",
+          "url": "https://careers.pagerduty.com/employee-videos?wchannelid=ugdjkw8ro2&wmediaid=etkgkqrq3e",
+          "location": null
+        },
+        {
+          "title": "Sign-up for job alerts!📥",
+          "url": "https://careers.pagerduty.com/jobalerts",
+          "location": null
+        },
+        {
+          "title": "Find them here.",
+          "url": "https://careers.pagerduty.com/employee-videos?wchannelid=ugdjkw8ro2",
+          "location": null
+        },
+        {
+          "title": "our blog",
+          "url": "https://careers.pagerduty.com/blogs/pagerduty-life-blog/an-open-letter-from-tracie-giles-pagerduty-vp-of-talent-acquisition",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T12:53:57.553Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Palantir Technologies",
+      "careers_url": "https://www.palantir.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Open Positions",
+          "url": "https://www.palantir.com/careers/open-positions/",
+          "location": null
+        },
+        {
+          "title": "Getting Hired",
+          "url": "https://www.palantir.com/careers/getting-hired/",
+          "location": null
+        },
+        {
+          "title": "Students and Early Talent",
+          "url": "https://www.palantir.com/careers/students-and-early-talent/",
+          "location": null
+        },
+        {
+          "title": "Life at Palantir",
+          "url": "https://www.palantir.com/careers/life-at-palantir/",
+          "location": null
+        },
+        {
+          "title": "Early CareersMeritocracy Fellowship↳ Read More",
+          "url": "https://www.palantir.com/careers/meritocracy-fellowship/",
+          "location": null
+        },
+        {
+          "title": "HiringNeurodivergent Fellowship↳ Learn More",
+          "url": "https://jobs.lever.co/palantir/61eaa54c-e1b7-4064-afad-f7df3d48d652",
+          "location": null
+        },
+        {
+          "title": "US Public Policy",
+          "url": "https://www.palantir.com/us-public-policy-positions/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T12:54:12.526Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Parker Hannifin (Information Technology)",
+      "careers_url": "https://www.parker.com/us/en/about-parker/careers.html",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T12:54:19.353Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Patagonia",
+      "careers_url": "https://www.patagonia.com/jobs-at-patagonia/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T12:54:24.556Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Paylocity",
+      "careers_url": "https://www.paylocity.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 17,
+      "jobs": [
+        {
+          "title": "Learn Moreopens in a new tab",
+          "url": "https://www.paylocity.com/company/careers/protect-yourself/",
+          "location": null
+        },
+        {
+          "title": "All Listings",
+          "url": "https://www.paylocity.com/company/careers/all-listings/",
+          "location": null
+        },
+        {
+          "title": "Corporate Development",
+          "url": "https://www.paylocity.com/company/careers/corporate-development/",
+          "location": null
+        },
+        {
+          "title": "Corporate Functions",
+          "url": "https://www.paylocity.com/company/careers/corporate-functions/",
+          "location": null
+        },
+        {
+          "title": "International",
+          "url": "https://www.paylocity.com/company/careers/international/",
+          "location": null
+        },
+        {
+          "title": "Czech Republic",
+          "url": "https://www.paylocity.com/company/careers/international/czech-republic/",
+          "location": null
+        },
+        {
+          "title": "India",
+          "url": "https://www.paylocity.com/company/careers/international/india/",
+          "location": null
+        },
+        {
+          "title": "Mexico",
+          "url": "https://www.paylocity.com/company/careers/international/mexico/",
+          "location": null
+        },
+        {
+          "title": "Early Career",
+          "url": "https://www.paylocity.com/company/careers/early-career/",
+          "location": null
+        },
+        {
+          "title": "Operations",
+          "url": "https://www.paylocity.com/company/careers/operations/",
+          "location": null
+        },
+        {
+          "title": "Product & Technology",
+          "url": "https://www.paylocity.com/company/careers/product-technology/",
+          "location": null
+        },
+        {
+          "title": "Sales & Marketing",
+          "url": "https://www.paylocity.com/company/careers/sales-marketing-careers/",
+          "location": null
+        },
+        {
+          "title": "Life At Paylocity",
+          "url": "https://www.paylocity.com/company/careers/life-at-paylocity/",
+          "location": null
+        },
+        {
+          "title": "Benefits and Perks",
+          "url": "https://www.paylocity.com/company/careers/benefits-and-perks/",
+          "location": null
+        },
+        {
+          "title": "Employee Stories",
+          "url": "https://www.paylocity.com/company/careers/employee-stories/",
+          "location": null
+        },
+        {
+          "title": "facebook",
+          "url": "https://www.facebook.com/PaylocityCareers/",
+          "location": null
+        },
+        {
+          "title": "instagram",
+          "url": "https://www.instagram.com/paylocitycareers/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T12:54:31.355Z",
+      "note": "17 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "PBS",
+      "careers_url": "https://www.pbs.org/about/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Careers link",
+          "url": "https://vhr-pbs.wd5.myworkdayjobs.com/PBSCareers",
+          "location": null
+        },
+        {
+          "title": "View Open Positions button link",
+          "url": "https://vhr-pbs.wd115.myworkdayjobs.com/PBSCareers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T12:54:45.744Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Pegasystems",
+      "careers_url": "https://www.pega.com/about/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 11,
+      "jobs": [
+        {
+          "title": "Current Openings",
+          "url": "https://www.pega.com/about/careers/search",
+          "location": null
+        },
+        {
+          "title": "Culture & Benefits",
+          "url": "https://www.pega.com/about/careers/culture-and-benefits",
+          "location": null
+        },
+        {
+          "title": "Not Name? Click here",
+          "url": "https://www.pega.com/user/reset?destination=/about/careers",
+          "location": null
+        },
+        {
+          "title": "Internships",
+          "url": "https://www.pega.com/about/careers/interns",
+          "location": null
+        },
+        {
+          "title": "https://www.pega.com/about/careers/job-listings",
+          "url": "https://www.pega.com/about/careers/job-listings",
+          "location": null
+        },
+        {
+          "title": "https://www.indeed.com/career-advice/interviewing/interview-scams",
+          "url": "https://www.indeed.com/career-advice/interviewing/interview-scams",
+          "location": null
+        },
+        {
+          "title": "https://fightcybercrime.org/business-job-opportunity-imposter-scams/",
+          "url": "https://fightcybercrime.org/business-job-opportunity-imposter-scams/",
+          "location": null
+        },
+        {
+          "title": "Share via Facebook",
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.pega.com/about/careers&src=sdkpreparse",
+          "location": null
+        },
+        {
+          "title": "Share via X",
+          "url": "https://twitter.com/intent/tweet?url=https://www.pega.com/about/careers&text=Careers&via=pega",
+          "location": null
+        },
+        {
+          "title": "Share via LinkedIn",
+          "url": "https://www.linkedin.com/shareArticle?url=https://www.pega.com/about/careers&title=Careers",
+          "location": null
+        },
+        {
+          "title": "Share via Email",
+          "url": "mailto:?subject=Careers&body=I%20saw%20this%20on%20Pega.com%20and%20thought%20you%20might%20find%20it%20interesting%3A%20https%3A%2F%2Fwww.pega.com%2Fabout%2Fcareers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T12:54:54.776Z",
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Pendo",
+      "careers_url": "https://www.pendo.io/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T12:55:01.876Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "PepsiCo (Strategy & Transformation / IT)",
+      "careers_url": "https://www.pepsicojobs.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T12:55:09.768Z",
+      "note": "page load timed out (page.goto: Timeout 20000ms exceeded.)"
+    },
+    {
+      "company": "Peraton",
+      "careers_url": "https://www.peraton.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T12:55:30.825Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Perficient",
+      "careers_url": "https://www.perficient.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T12:55:36.015Z",
+      "note": "bot-guard: HTTP 429"
+    },
+    {
+      "company": "Perplexity AI",
+      "careers_url": "https://www.perplexity.ai/hub/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T12:55:41.120Z",
+      "note": "bot-guard: HTTP 403"
+    }
+  ]
+}
