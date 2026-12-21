@@ -1,0 +1,735 @@
+{
+  "summary": {
+    "run_id": "50749194019",
+    "run_at": "2026-12-21T07:16:38.130Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 17,
+    "needs_review": 7,
+    "failed": 1,
+    "raw_found": 86,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1331
+  },
+  "results": [
+    {
+      "company": "NETGEAR",
+      "careers_url": "https://www.netgear.com/about/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Why NETGEAR?",
+          "url": "https://www.netgear.com/about/careers/whynetgear/",
+          "location": null
+        },
+        {
+          "title": "Current Openings",
+          "url": "https://jobs.ashbyhq.com/netgear",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T07:13:09.503Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "NetJets",
+      "careers_url": "https://www.netjets.com/en-us/netjets-careers-flight-attendant-jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Apply Now",
+          "url": "https://netjets.jobs.hr.cloud.sap/us/go/NetJets-Flight-Attendant-Careers/9621400/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T07:13:18.114Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "NetScout Systems",
+      "careers_url": "https://www.netscout.com/company/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T07:13:25.918Z",
+      "note": "page load timed out (page.goto: net::ERR_CONNECTION_RESET at https://www.netscout.com/company/careers)"
+    },
+    {
+      "company": "Netskope",
+      "careers_url": "https://www.netskope.com/company/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Job Openings",
+          "url": "https://www.netskope.com/company/careers/open-positions",
+          "location": null
+        },
+        {
+          "title": "View job openings",
+          "url": "https://www.netskope.com/company/careers/open-positions/",
+          "location": null
+        },
+        {
+          "title": "Behind the Scenes Exploring the Netskope Security Team’s New in Career Program By Netskope Staff Read the blog",
+          "url": "https://www.netskope.com/blog/exploring-the-netskope-security-teams-new-in-career-program",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T07:13:27.611Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "NextGen Solutions Corp.",
+      "careers_url": "https://www.nextgensol.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T07:13:54.796Z",
+      "note": "bot-guard: block page title: \"Access Denied\""
+    },
+    {
+      "company": "Nebraska Furniture Mart",
+      "careers_url": "https://www.nfm.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T07:13:59.918Z",
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.nfm.com/careers/)"
+    },
+    {
+      "company": "Niantic Spatial",
+      "careers_url": "https://www.nianticspatial.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T07:14:01.116Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "NICE Systems (US)",
+      "careers_url": "https://www.nice.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Search open positions - open in same tab",
+          "url": "https://www.nice.com/careers/apply",
+          "location": null
+        },
+        {
+          "title": "- open in same tab",
+          "url": "https://www.nice.com/careers/a-warning-about-recruiting-scams",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T07:14:16.359Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Nielsen",
+      "careers_url": "https://www.nielsen.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 15,
+      "jobs": [
+        {
+          "title": "Search all jobs",
+          "url": "https://careers.smartrecruiters.com/TheNielsenCompany",
+          "location": null
+        },
+        {
+          "title": "Explore roles",
+          "url": "https://careers.smartrecruiters.com/TheNielsenCompany/data-science%2C-business-intelligence-%26-analytics-jobs",
+          "location": null
+        },
+        {
+          "title": "Explore roles",
+          "url": "https://careers.smartrecruiters.com/TheNielsenCompany/technology-jobs",
+          "location": null
+        },
+        {
+          "title": "Explore roles",
+          "url": "https://careers.smartrecruiters.com/TheNielsenCompany/sales-jobs",
+          "location": null
+        },
+        {
+          "title": "Explore roles",
+          "url": "https://careers.smartrecruiters.com/TheNielsenCompany/product-jobs",
+          "location": null
+        },
+        {
+          "title": "Explore roles",
+          "url": "https://careers.smartrecruiters.com/TheNielsenCompany/communications-%26-public-affairs-jobs",
+          "location": null
+        },
+        {
+          "title": "Explore roles",
+          "url": "https://careers.smartrecruiters.com/TheNielsenCompany/customer-support-%26-implementation-%28post-sales%29-jobs",
+          "location": null
+        },
+        {
+          "title": "Explore roles",
+          "url": "https://careers.smartrecruiters.com/TheNielsenCompany/cyber-security-jobs",
+          "location": null
+        },
+        {
+          "title": "Explore roles",
+          "url": "https://careers.smartrecruiters.com/TheNielsenCompany/finance-jobs",
+          "location": null
+        },
+        {
+          "title": "Explore roles",
+          "url": "https://careers.smartrecruiters.com/TheNielsenCompany/legal-%26-compliance-jobs",
+          "location": null
+        },
+        {
+          "title": "Explore roles",
+          "url": "https://careers.smartrecruiters.com/TheNielsenCompany/marketing-jobs",
+          "location": null
+        },
+        {
+          "title": "Explore roles",
+          "url": "https://careers.smartrecruiters.com/TheNielsenCompany/people-jobs",
+          "location": null
+        },
+        {
+          "title": "Explore roles",
+          "url": "https://careers.smartrecruiters.com/TheNielsenCompany/operations-jobs",
+          "location": null
+        },
+        {
+          "title": "Explore roles",
+          "url": "https://careers.smartrecruiters.com/TheNielsenCompany/content-jobs",
+          "location": null
+        },
+        {
+          "title": "Explore roles",
+          "url": "https://careers.smartrecruiters.com/TheNielsenCompany/administration-jobs",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T07:14:23.433Z",
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Nitya Software Solutions Inc.",
+      "careers_url": "https://www.nityainc.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T07:14:30.438Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Nityo Infotech",
+      "careers_url": "https://www.nityo.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T07:14:38.421Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Nokia",
+      "careers_url": "https://www.nokia.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T07:14:49.914Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Northpointe Bank",
+      "careers_url": "https://www.northpointe.com/about-us/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T07:14:55.027Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Northrop Grumman",
+      "careers_url": "https://www.northropgrumman.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 18,
+      "jobs": [
+        {
+          "title": "For Employees about Careers at Northrop Grumman",
+          "url": "https://ngc.eightfold.ai/careerhub",
+          "location": null
+        },
+        {
+          "title": "Learn More about Cyber",
+          "url": "https://www.northropgrumman.com/careers/cyber",
+          "location": null
+        },
+        {
+          "title": "Learn More about Engineering",
+          "url": "https://www.northropgrumman.com/careers/engineering-careers-make-something-incredible",
+          "location": null
+        },
+        {
+          "title": "Learn More about IT and InfoSec Jobs",
+          "url": "https://www.northropgrumman.com/careers/information-technology-careers",
+          "location": null
+        },
+        {
+          "title": "Learn More about Manufacturing and Trades",
+          "url": "https://www.northropgrumman.com/careers/manufacturing-careers",
+          "location": null
+        },
+        {
+          "title": "Learn More about Operations and Business",
+          "url": "https://www.northropgrumman.com/careers/business-and-operations-careers",
+          "location": null
+        },
+        {
+          "title": "Learn More about Connect with us",
+          "url": "https://www.northropgrumman.com/careers/northrop-grumman-events",
+          "location": null
+        },
+        {
+          "title": "Learn More about Search Jobs by Location",
+          "url": "https://www.northropgrumman.com/northrop-grumman-careers-locations",
+          "location": null
+        },
+        {
+          "title": "Learn More about Students and Entry Level",
+          "url": "https://www.northropgrumman.com/careers/students-and-entry-level-careers-start-a-career-of-purpose",
+          "location": null
+        },
+        {
+          "title": "Learn More about Experienced Professionals",
+          "url": "https://www.northropgrumman.com/careers/experienced-professionals",
+          "location": null
+        },
+        {
+          "title": "Learn More about Military and Veterans",
+          "url": "https://www.northropgrumman.com/careers/military-veterans-searching-for-civilians-careers",
+          "location": null
+        },
+        {
+          "title": "Learn More: Our Hiring Process",
+          "url": "https://www.northropgrumman.com/careers/our-hiring-process",
+          "location": null
+        },
+        {
+          "title": "Learn More: Interviewing Essentials",
+          "url": "https://www.northropgrumman.com/careers/interviewing-essentials",
+          "location": null
+        },
+        {
+          "title": "Learn More: Security Clearances",
+          "url": "https://www.northropgrumman.com/careers/security-clearances",
+          "location": null
+        },
+        {
+          "title": "Learn More: Employee Referral Award Program",
+          "url": "https://www.northropgrumman.com/careers/employee-referrals",
+          "location": null
+        },
+        {
+          "title": "Sign Up about Join Our Talent Community",
+          "url": "https://jobs.northropgrumman.com/careers/join",
+          "location": null
+        },
+        {
+          "title": "Search Jobs about Digital Engineering",
+          "url": "https://www.northropgrumman.com/careers/careers-in-digital-engineering",
+          "location": null
+        },
+        {
+          "title": "Learn More about Recruitment Fraud",
+          "url": "https://www.northropgrumman.com/careers/recruitment-fraud",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T07:15:02.935Z",
+      "note": "18 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Novartis (US)",
+      "careers_url": "https://www.novartis.com/careers/career-search",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T07:15:10.149Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Nucor Corporation (Business Technology)",
+      "careers_url": "https://www.nucor.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 14,
+      "jobs": [
+        {
+          "title": "EXPLORE OPPORTUNITIES",
+          "url": "https://jobs.nucor.com/",
+          "location": null
+        },
+        {
+          "title": "Join the team",
+          "url": "https://jobs.nucor.com/search/",
+          "location": null
+        },
+        {
+          "title": "Business & support",
+          "url": "https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fjobs.nucor.com%2Fsearch%2F%3Fsearchby%3Dlocation%26createNewAlert%3Dfalse%26q%3D%26locationsearch%3D%26geolocation%3D%26optionsFacetsDD_facility%3D%26optionsFacetsDD_department%3DBusiness%252FProfessional&data=05%7C02%7CJo.Brown%40nucor.com%7C970510b7e1074579b66908de5dc00e60%7C9ee0b1d30ba84efe82d7b61d6eae73ed%7C0%7C0%7C639051276625027060%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=Fxo6rk%2Bk%2F11kQLKc1YTJxw14ShKZsvuxXv7hD%2F3fLFo%3D&reserved=0",
+          "location": null
+        },
+        {
+          "title": "Engineering",
+          "url": "https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fjobs.nucor.com%2Fsearch%2F%3Fsearchby%3Dlocation%26createNewAlert%3Dfalse%26q%3D%26locationsearch%3D%26geolocation%3D%26optionsFacetsDD_facility%3D%26optionsFacetsDD_department%3DEngineering&data=05%7C02%7CJo.Brown%40nucor.com%7C970510b7e1074579b66908de5dc00e60%7C9ee0b1d30ba84efe82d7b61d6eae73ed%7C0%7C0%7C639051276625164190%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=kxldWVAJKknC5tR7KgfZyP4c%2Bk4Dw3InONHr4xYv354%3D&reserved=0",
+          "location": null
+        },
+        {
+          "title": "manufacturing & production",
+          "url": "https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fjobs.nucor.com%2Fsearch%2F%3Fsearchby%3Dlocation%26createNewAlert%3Dfalse%26q%3D%26locationsearch%3D%26geolocation%3D%26optionsFacetsDD_facility%3D%26optionsFacetsDD_department%3DProduction%2B%2526%2BOperations&data=05%7C02%7CJo.Brown%40nucor.com%7C970510b7e1074579b66908de5dc00e60%7C9ee0b1d30ba84efe82d7b61d6eae73ed%7C0%7C0%7C639051276625246898%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=6lawlqcBLhmEWH3%2B1IJzZn4so5%2FCDWwLP%2BINTu4OMa8%3D&reserved=0",
+          "location": null
+        },
+        {
+          "title": "sales",
+          "url": "https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fjobs.nucor.com%2Fsearch%2F%3Fsearchby%3Dlocation%26createNewAlert%3Dfalse%26q%3D%26locationsearch%3D%26geolocation%3D%26optionsFacetsDD_facility%3D%26optionsFacetsDD_department%3DSales&data=05%7C02%7CJo.Brown%40nucor.com%7C970510b7e1074579b66908de5dc00e60%7C9ee0b1d30ba84efe82d7b61d6eae73ed%7C0%7C0%7C639051276625074516%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=PKmjTB5gnbLjiAKlhErsSwHqZ%2BP8zJRD3w%2FHJhbDJbc%3D&reserved=0",
+          "location": null
+        },
+        {
+          "title": "finance & accounting",
+          "url": "https://jobs.nucor.com/search/?searchby=location&createNewAlert=false&q=accounting&locationsearch=&geolocation=&optionsFacetsDD_facility=&optionsFacetsDD_department=",
+          "location": null
+        },
+        {
+          "title": "information technology",
+          "url": "https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fjobs.nucor.com%2Fsearch%2F%3Fsearchby%3Dlocation%26createNewAlert%3Dfalse%26q%3D%26locationsearch%3D%26geolocation%3D%26optionsFacetsDD_facility%3D%26optionsFacetsDD_department%3DInformation%2BTechnology&data=05%7C02%7CJo.Brown%40nucor.com%7C970510b7e1074579b66908de5dc00e60%7C9ee0b1d30ba84efe82d7b61d6eae73ed%7C0%7C0%7C639051276625290753%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=jvO8y0%2FZjIV13NLDKQpQ5%2BR9xwRfMNcAbJzb1bXtSzs%3D&reserved=0",
+          "location": null
+        },
+        {
+          "title": "logistics",
+          "url": "https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fjobs.nucor.com%2Fsearch%2F%3Fsearchby%3Dlocation%26createNewAlert%3Dfalse%26q%3D%26locationsearch%3D%26geolocation%3D%26optionsFacetsDD_facility%3D%26optionsFacetsDD_department%3DLogistics&data=05%7C02%7CJo.Brown%40nucor.com%7C970510b7e1074579b66908de5dc00e60%7C9ee0b1d30ba84efe82d7b61d6eae73ed%7C0%7C0%7C639051276625119116%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=%2FSHozp33b%2BrfXko7yk5sggdk%2FqILNOJv%2B71twRw9q9M%3D&reserved=0",
+          "location": null
+        },
+        {
+          "title": "Environmental & Safety",
+          "url": "https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fjobs.nucor.com%2Fsearch%2F%3Fsearchby%3Dlocation%26createNewAlert%3Dfalse%26q%3D%26locationsearch%3D%26geolocation%3D%26optionsFacetsDD_facility%3D%26optionsFacetsDD_department%3DSafety%252FEnvironmental&data=05%7C02%7CJo.Brown%40nucor.com%7C970510b7e1074579b66908de5dc00e60%7C9ee0b1d30ba84efe82d7b61d6eae73ed%7C0%7C0%7C639051276625206149%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=ITNUoFIFxR0YZ4P980jwN7A0QH0dTC0S5BbXJ5mYmt0%3D&reserved=0",
+          "location": null
+        },
+        {
+          "title": "VETERAN",
+          "url": "https://app.oplign.com/Account/FeaturedJobKiosk?SelectedCompany=7992&Mode=c04295ec-5e7a-4504-a911-976e5bb97399",
+          "location": null
+        },
+        {
+          "title": "Grad & university",
+          "url": "https://app.oplign.com/Account/FeaturedJobKioskGradlign?SelectedCompany=7992&Mode=c04295ec-5e7a-4504-a911-976e5bb97399",
+          "location": null
+        },
+        {
+          "title": "Military spouses",
+          "url": "https://app.oplign.com/Account/FeaturedJobKioskSpouse?SelectedCompany=7992&Mode=c04295ec-5e7a-4504-a911-976e5bb97399",
+          "location": null
+        },
+        {
+          "title": "APPLY to NUCOR TECHNICAL ACADEMY",
+          "url": "https://jobs.nucor.com/Nucor_External/search/?searchby=location&createNewAlert=false&q=%E2%80%9CNucor+technical+academy%E2%80%9D&locationsearch=&geolocation=&optionsFacetsDD_facility=&optionsFacetsDD_department=",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T07:15:15.296Z",
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Numbers Only, Inc.",
+      "careers_url": "https://www.numbersonly.com/careers/",
+      "ats_hint": "other",
+      "status": "failed",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T07:15:24.275Z",
+      "note": "hard error: page.evaluate: Execution context was destroyed, most likely because of a navigation"
+    },
+    {
+      "company": "Nutrien",
+      "careers_url": "https://www.nutrien.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "Culture and benefits",
+          "url": "https://www.nutrien.com/careers/culture-and-benefits",
+          "location": null
+        },
+        {
+          "title": "Apply now",
+          "url": "https://jobs.nutrien.com/",
+          "location": null
+        },
+        {
+          "title": "Find a field operations position",
+          "url": "https://jobs.nutrien.com/North-America/go/Agriculture-Field-Operations-BU-US-NA/2654317/",
+          "location": null
+        },
+        {
+          "title": "Find a corporate position",
+          "url": "https://jobs.nutrien.com/North-America/go/Corporate-BU-US-NA/2654217/",
+          "location": null
+        },
+        {
+          "title": "Find an engineering position",
+          "url": "https://jobs.nutrien.com/North-America/go/Engineering-BU-US-NA/2654417/",
+          "location": null
+        },
+        {
+          "title": "Find a skilled trade position",
+          "url": "https://jobs.nutrien.com/North-America/go/Skilled-Trades-BU-US-NA/2654617/",
+          "location": null
+        },
+        {
+          "title": "Find a student or new grad position",
+          "url": "https://jobs.nutrien.com/North-America/go/Students-and-Early-Careers-BU-US-NA/2654717/",
+          "location": null
+        },
+        {
+          "title": "Read the story",
+          "url": "https://www.nutrien.com/news/stories/from-co-op-to-career-building-futures-at-nutrien-s-allan-potash-mine",
+          "location": null
+        },
+        {
+          "title": "Get tips and resources",
+          "url": "https://jobs.nutrien.com/North-America/content/Tips-and-Resources/?locale=en_GB",
+          "location": null
+        },
+        {
+          "title": "Find an opportunity",
+          "url": "https://jobs.nutrien.com/North-America/?locale=en_US&_gl=1*n6mtuh*_ga*MjExMTQ4MzIzNS4xNzE5MDAyNjEz*_ga_ZK9WV27F9D*MTcxOTAwNzAzNi42LjEuMTcxOTAwNzMxMS4xMy4wLjA.",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T07:15:31.154Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "NVIDIA",
+      "careers_url": "https://www.nvidia.com/en-us/about-nvidia/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Inclusion",
+          "url": "https://www.nvidia.com/en-us/about-nvidia/careers/inclusion/",
+          "location": null
+        },
+        {
+          "title": "Life at NVIDIA",
+          "url": "https://www.nvidia.com/en-us/about-nvidia/careers/life-at-nvidia/",
+          "location": null
+        },
+        {
+          "title": "How We Hire",
+          "url": "https://www.nvidia.com/en-us/about-nvidia/careers/how-we-hire/",
+          "location": null
+        },
+        {
+          "title": "University Recruiting",
+          "url": "https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/",
+          "location": null
+        },
+        {
+          "title": "Applicant Privacy Policy",
+          "url": "https://www.nvidia.com/en-us/about-nvidia/careers/applicant-privacy-policy/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T07:15:39.144Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "NVR",
+      "careers_url": "https://www.nvrcareers.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Search for Jobs",
+          "url": "https://phg.tbe.taleo.net/phg01/ats/careers/v2/jobSearch?act=redirectCwsV2&cws=52&org=NVRINC",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T07:15:47.678Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "NXP Semiconductors (US)",
+      "careers_url": "https://www.nxp.com/company/about-nxp/careers:CAREERS",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 9,
+      "jobs": [
+        {
+          "title": "中文Chinese",
+          "url": "https://www.nxp.com.cn/company/about-nxp/careers:CAREERS",
+          "location": null
+        },
+        {
+          "title": "日本語Japanese",
+          "url": "https://www.nxp.jp/company/about-nxp/careers:CAREERS",
+          "location": null
+        },
+        {
+          "title": "Awards and Recognition",
+          "url": "https://www.nxp.com/company/about-nxp/careers/awards-and-recognition:EMPLOYER-AWARDS-AND-RECOGNITION",
+          "location": null
+        },
+        {
+          "title": "Career Areas",
+          "url": "https://www.nxp.com/company/about-nxp/careers/career-areas:CAREER-AREAS",
+          "location": null
+        },
+        {
+          "title": "Career FAQs",
+          "url": "https://www.nxp.com/company/about-nxp/careers/career-faqs:CAREERS-FAQ",
+          "location": null
+        },
+        {
+          "title": "Getting Hired",
+          "url": "https://www.nxp.com/company/about-nxp/careers/getting-hired:GETTING-HIRED",
+          "location": null
+        },
+        {
+          "title": "Students and New Graduates",
+          "url": "https://www.nxp.com/company/about-nxp/careers/students-and-new-graduates:STUDENT",
+          "location": null
+        },
+        {
+          "title": "Team Member Testimonials",
+          "url": "https://www.nxp.com/company/about-nxp/careers/team-member-testimonials:EMPLOYEE-TESTIMONIALS",
+          "location": null
+        },
+        {
+          "title": "Explore contractor opportunities",
+          "url": "https://contractjobs.nxp.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T07:16:02.232Z",
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "NYC Health + Hospitals",
+      "careers_url": "https://www.nychealthandhospitals.org/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T07:16:10.090Z",
+      "note": "bot-guard: block page title: \"Radware Captcha Page\""
+    },
+    {
+      "company": "New York University",
+      "careers_url": "https://www.nyu.edu/about/careers-at-nyu.html",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-21T07:16:17.193Z",
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    {
+      "company": "Omni Air International",
+      "careers_url": "https://www.oai.aero/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Pilots",
+          "url": "https://www.oai.aero/careers-first_officers",
+          "location": null
+        },
+        {
+          "title": "FlightAttendants",
+          "url": "https://www.oai.aero/careers-flight_attendants",
+          "location": null
+        },
+        {
+          "title": "Mechanics",
+          "url": "https://www.oai.aero/careers-mechanics",
+          "location": null
+        },
+        {
+          "title": "Operations &Administrative",
+          "url": "https://www.oai.aero/careers-operations-administrative",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T07:16:22.556Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Okta",
+      "careers_url": "https://www.okta.com/company/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "View open roles",
+          "url": "https://www.okta.com/company/careers/job-listing/",
+          "location": null
+        },
+        {
+          "title": "Get started",
+          "url": "https://www.okta.com/company/careers/intern-program/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-21T07:16:29.858Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}

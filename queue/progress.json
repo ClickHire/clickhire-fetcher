@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1180,
-    "needs_review": 136,
-    "failed": 3
+    "done": 1197,
+    "needs_review": 143,
+    "failed": 4
   },
-  "last_run_id": "50705566315",
-  "run_count": 49,
+  "last_run_id": "50749194019",
+  "run_count": 50,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -9239,8 +9239,183 @@
       "fetched_at": "2026-12-21T01:13:48.449Z",
       "jobs_found": 20,
       "note": "20 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "NETGEAR": {
+      "status": "done",
+      "run_id": "50749194019",
+      "fetched_at": "2026-12-21T07:13:09.503Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "NetJets": {
+      "status": "done",
+      "run_id": "50749194019",
+      "fetched_at": "2026-12-21T07:13:18.114Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "NetScout Systems": {
+      "status": "needs-review",
+      "run_id": "50749194019",
+      "fetched_at": "2026-12-21T07:13:25.918Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: net::ERR_CONNECTION_RESET at https://www.netscout.com/company/careers)"
+    },
+    "Netskope": {
+      "status": "done",
+      "run_id": "50749194019",
+      "fetched_at": "2026-12-21T07:13:27.611Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "NextGen Solutions Corp.": {
+      "status": "needs-review",
+      "run_id": "50749194019",
+      "fetched_at": "2026-12-21T07:13:54.796Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block page title: \"Access Denied\""
+    },
+    "Nebraska Furniture Mart": {
+      "status": "needs-review",
+      "run_id": "50749194019",
+      "fetched_at": "2026-12-21T07:13:59.918Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.nfm.com/careers/)"
+    },
+    "Niantic Spatial": {
+      "status": "done",
+      "run_id": "50749194019",
+      "fetched_at": "2026-12-21T07:14:01.116Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "NICE Systems (US)": {
+      "status": "done",
+      "run_id": "50749194019",
+      "fetched_at": "2026-12-21T07:14:16.359Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Nielsen": {
+      "status": "done",
+      "run_id": "50749194019",
+      "fetched_at": "2026-12-21T07:14:23.433Z",
+      "jobs_found": 15,
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Nitya Software Solutions Inc.": {
+      "status": "done",
+      "run_id": "50749194019",
+      "fetched_at": "2026-12-21T07:14:30.438Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Nityo Infotech": {
+      "status": "done",
+      "run_id": "50749194019",
+      "fetched_at": "2026-12-21T07:14:38.421Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Nokia": {
+      "status": "needs-review",
+      "run_id": "50749194019",
+      "fetched_at": "2026-12-21T07:14:49.914Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Northpointe Bank": {
+      "status": "done",
+      "run_id": "50749194019",
+      "fetched_at": "2026-12-21T07:14:55.027Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Northrop Grumman": {
+      "status": "done",
+      "run_id": "50749194019",
+      "fetched_at": "2026-12-21T07:15:02.935Z",
+      "jobs_found": 18,
+      "note": "18 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Novartis (US)": {
+      "status": "needs-review",
+      "run_id": "50749194019",
+      "fetched_at": "2026-12-21T07:15:10.149Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Nucor Corporation (Business Technology)": {
+      "status": "done",
+      "run_id": "50749194019",
+      "fetched_at": "2026-12-21T07:15:15.296Z",
+      "jobs_found": 14,
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Numbers Only, Inc.": {
+      "status": "failed",
+      "run_id": "50749194019",
+      "fetched_at": "2026-12-21T07:15:24.275Z",
+      "jobs_found": 0,
+      "note": "hard error: page.evaluate: Execution context was destroyed, most likely because of a navigation"
+    },
+    "Nutrien": {
+      "status": "done",
+      "run_id": "50749194019",
+      "fetched_at": "2026-12-21T07:15:31.154Z",
+      "jobs_found": 10,
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "NVIDIA": {
+      "status": "done",
+      "run_id": "50749194019",
+      "fetched_at": "2026-12-21T07:15:39.144Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "NVR": {
+      "status": "done",
+      "run_id": "50749194019",
+      "fetched_at": "2026-12-21T07:15:47.678Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "NXP Semiconductors (US)": {
+      "status": "done",
+      "run_id": "50749194019",
+      "fetched_at": "2026-12-21T07:16:02.232Z",
+      "jobs_found": 9,
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "NYC Health + Hospitals": {
+      "status": "needs-review",
+      "run_id": "50749194019",
+      "fetched_at": "2026-12-21T07:16:10.090Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block page title: \"Radware Captcha Page\""
+    },
+    "New York University": {
+      "status": "needs-review",
+      "run_id": "50749194019",
+      "fetched_at": "2026-12-21T07:16:17.193Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    "Omni Air International": {
+      "status": "done",
+      "run_id": "50749194019",
+      "fetched_at": "2026-12-21T07:16:22.556Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Okta": {
+      "status": "done",
+      "run_id": "50749194019",
+      "fetched_at": "2026-12-21T07:16:29.858Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-21T01:14:00.825Z",
+  "updated_at": "2026-12-21T07:16:38.130Z",
   "version": 1
 }
