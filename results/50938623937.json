@@ -1,0 +1,1741 @@
+{
+  "summary": {
+    "run_id": "50938623937",
+    "run_at": "2026-12-22T00:52:53.364Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 18,
+    "needs_review": 7,
+    "failed": 0,
+    "raw_found": 287,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1256
+  },
+  "results": [
+    {
+      "company": "Quest Software",
+      "careers_url": "https://www.quest.com/company/careers.aspx",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T00:49:39.227Z",
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    {
+      "company": "QuidelOrtho (IT & Informatics)",
+      "careers_url": "https://www.quidelortho.com/global/en/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T00:49:44.602Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "R1 RCM",
+      "careers_url": "https://www.r1rcm.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T00:49:51.596Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Rackspace Technology",
+      "careers_url": "https://www.rackspace.jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "DC Ops Technician V - Weekend 1st shift",
+          "url": "https://rackspace.wd1.myworkdayjobs.com/en-US/External/job/US-VA-IAD3/DC-Ops-Technician-V---Weekend-1st-shift_R-23743",
+          "location": null
+        },
+        {
+          "title": "Senior/Lead Java Fullstack Engineer",
+          "url": "https://rackspace.wd1.myworkdayjobs.com/en-US/External/job/India-Mumbai/Senior-Lead-Java-Fullstack-Engineer_R-23910",
+          "location": null
+        },
+        {
+          "title": "Technology (IT) Audit Intern – Internal Audit",
+          "url": "https://rackspace.wd1.myworkdayjobs.com/en-US/External/job/US-TX-San-Antonio-SAT8/Technology--IT--Audit-Intern---Internal-Audit_R-23862",
+          "location": null
+        },
+        {
+          "title": "Manager, GPU as a Service (GPUaaS) Business Development - Strategic Technology Partners",
+          "url": "https://rackspace.wd1.myworkdayjobs.com/en-US/External/job/US-Work-from-Home/Manager--GPU-as-a-Service--GPUaaS--Business-Development---Strategic-Technology-Partners_R-23977",
+          "location": null
+        },
+        {
+          "title": "Software Developer IV ( Python + Openstack)",
+          "url": "https://rackspace.wd1.myworkdayjobs.com/en-US/External/job/IND-Work-from-Home-Remote/Software-Developer-IV-IN_R-23067",
+          "location": null
+        },
+        {
+          "title": "Director, Legal — AI/GPU Commercial",
+          "url": "https://rackspace.wd1.myworkdayjobs.com/en-US/External/job/US-Work-from-Home/Director--Legal---AI-GPU-Commercial_R-23841",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T00:49:56.705Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Rambus",
+      "careers_url": "https://www.rambus.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Internships & New Grads",
+          "url": "https://www.rambus.com/careers/internships-and-new-grads/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T00:50:11.268Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "RAND Corporation",
+      "careers_url": "https://www.rand.org/jobs",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T00:50:19.099Z",
+      "note": "bot-guard: block wording found on page"
+    },
+    {
+      "company": "Rang Technologies, Inc.",
+      "careers_url": "https://www.rangtech.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Find a Job",
+          "url": "https://rangtech.com/company/find-a-job/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T00:50:24.459Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "RAPS Consulting Inc.",
+      "careers_url": "https://www.rapsconsulting.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T00:50:36.192Z",
+      "note": "page load timed out (page.goto: net::ERR_CONNECTION_CLOSED at https://www.rapsconsulting.com/careers/)"
+    },
+    {
+      "company": "Raymond James",
+      "careers_url": "https://www.raymondjames.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T00:50:37.425Z",
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.raymondjames.com/careers)"
+    },
+    {
+      "company": "RCM Technologies",
+      "careers_url": "https://www.rcmt.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.rcmt.com/careers-energy-services/",
+          "location": null
+        },
+        {
+          "title": "SEARCH JOBS",
+          "url": "https://jobs.rcmhealthcare.com/",
+          "location": null
+        },
+        {
+          "title": "APPLY TODAY",
+          "url": "https://jobs.rcmt.com/portal/?a=yhjdnwj0r40xlmspzk1ree4quxgf0q003bhxpx6w7tjb9bq2vego5wd3u1njx9p2&compid=-1#/",
+          "location": null
+        },
+        {
+          "title": "Process & Industrial Jobs",
+          "url": "https://www.rcmt.com/careers-process-and-industrial/",
+          "location": null
+        },
+        {
+          "title": "Aerospace & Defense Jobs",
+          "url": "https://www.rcmt.com/careers-aerospace-and-defense/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T00:50:38.531Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Robert D. Niehaus Inc",
+      "careers_url": "https://www.rdniehaus.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Current Openings",
+          "url": "https://rdniehaus.applytojob.com/apply",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T00:50:46.994Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "RealPage",
+      "careers_url": "https://www.realpage.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "United States",
+          "url": "https://careers-realpagepms.icims.com/jobs/search?hashed=-625856947",
+          "location": null
+        },
+        {
+          "title": "International",
+          "url": "https://careers-international-realpagepms.icims.com/",
+          "location": null
+        },
+        {
+          "title": "For Current Employees",
+          "url": "https://employees-realpagepms.icims.com/jobs/search?hashed=-625856947",
+          "location": null
+        },
+        {
+          "title": "Benefits & Wellness",
+          "url": "https://www.realpage.com/careers/benefits-wellness/",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://www.realpage.com/careers/locations/",
+          "location": null
+        },
+        {
+          "title": "VIEW OPEN POSITIONS",
+          "url": "https://careers-international-realpagepms.icims.com/jobs/search?ss=1&searchRelation=keyword_all&searchLocation=13499--Manila%2C+Pasig",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T00:50:54.291Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Recruiting From Scratch",
+      "careers_url": "https://www.recruitingfromscratch.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T00:51:02.875Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Reddit, Inc.",
+      "careers_url": "https://www.redditinc.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 174,
+      "jobs": [
+        {
+          "title": "Community Manager – French Speaking (12-Month Contract) Remote - Ireland",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8275964",
+          "location": null
+        },
+        {
+          "title": "Community Manager – French Speaking (12-Month Contract) Remote - United Kingdom",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8143677",
+          "location": null
+        },
+        {
+          "title": "Community Manager, Dutch Speaking (Contract) Remote - The Netherlands",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8275952",
+          "location": null
+        },
+        {
+          "title": "Growth Manager (Contract) Remote - United Kingdom",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8143702",
+          "location": null
+        },
+        {
+          "title": "Manager, EMEA Community (Contract) Remote - United Kingdom",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8318010",
+          "location": null
+        },
+        {
+          "title": "Analytics Engineer Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8282760",
+          "location": null
+        },
+        {
+          "title": "Principal Data Scientist, User Ecosystem Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8289345",
+          "location": null
+        },
+        {
+          "title": "Senior Data Scientist - Consumer Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8126946",
+          "location": null
+        },
+        {
+          "title": "Senior Data Scientist, Ads Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8104403",
+          "location": null
+        },
+        {
+          "title": "Senior Staff Applied Scientist, Science Platform Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8282748",
+          "location": null
+        },
+        {
+          "title": "Senior Staff Data Scientist, Consumer Relevance Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/7974605",
+          "location": null
+        },
+        {
+          "title": "Staff Data Scientist - Ads Measurement, Signals, Privacy Remote - Ontario, Canada",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8103609",
+          "location": null
+        },
+        {
+          "title": "Staff Data Scientist - Ads Measurement, Signals, Privacy Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8072076",
+          "location": null
+        },
+        {
+          "title": "Staff Data Scientist, Ads Remote - Ontario, Canada",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/7721851",
+          "location": null
+        },
+        {
+          "title": "Staff Data Scientist, Ads Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/7721787",
+          "location": null
+        },
+        {
+          "title": "Backend Engineer III, User Safety Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8263445",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager, Ad Formats Foundation Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8444076",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager, Ads Product Catalogs Remote - The Netherlands",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8330469",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager, Ads Product Catalogs Remote - United Kingdom",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8330450",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager, Brand Safety & Verification Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8329520",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager, Ranking Platform Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8379092",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager, Reddit Perspectives Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8373909",
+          "location": null
+        },
+        {
+          "title": "Front End Software Engineer, Consumer Engineering Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8147559",
+          "location": null
+        },
+        {
+          "title": "Frontend Engineer, Ads Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8194576",
+          "location": null
+        },
+        {
+          "title": "Frontend Engineer, Ads Campaign Manager Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8240716",
+          "location": null
+        },
+        {
+          "title": "Full-Stack Software Engineer, Signals Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8415139",
+          "location": null
+        },
+        {
+          "title": "Lead Forward Deployed Engineer (AI Enablement) Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8301736",
+          "location": null
+        },
+        {
+          "title": "Machine Learning Engineer Remote - Ontario, Canada",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/7131934",
+          "location": null
+        },
+        {
+          "title": "Machine Learning Engineer Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/7131932",
+          "location": null
+        },
+        {
+          "title": "Machine Learning Manager, Feed Ecosystems Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8095009",
+          "location": null
+        },
+        {
+          "title": "Machine Learning Platform Engineer Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8486997",
+          "location": null
+        },
+        {
+          "title": "Principal Software Engineer, Infrastructure Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8350761",
+          "location": null
+        },
+        {
+          "title": "Product Manager, Developer Ecosystem Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8331370",
+          "location": null
+        },
+        {
+          "title": "Senior Android Engineer, Android Platform Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8318903",
+          "location": null
+        },
+        {
+          "title": "Senior Android Software Engineer, Consumer Engineering Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8263407",
+          "location": null
+        },
+        {
+          "title": "Senior Backend Engineer, IAM Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8044767",
+          "location": null
+        },
+        {
+          "title": "Senior Business Engineer - Ads Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8501777",
+          "location": null
+        },
+        {
+          "title": "Senior Data Scientist, Safety Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8110339",
+          "location": null
+        },
+        {
+          "title": "Senior Forward Deployed Engineer (AI Enablement) Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8301784",
+          "location": null
+        },
+        {
+          "title": "Senior Frontend Software Engineer, Consumer Engineering Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8147617",
+          "location": null
+        },
+        {
+          "title": "Senior Machine Learning Engineer Remote - Ontario, Canada",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/6960833",
+          "location": null
+        },
+        {
+          "title": "Senior Machine Learning Engineer Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/6960831",
+          "location": null
+        },
+        {
+          "title": "Senior Machine Learning Engineer, Ads Forecasting & Scenarios Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8029120",
+          "location": null
+        },
+        {
+          "title": "Senior Machine Learning Engineer, Ads ML Efficiency Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8304463",
+          "location": null
+        },
+        {
+          "title": "Senior Machine Learning Manager, Video Ranking Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8125507",
+          "location": null
+        },
+        {
+          "title": "Senior Machine Learning Platform Engineer Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8486996",
+          "location": null
+        },
+        {
+          "title": "Senior Product Manager, Ads Ranking Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8316020",
+          "location": null
+        },
+        {
+          "title": "Senior SRE, Site Experience Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8369767",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer - DevX Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/7950520",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, Ads Remote - Ontario, Canada",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/6909093",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, Ads Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/6909091",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, Agentic Ads Experience Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/7980795",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, Consumer Engineering Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8187247",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, Infrastructure Engineering Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8331341",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, Web Platform Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8303798",
+          "location": null
+        },
+        {
+          "title": "Senior Staff Engineer, Ads Formats, Catalogs and Safety Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8440092",
+          "location": null
+        },
+        {
+          "title": "Senior Staff Machine Learning Engineer, Ads Ranking Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8368600",
+          "location": null
+        },
+        {
+          "title": "Senior Staff Machine Learning Engineer, Feed Relevance Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8122606",
+          "location": null
+        },
+        {
+          "title": "Senior Staff Machine Learning Engineer, GenAI Platform Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/7772274",
+          "location": null
+        },
+        {
+          "title": "Senior Staff Machine Learning Engineer, ML Understanding Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8243010",
+          "location": null
+        },
+        {
+          "title": "Senior Staff Machine Learning Systems Engineer, Ads ML Platform Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8157275",
+          "location": null
+        },
+        {
+          "title": "Senior Staff SRE, Site Experience Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8369169",
+          "location": null
+        },
+        {
+          "title": "Senior iOS Software Engineer, Consumer Engineering San Francisco, CA",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8263374",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Ads Remote - Ontario, Canada",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/6512458",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Ads Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/6469397",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Consumer Engineering Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8172457",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Infrastructure Engineering Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8337444",
+          "location": null
+        },
+        {
+          "title": "Staff Backend Engineer, User Safety Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8204924",
+          "location": null
+        },
+        {
+          "title": "Staff Engineer, Ads Recommendations and Forecasting Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8486463",
+          "location": null
+        },
+        {
+          "title": "Staff Machine Learning Engineer, Ads Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8477534",
+          "location": null
+        },
+        {
+          "title": "Staff Machine Learning Engineer, Ads Creative Effectiveness Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8250389",
+          "location": null
+        },
+        {
+          "title": "Staff Machine Learning Engineer, Ads Forecasting & Scenarios Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8334138",
+          "location": null
+        },
+        {
+          "title": "Staff Machine Learning Engineer, Ads Foundational Representations New York City, NY",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8382925",
+          "location": null
+        },
+        {
+          "title": "Staff Machine Learning Engineer, Ads Foundational Representations Remote - The Netherlands",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8018517",
+          "location": null
+        },
+        {
+          "title": "Staff Machine Learning Engineer, Ads Foundational Representations Remote - United Kingdom",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8018513",
+          "location": null
+        },
+        {
+          "title": "Staff Machine Learning Engineer, Ads ML Efficiency Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8247280",
+          "location": null
+        },
+        {
+          "title": "Staff Machine Learning Engineer, Ads Measurement Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8476557",
+          "location": null
+        },
+        {
+          "title": "Staff Machine Learning Engineer, Consumer Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/7747244",
+          "location": null
+        },
+        {
+          "title": "Staff Machine Learning Systems Engineer Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/7731788",
+          "location": null
+        },
+        {
+          "title": "Staff Product Manager, Agentic Ads Buying Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
+          "location": null
+        },
+        {
+          "title": "Staff Product Manager, Agentic Ads Buying Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
+          "location": null
+        },
+        {
+          "title": "Staff SRE, Site Experience Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8018555",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer , Observability Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8131228",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer - Ingestion Platform Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8205402",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer - Site Defense Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8175131",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Android Design System Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8237636",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Consumer Engineering Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8205702",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, DevPlatform Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8049901",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Identity & Access Management Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8031491",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, iOS Platform Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8311209",
+          "location": null
+        },
+        {
+          "title": "Staff iOS Engineer, Media Foundation Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/7895156",
+          "location": null
+        },
+        {
+          "title": "Group Product Manager, Finance Technology Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8075185",
+          "location": null
+        },
+        {
+          "title": "International Payroll Analyst Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8192369",
+          "location": null
+        },
+        {
+          "title": "Manager, Business Risk and AI Automation Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8395504",
+          "location": null
+        },
+        {
+          "title": "Senior Product Manager, Finance Technology (Procure-to-Pay & Record-to-Report) Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8359289",
+          "location": null
+        },
+        {
+          "title": "Strategic Finance Senior Manager Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8244067",
+          "location": null
+        },
+        {
+          "title": "Associate General Counsel, Tech Transactions Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8473292",
+          "location": null
+        },
+        {
+          "title": "Director, Intellectual Property Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8142128",
+          "location": null
+        },
+        {
+          "title": "Trust & Safety Policy - User Rights Policy Senior Specialist (IE) Remote - Ireland",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8500842",
+          "location": null
+        },
+        {
+          "title": "Senior Manager, Growth Marketing Strategy & Analytics Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8446546",
+          "location": null
+        },
+        {
+          "title": "Staff People Analytics Engineer Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8444915",
+          "location": null
+        },
+        {
+          "title": "Agency Partner Manager London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8404176",
+          "location": null
+        },
+        {
+          "title": "Agency Partner Manager New York City, NY",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8404171",
+          "location": null
+        },
+        {
+          "title": "Client Account Executive, Mid-Market (B2C Services) New York City, NY",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8444116",
+          "location": null
+        },
+        {
+          "title": "Client Account Manager, Large Customer Sales (Big Box Retail) Chicago, IL",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8337440",
+          "location": null
+        },
+        {
+          "title": "Client Account Manager, Large Customer Sales (Media & Entertainment) New York City, NY",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8443418",
+          "location": null
+        },
+        {
+          "title": "Client Account Manager, Large Customer Sales (Pharma) Chicago, IL",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8465230",
+          "location": null
+        },
+        {
+          "title": "Client Account Manager, Large Customer Sales (Tech) Los Angeles, CA",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8049518",
+          "location": null
+        },
+        {
+          "title": "Client Account Manager, Large Customer Sales (Tech) New York City, NY",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8444258",
+          "location": null
+        },
+        {
+          "title": "Client Account Manager, Mid-Market, Benelux (Acquisitions) Amsterdam, Netherlands",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8456475",
+          "location": null
+        },
+        {
+          "title": "Client Account Manager, Startups San Francisco, CA",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8329278",
+          "location": null
+        },
+        {
+          "title": "Client Partner, Startups San Francisco, CA",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8114666",
+          "location": null
+        },
+        {
+          "title": "Director, Mid-Market Sales (B2B Services) New York City, NY",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8429659",
+          "location": null
+        },
+        {
+          "title": "Director, Mid-Market Sales (B2B Services) San Francisco, CA",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8429734",
+          "location": null
+        },
+        {
+          "title": "Director, Mid-Market Sales (Signature Goods) New York City, NY",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8429663",
+          "location": null
+        },
+        {
+          "title": "Director, Mid-Market Sales (Signature Goods) San Francisco, CA",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8429757",
+          "location": null
+        },
+        {
+          "title": "Global Head of Partner Enablement Chicago, IL",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8403042",
+          "location": null
+        },
+        {
+          "title": "Global Head of Partner Enablement London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8487952",
+          "location": null
+        },
+        {
+          "title": "Lead Client Partner, Large Customer Sales (AUS) Sydney, Australia",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8399795",
+          "location": null
+        },
+        {
+          "title": "Lead Client Partner, Large Customer Sales (Tech / AI) San Francisco, CA",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8396679",
+          "location": null
+        },
+        {
+          "title": "Lead GTM Enablement Program Manager Chicago, IL",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8434353",
+          "location": null
+        },
+        {
+          "title": "Lead GTM Strategy & Analytics Partner New York City, NY",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8414916",
+          "location": null
+        },
+        {
+          "title": "Lead Partner Success Program Manager, EMEA London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8434657",
+          "location": null
+        },
+        {
+          "title": "Lead Product Adoption Strategist, SMB Chicago, IL",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8263435",
+          "location": null
+        },
+        {
+          "title": "Lead, Agency Development (Indies) New York City, NY",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8404527",
+          "location": null
+        },
+        {
+          "title": "Learning Architect, AI Readiness Chicago, IL",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8414951",
+          "location": null
+        },
+        {
+          "title": "Learning Architect, AI Readiness London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8495460",
+          "location": null
+        },
+        {
+          "title": "Lower Funnel Product Adoption Strategist Chicago, IL",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8414836",
+          "location": null
+        },
+        {
+          "title": "Manager, Mid-Market Sales (Benelux) Amsterdam, Netherlands",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8456313",
+          "location": null
+        },
+        {
+          "title": "Manager, Mid-Market Sales (DACH) Amsterdam, Netherlands",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8456316",
+          "location": null
+        },
+        {
+          "title": "Marketing Science Manager Chicago, IL",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8465367",
+          "location": null
+        },
+        {
+          "title": "Partner Manager (Customer Growth), Channel Partnerships - UK London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8441378",
+          "location": null
+        },
+        {
+          "title": "Revenue Strategy & Operations Lead New York City, NY",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8498140",
+          "location": null
+        },
+        {
+          "title": "Senior Account Executive App Dev, APAC Remote - Singapore",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8446490",
+          "location": null
+        },
+        {
+          "title": "Senior Client Account Executive (B2C Services) New York City, NY",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8171546",
+          "location": null
+        },
+        {
+          "title": "Senior Client Account Executive, Mid-Market (B2C Services) Los Angeles, CA",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8448397",
+          "location": null
+        },
+        {
+          "title": "Senior Client Account Executive, Mid-Market (Shopping Goods) New York City, NY",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8444505",
+          "location": null
+        },
+        {
+          "title": "Senior Client Account Executive, Mid-Market - UK London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8456318",
+          "location": null
+        },
+        {
+          "title": "Senior Client Account Executive, Mid-Market Sales (Signature Goods) San Francisco, CA",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8441025",
+          "location": null
+        },
+        {
+          "title": "Senior Client Account Manager App Dev, APAC Remote - Singapore",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8446492",
+          "location": null
+        },
+        {
+          "title": "Senior Client Account Manager, App Dev Enterprise New York City, NY",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8442276",
+          "location": null
+        },
+        {
+          "title": "Senior Client Account Manager, Large Customer Sales (AUS) Sydney, Australia",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8399813",
+          "location": null
+        },
+        {
+          "title": "Senior Client Account Manager, Large Customer Sales (Financial Services) New York City, NY",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8411910",
+          "location": null
+        },
+        {
+          "title": "Senior Client Account Manager, Large Customer Sales - UK London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8017274",
+          "location": null
+        },
+        {
+          "title": "Senior Client Account Manager, Mid-Market (Goods - Shopping) New York City, NY",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8351484",
+          "location": null
+        },
+        {
+          "title": "Senior Client Partner App Dev, APAC Remote - Singapore",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8446496",
+          "location": null
+        },
+        {
+          "title": "Senior Client Partner, Large Customer Sales (Big Box Retail) New York City, NY",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8140121",
+          "location": null
+        },
+        {
+          "title": "Senior Client Partner, Large Customer Sales (Pharma) Chicago, IL",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8465203",
+          "location": null
+        },
+        {
+          "title": "Senior Client Partner, Large Customer Sales (Retail) Chicago, IL",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8407605",
+          "location": null
+        },
+        {
+          "title": "Senior Client Partner, Large Customer Sales (Tech) Los Angeles, CA",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8244090",
+          "location": null
+        },
+        {
+          "title": "Senior Client Partner, Large Customer Sales - UK London, United Kingdom",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8506000",
+          "location": null
+        },
+        {
+          "title": "Senior Client Partner, Large Customer Sales – DACH Berlin, Germany",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8398820",
+          "location": null
+        },
+        {
+          "title": "Senior Client Partner, Mid-Market Sales (Signature Goods) San Francisco, CA",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8293700",
+          "location": null
+        },
+        {
+          "title": "Senior Client Partner, Startups San Francisco, CA",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8196990",
+          "location": null
+        },
+        {
+          "title": "Senior Manager App Dev, APAC Remote - Singapore",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8446502",
+          "location": null
+        },
+        {
+          "title": "Senior Manager, Large Customer Sales (Pharma) San Francisco, CA",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8414418",
+          "location": null
+        },
+        {
+          "title": "Senior Manager, Revenue Strategy & Operations New York City, NY",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8417622",
+          "location": null
+        },
+        {
+          "title": "Senior Marketing Science Partner Chicago, IL",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8465326",
+          "location": null
+        },
+        {
+          "title": "Senior Marketing Science Partner Toronto, Canada",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8465335",
+          "location": null
+        },
+        {
+          "title": "Senior Marketing Science Partner - DACH Berlin, Germany",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8487237",
+          "location": null
+        },
+        {
+          "title": "Senior Marketing Science Partner - EMEA Amsterdam, Netherlands",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8487219",
+          "location": null
+        },
+        {
+          "title": "Senior Marketing Science Partner, App Dev - EMEA Amsterdam, Netherlands",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8487714",
+          "location": null
+        },
+        {
+          "title": "Senior Partnerships & Insights Manager New York City, NY",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8237375",
+          "location": null
+        },
+        {
+          "title": "Senior Product Manager, GTM Automation Chicago, IL",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8415027",
+          "location": null
+        },
+        {
+          "title": "Senior Specialist, Agency Development (Indies) New York City, NY",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8404524",
+          "location": null
+        },
+        {
+          "title": "Senior Technical Solutions Manager, API New York City, NY",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8414757",
+          "location": null
+        },
+        {
+          "title": "Senior Technical Solutions Manager, Signals Chicago, IL",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8350912",
+          "location": null
+        },
+        {
+          "title": "Technical Solutions Manager, App Ads Chicago, IL",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8282187",
+          "location": null
+        },
+        {
+          "title": "Principal Engineer, Security Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8399817",
+          "location": null
+        },
+        {
+          "title": "Senior Backend Engineer, Compliance Engineering Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8128860",
+          "location": null
+        },
+        {
+          "title": "Senior Privacy Engineer, Compliance Engineering Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8439166",
+          "location": null
+        },
+        {
+          "title": "Senior Product Security Engineer Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8445428",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, GRC Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8350749",
+          "location": null
+        },
+        {
+          "title": "Staff Product Designer, Presence Remote - United States",
+          "url": "https://job-boards.greenhouse.io/reddit/jobs/8120566",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T00:51:09.848Z",
+      "note": "174 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Redfin",
+      "careers_url": "https://www.redfin.com/about/jobs",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T00:51:24.353Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Regions Bank (Technology)",
+      "careers_url": "https://www.regions.com/about-regions/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 51,
+      "jobs": [
+        {
+          "title": "Go to Careers at Regions Homepage",
+          "url": "https://careers.regions.com/us/en/home",
+          "location": null
+        },
+        {
+          "title": "Search Open Positions",
+          "url": "https://careers.regions.com/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "Explore Our Locations",
+          "url": "https://careers.regions.com/us/en/explore-our-locations",
+          "location": null
+        },
+        {
+          "title": "Join Our Talent Community",
+          "url": "https://careers.regions.com/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "Explore Our Events",
+          "url": "https://careers.regions.com/us/en/events",
+          "location": null
+        },
+        {
+          "title": "Explore Regions",
+          "url": "https://careers.regions.com/us/en/explore-regions",
+          "location": null
+        },
+        {
+          "title": "Explore Consumer Banking - Branch",
+          "url": "https://careers.regions.com/us/en/explore-consumer-banking-branches",
+          "location": null
+        },
+        {
+          "title": "Explore Corporate Banking",
+          "url": "https://careers.regions.com/us/en/explore-corporate-banking",
+          "location": null
+        },
+        {
+          "title": "Explore Wealth Management",
+          "url": "https://careers.regions.com/us/en/explore-wealth-management",
+          "location": null
+        },
+        {
+          "title": "Explore Technology",
+          "url": "https://careers.regions.com/us/en/explore-technology",
+          "location": null
+        },
+        {
+          "title": "Explore Data Analytics",
+          "url": "https://careers.regions.com/us/en/explore-data-analytics-data-science-and-quantitative-modeling",
+          "location": null
+        },
+        {
+          "title": "Explore Contact Center and Operations",
+          "url": "https://careers.regions.com/us/en/explore-contact-center-and-operations",
+          "location": null
+        },
+        {
+          "title": "Mortgage Sales and Support",
+          "url": "https://careers.regions.com/us/en/explore-mortgage-sales-and-support",
+          "location": null
+        },
+        {
+          "title": "Explore Risk Management",
+          "url": "https://careers.regions.com/us/en/explore-risk-management",
+          "location": null
+        },
+        {
+          "title": "Explore Corporate/Administrative",
+          "url": "https://careers.regions.com/us/en/explore-corporate-administrative",
+          "location": null
+        },
+        {
+          "title": "Explore Accounting/Finance/Audit",
+          "url": "https://careers.regions.com/us/en/explore-accounting-finance-audit",
+          "location": null
+        },
+        {
+          "title": "Explore Home Improvement Financing",
+          "url": "https://careers.regions.com/us/en/c/home-improvement-financing-jobs",
+          "location": null
+        },
+        {
+          "title": "Explore Ascentium Capital",
+          "url": "https://careers.regions.com/us/en/explore-ascentium-capital",
+          "location": null
+        },
+        {
+          "title": "Explore Our Culture",
+          "url": "https://careers.regions.com/us/en/culture",
+          "location": null
+        },
+        {
+          "title": "Explore Our Benefits",
+          "url": "https://careers.regions.com/us/en/benefits",
+          "location": null
+        },
+        {
+          "title": "Learn more about Build The Best Team at Regions",
+          "url": "https://careers.regions.com/us/en/build-the-best-team",
+          "location": null
+        },
+        {
+          "title": "Awards & Recognition",
+          "url": "https://careers.regions.com/us/en/awards-recognition",
+          "location": null
+        },
+        {
+          "title": "Explore Military/Veterans at Regions",
+          "url": "https://careers.regions.com/us/en/military-and-veterans",
+          "location": null
+        },
+        {
+          "title": "Learn more about Disability Inclusion at Regions",
+          "url": "https://careers.regions.com/us/en/disability-inclusion",
+          "location": null
+        },
+        {
+          "title": "Explore Our Emerging Talent Program at Regions",
+          "url": "https://careers.regions.com/us/en/interns-and-graduates",
+          "location": null
+        },
+        {
+          "title": "Explore Our Internships at Regions",
+          "url": "https://careers.regions.com/us/en/interns",
+          "location": null
+        },
+        {
+          "title": "Explore Our Graduate Positions at Regions",
+          "url": "https://careers.regions.com/us/en/graduates",
+          "location": null
+        },
+        {
+          "title": "Explore What to Expect as a Candidate",
+          "url": "https://careers.regions.com/us/en/what-to-expect",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.regions.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Relationship Banker Team Lead - Military Road Branch",
+          "url": "https://careers.regions.com/us/en/job/R104739/Relationship-Banker-Team-Lead-Military-Road-Branch",
+          "location": null
+        },
+        {
+          "title": "Apply Now Relationship Banker Team Lead - Military Road Branch",
+          "url": "https://careers.regions.com/us/en/apply?jobSeqNo=RFCOUSR104739ENUSEXTERNAL",
+          "location": null
+        },
+        {
+          "title": "Relationship Banker II - East 4th Ave - Hialeah",
+          "url": "https://careers.regions.com/us/en/job/R104770/Relationship-Banker-II-East-4th-Ave-Hialeah",
+          "location": null
+        },
+        {
+          "title": "Apply Now Relationship Banker II - East 4th Ave - Hialeah",
+          "url": "https://careers.regions.com/us/en/apply?jobSeqNo=RFCOUSR104770ENUSEXTERNAL",
+          "location": null
+        },
+        {
+          "title": "Relationship Banker II - Palm Beach Gardens Branch",
+          "url": "https://careers.regions.com/us/en/job/R105860/Relationship-Banker-II-Palm-Beach-Gardens-Branch",
+          "location": null
+        },
+        {
+          "title": "Apply Now Relationship Banker II - Palm Beach Gardens Branch",
+          "url": "https://careers.regions.com/us/en/apply?jobSeqNo=RFCOUSR105860ENUSEXTERNAL",
+          "location": null
+        },
+        {
+          "title": "Consumer Banking - Branch 252 Jobs",
+          "url": "https://careers.regions.com/us/en/c/consumer-banking-branch-jobs",
+          "location": null
+        },
+        {
+          "title": "Corporate Banking 63 Jobs",
+          "url": "https://careers.regions.com/us/en/c/corporate-banking-jobs",
+          "location": null
+        },
+        {
+          "title": "Wealth 50 Jobs",
+          "url": "https://careers.regions.com/us/en/c/wealth-jobs",
+          "location": null
+        },
+        {
+          "title": "Contact Center/Operations 39 Jobs",
+          "url": "https://careers.regions.com/us/en/c/contact-centeroperations-jobs",
+          "location": null
+        },
+        {
+          "title": "Corporate/Administrative 28 Jobs",
+          "url": "https://careers.regions.com/us/en/c/corporateadministrative-jobs",
+          "location": null
+        },
+        {
+          "title": "Technology & Analytics 25 Jobs",
+          "url": "https://careers.regions.com/us/en/c/technology-analytics-jobs",
+          "location": null
+        },
+        {
+          "title": "Mortgage Sales and Support 18 Jobs",
+          "url": "https://careers.regions.com/us/en/c/mortgage-sales-and-support-jobs",
+          "location": null
+        },
+        {
+          "title": "Other 17 Jobs",
+          "url": "https://careers.regions.com/us/en/c/other-jobs",
+          "location": null
+        },
+        {
+          "title": "Accounting/Finance/Audit 11 Jobs",
+          "url": "https://careers.regions.com/us/en/c/accountingfinanceaudit-jobs",
+          "location": null
+        },
+        {
+          "title": "Ascentium Capital 7 Jobs",
+          "url": "https://careers.regions.com/us/en/c/ascentium-capital-jobs",
+          "location": null
+        },
+        {
+          "title": "Risk Management 7 Jobs",
+          "url": "https://careers.regions.com/us/en/c/risk-management-jobs",
+          "location": null
+        },
+        {
+          "title": "Digital Banking 1 Job",
+          "url": "https://careers.regions.com/us/en/c/digital-banking-jobs",
+          "location": null
+        },
+        {
+          "title": "Transcript",
+          "url": "https://assets.phenompeople.com/CareerConnectResources/prod/PMCNUS/documents/W3C_INTRO_SFHI1-1688724067716.pdf",
+          "location": null
+        },
+        {
+          "title": "Click here to learn more about our Shared Value",
+          "url": "https://pp-cdn.phenompeople.com/CareerConnectResources/prod/RFCOUS/documents/RegionsShared-Value-Report2025-1785869425164.pdf",
+          "location": null
+        },
+        {
+          "title": "E-Verify & Right to Work Notice",
+          "url": "https://pp-cdn.phenompeople.com/CareerConnectResources/prod/RFCOUS/documents/FED2095-E-VerifyRighttoWorkNotice-1765938650832.pdf",
+          "location": null
+        },
+        {
+          "title": "California Consumer Privacy Act",
+          "url": "https://careers.regions.com/us/en/california-consumer-privacy-act",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T00:51:30.023Z",
+      "note": "51 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "RELX",
+      "careers_url": "https://www.relx.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Why RELX?",
+          "url": "https://www.relx.com/careers/why-relx",
+          "location": null
+        },
+        {
+          "title": "Experienced professionals",
+          "url": "https://www.relx.com/careers/experienced-professional",
+          "location": null
+        },
+        {
+          "title": "Graduates and early careers",
+          "url": "https://www.relx.com/careers/graduates-and-early-careers",
+          "location": null
+        },
+        {
+          "title": "Join us",
+          "url": "https://www.relx.com/careers/join-us",
+          "location": null
+        },
+        {
+          "title": "Meet our people",
+          "url": "https://www.relx.com/careers/meet-our-people",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T00:51:38.317Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Remitly",
+      "careers_url": "https://www.remitly.com/us/en/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 23,
+      "jobs": [
+        {
+          "title": "Our Story",
+          "url": "https://careers.remitly.com/our-story/",
+          "location": null
+        },
+        {
+          "title": "Life at Remitly",
+          "url": "https://careers.remitly.com/life-at-remitly/",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://careers.remitly.com/locations/",
+          "location": null
+        },
+        {
+          "title": "Career Areas",
+          "url": "https://careers.remitly.com/career-areas/",
+          "location": null
+        },
+        {
+          "title": "Explore open roles",
+          "url": "https://careers.remitly.com/job-search-results/",
+          "location": null
+        },
+        {
+          "title": "Vancouver, BC",
+          "url": "https://careers.remitly.com/job-search-results/?compliment=Canada&primary_state=BC&primary_city=Burnaby",
+          "location": null
+        },
+        {
+          "title": "Seattle, WA",
+          "url": "https://careers.remitly.com/job-search-results/?compliment=United%20States%20of%20America&primary_state=WA&primary_city=Seattle",
+          "location": null
+        },
+        {
+          "title": "Spokane, WA",
+          "url": "https://careers.remitly.com/job-search-results/?compliment=United%20States%20of%20America&primary_state=WA&primary_city=Spokane",
+          "location": null
+        },
+        {
+          "title": "Arlington, VA",
+          "url": "https://careers.remitly.com/job-search-results/?compliment=United%20States%20of%20America&primary_state=VA&primary_city=Arlington",
+          "location": null
+        },
+        {
+          "title": "Managua, NIC",
+          "url": "https://careers.remitly.com/job-search-results/?compliment=Nicaragua&primary_state=Managua&primary_city=Managua",
+          "location": null
+        },
+        {
+          "title": "Sao Paulo, BRA",
+          "url": "https://careers.remitly.com/job-search-results/?compliment=Brazil&primary_state=S%C3%A3o%20Paulo&primary_city=S%C3%A3o%20Paulo",
+          "location": null
+        },
+        {
+          "title": "Dublin, IRL",
+          "url": "https://careers.remitly.com/job-search-results/?compliment=Ireland&primary_city=Dublin",
+          "location": null
+        },
+        {
+          "title": "London, UK",
+          "url": "https://careers.remitly.com/job-search-results/?compliment=United%20Kingdom&primary_state=England&primary_city=London",
+          "location": null
+        },
+        {
+          "title": "Krakow, PL",
+          "url": "https://careers.remitly.com/job-search-results/?compliment=Poland&primary_state=Ma%C5%82opolskie&primary_city=Krakow",
+          "location": null
+        },
+        {
+          "title": "Tel Aviv, ISR",
+          "url": "https://careers.remitly.com/job-search-results/?compliment=Israel&primary_city=Tel%20Aviv",
+          "location": null
+        },
+        {
+          "title": "Dubai, UAE",
+          "url": "https://careers.remitly.com/job-search-results/?compliment=United%20Arab%20Emirates&primary_state=Abu%20Dhabi&primary_city=Dubai",
+          "location": null
+        },
+        {
+          "title": "Singapore, SGP",
+          "url": "https://careers.remitly.com/job-search-results/?compliment=Singapore&primary_city=Singapore",
+          "location": null
+        },
+        {
+          "title": "Manila, PHL",
+          "url": "https://careers.remitly.com/job-search-results/?compliment=Philippines&primary_state=Manila",
+          "location": null
+        },
+        {
+          "title": "Tokyo, JPN",
+          "url": "https://careers.remitly.com/job-search-results/?compliment=Japan&primary_city=Tokyo",
+          "location": null
+        },
+        {
+          "title": "Sydney, AUS",
+          "url": "https://careers.remitly.com/job-search-results/?compliment=Australia&primary_city=Sydney",
+          "location": null
+        },
+        {
+          "title": "google play store opens in new window",
+          "url": "https://remitly.onelink.me/94Wt?pid-web2app&af_sub4=remitly-careers-footer",
+          "location": null
+        },
+        {
+          "title": "undefined opens in new window",
+          "url": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&p=web&aid=remitly&se_ca=misc&se_ac=click&se_la=96121&u=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D61562889443917%26utm_source%3Dfacebook%26utm_campaign%3D8%26utm_medium%3Dsymphonytalent-misctags%26utm_term%3D96121_Mar25%2520FB%2520footer%2520careers%2520website",
+          "location": null
+        },
+        {
+          "title": "undefined opens in new window",
+          "url": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&p=web&aid=remitly&se_ca=misc&se_ac=click&se_la=96123&u=https%3A%2F%2Fwww.instagram.com%2Fremitlyglobalcareers%2F%3Futm_source%3Dinstagram%26utm_campaign%3D8%26utm_medium%3Dsymphonytalent-misctags%26utm_term%3D96123_Mar25%2520IG%2520footer%2520careers%2520website",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T00:51:45.832Z",
+      "note": "23 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Renasant Corporation",
+      "careers_url": "https://www.renasantbank.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T00:52:02.476Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Resource Logistics Inc.",
+      "careers_url": "https://www.resourcelogistics.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T00:52:09.545Z",
+      "note": "bot-guard: block page title: \"Access Denied\""
+    },
+    {
+      "company": "Ricoh",
+      "careers_url": "https://www.ricoh-usa.com/en/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 11,
+      "jobs": [
+        {
+          "title": "Search current openings",
+          "url": "https://careers.ricoh-usa.com/",
+          "location": null
+        },
+        {
+          "title": "Applicant Privacy Notice >",
+          "url": "https://www.ricoh-usa.com/en/about-us/careers/applicant-privacy-notice",
+          "location": null
+        },
+        {
+          "title": "Sales",
+          "url": "https://www.ricoh-usa.com/en/about-us/careers/sales",
+          "location": null
+        },
+        {
+          "title": "Service Delivery",
+          "url": "https://www.ricoh-usa.com/en/about-us/careers/service-delivery",
+          "location": null
+        },
+        {
+          "title": "Supply Chain",
+          "url": "https://www.ricoh-usa.com/en/about-us/careers/supply-chain",
+          "location": null
+        },
+        {
+          "title": "Customer Service",
+          "url": "https://www.ricoh-usa.com/en/about-us/careers/customer-service",
+          "location": null
+        },
+        {
+          "title": "Corporate Function",
+          "url": "https://www.ricoh-usa.com/en/about-us/careers/corporate",
+          "location": null
+        },
+        {
+          "title": "University Programs",
+          "url": "https://www.ricoh-usa.com/en/about-us/careers/university-programs",
+          "location": null
+        },
+        {
+          "title": "Our Culture",
+          "url": "https://www.ricoh-usa.com/en/about-us/careers/our-culture-and-people",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.ricoh-usa.com/en/about-us/careers/benefits",
+          "location": null
+        },
+        {
+          "title": "Veteran Career Transition",
+          "url": "https://www.ricoh-usa.com/en/about-us/careers/jobs-for-veterans",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T00:52:14.753Z",
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "RightStone",
+      "careers_url": "https://www.rightstone.com/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Jobs",
+          "url": "https://jobs.rightstone.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T00:52:22.005Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "RingCentral",
+      "careers_url": "https://www.ringcentral.com/company/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "United States En",
+          "url": "https://www.ringcentral.com/company/careers.html?bmid=RCUS_INTDOMAINS",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T00:52:30.825Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Riot",
+      "careers_url": "https://www.riotplatforms.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T00:52:37.898Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Rippling",
+      "careers_url": "https://www.rippling.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "See open roles",
+          "url": "https://www.rippling.com/careers/open-roles",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T00:52:44.933Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}

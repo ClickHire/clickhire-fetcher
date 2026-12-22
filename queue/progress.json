@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1235,
-    "needs_review": 155,
+    "done": 1253,
+    "needs_review": 162,
     "failed": 4
   },
-  "last_run_id": "50871784667",
-  "run_count": 52,
+  "last_run_id": "50938623937",
+  "run_count": 53,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -9764,8 +9764,183 @@
       "fetched_at": "2026-12-21T18:44:57.684Z",
       "jobs_found": 2,
       "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Quest Software": {
+      "status": "needs-review",
+      "run_id": "50938623937",
+      "fetched_at": "2026-12-22T00:49:39.227Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block page title: \"Let's confirm you are human\""
+    },
+    "QuidelOrtho (IT & Informatics)": {
+      "status": "done",
+      "run_id": "50938623937",
+      "fetched_at": "2026-12-22T00:49:44.602Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "R1 RCM": {
+      "status": "needs-review",
+      "run_id": "50938623937",
+      "fetched_at": "2026-12-22T00:49:51.596Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Rackspace Technology": {
+      "status": "done",
+      "run_id": "50938623937",
+      "fetched_at": "2026-12-22T00:49:56.705Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Rambus": {
+      "status": "done",
+      "run_id": "50938623937",
+      "fetched_at": "2026-12-22T00:50:11.268Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "RAND Corporation": {
+      "status": "needs-review",
+      "run_id": "50938623937",
+      "fetched_at": "2026-12-22T00:50:19.099Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block wording found on page"
+    },
+    "Rang Technologies, Inc.": {
+      "status": "done",
+      "run_id": "50938623937",
+      "fetched_at": "2026-12-22T00:50:24.459Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "RAPS Consulting Inc.": {
+      "status": "needs-review",
+      "run_id": "50938623937",
+      "fetched_at": "2026-12-22T00:50:36.192Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: net::ERR_CONNECTION_CLOSED at https://www.rapsconsulting.com/careers/)"
+    },
+    "Raymond James": {
+      "status": "needs-review",
+      "run_id": "50938623937",
+      "fetched_at": "2026-12-22T00:50:37.425Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.raymondjames.com/careers)"
+    },
+    "RCM Technologies": {
+      "status": "done",
+      "run_id": "50938623937",
+      "fetched_at": "2026-12-22T00:50:38.531Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Robert D. Niehaus Inc": {
+      "status": "done",
+      "run_id": "50938623937",
+      "fetched_at": "2026-12-22T00:50:46.994Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "RealPage": {
+      "status": "done",
+      "run_id": "50938623937",
+      "fetched_at": "2026-12-22T00:50:54.291Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Recruiting From Scratch": {
+      "status": "done",
+      "run_id": "50938623937",
+      "fetched_at": "2026-12-22T00:51:02.875Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Reddit, Inc.": {
+      "status": "done",
+      "run_id": "50938623937",
+      "fetched_at": "2026-12-22T00:51:09.848Z",
+      "jobs_found": 174,
+      "note": "174 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Redfin": {
+      "status": "needs-review",
+      "run_id": "50938623937",
+      "fetched_at": "2026-12-22T00:51:24.353Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Regions Bank (Technology)": {
+      "status": "done",
+      "run_id": "50938623937",
+      "fetched_at": "2026-12-22T00:51:30.023Z",
+      "jobs_found": 51,
+      "note": "51 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "RELX": {
+      "status": "done",
+      "run_id": "50938623937",
+      "fetched_at": "2026-12-22T00:51:38.317Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Remitly": {
+      "status": "done",
+      "run_id": "50938623937",
+      "fetched_at": "2026-12-22T00:51:45.832Z",
+      "jobs_found": 23,
+      "note": "23 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Renasant Corporation": {
+      "status": "done",
+      "run_id": "50938623937",
+      "fetched_at": "2026-12-22T00:52:02.476Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Resource Logistics Inc.": {
+      "status": "needs-review",
+      "run_id": "50938623937",
+      "fetched_at": "2026-12-22T00:52:09.545Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block page title: \"Access Denied\""
+    },
+    "Ricoh": {
+      "status": "done",
+      "run_id": "50938623937",
+      "fetched_at": "2026-12-22T00:52:14.753Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "RightStone": {
+      "status": "done",
+      "run_id": "50938623937",
+      "fetched_at": "2026-12-22T00:52:22.005Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "RingCentral": {
+      "status": "done",
+      "run_id": "50938623937",
+      "fetched_at": "2026-12-22T00:52:30.825Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Riot": {
+      "status": "done",
+      "run_id": "50938623937",
+      "fetched_at": "2026-12-22T00:52:37.898Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Rippling": {
+      "status": "done",
+      "run_id": "50938623937",
+      "fetched_at": "2026-12-22T00:52:44.933Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-21T18:45:05.793Z",
+  "updated_at": "2026-12-22T00:52:53.364Z",
   "version": 1
 }
