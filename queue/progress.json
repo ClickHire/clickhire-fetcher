@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1293,
-    "needs_review": 172,
+    "done": 1315,
+    "needs_review": 175,
     "failed": 4
   },
-  "last_run_id": "51061630241",
-  "run_count": 55,
+  "last_run_id": "51139222949",
+  "run_count": 56,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -10289,8 +10289,183 @@
       "fetched_at": "2026-12-22T12:54:02.603Z",
       "jobs_found": 6,
       "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Slide Insurance": {
+      "status": "done",
+      "run_id": "51139222949",
+      "fetched_at": "2026-12-22T18:46:15.132Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Smartsheet": {
+      "status": "done",
+      "run_id": "51139222949",
+      "fetched_at": "2026-12-22T18:46:23.017Z",
+      "jobs_found": 13,
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "SMX Group, LLC": {
+      "status": "done",
+      "run_id": "51139222949",
+      "fetched_at": "2026-12-22T18:46:29.898Z",
+      "jobs_found": 26,
+      "note": "26 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "SoFi Technologies": {
+      "status": "done",
+      "run_id": "51139222949",
+      "fetched_at": "2026-12-22T18:46:46.174Z",
+      "jobs_found": 9,
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Softnic": {
+      "status": "needs-review",
+      "run_id": "51139222949",
+      "fetched_at": "2026-12-22T18:46:53.523Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block page title: \"Access Denied\""
+    },
+    "Solventum": {
+      "status": "done",
+      "run_id": "51139222949",
+      "fetched_at": "2026-12-22T18:46:58.654Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Sonata Software North America": {
+      "status": "done",
+      "run_id": "51139222949",
+      "fetched_at": "2026-12-22T18:47:16.723Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Sonatech LLC": {
+      "status": "done",
+      "run_id": "51139222949",
+      "fetched_at": "2026-12-22T18:47:31.127Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Sonepar USA": {
+      "status": "done",
+      "run_id": "51139222949",
+      "fetched_at": "2026-12-22T18:47:38.510Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "SpaceX (Software & Enterprise IT)": {
+      "status": "done",
+      "run_id": "51139222949",
+      "fetched_at": "2026-12-22T18:47:45.897Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Spencer Ogden": {
+      "status": "done",
+      "run_id": "51139222949",
+      "fetched_at": "2026-12-22T18:47:52.761Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Splunk": {
+      "status": "needs-review",
+      "run_id": "51139222949",
+      "fetched_at": "2026-12-22T18:48:00.276Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Sprinklr": {
+      "status": "done",
+      "run_id": "51139222949",
+      "fetched_at": "2026-12-22T18:48:05.466Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Sprouts Farmers Market": {
+      "status": "done",
+      "run_id": "51139222949",
+      "fetched_at": "2026-12-22T18:48:12.479Z",
+      "jobs_found": 13,
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Squarespace": {
+      "status": "done",
+      "run_id": "51139222949",
+      "fetched_at": "2026-12-22T18:48:20.688Z",
+      "jobs_found": 26,
+      "note": "26 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "SRS Consulting Inc.": {
+      "status": "needs-review",
+      "run_id": "51139222949",
+      "fetched_at": "2026-12-22T18:48:35.388Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Starburst Data": {
+      "status": "done",
+      "run_id": "51139222949",
+      "fetched_at": "2026-12-22T18:48:40.735Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Stash": {
+      "status": "done",
+      "run_id": "51139222949",
+      "fetched_at": "2026-12-22T18:48:47.659Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Stifel": {
+      "status": "done",
+      "run_id": "51139222949",
+      "fetched_at": "2026-12-22T18:48:54.700Z",
+      "jobs_found": 14,
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Stitch Fix": {
+      "status": "done",
+      "run_id": "51139222949",
+      "fetched_at": "2026-12-22T18:49:02.337Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Storyblok": {
+      "status": "done",
+      "run_id": "51139222949",
+      "fetched_at": "2026-12-22T18:49:09.181Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Sunnova Energy": {
+      "status": "done",
+      "run_id": "51139222949",
+      "fetched_at": "2026-12-22T18:49:16.223Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Sunrise Systems, Inc.": {
+      "status": "done",
+      "run_id": "51139222949",
+      "fetched_at": "2026-12-22T18:49:23.204Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Symbotic": {
+      "status": "done",
+      "run_id": "51139222949",
+      "fetched_at": "2026-12-22T18:49:30.018Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Synamedia": {
+      "status": "done",
+      "run_id": "51139222949",
+      "fetched_at": "2026-12-22T18:49:38.478Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-22T12:54:17.003Z",
+  "updated_at": "2026-12-22T18:49:46.186Z",
   "version": 1
 }

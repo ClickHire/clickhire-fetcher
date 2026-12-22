@@ -1,0 +1,927 @@
+{
+  "summary": {
+    "run_id": "51139222949",
+    "run_at": "2026-12-22T18:49:46.186Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 22,
+    "needs_review": 3,
+    "failed": 0,
+    "raw_found": 124,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1181
+  },
+  "results": [
+    {
+      "company": "Slide Insurance",
+      "careers_url": "https://www.slideinsurance.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Open Opportunities",
+          "url": "https://slideinsurance.careers.hibob.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T18:46:15.132Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Smartsheet",
+      "careers_url": "https://www.smartsheet.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 13,
+      "jobs": [
+        {
+          "title": "Browse Smartsheet opportunities",
+          "url": "https://www.smartsheet.com/careers-list?srsltid=AfmBOorbmH81zFJ3vSyZyUCt-LDgZdbppmEthnRNy3kkkyLBoPyGDdyJ",
+          "location": null
+        },
+        {
+          "title": "Browse all locations",
+          "url": "https://www.smartsheet.com/careers-list?location=&department=&position=&order=field_posting_location&sort=asc",
+          "location": null
+        },
+        {
+          "title": "Browse roles",
+          "url": "https://www.smartsheet.com/careers-list?location=Bellevue%2C+WA%2C+USA&department=&position=",
+          "location": null
+        },
+        {
+          "title": "Browse roles",
+          "url": "https://www.smartsheet.com/careers-list?location=Bangalore%2C+INDIA&department=&position=",
+          "location": null
+        },
+        {
+          "title": "Browse roles",
+          "url": "https://www.smartsheet.com/careers-list?location=-REMOTE%2C+BULGARIA-&department=&position=",
+          "location": null
+        },
+        {
+          "title": "Browse roles",
+          "url": "https://www.smartsheet.com/careers-list?location=San+Jose%2C+CR&department=&position=",
+          "location": null
+        },
+        {
+          "title": "Browse roles",
+          "url": "https://www.smartsheet.com/careers-list?location=Boston%2C+MA%2C+USA&department=&position=",
+          "location": null
+        },
+        {
+          "title": "Browse roles",
+          "url": "https://www.smartsheet.com/careers-list?location=London%2C+UK&department=&position=",
+          "location": null
+        },
+        {
+          "title": "Browse roles",
+          "url": "https://www.smartsheet.com/careers-list?location=Sydney%2C+AU&department=&position=",
+          "location": null
+        },
+        {
+          "title": "Sales (Commercial and Large Enterprise)",
+          "url": "https://www.smartsheet.com/careers-list?location=&department=Sales%20Development&position=",
+          "location": null
+        },
+        {
+          "title": "Engineering and Developer opportunities",
+          "url": "https://www.smartsheet.com/careers-list?location=&department=Engineering%20-%20Developers",
+          "location": null
+        },
+        {
+          "title": "Product Management",
+          "url": "https://www.smartsheet.com/careers-list?location=&department=Product%20Mgt&position=",
+          "location": null
+        },
+        {
+          "title": "Browse all locations",
+          "url": "https://www.smartsheet.com/careers-list",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T18:46:23.017Z",
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "SMX Group, LLC",
+      "careers_url": "https://www.smxtech.com/careers/page/14/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 26,
+      "jobs": [
+        {
+          "title": "Space Programs Engineering",
+          "url": "https://www.smxtech.com/careers/space-programs-engineering/",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.smxtech.com/careers/benefits/",
+          "location": null
+        },
+        {
+          "title": "SkillBridge Fellowship Program",
+          "url": "https://www.smxtech.com/careers/skillbridge-fellowship-program/",
+          "location": null
+        },
+        {
+          "title": "Account Executive & Program Lead (5866)",
+          "url": "https://www.smxtech.com/jobs/smxtech/account-executive-program-lead-5866/",
+          "location": null
+        },
+        {
+          "title": "Acquisition Analyst (5880)",
+          "url": "https://www.smxtech.com/jobs/smxtech/acquisition-analyst-5880/",
+          "location": null
+        },
+        {
+          "title": "Acquisition Software Engineer (5840)",
+          "url": "https://www.smxtech.com/jobs/smxtech/acquisition-software-engineer-5840/",
+          "location": null
+        },
+        {
+          "title": "AI Engineer (5714)",
+          "url": "https://www.smxtech.com/jobs/smxtech/ai-engineer-5714/",
+          "location": null
+        },
+        {
+          "title": "AI Engineer & Integrator (5713)",
+          "url": "https://www.smxtech.com/jobs/smxtech/ai-engineer-integrator-5713/",
+          "location": null
+        },
+        {
+          "title": "AI Solutions Engineer (5899)",
+          "url": "https://www.smxtech.com/jobs/smxtech/ai-solutions-engineer-5899/",
+          "location": null
+        },
+        {
+          "title": "Army Data Audit Manager (ADAM) Program Support Analyst (5848) (TS/SCI) (Ft. Belvoir, VA)",
+          "url": "https://www.smxtech.com/jobs/smxtech/army-data-audit-manager-adam-program-support-analyst-5848-ts-sci-ft-belvoir-va/",
+          "location": null
+        },
+        {
+          "title": "Automation Engineer, Mid (5865) (TS/SCI) (Fort Shafter, HI)",
+          "url": "https://www.smxtech.com/jobs/smxtech/automation-engineer-mid-5865-ts-sci-fort-shafter-hi/",
+          "location": null
+        },
+        {
+          "title": "Business Development Manager, Platform Growth (5748)",
+          "url": "https://www.smxtech.com/jobs/smxtech/business-development-manager-platform-growth-5748/",
+          "location": null
+        },
+        {
+          "title": "C++ Software Engineer (5905) (Centennial, CO) (Able to obtain Secret)",
+          "url": "https://www.smxtech.com/jobs/smxtech/c-software-engineer-5905-centennial-co-able-to-obtain-secret/",
+          "location": null
+        },
+        {
+          "title": "Cleared Data Engineer (5786)",
+          "url": "https://www.smxtech.com/jobs/smxtech/cleared-data-engineer-5786/",
+          "location": null
+        },
+        {
+          "title": "Cleared DHS IT Program Manager (5399)",
+          "url": "https://www.smxtech.com/jobs/smxtech/cleared-dhs-it-program-manager-5399/",
+          "location": null
+        },
+        {
+          "title": "Cleared Hybrid Data Engineer (5781)",
+          "url": "https://www.smxtech.com/jobs/smxtech/cleared-hybrid-data-engineer-5781/",
+          "location": null
+        },
+        {
+          "title": "Cleared Hybrid Data Engineer (5919)",
+          "url": "https://www.smxtech.com/jobs/smxtech/cleared-hybrid-data-engineer-5919/",
+          "location": null
+        },
+        {
+          "title": "Cleared Hybrid QA Tester/Engineer (5416)",
+          "url": "https://www.smxtech.com/jobs/smxtech/cleared-hybrid-qa-tester-engineer-5416/",
+          "location": null
+        },
+        {
+          "title": "Cleared On Site Junior Financial Business Analyst/Functional Systems Analyst (5800)",
+          "url": "https://www.smxtech.com/jobs/smxtech/junior-business-analyst-functional-systems-analyst-5800/",
+          "location": null
+        },
+        {
+          "title": "Cleared On Site Lead Data Scientist (5421)",
+          "url": "https://www.smxtech.com/jobs/smxtech/lead-data-scientist-5421/",
+          "location": null
+        },
+        {
+          "title": "Cleared Oracle Contract Lifecycle Management (CLM) Functional Analyst (5916)",
+          "url": "https://www.smxtech.com/jobs/smxtech/cleared-oracle-ebs-business-analyst-5916/",
+          "location": null
+        },
+        {
+          "title": "Cleared Senior Solutions Architect (5400)",
+          "url": "https://www.smxtech.com/jobs/smxtech/cleared-senior-solutions-architect-5400/",
+          "location": null
+        },
+        {
+          "title": "Cloud Cybersecurity Information System Security Officer (ISSO) – Junior (5917)",
+          "url": "https://www.smxtech.com/jobs/smxtech/cloud-cybersecurity-information-system-security-officer-isso-junior-5917/",
+          "location": null
+        },
+        {
+          "title": "Learn more about recruiting fraud",
+          "url": "https://www.smxtech.com/careers/identifying-recruiting-fraud/",
+          "location": null
+        },
+        {
+          "title": "Previous Page",
+          "url": "https://www.smxtech.com/careers/page/13/",
+          "location": null
+        },
+        {
+          "title": "Page 2",
+          "url": "https://www.smxtech.com/careers/page/2/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T18:46:29.898Z",
+      "note": "26 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "SoFi Technologies",
+      "careers_url": "https://www.sofi.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 9,
+      "jobs": [
+        {
+          "title": "Apply Now",
+          "url": "https://www.sofi.com/#view-jobs",
+          "location": null
+        },
+        {
+          "title": "Teams",
+          "url": "https://www.sofi.com/careers/teams/",
+          "location": null
+        },
+        {
+          "title": "Early Talent",
+          "url": "https://www.sofi.com/careers/university-recruiting/",
+          "location": null
+        },
+        {
+          "title": "Internal Mobility",
+          "url": "https://www.sofi.com/careers/internal-mobility/",
+          "location": null
+        },
+        {
+          "title": "Create job alert",
+          "url": "https://urldefense.proofpoint.com/v2/url?u=http-3A__myjobs.greenhouse.io_users_sign-5Fin-3Fjob-5Fboard-3D-257BBOARD-5FTOKEN-257D&d=DwMFaQ&c=HnhbG9L9IOYxGhsEeEjNag&r=TQwDM7QEu7WBRx3hUyOEMA&m=Y8zGvBdxNF1Ni5f39LG3WFtHeFh-dJy2oYzKIrTTKz82oVqhCHpSH09wmpkzfDF2&s=HZUjxG4pXdL7gTF9L1I0Zf0tp741kXOFyjFf28Whaq0&e=",
+          "location": null
+        },
+        {
+          "title": "https://www.consumer.ftc.gov/articles/job-scams",
+          "url": "https://www.consumer.ftc.gov/articles/job-scams",
+          "location": null
+        },
+        {
+          "title": "Life Stages",
+          "url": "https://www.sofi.com/learn/content/life-career/",
+          "location": null
+        },
+        {
+          "title": "30 Best Low-Stress Jobs...",
+          "url": "https://www.sofi.com/learn/content/low-stress-jobs-for-introverts-with-anxiety/",
+          "location": null
+        },
+        {
+          "title": "20 Jobs That Pay Daily",
+          "url": "https://www.sofi.com/learn/content/jobs-that-pay-daily/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T18:46:46.174Z",
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Softnic",
+      "careers_url": "https://www.softnic.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T18:46:53.523Z",
+      "note": "bot-guard: block page title: \"Access Denied\""
+    },
+    {
+      "company": "Solventum",
+      "careers_url": "https://www.solventum.com/en-us/home/our-company/careers/#Total-Rewards",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T18:46:58.654Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Sonata Software North America",
+      "careers_url": "https://www.sonata-software.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Explore Careers",
+          "url": "https://www.sonata-software.com/careers/explore",
+          "location": null
+        },
+        {
+          "title": "I’m Engineering the Next",
+          "url": "https://sonataone.darwinbox.in/ms/candidatev2/main/careers/home",
+          "location": null
+        },
+        {
+          "title": "Read Our Recruitment Fraud Alert",
+          "url": "https://www.sonata-software.com/about-us/fraudulent-job-offers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T18:47:16.723Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Sonatech LLC",
+      "careers_url": "https://www.sonatech.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T18:47:31.127Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Sonepar USA",
+      "careers_url": "https://www.soneparusa.com/us-en/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Digital Job Center",
+          "url": "https://www.soneparusa.com/us-en/solutions/digital-job-center",
+          "location": null
+        },
+        {
+          "title": "Explore All Jobs",
+          "url": "https://career.sonepar.com/go/United-States/9701501/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T18:47:38.510Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "SpaceX (Software & Enterprise IT)",
+      "careers_url": "https://www.spacex.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T18:47:45.897Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Spencer Ogden",
+      "careers_url": "https://www.spencer-ogden.com/services/permanent-jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Critical Infrastructure Jobs",
+          "url": "https://www.spencer-ogden.com/candidates/sectors/critical-infrastructure-jobs",
+          "location": null
+        },
+        {
+          "title": "Renewables & Sustainability Jobs",
+          "url": "https://www.spencer-ogden.com/candidates/sectors/renewables-sustainability-jobs",
+          "location": null
+        },
+        {
+          "title": "Natural Resources Jobs",
+          "url": "https://www.spencer-ogden.com/candidates/sectors/natural-resources-jobs",
+          "location": null
+        },
+        {
+          "title": "Finance Jobs",
+          "url": "https://www.spencer-ogden.com/candidates/sectors/finance-jobs",
+          "location": null
+        },
+        {
+          "title": "Contract Jobs",
+          "url": "https://www.spencer-ogden.com/services/contract-jobs",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T18:47:52.761Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Splunk",
+      "careers_url": "https://www.splunk.com/en_us/careers.html",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T18:48:00.276Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Sprinklr",
+      "careers_url": "https://www.sprinklr.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Join a culture where kindness and customer obsession defines everything we do Learn more",
+          "url": "https://www.sprinklr.com/careers/our-culture/",
+          "location": null
+        },
+        {
+          "title": "We Belong",
+          "url": "https://www.sprinklr.com/careers/we-belong/",
+          "location": null
+        },
+        {
+          "title": "Find Your Team",
+          "url": "https://www.sprinklr.com/careers/find-your-team/",
+          "location": null
+        },
+        {
+          "title": "Our Benefits",
+          "url": "https://www.sprinklr.com/careers/our-benefits/",
+          "location": null
+        },
+        {
+          "title": "Internship and Early Careers",
+          "url": "https://www.sprinklr.com/careers/internship-and-early-careers/",
+          "location": null
+        },
+        {
+          "title": "review",
+          "url": "https://consumer.ftc.gov/consumer-alerts/2023/08/scammers-impersonate-well-known-companies-recruit-fake-jobs-linkedin-other-job-platforms",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T18:48:05.466Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Sprouts Farmers Market",
+      "careers_url": "https://www.sprouts.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 13,
+      "jobs": [
+        {
+          "title": "Cookie Settings",
+          "url": "https://jobs.sprouts.com/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Company Logo",
+          "url": "https://jobs.sprouts.com/us/en/home",
+          "location": null
+        },
+        {
+          "title": "Store Leadership",
+          "url": "https://jobs.sprouts.com/us/en/c/store-leadership-jobs",
+          "location": null
+        },
+        {
+          "title": "Store Team Members",
+          "url": "https://jobs.sprouts.com/us/en/c/store-team-members-jobs",
+          "location": null
+        },
+        {
+          "title": "Store Support (Corporate/Field Support)",
+          "url": "https://jobs.sprouts.com/us/en/c/store-support-corporatefield-support-jobs",
+          "location": null
+        },
+        {
+          "title": "Distribution Centers",
+          "url": "https://jobs.sprouts.com/us/en/distribution-centers",
+          "location": null
+        },
+        {
+          "title": "Events",
+          "url": "https://jobs.sprouts.com/us/en/new-store-opening-events",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://jobs.sprouts.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Internal Jobs",
+          "url": "https://jobs.sprouts.com/i/us/en/home",
+          "location": null
+        },
+        {
+          "title": "Explore Corporate Careers Embrace Your Potential In Corporate Careers",
+          "url": "https://jobs.sprouts.com/us/en/culture",
+          "location": null
+        },
+        {
+          "title": "Transcript",
+          "url": "https://assets.phenompeople.com/CareerConnectResources/prod/PMCNUS/documents/W3C_INTRO_SFHI1-1688724067716.pdf",
+          "location": null
+        },
+        {
+          "title": "LEARN MORE University Recruiting",
+          "url": "https://www.sprouts.com/careers/student-programs/",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://jobs.sprouts.com/us/en/emailpersonalinfo",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T18:48:12.479Z",
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Squarespace",
+      "careers_url": "https://www.squarespace.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 26,
+      "jobs": [
+        {
+          "title": "Senior Brand DesignerBrandNew York CityApply→",
+          "url": "https://www.squarespace.com/careers/jobs/8356156",
+          "location": null
+        },
+        {
+          "title": "Associate Creative Director- CopyBrandNew York CityApply→",
+          "url": "https://www.squarespace.com/careers/jobs/8429741",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, DomainsEngineeringAveiroApply→",
+          "url": "https://www.squarespace.com/careers/jobs/7760893",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, DatabasesEngineeringDublinApply→",
+          "url": "https://www.squarespace.com/careers/jobs/8174790",
+          "location": null
+        },
+        {
+          "title": "Senior Security EngineerEngineeringNew York CityApply→",
+          "url": "https://www.squarespace.com/careers/jobs/8372277",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, Business SystemsEngineeringDublinApply→",
+          "url": "https://www.squarespace.com/careers/jobs/8378691",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Revenue SystemsEngineeringNew York CityApply→",
+          "url": "https://www.squarespace.com/careers/jobs/8392753",
+          "location": null
+        },
+        {
+          "title": "Senior Security AnalystEngineeringDublinApply→",
+          "url": "https://www.squarespace.com/careers/jobs/8413804",
+          "location": null
+        },
+        {
+          "title": "Principal Product Manager, Internal Developer ExperienceEngineeringNew York CityApply→",
+          "url": "https://www.squarespace.com/careers/jobs/8413807",
+          "location": null
+        },
+        {
+          "title": "Director of Enterprise TechnologyEngineeringNew York CityApply→",
+          "url": "https://www.squarespace.com/careers/jobs/8429737",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, DatabasesEngineeringAveiroApply→",
+          "url": "https://www.squarespace.com/careers/jobs/8472759",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Backend (Communications Platform)EngineeringNew York CityApply→",
+          "url": "https://www.squarespace.com/careers/jobs/8494016",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, TrafficEngineeringNew York CityApply→",
+          "url": "https://www.squarespace.com/careers/jobs/8501956",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, ComputeEngineeringDublinApply→",
+          "url": "https://www.squarespace.com/careers/jobs/8507394",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, ComputeEngineeringAveiroApply→",
+          "url": "https://www.squarespace.com/careers/jobs/8507419",
+          "location": null
+        },
+        {
+          "title": "Principal Software Engineer, Cloud InfrastructureEngineeringNew York CityApply→",
+          "url": "https://www.squarespace.com/careers/jobs/8507436",
+          "location": null
+        },
+        {
+          "title": "Senior Director, Capacity Management and Infrastructure CostEngineeringNew York CityApply→",
+          "url": "https://www.squarespace.com/careers/jobs/8507492",
+          "location": null
+        },
+        {
+          "title": "Principal Product Manager, InfrastructureEngineeringNew York CityApply→",
+          "url": "https://www.squarespace.com/careers/jobs/8507518",
+          "location": null
+        },
+        {
+          "title": "Senior Backend Engineer, DomainsDomains & ApplicationsAveiroApply→",
+          "url": "https://www.squarespace.com/careers/jobs/7557494",
+          "location": null
+        },
+        {
+          "title": "AccountantFinanceNew York CityApply→",
+          "url": "https://www.squarespace.com/careers/jobs/8402025",
+          "location": null
+        },
+        {
+          "title": "Senior FP&A AnalystFinanceNew York CityApply→",
+          "url": "https://www.squarespace.com/careers/jobs/8463355",
+          "location": null
+        },
+        {
+          "title": "Executive Assistant, Engineering & ProductLeadership SupportNew York CityApply→",
+          "url": "https://www.squarespace.com/careers/jobs/8498112",
+          "location": null
+        },
+        {
+          "title": "Senior Media Strategist, Creator & AffiliateGrowth MarketingNew York CityApply→",
+          "url": "https://www.squarespace.com/careers/jobs/8232378",
+          "location": null
+        },
+        {
+          "title": "Senior Manager, Data Science and Machine LearningOperationsNew York CityApply→",
+          "url": "https://www.squarespace.com/careers/jobs/8249791",
+          "location": null
+        },
+        {
+          "title": "Head of Domains & Email, VPProduct & Product DesignNew York CityApply→",
+          "url": "https://www.squarespace.com/careers/jobs/8013780",
+          "location": null
+        },
+        {
+          "title": "Senior Product Manager, Acuity Scheduling, Commerce & CheckoutProduct & Product DesignNew York CityApply→",
+          "url": "https://www.squarespace.com/careers/jobs/8205239",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T18:48:20.688Z",
+      "note": "26 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "SRS Consulting Inc.",
+      "careers_url": "https://www.srsconsultinginc.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T18:48:35.388Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Starburst Data",
+      "careers_url": "https://www.starburst.io/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "See open roles",
+          "url": "https://www.starburst.io/careers/open-roles/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T18:48:40.735Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Stash",
+      "careers_url": "https://www.stash.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T18:48:47.659Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Stifel",
+      "careers_url": "https://www.stifel.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 14,
+      "jobs": [
+        {
+          "title": "Career Opportunities",
+          "url": "https://stifelinstitutional.com/careers/eu-campus-entry-level/",
+          "location": null
+        },
+        {
+          "title": "Career Opportunities",
+          "url": "https://stifelinstitutional.com/careers/experienced-professionals/",
+          "location": null
+        },
+        {
+          "title": "Apply Here",
+          "url": "https://careers-stifel.icims.com/jobs/search?ss=1&searchRelation=keyword_all&searchCategory=36936&mobile=false&width=1170&height=500&bga=true&needsRedirect=false&jan1offset=-360&jun1offset=-300",
+          "location": null
+        },
+        {
+          "title": "Apply here",
+          "url": "https://careers-stifel.icims.com/jobs/search?ss=1&searchRelation=keyword_all&searchCategory=42112",
+          "location": null
+        },
+        {
+          "title": "Click here",
+          "url": "https://stifelinstitutional.com/careers/campus-entry-level/",
+          "location": null
+        },
+        {
+          "title": "Join Our Team",
+          "url": "https://careers-stifel.icims.com/jobs/search?mode=job&iis=Company+Website",
+          "location": null
+        },
+        {
+          "title": "Search By Location",
+          "url": "https://app.careerarc.com/job_maps/336",
+          "location": null
+        },
+        {
+          "title": "FAQs",
+          "url": "https://www.stifel.com/careers/FAQs",
+          "location": null
+        },
+        {
+          "title": "Banking & Lending",
+          "url": "https://www.stifelmortgage.com/Careers.html",
+          "location": null
+        },
+        {
+          "title": "Home Office Associates",
+          "url": "https://www.stifel.com/careers/home-office",
+          "location": null
+        },
+        {
+          "title": "Internships",
+          "url": "https://www.stifel.com/careers/internships",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.stifel.com/careers/benefits",
+          "location": null
+        },
+        {
+          "title": "Human Capital",
+          "url": "https://www.stifel.com/careers/human-capital",
+          "location": null
+        },
+        {
+          "title": "Campus Connection",
+          "url": "https://www.stifel.com/institutional/investment-banking/careers/campus-recruiting",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T18:48:54.700Z",
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Stitch Fix",
+      "careers_url": "https://www.stitchfix.com/careers/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Warehouse Associate",
+          "url": "https://stitchfix-warehouse-careers.fountain.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T18:49:02.337Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Storyblok",
+      "careers_url": "https://www.storyblok.com/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T18:49:09.181Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Sunnova Energy",
+      "careers_url": "https://www.sunnova.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T18:49:16.223Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Sunrise Systems, Inc.",
+      "careers_url": "https://www.sunrise-systems.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T18:49:23.204Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Symbotic",
+      "careers_url": "https://www.symbotic.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Our Teams",
+          "url": "https://www.symbotic.com/careers/our-teams/",
+          "location": null
+        },
+        {
+          "title": "Programs & Partnerships",
+          "url": "https://www.symbotic.com/careers/programs-and-partnerships/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T18:49:30.018Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Synamedia",
+      "careers_url": "https://www.synamedia.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "current vacancies",
+          "url": "https://synamedia.darwinbox.com/ms/candidatev2/main/careers/allJobs",
+          "location": null
+        },
+        {
+          "title": "careers@synamedia.com",
+          "url": "mailto:careers@synamedia.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T18:49:38.478Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}
