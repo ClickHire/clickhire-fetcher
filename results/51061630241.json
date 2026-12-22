@@ -1,0 +1,2419 @@
+{
+  "summary": {
+    "run_id": "51061630241",
+    "run_at": "2026-12-22T12:54:17.003Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 22,
+    "needs_review": 3,
+    "failed": 0,
+    "raw_found": 422,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1206
+  },
+  "results": [
+    {
+      "company": "Scout Motors",
+      "careers_url": "https://www.scoutmotors.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "Search Jobs",
+          "url": "https://job-boards.greenhouse.io/scoutmotors",
+          "location": null
+        },
+        {
+          "title": "Production Center Jobs",
+          "url": "https://scoutmotors.sctechjobs.com/",
+          "location": null
+        },
+        {
+          "title": "View jobs in Charlotte, NC",
+          "url": "https://job-boards.greenhouse.io/scoutmotors?offices%5B%5D=4053391007",
+          "location": null
+        },
+        {
+          "title": "View jobs in Blythewood, SC",
+          "url": "https://job-boards.greenhouse.io/scoutmotors?offices%5B%5D=4045819007",
+          "location": null
+        },
+        {
+          "title": "View jobs in Columbia, SC",
+          "url": "https://job-boards.greenhouse.io/scoutmotors?offices%5B%5D=4007601007",
+          "location": null
+        },
+        {
+          "title": "View jobs in Novi, MI",
+          "url": "https://job-boards.greenhouse.io/scoutmotors?offices%5B%5D=4028796007",
+          "location": null
+        },
+        {
+          "title": "View jobs in Fremont, CA",
+          "url": "https://job-boards.greenhouse.io/scoutmotors?offices%5B%5D=4009605007",
+          "location": null
+        },
+        {
+          "title": "View jobs in Tysons, VA",
+          "url": "https://job-boards.greenhouse.io/scoutmotors?offices%5B%5D=4007599007",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T12:50:20.907Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "San Diego Community College District",
+      "careers_url": "https://www.sdccdjobs.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Search Jobs",
+          "url": "https://www.sdccdjobs.com/postings/search",
+          "location": null
+        },
+        {
+          "title": "Academic Positions",
+          "url": "https://www.sdccdjobs.com/postings/search?utf8=%E2%9C%93&query=&query_v0_posted_at_date=&717%5B%5D=4&717%5B%5D=6&717%5B%5D=7&commit=Search",
+          "location": null
+        },
+        {
+          "title": "Classified Positions",
+          "url": "https://www.sdccdjobs.com/postings/search?utf8=%E2%9C%93&query=&query_v0_posted_at_date=&717%5B%5D=2&717%5B%5D=8&commit=Search",
+          "location": null
+        },
+        {
+          "title": "Part-Time/Substitute Faculty Positions",
+          "url": "https://www.sdccdjobs.com/postings/search?utf8=%E2%9C%93&query=&query_v0_posted_at_date=&717%5B%5D=5&717%5B%5D=9&commit=Search",
+          "location": null
+        },
+        {
+          "title": "Non-Academic Non-Classified Positions",
+          "url": "https://www.sdccdjobs.com/postings/search?utf8=%E2%9C%93&query=&query_v0_posted_at_date=&717%5B%5D=3&commit=Search",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T12:50:27.998Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "SDH Systems",
+      "careers_url": "https://www.sdhsystems.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T12:50:35.520Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Seaboard Foods",
+      "careers_url": "https://www.seaboardfoods.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 15,
+      "jobs": [
+        {
+          "title": "Why Seaboard Foods",
+          "url": "https://www.seaboardfoods.com/careers/why-sbf/",
+          "location": null
+        },
+        {
+          "title": "ALREADY AN EMPLOYEE? APPLY HERE",
+          "url": "https://myjobs.adp.com/seaboardcorpinternal/cx",
+          "location": null
+        },
+        {
+          "title": "Roles & Positions",
+          "url": "https://www.seaboardfoods.com/careers/roles-positions/",
+          "location": null
+        },
+        {
+          "title": "Student Recruiting",
+          "url": "https://www.seaboardfoods.com/careers/student-recruiting/",
+          "location": null
+        },
+        {
+          "title": "RSS",
+          "url": "https://www.seaboardfoods.com/?feed=job_feed&job_types&search_location&job_categories&search_keywords&author&wpjmsf_fields%5Borderby%5D=title&wpjmsf_fields%5Border%5D=asc",
+          "location": null
+        },
+        {
+          "title": "Animal Caretaker – Guymon/Beaver/Turpin/Forgan Guymon, Oklahoma Posted 6 days ago",
+          "url": "https://recruiting.adp.com/srccar/public/RTI.home?r=5001228569800&c=1157451&d=SeaboardFoodsExternal&rb=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Animal Caretaker – Holyoke, CO Holyoke, Colorado Posted 6 days ago",
+          "url": "https://recruiting.adp.com/srccar/public/RTI.home?r=5001228578000&c=1157451&d=SeaboardFoodsExternal&rb=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Animal Caretaker – Westfield, Iowa Hawarden, Iowa Posted 6 days ago",
+          "url": "https://recruiting.adp.com/srccar/public/RTI.home?r=5001228573200&c=1157451&d=SeaboardFoodsExternal&rb=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Animal Caretaker Utility – Farm 6 Rolla, Kansas Posted 3 months ago",
+          "url": "https://recruiting.adp.com/srccar/public/RTI.home?r=5001226456800&c=1157451&d=SeaboardFoodsExternal&rb=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Animal Caretaker- Fairview/ Hennessey Hennessey, Oklahoma Posted 6 days ago",
+          "url": "https://recruiting.adp.com/srccar/public/RTI.home?r=5001228580700&c=1157451&d=SeaboardFoodsExternal&rb=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Animal Caretaker- Iowa Falls, Iowa Iowa Falls, Iowa Posted 6 days ago",
+          "url": "https://recruiting.adp.com/srccar/public/RTI.home?r=5001228565000&c=1157451&d=SeaboardFoodsExternal&rb=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Animal Caretaker- Perryton, TX Perryton, Texas Posted 6 days ago",
+          "url": "https://recruiting.adp.com/srccar/public/RTI.home?r=5001228576000&c=1157451&d=SeaboardFoodsExternal&rb=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Animal Caretaker- Rolla, KS Rolla, Kansas Posted 6 days ago",
+          "url": "https://recruiting.adp.com/srccar/public/RTI.home?r=5001228566700&c=1157451&d=SeaboardFoodsExternal&rb=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Animal Caretaker-Bloomfield, Iowa Bloomfield, Iowa Posted 6 days ago",
+          "url": "https://recruiting.adp.com/srccar/public/RTI.home?r=5001228557800&c=1157451&d=SeaboardFoodsExternal&rb=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Animal Caretaker-Carroll, Iowa Carroll, Iowa Posted 6 days ago",
+          "url": "https://recruiting.adp.com/srccar/public/RTI.home?r=5001228562100&c=1157451&d=SeaboardFoodsExternal&rb=CareerSite",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T12:50:42.982Z",
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Seacoast Banking Corporation",
+      "careers_url": "https://www.seacoastbank.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Jobs",
+          "url": "https://recruiting.ultipro.com/SEA1007SEACO/JobBoard/7851737e-66c7-908f-77e9-6d69f4eb0ead?q=&o=postedDateDesc&w=&wc=&we=&wpst=",
+          "location": null
+        },
+        {
+          "title": "Rewards & Benefits",
+          "url": "https://www.seacoastbank.com/careers/rewards-and-benefits",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T12:50:55.583Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Seagate Technology",
+      "careers_url": "https://www.seagate.com/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T12:51:10.027Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Security Benefit Life Insurance Company",
+      "careers_url": "https://www.securitybenefit.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T12:51:16.844Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Security First Insurance",
+      "careers_url": "https://www.securityfirstflorida.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "See Our Latest Positions",
+          "url": "https://securityfirstmanagers.hrmdirect.com/employment/job-openings.php",
+          "location": null
+        },
+        {
+          "title": "careers@securityfirstflorida.com",
+          "url": "mailto:careers@securityfirstflorida.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T12:51:24.060Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Segra",
+      "careers_url": "https://www.segra.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Our Culture",
+          "url": "https://www.segra.com/careers/our-culture/",
+          "location": null
+        },
+        {
+          "title": "Benefits & Rewards",
+          "url": "https://www.segra.com/careers/benefits-rewards/",
+          "location": null
+        },
+        {
+          "title": "Hiring Process",
+          "url": "https://www.segra.com/careers/hiring-process/",
+          "location": null
+        },
+        {
+          "title": "Open Positions",
+          "url": "https://jobs.dayforcehcm.com/en-US/LUMOS/CANDIDATEPORTAL",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T12:51:34.992Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Seiko Watch of America",
+      "careers_url": "https://www.seikowatches.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T12:51:42.209Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Sentara Health",
+      "careers_url": "https://www.sentaracareers.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 20,
+      "jobs": [
+        {
+          "title": "Candidate Account Login (Opens in a new tab)",
+          "url": "https://sentara.wd1.myworkdayjobs.com/SCS",
+          "location": null
+        },
+        {
+          "title": "Explore Sentara",
+          "url": "https://www.sentaracareers.com/explore-sentara/",
+          "location": null
+        },
+        {
+          "title": "About Sentara",
+          "url": "https://www.sentaracareers.com/explore-sentara/mission-vision-values-history/",
+          "location": null
+        },
+        {
+          "title": "Professional Development",
+          "url": "https://www.sentaracareers.com/explore-sentara/professional-development/",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.sentaracareers.com/explore-sentara/benefits/",
+          "location": null
+        },
+        {
+          "title": "Culture",
+          "url": "https://www.sentaracareers.com/explore-sentara/culture/",
+          "location": null
+        },
+        {
+          "title": "Meet our Recruiters",
+          "url": "https://www.sentaracareers.com/explore-sentara/meet-our-recruiters/",
+          "location": null
+        },
+        {
+          "title": "Career Profiles",
+          "url": "https://www.sentaracareers.com/career-profiles/",
+          "location": null
+        },
+        {
+          "title": "Allied Health",
+          "url": "https://www.sentaracareers.com/career-profiles/allied-health/",
+          "location": null
+        },
+        {
+          "title": "New Graduates",
+          "url": "https://www.sentaracareers.com/career-profiles/new-graduates/",
+          "location": null
+        },
+        {
+          "title": "Nursing",
+          "url": "https://www.sentaracareers.com/career-profiles/nursing/",
+          "location": null
+        },
+        {
+          "title": "Professional/Management",
+          "url": "https://www.sentaracareers.com/career-profiles/professional-management/",
+          "location": null
+        },
+        {
+          "title": "Support Services",
+          "url": "https://www.sentaracareers.com/career-profiles/support-services/",
+          "location": null
+        },
+        {
+          "title": "Physicians and APPs",
+          "url": "https://www.sentaracareers.com/physicians/",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://www.sentaracareers.com/location/",
+          "location": null
+        },
+        {
+          "title": "Events",
+          "url": "https://www.sentaracareers.com/events/",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://www.sentaracareers.com/search-jobs/",
+          "location": null
+        },
+        {
+          "title": "Volunteer (Opens in a new tab)",
+          "url": "https://www.sentara.com/aboutus/careers/volunteer",
+          "location": null
+        },
+        {
+          "title": "Facebook (Opens in a new tab)",
+          "url": "https://www.facebook.com/SentaraCareers/",
+          "location": null
+        },
+        {
+          "title": "X (Opens in a new tab)",
+          "url": "https://twitter.com/sentaracareers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T12:51:49.275Z",
+      "note": "20 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "SentinelOne",
+      "careers_url": "https://www.sentinelone.com/jobs/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T12:51:56.488Z",
+      "note": "bot-guard: HTTP 429"
+    },
+    {
+      "company": "Sentry Management",
+      "careers_url": "https://www.sentrymgt.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T12:52:01.653Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "ServiceTitan",
+      "careers_url": "https://www.servicetitan.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Job Openings",
+          "url": "https://www.servicetitan.com/job-openings",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T12:52:08.797Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Shell",
+      "careers_url": "https://www.shell.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Careers at Shell #_136 path, #_136 polygon { fill: currentColor; } #_136 { }",
+          "url": "https://www.shell.com/careers.html",
+          "location": null
+        },
+        {
+          "title": "Search for a job",
+          "url": "https://shell.wd3.myworkdayjobs.com/ShellCareers?source=APPLICANT_SOURCE_Global_Page",
+          "location": null
+        },
+        {
+          "title": "Review Our AI Application Guidelines",
+          "url": "https://www.shell.com/careers/introduction-to-ai-use-in-applications.html",
+          "location": null
+        },
+        {
+          "title": "#_159 path, #_159 polygon { fill: currentColor; } #_159 { } Find out more about jobs at Shell",
+          "url": "https://www.shell.com/careers/about-careers-at-shell.html",
+          "location": null
+        },
+        {
+          "title": "Find out more",
+          "url": "https://www.shell.com/careers/about-careers-at-shell/early-careers.html",
+          "location": null
+        },
+        {
+          "title": "View our business areas",
+          "url": "https://www.shell.com/careers/about-careers-at-shell/our-business-at-a-glance.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T12:52:15.878Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Shentel",
+      "careers_url": "https://www.shentel.com/en/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Search Jobs",
+          "url": "https://jobs.dayforcehcm.com/en-US/shentel/CANDIDATEPORTAL",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T12:52:22.855Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Shift4 Payments",
+      "careers_url": "https://www.shift4.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T12:52:33.021Z",
+      "note": "bot-guard: HTTP 429"
+    },
+    {
+      "company": "Shopify (US Engineering)",
+      "careers_url": "https://www.shopify.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 128,
+      "jobs": [
+        {
+          "title": "Take the /alt path",
+          "url": "https://www.shopify.com/careers/extraordinary",
+          "location": null
+        },
+        {
+          "title": "Applied Machine Learning Engineering ManagersRemote - Americas",
+          "url": "https://www.shopify.com/careers/applied-machine-learning-engineering-managers_62d779d3-51c8-4b0a-ab2e-1a440276bb37",
+          "location": null
+        },
+        {
+          "title": "Applied Machine Learning EngineersRemote - Americas",
+          "url": "https://www.shopify.com/careers/applied-machine-learning-engineers_9f16f862-28ec-42d7-a9fa-948bf2eeeb4a",
+          "location": null
+        },
+        {
+          "title": "Applied ML Engineering - GenAI, AI AgentRemote - Americas",
+          "url": "https://www.shopify.com/careers/applied-ml-engineering-genai-ai-agent_ea6c6b0b-a935-40b8-96ea-f61e882901d9",
+          "location": null
+        },
+        {
+          "title": "Dev Degree 2027Remote - Americas",
+          "url": "https://www.shopify.com/careers/dev-degree-2027_1c145a88-cc82-4728-b725-98184e494be3",
+          "location": null
+        },
+        {
+          "title": "Engineering ManagerRemote - Americas",
+          "url": "https://www.shopify.com/careers/engineering-manager_227e8512-a274-4253-a0a1-825df6bbc0b9",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager - Cloud SystemsRemote - Americas",
+          "url": "https://www.shopify.com/careers/engineering-manager-cloud-systems_0c3c9c04-18db-4e02-ab7d-d7bb32ac7bea",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager - Design SystemsRemote - Americas",
+          "url": "https://www.shopify.com/careers/engineering-manager-design-systems_0b265132-66b2-4b6c-83cf-0643fda0f73e",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager - Edge InfrastructureRemote - Americas",
+          "url": "https://www.shopify.com/careers/engineering-manager-edge-infrastructure_2f6e63f3-d3e2-4537-b994-ac46fc3fafa0",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager, Identity and Access ManagementRemote - Americas, Canada",
+          "url": "https://www.shopify.com/careers/engineering-manager-identity-and-access-management_0871522f-151b-4afd-b82c-122c5d287ba7",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager -ML OptimizationRemote - Americas",
+          "url": "https://www.shopify.com/careers/engineering-manager-ml-optimization_e2ebc967-ea93-47a6-9b5a-948bb9e0e0b6",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager - ML PlatformRemote - Americas",
+          "url": "https://www.shopify.com/careers/engineering-manager-ml-platform_66cff4f4-f588-49b9-be62-ad890597a447",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager - Shopify MobileRemote - Americas",
+          "url": "https://www.shopify.com/careers/engineering-manager-shopify-mobile_3e3239d0-7816-437e-bfe4-dcf41ca300e2",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager - Streaming FoundationsRemote - Americas",
+          "url": "https://www.shopify.com/careers/engineering-manager-streaming-foundations_db9432e7-637b-442b-b5c6-8068be623426",
+          "location": null
+        },
+        {
+          "title": "Infrastructure EngineersRemote - Americas",
+          "url": "https://www.shopify.com/careers/infrastructure-engineers_202c9f29-47fa-4b55-8cbb-337eed7d92e2",
+          "location": null
+        },
+        {
+          "title": "Machine Learning Applied ScientistsRemote - Americas",
+          "url": "https://www.shopify.com/careers/machine-learning-applied-scientists_731ad829-1800-4964-be1b-e4f44e1f109c",
+          "location": null
+        },
+        {
+          "title": "Machine Learning Engineer - AdsRemote - Americas",
+          "url": "https://www.shopify.com/careers/machine-learning-engineer-ads_4d2e09db-2f4b-4217-974d-7dcfffd26af6",
+          "location": null
+        },
+        {
+          "title": "Machine Learning Engineer - RecommendationsRemote - Americas",
+          "url": "https://www.shopify.com/careers/machine-learning-engineer-recommendations_b464a8e4-bed0-47e9-bbd6-ee528610a0a5",
+          "location": null
+        },
+        {
+          "title": "Machine Learning Engineer - SearchRemote - Americas",
+          "url": "https://www.shopify.com/careers/machine-learning-engineer-search_6cc98ef4-1dfc-49e7-b6a8-2efc876ee335",
+          "location": null
+        },
+        {
+          "title": "Senior Engineer - Core MySQL, Database PlatformRemote - Americas",
+          "url": "https://www.shopify.com/careers/senior-engineer-core-mysql-database-platform_741105f5-0820-4dad-9343-48cd80f0e7d2",
+          "location": null
+        },
+        {
+          "title": "Senior Engineer - Privacy EngineeringRemote - Americas",
+          "url": "https://www.shopify.com/careers/senior-engineer-privacy-engineering_eb62b7c7-e368-4f3a-8cf0-7a9e75b0fc07",
+          "location": null
+        },
+        {
+          "title": "Senior Infra Engineer - Events PlatformRemote - Americas",
+          "url": "https://www.shopify.com/careers/senior-infra-engineer-events-platform_f96be0c6-74b0-4d7f-9384-3ad677b745aa",
+          "location": null
+        },
+        {
+          "title": "Senior Infrastructure Engineer - Database PlatformRemote - Americas",
+          "url": "https://www.shopify.com/careers/senior-infrastructure-engineer-database-platform_453ef67b-70fa-4029-a904-97e92df2a40a",
+          "location": null
+        },
+        {
+          "title": "Senior Infrastructure Engineer - Streaming Services/Materialization PlatformRemote - Americas",
+          "url": "https://www.shopify.com/careers/senior-infrastructure-engineer-streaming-services-materialization-platform_ee6c7782-e250-4c40-9e43-661536ae72d4",
+          "location": null
+        },
+        {
+          "title": "Senior Privacy Compliance EngineerRemote - Americas",
+          "url": "https://www.shopify.com/careers/senior-privacy-compliance-engineer_f84cfe1e-3f98-4394-be55-24f042a660c7",
+          "location": null
+        },
+        {
+          "title": "Senior Security Compliance Engineer (PCI)Remote - Americas",
+          "url": "https://www.shopify.com/careers/senior-security-compliance-engineer-pci_a788d60e-512e-433d-b4f5-3acc7de45177",
+          "location": null
+        },
+        {
+          "title": "Senior Security Compliance Engineer (SOC)Remote - Americas",
+          "url": "https://www.shopify.com/careers/senior-security-compliance-engineer-soc_386f306c-05fb-4232-85c1-a4bbf5a20997",
+          "location": null
+        },
+        {
+          "title": "Senior Staff Applied ML Engineer - Consumer AgentsRemote - Americas",
+          "url": "https://www.shopify.com/careers/senior-staff-applied-ml-engineer-consumer-agents_cc33c981-5ac7-4c32-9924-fda511771c5a",
+          "location": null
+        },
+        {
+          "title": "Senior Staff Engineer - ML Infrastructure/InferenceRemote - Americas",
+          "url": "https://www.shopify.com/careers/senior-staff-engineer-ml-infrastructure-inference_59a0b690-182f-465f-9059-b6ce3874fb62",
+          "location": null
+        },
+        {
+          "title": "Senior Staff Engineer - Privacy EngineeringRemote - Americas",
+          "url": "https://www.shopify.com/careers/senior-staff-engineer-privacy-engineering_f7103e06-24dc-46ee-a916-b127ce5daf88",
+          "location": null
+        },
+        {
+          "title": "Senior Staff Engineer - ShippingRemote - Americas",
+          "url": "https://www.shopify.com/careers/senior-staff-engineer-shipping_fa9a38ee-32f6-4a77-ba58-eed27cc77044",
+          "location": null
+        },
+        {
+          "title": "Site Reliability EngineerRemote - Americas, APAC",
+          "url": "https://www.shopify.com/careers/site-reliability-engineer_bcde7f89-1d9f-4582-942b-c983ac1c9448",
+          "location": null
+        },
+        {
+          "title": "Software EngineersRemote - Americas",
+          "url": "https://www.shopify.com/careers/software-engineers_ea5811c0-0353-4468-a1a5-0ef776748b31",
+          "location": null
+        },
+        {
+          "title": "Software Engineers, FrontendRemote - Americas",
+          "url": "https://www.shopify.com/careers/software-engineers-frontend_819eb2d1-1bf6-4f0d-91dd-419aea8bd9d5",
+          "location": null
+        },
+        {
+          "title": "Software Engineers, MobileRemote - Americas",
+          "url": "https://www.shopify.com/careers/software-engineers-mobile_4931fbca-d2b7-47a8-b87a-287c344153f6",
+          "location": null
+        },
+        {
+          "title": "Sr. Staff Technical Program Manager - AdsRemote - Canada",
+          "url": "https://www.shopify.com/careers/sr-staff-technical-program-manager-ads_c0db6c19-65ea-4aec-a892-317a4ca0263e",
+          "location": null
+        },
+        {
+          "title": "Sr. Staff Technical Program Manager - DataRemote - Canada",
+          "url": "https://www.shopify.com/careers/sr-staff-technical-program-manager-data_ccdc7e49-bee7-4d58-af73-8b220d3a42f6",
+          "location": null
+        },
+        {
+          "title": "Sr. Staff Technical Program Manager - PaymentsRemote - Canada",
+          "url": "https://www.shopify.com/careers/sr-staff-technical-program-manager-payments_3f5d85c0-816a-4173-96e7-4ee200b3b20e",
+          "location": null
+        },
+        {
+          "title": "Staff Applied Machine Learning Engineer, FraudRemote - Americas",
+          "url": "https://www.shopify.com/careers/staff-applied-machine-learning-engineer-fraud_00dfb14e-9d30-467a-815b-0727a0353749",
+          "location": null
+        },
+        {
+          "title": "Staff Engineer — ClickHouse / OLAP Engine, ObservabilityRemote - Americas",
+          "url": "https://www.shopify.com/careers/staff-engineer-clickhouse-olap-engine-observability_958be0b5-271e-47f6-8ee5-3537c9a0dc86",
+          "location": null
+        },
+        {
+          "title": "Staff Engineer - ML Infrastructure/InferenceRemote - Americas",
+          "url": "https://www.shopify.com/careers/staff-engineer-ml-infrastructure-inference_36ffd361-4a36-4366-a7ba-a955badf0290",
+          "location": null
+        },
+        {
+          "title": "Staff Infra Engineer - Data PlatformRemote - Americas",
+          "url": "https://www.shopify.com/careers/staff-infra-engineer-data-platform_21c1c96b-3e06-4455-a58a-a675b8b67c49",
+          "location": null
+        },
+        {
+          "title": "Staff Mobile Application Security EngineerRemote - Canada",
+          "url": "https://www.shopify.com/careers/staff-mobile-application-security-engineer_32138cb6-52de-45d0-837c-df4ecfa0c4e0",
+          "location": null
+        },
+        {
+          "title": "Staff Security EngineerRemote - Americas",
+          "url": "https://www.shopify.com/careers/staff-security-engineer_d3d306a8-edf9-40b8-af0e-132cb600507d",
+          "location": null
+        },
+        {
+          "title": "Staff Security Engineer, Infrastructure SecurityRemote - Americas",
+          "url": "https://www.shopify.com/careers/staff-security-engineer-infrastructure-security_9c4c8701-666c-4015-9b40-7e1bd4e25348",
+          "location": null
+        },
+        {
+          "title": "Data Science Manager - Checkout & AccountsRemote - Americas",
+          "url": "https://www.shopify.com/careers/data-science-manager-checkout-accounts_19fd5ac3-4564-4d9e-8457-41ff1b1ccd8c",
+          "location": null
+        },
+        {
+          "title": "Data Science Manager - Marketing FoundationsRemote - Americas",
+          "url": "https://www.shopify.com/careers/data-science-manager-marketing-foundations_e62dd369-d04a-4cc8-aa29-df5044040fc9",
+          "location": null
+        },
+        {
+          "title": "Data Science Manager - PaymentsRemote - Americas",
+          "url": "https://www.shopify.com/careers/data-science-manager-payments_7bad717e-9073-4147-ac7e-ed4d1e0499f0",
+          "location": null
+        },
+        {
+          "title": "Data Science Manager - RevenueRemote - Americas",
+          "url": "https://www.shopify.com/careers/data-science-manager-revenue_f88edc67-52a7-4352-9744-1133333d6f60",
+          "location": null
+        },
+        {
+          "title": "Product Data Science ManagerRemote - Americas",
+          "url": "https://www.shopify.com/careers/product-data-science-manager_cc0aa9e6-5559-4071-8043-1df701aba595",
+          "location": null
+        },
+        {
+          "title": "Senior Data Scientist - External InsightsRemote - Canada",
+          "url": "https://www.shopify.com/careers/senior-data-scientist-external-insights_5013e336-c6c4-4df3-8a85-dad2a1f92a17",
+          "location": null
+        },
+        {
+          "title": "Staff Data EngineersRemote - Americas",
+          "url": "https://www.shopify.com/careers/staff-data-engineers_670a675b-2c49-4959-bce5-59cc1e4e3b00",
+          "location": null
+        },
+        {
+          "title": "Staff Product Data ScientistsRemote - Americas",
+          "url": "https://www.shopify.com/careers/staff-product-data-scientists_056203e4-cbe1-4182-ae20-8ed722dbaaa2",
+          "location": null
+        },
+        {
+          "title": "DesignersRemote - Americas",
+          "url": "https://www.shopify.com/careers/designers_2e7f4ee3-5570-4d21-a0c0-a0baddd66bb5",
+          "location": null
+        },
+        {
+          "title": "Senior Video Production Lead, Brand Design StudioRemote - Americas",
+          "url": "https://www.shopify.com/careers/senior-video-production-lead-brand-design-studio_f325be5a-c4ad-48ef-acb7-3a2081d6cf25",
+          "location": null
+        },
+        {
+          "title": "Staff Presentation Designer, Systems & AI WorkflowsRemote - Americas",
+          "url": "https://www.shopify.com/careers/staff-presentation-designer-systems-ai-workflows_61cd1a6d-9bd2-450e-9845-b3dc282f9288",
+          "location": null
+        },
+        {
+          "title": "Product ManagementRemote - Americas",
+          "url": "https://www.shopify.com/careers/product-management_a69fc195-de20-42f5-868d-2cf7d7182836",
+          "location": null
+        },
+        {
+          "title": "Account Executive, SMBRemote - Americas",
+          "url": "https://www.shopify.com/careers/account-executive-smb_1affb074-f055-4f5a-a97e-80d97d77da6e",
+          "location": null
+        },
+        {
+          "title": "Account Executive, SMB Existing BusinessRemote - Ireland, United Kingdom",
+          "url": "https://www.shopify.com/careers/account-executive-smb-existing-business_8b0403e4-137a-4f29-8f88-254c2ac0a716",
+          "location": null
+        },
+        {
+          "title": "Account Executive, SMB, German-speakingRemote - Ireland, United Kingdom",
+          "url": "https://www.shopify.com/careers/account-executive-smb-german-speaking_69bdefc2-b2f5-4277-996b-7b677bcf1c0a",
+          "location": null
+        },
+        {
+          "title": "Head of Mid Market SalesRemote - Americas",
+          "url": "https://www.shopify.com/careers/head-of-mid-market-sales_cc30a5f9-a467-47f5-88f0-af47d15c6280",
+          "location": null
+        },
+        {
+          "title": "Lead Partner Solutions Architect, Cross-Border & TaxRemote - Americas",
+          "url": "https://www.shopify.com/careers/lead-partner-solutions-architect-cross-border-tax_bd17adc9-d35d-4d03-b37a-f26782859a8a",
+          "location": null
+        },
+        {
+          "title": "Lead Solution Engineer, EnterpriseRemote - United Kingdom",
+          "url": "https://www.shopify.com/careers/lead-solution-engineer-enterprise_9c4f2e7a-f747-4feb-86d2-c9ea608be75e",
+          "location": null
+        },
+        {
+          "title": "Partner Co-Marketing Lead, GCRRemote - Hong Kong, Singapore",
+          "url": "https://www.shopify.com/careers/partner-co-marketing-lead-gcr_db901610-8c95-4a59-a030-48d11d8324f9",
+          "location": null
+        },
+        {
+          "title": "Partner Marketing ManagerRemote - United Kingdom, Ireland",
+          "url": "https://www.shopify.com/careers/partner-marketing-manager_b392e58c-7669-4410-8061-8168533e8295",
+          "location": null
+        },
+        {
+          "title": "Partner Solutions ArchitectRemote - Americas",
+          "url": "https://www.shopify.com/careers/partner-solutions-architect_f02c8627-ec22-4151-bc8c-6edb6b886539",
+          "location": null
+        },
+        {
+          "title": "Partner Solutions Engineer, Mandarin speakingChina",
+          "url": "https://www.shopify.com/careers/partner-solutions-engineer-mandarin-speaking_521f84b9-ee82-4601-90c4-578f20727bbe",
+          "location": null
+        },
+        {
+          "title": "Partner Solutions Engineer, Mandarin speakingRemote - Hong Kong",
+          "url": "https://www.shopify.com/careers/partner-solutions-engineer-mandarin-speaking_33c0656f-c0af-413b-a54c-45034be3350a",
+          "location": null
+        },
+        {
+          "title": "Sales Development RepresentativeRemote - Japan",
+          "url": "https://www.shopify.com/careers/sales-development-representative_c124c903-ba6e-4045-9d54-e048a2a9e8b5",
+          "location": null
+        },
+        {
+          "title": "Sales Development RepresentativeRemote - Canada",
+          "url": "https://www.shopify.com/careers/sales-development-representative_98e9c11d-d06e-49b4-b544-af19ebb002d1",
+          "location": null
+        },
+        {
+          "title": "Sales Manager, RetailRemote - Ireland, United Kingdom",
+          "url": "https://www.shopify.com/careers/sales-manager-retail_3a8f0813-3771-410a-9048-bd2f7c52f4bf",
+          "location": null
+        },
+        {
+          "title": "Senior Account Executive, B2BRemote - Americas",
+          "url": "https://www.shopify.com/careers/senior-account-executive-b2b_d9a8133c-5c74-4e3d-a4b6-12a8b12134d0",
+          "location": null
+        },
+        {
+          "title": "Senior Account Executive, B2B WholesaleRemote - Germany",
+          "url": "https://www.shopify.com/careers/senior-account-executive-b2b-wholesale_f6181a78-1ada-4604-9835-75ed4655c91d",
+          "location": null
+        },
+        {
+          "title": "Senior Account Executive, B2B Wholesale, Dutch SpeakingRemote - Ireland, United Kingdom",
+          "url": "https://www.shopify.com/careers/senior-account-executive-b2b-wholesale-dutch-speaking_0fc50194-d236-40ef-9802-24c0db26d55d",
+          "location": null
+        },
+        {
+          "title": "Senior Account Executive, Enterprise, Mandarin speakingRemote - Singapore, Hong Kong",
+          "url": "https://www.shopify.com/careers/senior-account-executive-enterprise-mandarin-speaking_9ace925a-bb5f-428a-bc64-31b893a6c06e",
+          "location": null
+        },
+        {
+          "title": "Senior Account Executive, German speakingRemote - Spain, United Kingdom, Ireland, Poland",
+          "url": "https://www.shopify.com/careers/senior-account-executive-german-speaking_e097982e-842a-46c0-8593-db41c80f2224",
+          "location": null
+        },
+        {
+          "title": "Senior Account Executive, Mid MarketRemote - EMEA, United Kingdom, Ireland",
+          "url": "https://www.shopify.com/careers/senior-account-executive-mid-market_c4cbf8c2-3b52-423d-a380-48afd09795a3",
+          "location": null
+        },
+        {
+          "title": "Senior Account Executive, Mid Market, Czech speakingRemote - United Kingdom, Ireland",
+          "url": "https://www.shopify.com/careers/senior-account-executive-mid-market-czech-speaking_476c8ffa-ce4b-4248-9dce-29af98facaac",
+          "location": null
+        },
+        {
+          "title": "Senior Account Executive, Mid Market, German speakingRemote - Ireland, United Kingdom",
+          "url": "https://www.shopify.com/careers/senior-account-executive-mid-market-german-speaking_afab5102-69f1-4e06-a13e-1d4b102148f5",
+          "location": null
+        },
+        {
+          "title": "Senior Account Executive, Mid Market, Mandarin speakingRemote - Singapore, Hong Kong",
+          "url": "https://www.shopify.com/careers/senior-account-executive-mid-market-mandarin-speaking_6707c6b7-53c7-4f76-bc21-bc6e4ba32da0",
+          "location": null
+        },
+        {
+          "title": "Senior Account Executive - Mid-Market, New BusinessRemote - Americas",
+          "url": "https://www.shopify.com/careers/senior-account-executive-mid-market-new-business_e58d6028-39ee-42b4-974d-5a2c8752e477",
+          "location": null
+        },
+        {
+          "title": "Senior Account Executive, Mid Market, Polish speakingRemote - United Kingdom, Ireland",
+          "url": "https://www.shopify.com/careers/senior-account-executive-mid-market-polish-speaking_5ca02f29-6464-4964-a552-f6bf25d05cc6",
+          "location": null
+        },
+        {
+          "title": "Senior Account Executive, Mid Market, Swedish speakingRemote - United Kingdom, Ireland",
+          "url": "https://www.shopify.com/careers/senior-account-executive-mid-market-swedish-speaking_56486aa7-4f02-4cfc-8dbf-10a3ad0b89a9",
+          "location": null
+        },
+        {
+          "title": "Senior Account Executive, SMBRemote - United Kingdom, Ireland",
+          "url": "https://www.shopify.com/careers/senior-account-executive-smb_ff826ae2-8ee7-4de0-b721-368b012764e8",
+          "location": null
+        },
+        {
+          "title": "Senior Account Executive, SMB, Existing Business, Mandarin SpeakingRemote - Singapore, Hong Kong",
+          "url": "https://www.shopify.com/careers/senior-account-executive-smb-existing-business-mandarin-speaking_55091727-848c-4056-b4d7-76f043639b5f",
+          "location": null
+        },
+        {
+          "title": "Senior Account Executive, SMB - German speakingRemote - United Kingdom, Ireland",
+          "url": "https://www.shopify.com/careers/senior-account-executive-smb-german-speaking_26775b25-5fb8-4636-9c76-5156bb2d8038",
+          "location": null
+        },
+        {
+          "title": "Senior Account Executive, SMB - Italian speakingRemote - United Kingdom, Ireland",
+          "url": "https://www.shopify.com/careers/senior-account-executive-smb-italian-speaking_73aef40d-5bbb-4d3d-9e32-f5b1c79601c4",
+          "location": null
+        },
+        {
+          "title": "Senior Enterprise Account ExecutiveRemote - Americas",
+          "url": "https://www.shopify.com/careers/senior-enterprise-account-executive_e2023a34-4496-41d1-a93d-9a6fb095573b",
+          "location": null
+        },
+        {
+          "title": "Senior Enterprise Account Executive, DACHRemote - United Kingdom, Ireland",
+          "url": "https://www.shopify.com/careers/senior-enterprise-account-executive-dach_8e3b7223-f9d9-4f7d-8221-54df81c3b6f8",
+          "location": null
+        },
+        {
+          "title": "Senior Solution Engineer, Mid Market, Mandarin speakingRemote - Singapore",
+          "url": "https://www.shopify.com/careers/senior-solution-engineer-mid-market-mandarin-speaking_0d5ee8a7-1091-443e-bb58-aaa22a254353",
+          "location": null
+        },
+        {
+          "title": "Senior Solution Engineer, Mid Market, Mandarin speakingChina",
+          "url": "https://www.shopify.com/careers/senior-solution-engineer-mid-market-mandarin-speaking_a8501ce3-8447-4f1e-bae0-4716c7a622bb",
+          "location": null
+        },
+        {
+          "title": "Solutions Architect, PaymentsRemote - United Kingdom, Ireland",
+          "url": "https://www.shopify.com/careers/solutions-architect-payments_ee33f48b-f7c0-4849-abae-9de0453c3c9b",
+          "location": null
+        },
+        {
+          "title": "Solutions Architect, PaymentsRemote - Americas",
+          "url": "https://www.shopify.com/careers/solutions-architect-payments_b8bcd59f-f9d5-4057-989c-2fd723e44049",
+          "location": null
+        },
+        {
+          "title": "Information Security OfficerRemote - Luxembourg",
+          "url": "https://www.shopify.com/careers/information-security-officer_4926d99e-226e-4f21-b49d-7933a8e68360",
+          "location": null
+        },
+        {
+          "title": "IT ManagerRemote - Luxembourg",
+          "url": "https://www.shopify.com/careers/it-manager_8d3d1a55-6b5e-4869-9aec-224d9ccff634",
+          "location": null
+        },
+        {
+          "title": "Merchant Support Advisor, OvernightRemote - Canada",
+          "url": "https://www.shopify.com/careers/merchant-support-advisor-overnight_a585f725-9ce4-482b-baba-93dc9a1d72d4",
+          "location": null
+        },
+        {
+          "title": "Security Incident Response, Senior AnalystRemote - Americas",
+          "url": "https://www.shopify.com/careers/security-incident-response-senior-analyst_62efacf8-e3b3-4265-be67-92f1e6f379ed",
+          "location": null
+        },
+        {
+          "title": "Senior Credit Risk AnalystRemote - Americas",
+          "url": "https://www.shopify.com/careers/senior-credit-risk-analyst_8c9a75bc-2919-45da-a980-ff38453e6472",
+          "location": null
+        },
+        {
+          "title": "Finance Manager, MarketingRemote - Americas",
+          "url": "https://www.shopify.com/careers/finance-manager-marketing_e855d759-957c-4c36-9253-9f4b3e46ae77",
+          "location": null
+        },
+        {
+          "title": "Senior Financial Analyst, Corporate FP&ARemote - Canada",
+          "url": "https://www.shopify.com/careers/senior-financial-analyst-corporate-fp-a_dc27a28f-1b37-4b9b-af7e-8f3231f412cf",
+          "location": null
+        },
+        {
+          "title": "Senior Financial Analyst, InfrastructureRemote - Americas",
+          "url": "https://www.shopify.com/careers/senior-financial-analyst-infrastructure_f8ca3367-b73e-4dd8-9a57-9a78a8f6d310",
+          "location": null
+        },
+        {
+          "title": "Senior Financial Analyst, PaymentsRemote - Canada",
+          "url": "https://www.shopify.com/careers/senior-financial-analyst-payments_da3bc74a-5222-4295-a3f5-4cb025b2fb1f",
+          "location": null
+        },
+        {
+          "title": "Tax ManagerRemote - Americas",
+          "url": "https://www.shopify.com/careers/tax-manager_4d1f41c3-63de-43d3-a9b3-0cc6c06f1687",
+          "location": null
+        },
+        {
+          "title": "Associate General Counsel, PartnershipsRemote - Americas",
+          "url": "https://www.shopify.com/careers/associate-general-counsel-partnerships_0b5c60f4-e5b3-421e-957a-50983778babe",
+          "location": null
+        },
+        {
+          "title": "Associate General Counsel, Product (Fintech)Remote - Americas",
+          "url": "https://www.shopify.com/careers/associate-general-counsel-product-fintech_8441801f-1a0e-42c6-8838-cc15af655923",
+          "location": null
+        },
+        {
+          "title": "Associate General Counsel, Revenue LegalRemote - Americas",
+          "url": "https://www.shopify.com/careers/associate-general-counsel-revenue-legal_78832f74-0b92-45f9-8137-dbbed7a9b254",
+          "location": null
+        },
+        {
+          "title": "Compliance LeadRemote - Americas",
+          "url": "https://www.shopify.com/careers/compliance-lead_d6bd5347-c156-4fa4-bb99-3bf5b43e93d7",
+          "location": null
+        },
+        {
+          "title": "Director, Legal (Regulatory)Remote - Americas",
+          "url": "https://www.shopify.com/careers/director-legal-regulatory_0ca372a0-54da-4d07-8283-5381241bd28f",
+          "location": null
+        },
+        {
+          "title": "Senior Compliance AnalystRemote - Americas",
+          "url": "https://www.shopify.com/careers/senior-compliance-analyst_8639c248-b9f3-45ca-9ea8-5b66a4c7d208",
+          "location": null
+        },
+        {
+          "title": "Director, Partnerships, Greater ChinaChina",
+          "url": "https://www.shopify.com/careers/director-partnerships-greater-china_bff44652-fe22-44bc-84b0-691d8f996322",
+          "location": null
+        },
+        {
+          "title": "Lead Developer AdvocateRemote - San Francisco",
+          "url": "https://www.shopify.com/careers/lead-developer-advocate-san-francisco_d5966831-e925-4bdf-b381-1fb626c3f6ad",
+          "location": null
+        },
+        {
+          "title": "Product Partnerships Manager, ShippingRemote - Americas",
+          "url": "https://www.shopify.com/careers/product-partnerships-manager-shipping_42cccdf8-95a2-4fd1-bfb1-7205b277b9c8",
+          "location": null
+        },
+        {
+          "title": "Senior Partner Success Manager, Lifecycle Programs - APACRemote - India, Singapore",
+          "url": "https://www.shopify.com/careers/senior-partner-success-manager-lifecycle-programs-apac_10a56956-2acc-448b-91c6-3503fff0f4cc",
+          "location": null
+        },
+        {
+          "title": "Affiliate Marketing Lead, ShopRemote - Americas",
+          "url": "https://www.shopify.com/careers/affiliate-marketing-lead-shop_ef12f6c3-34f8-4e9e-9d92-c549f16a3848",
+          "location": null
+        },
+        {
+          "title": "Creator & Influencer Marketing Lead, ShopRemote - Americas",
+          "url": "https://www.shopify.com/careers/creator-influencer-marketing-lead-shop_bc82a976-cfef-48b5-8c2d-8a323f3114cf",
+          "location": null
+        },
+        {
+          "title": "Director, Lifecycle & CRM, ShopRemote - Americas",
+          "url": "https://www.shopify.com/careers/director-lifecycle-crm-shop_f413fbc5-b346-4690-b5d9-4468cbbd0cc1",
+          "location": null
+        },
+        {
+          "title": "Growth - Growth Marketing - Content Producer, MultimediaRemote - Americas",
+          "url": "https://www.shopify.com/careers/growth-growth-marketing-content-producer-multimedia_88f7caca-b535-46c3-81d1-d9608276d02c",
+          "location": null
+        },
+        {
+          "title": "Product Partnerships Lead, Agentic CommerceRemote - Americas",
+          "url": "https://www.shopify.com/careers/product-partnerships-lead-agentic-commerce_6605214a-b81e-4258-a6d6-5d6260c9d991",
+          "location": null
+        },
+        {
+          "title": "Product RecruiterRemote - Canada",
+          "url": "https://www.shopify.com/careers/product-recruiter_75238174-5eff-4f97-8b1a-4f7006bbaa71",
+          "location": null
+        },
+        {
+          "title": "Recruiter, GTMRemote - Canada",
+          "url": "https://www.shopify.com/careers/recruiter-gtm_1a0a8f52-de41-4e6d-a8a4-5b8334cac832",
+          "location": null
+        },
+        {
+          "title": "Senior Lead, External Partnerships & Social, ShopRemote - Americas",
+          "url": "https://www.shopify.com/careers/senior-lead-external-partnerships-social-shop_44bd4c1c-6887-470f-90e0-b470f234fe49",
+          "location": null
+        },
+        {
+          "title": "Senior Program Lead, Revenue Education & EnablementRemote - Americas",
+          "url": "https://www.shopify.com/careers/senior-program-lead-revenue-education-enablement_9f65ef4e-4d53-4b68-ba1c-a152459cefc4",
+          "location": null
+        },
+        {
+          "title": "Senior Recruiter, GTMRemote - Singapore",
+          "url": "https://www.shopify.com/careers/senior-recruiter-gtm_8bf5172d-e314-49c3-b2cc-3ad21ff68646",
+          "location": null
+        },
+        {
+          "title": "Senior Technical SourcerRemote - Canada",
+          "url": "https://www.shopify.com/careers/senior-technical-sourcer_42f56cd6-2996-4510-90e0-8e46f362bb18",
+          "location": null
+        },
+        {
+          "title": "Social Lead, Brand & PartnershipsRemote - Americas",
+          "url": "https://www.shopify.com/careers/social-lead-brand-partnerships_49703cff-6057-4756-b09b-d1c6448e4d85",
+          "location": null
+        },
+        {
+          "title": "Technical Recruiter, Infrastructure EngineeringRemote - Canada",
+          "url": "https://www.shopify.com/careers/technical-recruiter-infrastructure-engineering_c5818a10-de56-4051-a41e-846bf874bb98",
+          "location": null
+        },
+        {
+          "title": "Video Lead, Producer - Brand Design StudioRemote - Americas",
+          "url": "https://www.shopify.com/careers/video-lead-producer-brand-design-studio_d1995837-8009-4db6-8146-342f18ccee08",
+          "location": null
+        },
+        {
+          "title": "Apply anyway",
+          "url": "https://www.shopify.com/careers/general-application",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T12:52:38.197Z",
+      "note": "128 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Silicon Labs",
+      "careers_url": "https://www.silabs.com/about-us/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T12:53:03.425Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "SingleStore",
+      "careers_url": "https://www.singlestore.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Start freeCreate a free database cluster in a few minutes",
+          "url": "https://portal.singlestore.com/intention/cloud#UA.utm_ref=%2Fcareers%2F",
+          "location": null
+        },
+        {
+          "title": "Login",
+          "url": "https://portal.singlestore.com/#UA.utm_ref=%2Fcareers%2F",
+          "location": null
+        },
+        {
+          "title": "Link to heading: we-build-software-purpose-built-for-breakthroughs-both-for-our-customers-and-your-career",
+          "url": "https://www.singlestore.com/contact/#we-build-software-purpose-built-for-breakthroughs-both-for-our-customers-and-your-career",
+          "location": null
+        },
+        {
+          "title": "Link to heading: career-development",
+          "url": "https://www.singlestore.com/contact/#career-development",
+          "location": null
+        },
+        {
+          "title": "SalesWorking together to drive real business value to our clientsLearn more",
+          "url": "https://www.singlestore.com/careers/sales/",
+          "location": null
+        },
+        {
+          "title": "Product & DesignRealizing the vision of SingleStore, one data platform for all workloads, running anywhereLearn more",
+          "url": "https://www.singlestore.com/careers/product-design/",
+          "location": null
+        },
+        {
+          "title": "MarketingCreating awareness of our database innovation and enabling every company to be a real-time enterpriseLearn more",
+          "url": "https://www.singlestore.com/careers/marketing/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T12:53:08.816Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Sixt",
+      "careers_url": "https://www.sixt.jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "0 Favorites",
+          "url": "https://www.sixt.jobs/uk/jobs/favorites",
+          "location": null
+        },
+        {
+          "title": "Senior Executive Branch Manager - Edinburgh Airport",
+          "url": "https://www.sixt.jobs/uk/jobs/147555bc-aefb-4219-b802-a2d10f1ba6b8",
+          "location": null
+        },
+        {
+          "title": "Senior Branch Manager - Marylebone",
+          "url": "https://www.sixt.jobs/uk/jobs/c90af125-308f-4cc9-9852-3eff16e2640b",
+          "location": null
+        },
+        {
+          "title": "Senior Branch Manager - Waterloo",
+          "url": "https://www.sixt.jobs/uk/jobs/d2fdbe81-dc7c-40d8-9d7e-547223fa575d",
+          "location": null
+        },
+        {
+          "title": "Part-Time Sales Executive - Leicester",
+          "url": "https://www.sixt.jobs/uk/jobs/23c240d8-3a17-4eaf-93e8-ffc420bd0f68",
+          "location": null
+        },
+        {
+          "title": "Senior Branch Manager - Milton Keynes",
+          "url": "https://www.sixt.jobs/uk/jobs/68abfd1e-ec99-49a6-920c-71608ce3b272",
+          "location": null
+        },
+        {
+          "title": "See all job listings",
+          "url": "https://www.sixt.jobs/uk/jobs/search/at-the-branch",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T12:53:23.117Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Stauffers of Kissel Hill",
+      "careers_url": "https://www.skh.com/join-our-team/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 15,
+      "jobs": [
+        {
+          "title": "Apply Now",
+          "url": "https://careers-skh.icims.com/jobs/intro",
+          "location": null
+        },
+        {
+          "title": "View All Lititz Pike Fresh Foods Job Opportunities",
+          "url": "https://careers-skh.icims.com/jobs/search?ss=1&searchKeyword=lititz+foods",
+          "location": null
+        },
+        {
+          "title": "View All Rohrerstown Road Fresh Foods Job Opportunities",
+          "url": "https://careers-skh.icims.com/jobs/search?ss=1&searchKeyword=rohrerstown+foods&mobile=false&width=1024&height=500&bga=true&needsRedirect=false&jan1offset=-300&jun1offset=-240",
+          "location": null
+        },
+        {
+          "title": "View All Mount Joy Fresh Foods Job Opportunities",
+          "url": "https://careers-skh.icims.com/jobs/search?ss=1&searchKeyword=Mount+Joy",
+          "location": null
+        },
+        {
+          "title": "View All Lititz Pike Home & Garden Job Opportunities",
+          "url": "https://careers-skh.icims.com/jobs/search?ss=1&searchKeyword=lititz+garden",
+          "location": null
+        },
+        {
+          "title": "View All Rohrerstown Home & Garden Job Opportunities",
+          "url": "https://careers-skh.icims.com/jobs/search?ss=1&searchKeyword=rohrerstown+garden",
+          "location": null
+        },
+        {
+          "title": "View All East York Home & Garden Job Opportunities",
+          "url": "https://careers-skh.icims.com/jobs/search?ss=1&searchKeyword=East+york",
+          "location": null
+        },
+        {
+          "title": "View All Dover Home & Garden Job Opportunities",
+          "url": "https://careers-skh.icims.com/jobs/search?ss=1&searchKeyword=Dover",
+          "location": null
+        },
+        {
+          "title": "View All Linglestown Home & Garden Job Opportunities",
+          "url": "https://careers-skh.icims.com/jobs/search?ss=1&searchKeyword=Linglestown",
+          "location": null
+        },
+        {
+          "title": "View All Hummelstown Home & Garden Job Opportunities",
+          "url": "https://careers-skh.icims.com/jobs/search?ss=1&searchKeyword=Hummelstown",
+          "location": null
+        },
+        {
+          "title": "View All Mechanicsburg Home & Garden Job Opportunities",
+          "url": "https://careers-skh.icims.com/jobs/search?ss=1&searchKeyword=Mechanicsburg",
+          "location": null
+        },
+        {
+          "title": "View All Landscape Installation Job Opportunities",
+          "url": "https://careers-skh.icims.com/jobs/search?ss=1&searchKeyword=landscape",
+          "location": null
+        },
+        {
+          "title": "View All Home & Garden Warehouse Job Opportunities",
+          "url": "https://careers-skh.icims.com/jobs/search?ss=1&searchKeyword=warehouse",
+          "location": null
+        },
+        {
+          "title": "View All Fresh Foods Warehouse Job Opportunities",
+          "url": "https://careers-skh.icims.com/jobs/search?ss=1&searchCategory=21441",
+          "location": null
+        },
+        {
+          "title": "View All Corporate Office Job Opportunities",
+          "url": "https://careers-skh.icims.com/jobs/search?ss=1&searchKeyword=Corporate",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T12:53:32.978Z",
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Skydance Games",
+      "careers_url": "https://www.skydance.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Benefits",
+          "url": "https://www.skydance.com/careers/benefits",
+          "location": null
+        },
+        {
+          "title": "Internships",
+          "url": "https://www.skydance.com/careers/internships",
+          "location": null
+        },
+        {
+          "title": "Talent Pipeline Programs",
+          "url": "https://www.skydance.com/careers/talent-pipeline-programs",
+          "location": null
+        },
+        {
+          "title": "VIEW OPENINGS, opens in new tab",
+          "url": "https://jobs.lever.co/skydance/",
+          "location": null
+        },
+        {
+          "title": "VIEW OPENINGS, opens in new tab",
+          "url": "https://careers.paramount.com/",
+          "location": null
+        },
+        {
+          "title": "VIEW OPENINGS, opens in new tab",
+          "url": "https://careers.wbd.com/global/en/search-results",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T12:53:40.260Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Skydio",
+      "careers_url": "https://www.skydio.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 189,
+      "jobs": [
+        {
+          "title": "View & Apply for Autonomy Engineer - Deep Learning at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/cc83824e-a1cd-4bc7-9206-7264da9fbd61/?gh_jid=cc83824e-a1cd-4bc7-9206-7264da9fbd61",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Autonomy Engineer - Deep Learning at Zurich, Switzerland",
+          "url": "https://www.skydio.com/jobs/1208ec60-0fb6-4e5d-bf1f-af1312139a84/?gh_jid=1208ec60-0fb6-4e5d-bf1f-af1312139a84",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Autonomy Engineer - Deep Learning Infrastructure at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/dcb04687-9b4f-425d-8c37-1111cf3ccf3d/?gh_jid=dcb04687-9b4f-425d-8c37-1111cf3ccf3d",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Autonomy Engineer - Deep Learning Infrastructure at Zurich, Switzerland",
+          "url": "https://www.skydio.com/jobs/06234e2e-6285-43ce-9ae5-417cbfb85436/?gh_jid=06234e2e-6285-43ce-9ae5-417cbfb85436",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Autonomy Engineer - Deep Learning Model Acceleration at Zurich, Switzerland",
+          "url": "https://www.skydio.com/jobs/0aff9e3d-6c59-4463-845c-850b78b48172/?gh_jid=0aff9e3d-6c59-4463-845c-850b78b48172",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Autonomy Engineer - Deep Learning Model Acceleration at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/cd6d8410-419b-4713-8d4d-7eb72b134d5a/?gh_jid=cd6d8410-419b-4713-8d4d-7eb72b134d5a",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Autonomy Engineer - ML & DL Infrastructure at Zurich, Switzerland",
+          "url": "https://www.skydio.com/jobs/7a611e90-4034-4e35-acce-388f48f7d3c0/?gh_jid=7a611e90-4034-4e35-acce-388f48f7d3c0",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Autonomy Engineer - ML & DL Infrastructure at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/b6be08f7-89c0-48dd-b427-f587f23dbf34/?gh_jid=b6be08f7-89c0-48dd-b427-f587f23dbf34",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Autonomy Engineer - Planning and Controls at Zurich, Switzerland",
+          "url": "https://www.skydio.com/jobs/d5a3ac9c-7b50-4e51-9600-f3c3105652cd/?gh_jid=d5a3ac9c-7b50-4e51-9600-f3c3105652cd",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Autonomy Engineer - Planning and Controls at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/50f20574-661f-44d6-8b5f-8b442dd23b38/?gh_jid=50f20574-661f-44d6-8b5f-8b442dd23b38",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Autonomy Engineer Intern, 2027 at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/d39c46ce-a4e9-45d2-99bf-17e3b7dac34b/?gh_jid=d39c46ce-a4e9-45d2-99bf-17e3b7dac34b",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Autonomy Engineer Intern, Computer Vision / Deep Learning, 2027 at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/ae4a6f7d-a240-4fa2-8c8e-04cc906e4ef9/?gh_jid=ae4a6f7d-a240-4fa2-8c8e-04cc906e4ef9",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Autonomy Engineer Intern, Reinforcement Learning, 2027 (Zurich) at Zurich, Switzerland",
+          "url": "https://www.skydio.com/jobs/bdf927bf-8ec0-4bf4-9145-8211db836b6a/?gh_jid=bdf927bf-8ec0-4bf4-9145-8211db836b6a",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Autonomy Engineer Intern, Simulation & Robotics, 2027 (Zurich) at Zurich, Switzerland",
+          "url": "https://www.skydio.com/jobs/05f020b1-9023-49c5-bac4-42dbd8552d3a/?gh_jid=05f020b1-9023-49c5-bac4-42dbd8552d3a",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Autonomy Software Engineer at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/a48fe41b-030b-4f11-bf25-df7446151854/?gh_jid=a48fe41b-030b-4f11-bf25-df7446151854",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Autonomy Software Engineer - Radar at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/ab1c85e7-569a-46b4-9de1-c74d48f6aa7f/?gh_jid=ab1c85e7-569a-46b4-9de1-c74d48f6aa7f",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Engineering Manager - Autonomy at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/849ae77c-5ca2-42b5-812b-8b3ad4524a89/?gh_jid=849ae77c-5ca2-42b5-812b-8b3ad4524a89",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Flight Sciences Lead - Fixed Wing at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/5f0f3040-0cde-46b7-9e0e-12f820321df2/?gh_jid=5f0f3040-0cde-46b7-9e0e-12f820321df2",
+          "location": null
+        },
+        {
+          "title": "View & Apply for PhD Autonomy Engineer Intern, 2027 at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/fe26fdf8-15b2-44e6-8e43-ace13431453c/?gh_jid=fe26fdf8-15b2-44e6-8e43-ace13431453c",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Autonomy Engineer - Computer Vision at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/3fbd5cc0-36df-4d21-a88b-04e0932109d6/?gh_jid=3fbd5cc0-36df-4d21-a88b-04e0932109d6",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Autonomy Engineer - Data Curation at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/134f29cc-da9f-4214-9d9c-d044f93af39e/?gh_jid=134f29cc-da9f-4214-9d9c-d044f93af39e",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Autonomy Engineer - Deep Learning at Zurich, Switzerland",
+          "url": "https://www.skydio.com/jobs/4ded3e5e-cdfe-4dc5-bbaf-0d3023521246/?gh_jid=4ded3e5e-cdfe-4dc5-bbaf-0d3023521246",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Autonomy Engineer - Deep Learning at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/a6421d3e-fdd0-48d6-8d8f-3fd605cdf09f/?gh_jid=a6421d3e-fdd0-48d6-8d8f-3fd605cdf09f",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Software Engineer - Autonomy Infrastructure, Systems and Tools at Zurich, Switzerland",
+          "url": "https://www.skydio.com/jobs/49da6783-223e-4b2c-81f6-3b47de1c52e7/?gh_jid=49da6783-223e-4b2c-81f6-3b47de1c52e7",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Software Engineer - Autonomy Infrastructure, Systems and Tools at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/9e42a7af-6369-4036-ae6f-6626ee3a4fb3/?gh_jid=9e42a7af-6369-4036-ae6f-6626ee3a4fb3",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Software Engineer - Cloud Simulation & Full-Stack at Zurich, Switzerland",
+          "url": "https://www.skydio.com/jobs/50dad059-b43b-4be1-84ab-2c350a68848f/?gh_jid=50dad059-b43b-4be1-84ab-2c350a68848f",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Software Engineer - Cloud Simulation & Full-Stack at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/7d7dfadc-c6fd-4958-8d59-004a91bff55e/?gh_jid=7d7dfadc-c6fd-4958-8d59-004a91bff55e",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Software Engineer - Simulation & Robotics at Zurich, Switzerland",
+          "url": "https://www.skydio.com/jobs/3193c6ab-27d2-4558-8ad8-1d3a1512ab72/?gh_jid=3193c6ab-27d2-4558-8ad8-1d3a1512ab72",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Software Engineer - Simulation & Robotics at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/7a8f3e6c-d576-41af-a81e-bf4fe20da12a/?gh_jid=7a8f3e6c-d576-41af-a81e-bf4fe20da12a",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Electrical Engineer - Camera at FI Tampere",
+          "url": "https://www.skydio.com/jobs/0d8809b4-09b6-48cc-9e67-a775d27f8aba/?gh_jid=0d8809b4-09b6-48cc-9e67-a775d27f8aba",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Flight Test Engineer - Camera Quality at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/8b79b158-2805-4a5f-b2de-e054850b1f62/?gh_jid=8b79b158-2805-4a5f-b2de-e054850b1f62",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Product Design Engineer - Camera at Tampere, Finland",
+          "url": "https://www.skydio.com/jobs/bc3e47ff-41a3-417a-86e3-d1756cc81133/?gh_jid=bc3e47ff-41a3-417a-86e3-d1756cc81133",
+          "location": null
+        },
+        {
+          "title": "View & Apply for RF Design Engineer at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/f72f1fa5-d3d6-459e-8722-a94ce92ad1c8/?gh_jid=f72f1fa5-d3d6-459e-8722-a94ce92ad1c8",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior RF Design Engineer at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/7bd047de-b65b-42b2-a2bf-7d33ceabd083/?gh_jid=7bd047de-b65b-42b2-a2bf-7d33ceabd083",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Wireless Hardware Engineer Intern - Summer 2027 at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/1ac972b1-8094-4765-8869-63e1c4d50dea/?gh_jid=1ac972b1-8094-4765-8869-63e1c4d50dea",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Wireless Software Engineer at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/f1ecf164-714c-4f1a-b672-d763f5724c03/?gh_jid=f1ecf164-714c-4f1a-b672-d763f5724c03",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Wireless Software Engineer at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/c0c38168-badc-4dd7-96ed-99deb22149fc/?gh_jid=c0c38168-badc-4dd7-96ed-99deb22149fc",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Battery Test Technician at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/67dbe249-d622-4b02-83bf-0f71df461384/?gh_jid=67dbe249-d622-4b02-83bf-0f71df461384",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Camera Systems Engineering Intern - Summer 2027 at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/d0434556-f668-45f5-a20f-8cebc9565a52/?gh_jid=d0434556-f668-45f5-a20f-8cebc9565a52",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Computational Photography Intern at FI Tampere",
+          "url": "https://www.skydio.com/jobs/39c4238e-4f2d-4c38-8fae-0dde7a014561/?gh_jid=39c4238e-4f2d-4c38-8fae-0dde7a014561",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Director of Product Compliance at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/c020cb39-91e3-4686-8c66-8af0140f59ce/?gh_jid=c020cb39-91e3-4686-8c66-8af0140f59ce",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Dock Technician at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/2312722d-beff-47df-b6eb-fa1242e78c7e/?gh_jid=2312722d-beff-47df-b6eb-fa1242e78c7e",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Electrical Design Engineer at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/9cb4555e-4fd1-410b-921b-cc17d56ba5df/?gh_jid=9cb4555e-4fd1-410b-921b-cc17d56ba5df",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Electrical Engineer (all levels) at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/f0c26a3c-d999-4dc2-8812-b3835f633ded/?gh_jid=f0c26a3c-d999-4dc2-8812-b3835f633ded",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Electrical Engineer (Sustaining/Validation) at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/8e50c7da-2868-4383-af1f-920584d537fc/?gh_jid=8e50c7da-2868-4383-af1f-920584d537fc",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Electrical Engineer Intern at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/57336f0f-a8ed-4ede-b6da-d399e5335fe4/?gh_jid=57336f0f-a8ed-4ede-b6da-d399e5335fe4",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Image Quality Intern at FI Tampere",
+          "url": "https://www.skydio.com/jobs/273efaaf-3425-460b-b5ec-8b8739d9a06a/?gh_jid=273efaaf-3425-460b-b5ec-8b8739d9a06a",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Product Design Engineer at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/31884513-c028-4ea2-ad65-d3f948a32afa/?gh_jid=31884513-c028-4ea2-ad65-d3f948a32afa",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Product Design Engineer (Early Career) at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/ba62805c-ebe7-4b99-85af-f58c807b4dd1/?gh_jid=ba62805c-ebe7-4b99-85af-f58c807b4dd1",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Product Design Engineer Intern at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/e541e878-567c-4c03-add8-baf19c63418f/?gh_jid=e541e878-567c-4c03-add8-baf19c63418f",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Prototype Lab Specialist at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/0d48163f-306e-495d-abda-b67e4094fc5c/?gh_jid=0d48163f-306e-495d-abda-b67e4094fc5c",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Electric Motor Propulsion Engineer at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/847c1abe-b3b6-4e97-bc0e-e3f46437287a/?gh_jid=847c1abe-b3b6-4e97-bc0e-e3f46437287a",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Hardware Product Packaging Engineer at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/94b2391e-d1d4-4143-bcf7-869fd759f8b2/?gh_jid=94b2391e-d1d4-4143-bcf7-869fd759f8b2",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Hardware Test and Reliability Engineer at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/7a6007cb-edb4-4f46-a8b5-08bf38e4c40a/?gh_jid=7a6007cb-edb4-4f46-a8b5-08bf38e4c40a",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Product Design Engineer at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/5b8b0f1c-fc6b-413a-8f78-0e13190a0006/?gh_jid=5b8b0f1c-fc6b-413a-8f78-0e13190a0006",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior/Staff PCB Layout Engineer at US Remote",
+          "url": "https://www.skydio.com/jobs/eb2f4124-9bd6-49f9-9636-03152c573f7d/?gh_jid=eb2f4124-9bd6-49f9-9636-03152c573f7d",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Systems Integration and Test Engineer at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/97f41217-653b-4a2c-bc91-86c76ecf85e3/?gh_jid=97f41217-653b-4a2c-bc91-86c76ecf85e3",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Systems Integration and Test Engineer (Senior to Staff Level) at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/c18906d5-12c0-4ea3-8b7e-7474bc72efa5/?gh_jid=c18906d5-12c0-4ea3-8b7e-7474bc72efa5",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Staff Product Manager, Construction at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/1a904e08-c621-4cf8-8a95-de90f24f6f57/?gh_jid=1a904e08-c621-4cf8-8a95-de90f24f6f57",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Staff Product Manager, Controller Software at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/f5235201-2208-433d-984d-197a18269728/?gh_jid=f5235201-2208-433d-984d-197a18269728",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Telecom Partnerships & Business Development Lead at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/8345fbd0-9013-40e3-9eee-5d16a9258fd7/?gh_jid=8345fbd0-9013-40e3-9eee-5d16a9258fd7",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Data Product Manager, Business Operations at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/dd943daa-5758-4e17-9bce-b657ddf242e5/?gh_jid=dd943daa-5758-4e17-9bce-b657ddf242e5",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Data Security Engineer at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/2cd429ff-8077-4060-aad6-50465c47a4c2/?gh_jid=2cd429ff-8077-4060-aad6-50465c47a4c2",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Software Engineer - Security at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/bcd3d614-178c-4349-afd4-76476211b7fe/?gh_jid=bcd3d614-178c-4349-afd4-76476211b7fe",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Staff Software Engineer - Security at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/417e884e-6760-41c6-ada4-db09dd7fd1c2/?gh_jid=417e884e-6760-41c6-ada4-db09dd7fd1c2",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Flight Test Intern - Summer 2027 at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/3eb06d6e-b6f0-4814-a80a-f1c43075873b/?gh_jid=3eb06d6e-b6f0-4814-a80a-f1c43075873b",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Flight Test Lead, Device Platform (Mobile & Controller) at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/812ec0d5-8aaa-4d04-bf97-b5e640af8272/?gh_jid=812ec0d5-8aaa-4d04-bf97-b5e640af8272",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Frontend Software Engineer Intern at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd/?gh_jid=89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Hardware In Loop (HIL) Software Engineer Intern - Winter 2027 at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/add7fd86-78e6-483e-98cd-cdfc1029fded/?gh_jid=add7fd86-78e6-483e-98cd-cdfc1029fded",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Middleware Software Engineer Intern - Summer 2027 at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/c85af510-9fe4-4167-a914-c3ab344bef03/?gh_jid=c85af510-9fe4-4167-a914-c3ab344bef03",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Mobile Software Engineer Intern - Summer 2027 at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/8a237302-3fe8-4403-b32b-7690f333ba52/?gh_jid=8a237302-3fe8-4403-b32b-7690f333ba52",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Flight Test Engineer - Software Automation at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/00aac907-35da-4899-a62e-ddf3d455107f/?gh_jid=00aac907-35da-4899-a62e-ddf3d455107f",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Software Engineer - Android Platform at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/e8cb16b0-d2f0-4cb4-a1a1-0f43d195cc9a/?gh_jid=e8cb16b0-d2f0-4cb4-a1a1-0f43d195cc9a",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Software Engineer - Streaming Infrastructure at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/df9fd068-da29-41fd-b800-98d3b8664a3f/?gh_jid=df9fd068-da29-41fd-b800-98d3b8664a3f",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Software Engineer, Full Stack at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/5655fbe3-66b0-4951-afdc-3b67f71e6938/?gh_jid=5655fbe3-66b0-4951-afdc-3b67f71e6938",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Software Engineer, Hardware In Loop (HIL) at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/c9f87cf5-8431-4ba0-af1a-0b4f424962b5/?gh_jid=c9f87cf5-8431-4ba0-af1a-0b4f424962b5",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior/Staff Embedded Software Engineer - Camera Systems at Tampere, Finland",
+          "url": "https://www.skydio.com/jobs/45860c62-683d-4766-b4eb-d891e7e412d3/?gh_jid=45860c62-683d-4766-b4eb-d891e7e412d3",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior/Staff Embedded Software Engineer - Camera Systems at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/71033170-d9d0-474b-b712-a11e4f11c146/?gh_jid=71033170-d9d0-474b-b712-a11e4f11c146",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Software Engineer - Embedded at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/d415cf2b-616c-459e-9c5f-58a1b2c4a1bb/?gh_jid=d415cf2b-616c-459e-9c5f-58a1b2c4a1bb",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Software Engineer Intern - Summer 2027 at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/79fdda46-4ff5-42c7-b208-55f2084cdb8c/?gh_jid=79fdda46-4ff5-42c7-b208-55f2084cdb8c",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Staff Software Engineer - Streaming Infrastructure at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/fbec8f6b-0576-450f-acba-02b619807f42/?gh_jid=fbec8f6b-0576-450f-acba-02b619807f42",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Staff Software Engineer, Full Stack at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/379b23ea-14ff-4602-9b79-52d00bb96fda/?gh_jid=379b23ea-14ff-4602-9b79-52d00bb96fda",
+          "location": null
+        },
+        {
+          "title": "View & Apply for UX Product Design Intern at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/1f3826bd-12da-41c5-a8ad-7b4efc9483b1/?gh_jid=1f3826bd-12da-41c5-a8ad-7b4efc9483b1",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Wireless Software Engineer Intern - Summer 2027 at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/2282be30-b1b5-41d5-b0b3-d72215338639/?gh_jid=2282be30-b1b5-41d5-b0b3-d72215338639",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Systems Engineering Intern at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/33f1f123-8cec-4e6a-b125-e8831603a62a/?gh_jid=33f1f123-8cec-4e6a-b125-e8831603a62a",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Lead UX Product Designer, National Security at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/e7ff5501-09ae-4f7d-acf2-54e6c817830f/?gh_jid=e7ff5501-09ae-4f7d-acf2-54e6c817830f",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Production Team Lead Trainer at Hayward, California, United States",
+          "url": "https://www.skydio.com/jobs/b931e612-439c-4c67-9f43-8035e231cf2a/?gh_jid=b931e612-439c-4c67-9f43-8035e231cf2a",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Drone Platform Integration & Network Support Engineer at US Remote",
+          "url": "https://www.skydio.com/jobs/b00f626d-d88c-49b1-8868-7cc8a1aaf579/?gh_jid=b00f626d-d88c-49b1-8868-7cc8a1aaf579",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Field Support Representative - Canada at Canada Remote",
+          "url": "https://www.skydio.com/jobs/f2df8f22-5d73-4439-b136-ad8b2b88b2da/?gh_jid=f2df8f22-5d73-4439-b136-ad8b2b88b2da",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Field Support Representative - Colorado at US Remote",
+          "url": "https://www.skydio.com/jobs/53bd205b-24a7-4a54-a196-6694a57b7983/?gh_jid=53bd205b-24a7-4a54-a196-6694a57b7983",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Field Support Representative - National Security at US Remote",
+          "url": "https://www.skydio.com/jobs/b053b0e2-005c-4e77-95f3-26c7354e6095/?gh_jid=b053b0e2-005c-4e77-95f3-26c7354e6095",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Field Support Representative (Mid- Atlantic) at US Remote",
+          "url": "https://www.skydio.com/jobs/23bc5436-17d2-45a2-8e52-bed80cb44c52/?gh_jid=23bc5436-17d2-45a2-8e52-bed80cb44c52",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Field Support Representative Manager, National Security at US Remote",
+          "url": "https://www.skydio.com/jobs/42b0f6bf-a5c8-416a-80f3-f357964b2955/?gh_jid=42b0f6bf-a5c8-416a-80f3-f357964b2955",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Manager, Technical Support at US Remote",
+          "url": "https://www.skydio.com/jobs/18fabe54-7291-4dfa-9fd7-b4d5d2879a32/?gh_jid=18fabe54-7291-4dfa-9fd7-b4d5d2879a32",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Technical Support Specialist at Bangalore, India",
+          "url": "https://www.skydio.com/jobs/3cf52610-b8f3-4214-aeea-d1d964bf037d/?gh_jid=3cf52610-b8f3-4214-aeea-d1d964bf037d",
+          "location": null
+        },
+        {
+          "title": "View & Apply for IT Manager, Manufacturing at Hayward, California, United States",
+          "url": "https://www.skydio.com/jobs/0f544737-bebd-462f-9ef9-99bd2ed83f84/?gh_jid=0f544737-bebd-462f-9ef9-99bd2ed83f84",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Business Systems Analyst, Netsuite at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/50c27762-20cb-4ca7-83e4-50e2720d8538/?gh_jid=50c27762-20cb-4ca7-83e4-50e2720d8538",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Data Analyst, Analytics at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/cc977b9c-bc2c-45f3-b7ae-ced7503737df/?gh_jid=cc977b9c-bc2c-45f3-b7ae-ced7503737df",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Tax Accountant at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/2df041ec-cef6-4281-bae9-bc5dc984b587/?gh_jid=2df041ec-cef6-4281-bae9-bc5dc984b587",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Commercial Counsel at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/5b0a123a-3ffb-4d0e-a3b9-93b07cad6d3d/?gh_jid=5b0a123a-3ffb-4d0e-a3b9-93b07cad6d3d",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Director of Aviation Regulatory, Flight Operations at US Remote",
+          "url": "https://www.skydio.com/jobs/38843342-620b-4e0f-a59d-86cfc834c4ee/?gh_jid=38843342-620b-4e0f-a59d-86cfc834c4ee",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Advanced / NPI Quality Engineer at Hayward, California, United States",
+          "url": "https://www.skydio.com/jobs/b622c8f9-451f-466a-864e-d78489b61200/?gh_jid=b622c8f9-451f-466a-864e-d78489b61200",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Factory Planning and Expansion Lead at Hayward, California, United States",
+          "url": "https://www.skydio.com/jobs/d5e0daff-ea01-43e4-ad9d-b43f61a0f79d/?gh_jid=d5e0daff-ea01-43e4-ad9d-b43f61a0f79d",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Head of Material Program Management & Procurement at Hayward, California, United States",
+          "url": "https://www.skydio.com/jobs/14f9203f-99ac-4049-a11c-b062806bd85c/?gh_jid=14f9203f-99ac-4049-a11c-b062806bd85c",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Inventory Control Manager at Hayward, California, United States",
+          "url": "https://www.skydio.com/jobs/da522bcb-d847-40ef-bb5b-c9d84c3dc6b1/?gh_jid=da522bcb-d847-40ef-bb5b-c9d84c3dc6b1",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Manager, Logistics at Hayward, California, United States",
+          "url": "https://www.skydio.com/jobs/eeb4b52f-d4e6-4823-9e4b-0ce75041d928/?gh_jid=eeb4b52f-d4e6-4823-9e4b-0ce75041d928",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Materials Program Manager at Hayward, California, United States",
+          "url": "https://www.skydio.com/jobs/a013f5f3-1f05-4374-bdad-339521a7603e/?gh_jid=a013f5f3-1f05-4374-bdad-339521a7603e",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Metrology Engineer at Hayward, California, United States",
+          "url": "https://www.skydio.com/jobs/072496db-1ba9-46c2-8d62-5a00c7b792f0/?gh_jid=072496db-1ba9-46c2-8d62-5a00c7b792f0",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Communications Intern at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/1aea0bdd-0aa0-4aa7-b472-dd849cb07408/?gh_jid=1aea0bdd-0aa0-4aa7-b472-dd849cb07408",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Field Marketing Associate at US Remote",
+          "url": "https://www.skydio.com/jobs/3950a007-d8a8-4d9b-ad82-997d76149bf4/?gh_jid=3950a007-d8a8-4d9b-ad82-997d76149bf4",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Field Marketing Manager at US Remote",
+          "url": "https://www.skydio.com/jobs/002cfab7-0794-41c1-9257-8539fa2454f3/?gh_jid=002cfab7-0794-41c1-9257-8539fa2454f3",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Growth Marketing Programs Manager - Public Safety at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/6d7b083d-e02d-4515-84ae-ef19bf274204/?gh_jid=6d7b083d-e02d-4515-84ae-ef19bf274204",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Media Operations Manager at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/c5d414e3-e6c8-4016-b934-762095713413/?gh_jid=c5d414e3-e6c8-4016-b934-762095713413",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Product Marketing Manager at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/6dd80f54-415d-4ee2-ad19-cee6403fda32/?gh_jid=6dd80f54-415d-4ee2-ad19-cee6403fda32",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Brand Designer at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/5ae7e25f-7da3-4523-a8be-8866aa89e8df/?gh_jid=5ae7e25f-7da3-4523-a8be-8866aa89e8df",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Manager, Civic & Public Affairs Marketing at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/1be57b85-ce6e-4a0c-a0c7-431f1f910765/?gh_jid=1be57b85-ce6e-4a0c-a0c7-431f1f910765",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Manager, Growth Marketing (National Security) at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/c87e65cb-144a-4a12-b911-352c772fba5f/?gh_jid=c87e65cb-144a-4a12-b911-352c772fba5f",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Manager, Industry Marketing (Corrections) at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/47342174-3547-4d49-b9a8-9f882bfb4635/?gh_jid=47342174-3547-4d49-b9a8-9f882bfb4635",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Manager, Industry Marketing (National Security) at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/c04084e5-b77f-405f-8f3b-f35d4a042de0/?gh_jid=c04084e5-b77f-405f-8f3b-f35d4a042de0",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Manager, Industry Marketing (Physical Site Security) at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/22b28bc7-42a9-4f2b-9644-6646ce886d6f/?gh_jid=22b28bc7-42a9-4f2b-9644-6646ce886d6f",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Video Production Specialist at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/2d531e1e-4e1b-45ac-b4b9-2e21ea5768ea/?gh_jid=2d531e1e-4e1b-45ac-b4b9-2e21ea5768ea",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Web Producer (Contract) at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/57dc43ae-4f65-418b-a9cb-51bc265a45e5/?gh_jid=57dc43ae-4f65-418b-a9cb-51bc265a45e5",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Director, NPI Operations Engineering at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/b9f12e20-1a67-4196-bb3e-379b2cb1bae6/?gh_jid=b9f12e20-1a67-4196-bb3e-379b2cb1bae6",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Head of Manufacturing Engineering Automation & Controls at Hayward, California, United States",
+          "url": "https://www.skydio.com/jobs/c4c5f853-d21c-4d18-bedd-bed888e3c716/?gh_jid=c4c5f853-d21c-4d18-bedd-bed888e3c716",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Head of Supply Chain & Manufacturing Strategy at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/4cb9c624-ed0b-4dac-ae33-a4794dd01cbc/?gh_jid=4cb9c624-ed0b-4dac-ae33-a4794dd01cbc",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Manufacturing Execution System Analyst at Hayward, California, United States",
+          "url": "https://www.skydio.com/jobs/bab95798-8ec7-4254-83c9-070b19c71814/?gh_jid=bab95798-8ec7-4254-83c9-070b19c71814",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Manufacturing Intern - Summer 2027 at Hayward, California, United States",
+          "url": "https://www.skydio.com/jobs/8f4f62b0-a2ea-498d-b78f-6f661b724a3c/?gh_jid=8f4f62b0-a2ea-498d-b78f-6f661b724a3c",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Process Engineering Intern - Summer 2027 at Hayward, California, United States",
+          "url": "https://www.skydio.com/jobs/6e76d5fa-981e-4986-955b-602aa6ddcb1b/?gh_jid=6e76d5fa-981e-4986-955b-602aa6ddcb1b",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Automation Controls Engineer at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/b36773da-5e82-4d16-b926-186ba78fafa3/?gh_jid=b36773da-5e82-4d16-b926-186ba78fafa3",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Manufacturing Design Engineer at Hayward, California, United States",
+          "url": "https://www.skydio.com/jobs/ab193d47-71aa-4110-af25-b7f6335d16aa/?gh_jid=ab193d47-71aa-4110-af25-b7f6335d16aa",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Operations Systems Engineer at Hayward, California, United States",
+          "url": "https://www.skydio.com/jobs/5b4bef48-7efc-42b8-a067-18174b37fec1/?gh_jid=5b4bef48-7efc-42b8-a067-18174b37fec1",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Business Recruiter at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/0cb43260-c0d6-410d-8631-9b2017546b23/?gh_jid=0cb43260-c0d6-410d-8631-9b2017546b23",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Manufacturing EHS Manager at Hayward, California, United States",
+          "url": "https://www.skydio.com/jobs/2a0e6a97-a08c-4009-a132-23a7e9adf015/?gh_jid=2a0e6a97-a08c-4009-a132-23a7e9adf015",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Recruiting Coordinator (Junior Recruiter Track) at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/547038e0-b191-4972-8766-f1fd176cd0d6/?gh_jid=547038e0-b191-4972-8766-f1fd176cd0d6",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Business Recruiter at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/82512092-2488-46fc-81cf-ab2a68b8f552/?gh_jid=82512092-2488-46fc-81cf-ab2a68b8f552",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Technical Recruiter at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/16b0647d-a470-4917-9bb9-a95967828edc/?gh_jid=16b0647d-a470-4917-9bb9-a95967828edc",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Customer Success Manager at Canada Remote",
+          "url": "https://www.skydio.com/jobs/d5b1ab09-41cb-4f50-9ac8-6838997687fc/?gh_jid=d5b1ab09-41cb-4f50-9ac8-6838997687fc",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Deployment and Support Engineer (Japan) at Tokyo, Japan",
+          "url": "https://www.skydio.com/jobs/9e21861e-a035-4283-8e85-42a22908af8c/?gh_jid=9e21861e-a035-4283-8e85-42a22908af8c",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Manager, Program Management - Department of Corrections at US Remote",
+          "url": "https://www.skydio.com/jobs/6849b232-4827-4757-a7f2-e26658d59bac/?gh_jid=6849b232-4827-4757-a7f2-e26658d59bac",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Program Manager, DFR - DOJ at US Remote",
+          "url": "https://www.skydio.com/jobs/2aef75a9-8ef4-4619-87c8-16ac799e7de1/?gh_jid=2aef75a9-8ef4-4619-87c8-16ac799e7de1",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Program Manager, DFR - New Jersey at New Jersey, United States",
+          "url": "https://www.skydio.com/jobs/50bce7db-bc6f-435e-a7e1-f01e76fa1bf0/?gh_jid=50bce7db-bc6f-435e-a7e1-f01e76fa1bf0",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Program Manager, Major Deployments at US Remote",
+          "url": "https://www.skydio.com/jobs/c9bc66c4-b813-4ed8-b513-c77ccad59ccf/?gh_jid=c9bc66c4-b813-4ed8-b513-c77ccad59ccf",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Account Executive - Japan at Tokyo, Japan",
+          "url": "https://www.skydio.com/jobs/c08e9bd2-fd15-46c4-9245-c96946e0c8ab/?gh_jid=c08e9bd2-fd15-46c4-9245-c96946e0c8ab",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Air Force Enterprise Account Executive at US Remote",
+          "url": "https://www.skydio.com/jobs/8026a62e-1732-4d95-a1df-5b36c5376d5f/?gh_jid=8026a62e-1732-4d95-a1df-5b36c5376d5f",
+          "location": null
+        },
+        {
+          "title": "View & Apply for DHS Enterprise Account Manager at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/0a2d9551-8a04-4146-9d85-0ba7eb28a7c8/?gh_jid=0a2d9551-8a04-4146-9d85-0ba7eb28a7c8",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Key Account Director, Campus at US Remote",
+          "url": "https://www.skydio.com/jobs/ebb59c8f-5231-4461-a8c1-f991723f0ed2/?gh_jid=ebb59c8f-5231-4461-a8c1-f991723f0ed2",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Key Account Director, Majors West at US Remote",
+          "url": "https://www.skydio.com/jobs/a7ca1770-2cdc-45f6-b69a-dac9c449955f/?gh_jid=a7ca1770-2cdc-45f6-b69a-dac9c449955f",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Key Account Director, Small Cities (East) at US Remote",
+          "url": "https://www.skydio.com/jobs/68c4c95b-7380-41cb-813f-3d535fc0a9c7/?gh_jid=68c4c95b-7380-41cb-813f-3d535fc0a9c7",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Key Account Director, T1200 (West) at US Remote",
+          "url": "https://www.skydio.com/jobs/0e870dbe-594e-499a-bbff-de2fd8466722/?gh_jid=0e870dbe-594e-499a-bbff-de2fd8466722",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Key Account Leader, Campus at US Remote",
+          "url": "https://www.skydio.com/jobs/7ba7379e-0e4b-42dd-93aa-ed1aae41daa4/?gh_jid=7ba7379e-0e4b-42dd-93aa-ed1aae41daa4",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Key Account Leader, Corrections at US Remote",
+          "url": "https://www.skydio.com/jobs/f18c09dc-16b4-4d4c-a2f5-4791de426ab4/?gh_jid=f18c09dc-16b4-4d4c-a2f5-4791de426ab4",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Key Account Leader, Majors (Northwest) at US Remote",
+          "url": "https://www.skydio.com/jobs/689cb280-bf2c-4672-adf3-7362d8960c8c/?gh_jid=689cb280-bf2c-4672-adf3-7362d8960c8c",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Key Account Leader, Mid Cities East at US Remote",
+          "url": "https://www.skydio.com/jobs/4e5f44e5-f9e3-45d5-88ec-f25290f07bc9/?gh_jid=4e5f44e5-f9e3-45d5-88ec-f25290f07bc9",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Key Account Leader, Mid Cities West at US Remote",
+          "url": "https://www.skydio.com/jobs/0e167247-88ad-4f6c-b58b-e96e88055a21/?gh_jid=0e167247-88ad-4f6c-b58b-e96e88055a21",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Key Account Leader, Public Safety T1200 at US Remote",
+          "url": "https://www.skydio.com/jobs/847629d1-c039-4c54-ac11-efec9c8fbbdd/?gh_jid=847629d1-c039-4c54-ac11-efec9c8fbbdd",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Key Account Leader, Small Cities East at US Remote",
+          "url": "https://www.skydio.com/jobs/8010c0f7-6c13-4d55-92dd-4f09b2954a7d/?gh_jid=8010c0f7-6c13-4d55-92dd-4f09b2954a7d",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Key Account Leader, Small Cities West at US Remote",
+          "url": "https://www.skydio.com/jobs/7deee7d6-c547-446d-9b09-1288a10469c9/?gh_jid=7deee7d6-c547-446d-9b09-1288a10469c9",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Marketing Operations Manager at US Remote",
+          "url": "https://www.skydio.com/jobs/717e62ff-9a71-4b4e-9c25-1b23450382d4/?gh_jid=717e62ff-9a71-4b4e-9c25-1b23450382d4",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Sales Director, Emerging Markets at US Remote",
+          "url": "https://www.skydio.com/jobs/6b84efe9-5804-4ea6-8e71-03b4d4178fff/?gh_jid=6b84efe9-5804-4ea6-8e71-03b4d4178fff",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Sales Director, Site Security at US Remote",
+          "url": "https://www.skydio.com/jobs/8ace811c-afdf-41ac-bb6d-59f0de6a11aa/?gh_jid=8ace811c-afdf-41ac-bb6d-59f0de6a11aa",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Sales Director, Utilities at US Remote",
+          "url": "https://www.skydio.com/jobs/42514cee-ed2a-4f32-aae3-3b497edbf72b/?gh_jid=42514cee-ed2a-4f32-aae3-3b497edbf72b",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Business Development Representative at US Remote",
+          "url": "https://www.skydio.com/jobs/e1d08fe3-0fbf-4b49-9345-0de5402238f2/?gh_jid=e1d08fe3-0fbf-4b49-9345-0de5402238f2",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Salesforce Engineer at US Remote",
+          "url": "https://www.skydio.com/jobs/bee8ad98-8b08-4d3c-b2ea-c581e52f91ea/?gh_jid=bee8ad98-8b08-4d3c-b2ea-c581e52f91ea",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Strategic Account Manager – Enterprise Security at US Remote",
+          "url": "https://www.skydio.com/jobs/4538c882-3ff9-479a-8400-caa9b8506066/?gh_jid=4538c882-3ff9-479a-8400-caa9b8506066",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Manager, Solutions Engineering - Utilities at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/6fc001dc-a214-49ad-9546-ba40c62cf3c7/?gh_jid=6fc001dc-a214-49ad-9546-ba40c62cf3c7",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Network Specialist - Launch Team at US Remote",
+          "url": "https://www.skydio.com/jobs/8ba69d85-b786-4399-a5c0-ee0969054315/?gh_jid=8ba69d85-b786-4399-a5c0-ee0969054315",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Solutions Engineer - Commercial at US Remote",
+          "url": "https://www.skydio.com/jobs/58f2986c-863f-4afb-8d6e-037fbf777394/?gh_jid=58f2986c-863f-4afb-8d6e-037fbf777394",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Solutions Engineer - Commercial, Site Security at US Remote",
+          "url": "https://www.skydio.com/jobs/90bc9a71-6e4d-438f-af69-ccc522cc144d/?gh_jid=90bc9a71-6e4d-438f-af69-ccc522cc144d",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Solutions Engineer - Federal Civilian Agencies at US Remote",
+          "url": "https://www.skydio.com/jobs/f2ab97ab-770e-4fc4-892f-4d5b3769b619/?gh_jid=f2ab97ab-770e-4fc4-892f-4d5b3769b619",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Solutions Engineer - Highway, Safety, and Transit at US Remote",
+          "url": "https://www.skydio.com/jobs/4b4218a0-0025-4859-98a2-b6f2a23fc47e/?gh_jid=4b4218a0-0025-4859-98a2-b6f2a23fc47e",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Solutions Engineer - Japan at Tokyo, Japan",
+          "url": "https://www.skydio.com/jobs/904dc416-caae-4c5c-b2a1-d57ac06f34f3/?gh_jid=904dc416-caae-4c5c-b2a1-d57ac06f34f3",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Solutions Engineer - State, Local, Educational (SLED) at US Remote",
+          "url": "https://www.skydio.com/jobs/3a04cc3a-0474-4500-8c61-330e25da45f8/?gh_jid=3a04cc3a-0474-4500-8c61-330e25da45f8",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Solutions Engineer – State, Local, Educational (SLED) Campus Security at US Remote",
+          "url": "https://www.skydio.com/jobs/2c431bf5-16ad-4ae2-84e6-6e8e3f73c2b2/?gh_jid=2c431bf5-16ad-4ae2-84e6-6e8e3f73c2b2",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Solutions Engineer, Federal – Department of Homeland Security at US Remote",
+          "url": "https://www.skydio.com/jobs/60a46f73-4cde-4a78-b39e-650c31b3ff57/?gh_jid=60a46f73-4cde-4a78-b39e-650c31b3ff57",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Solutions Engineer, Federal – Department of State, Canada and Latin America at US Remote",
+          "url": "https://www.skydio.com/jobs/30b5608a-06a5-4d00-add6-f7c821c1760c/?gh_jid=30b5608a-06a5-4d00-add6-f7c821c1760c",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Solutions Engineer, Federal – U.S. Air Force at US Remote",
+          "url": "https://www.skydio.com/jobs/fa95291d-2f29-49b8-866c-c1aae6cdde33/?gh_jid=fa95291d-2f29-49b8-866c-c1aae6cdde33",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Solutions Engineer, Federal – U.S. Army at US Remote",
+          "url": "https://www.skydio.com/jobs/b05bf969-67d8-4cf6-aa55-badd60a378d1/?gh_jid=b05bf969-67d8-4cf6-aa55-badd60a378d1",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Solutions Engineer, Federal – U.S. Special Operations Command at US Remote",
+          "url": "https://www.skydio.com/jobs/2954650d-7e4b-49be-8982-19c057cf130e/?gh_jid=2954650d-7e4b-49be-8982-19c057cf130e",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Solutions Specialist, Corrections at US Remote",
+          "url": "https://www.skydio.com/jobs/aa31bb69-abd9-4fda-9062-ee6ea6be958f/?gh_jid=aa31bb69-abd9-4fda-9062-ee6ea6be958f",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Sr. Operations Specialist – Launch Team at US Remote",
+          "url": "https://www.skydio.com/jobs/384a0790-d08c-4476-8518-bd0caca725b2/?gh_jid=384a0790-d08c-4476-8518-bd0caca725b2",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Director, Global Supply Management - Mechanicals at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/eb7fbbdb-3346-4f7f-a202-8bfd3441217a/?gh_jid=eb7fbbdb-3346-4f7f-a202-8bfd3441217a",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Director, Supplier Quality Engineering at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/7633a009-e6c5-4d80-9811-d9e364a8b5e2/?gh_jid=7633a009-e6c5-4d80-9811-d9e364a8b5e2",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Buyer at Hayward, California, United States",
+          "url": "https://www.skydio.com/jobs/de4e2f3b-de1c-4a3a-950e-e54da7a141a0/?gh_jid=de4e2f3b-de1c-4a3a-950e-e54da7a141a0",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Senior Supplier Quality Engineer - Camera at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/a5fb3aca-e6b7-4169-8362-41e9b8269281/?gh_jid=a5fb3aca-e6b7-4169-8362-41e9b8269281",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Staff Global Supply Manager, EE at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/c0496d8d-8354-4c30-828d-76b86be51bd9/?gh_jid=c0496d8d-8354-4c30-828d-76b86be51bd9",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Staff Global Supply Manager, Mechanicals at San Mateo, California, United States",
+          "url": "https://www.skydio.com/jobs/2ffe6453-4a2f-4dfb-94f8-882f731a11ae/?gh_jid=2ffe6453-4a2f-4dfb-94f8-882f731a11ae",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Staff Supplier Quality Engineer PCB/PCBA at Singapore",
+          "url": "https://www.skydio.com/jobs/f92c03a6-d636-4082-8f3a-0866a71310ee/?gh_jid=f92c03a6-d636-4082-8f3a-0866a71310ee",
+          "location": null
+        },
+        {
+          "title": "View & Apply for Supplier Quality Engineer, Sustaining at Taiwan",
+          "url": "https://www.skydio.com/jobs/4c4874bf-02da-4ccc-8918-2cca08feaf21/?gh_jid=4c4874bf-02da-4ccc-8918-2cca08feaf21",
+          "location": null
+        },
+        {
+          "title": "email",
+          "url": "mailto:careers@skydio.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T12:53:48.019Z",
+      "note": "189 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Slalom Consulting",
+      "careers_url": "https://www.slalom.com/us/en/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "See open roles",
+          "url": "https://jobs.slalom.com/",
+          "location": null
+        },
+        {
+          "title": "See open roles",
+          "url": "http://jobs.slalom.com/",
+          "location": null
+        },
+        {
+          "title": "Share to LinkedIn",
+          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.slalom.com%2Fcontent%2Fslalom%2Fus%2Fen%2Fcareers.html",
+          "location": null
+        },
+        {
+          "title": "Share to X",
+          "url": "http://twitter.com/share?url=https%3A%2F%2Fwww.slalom.com%2Fcontent%2Fslalom%2Fus%2Fen%2Fcareers.html",
+          "location": null
+        },
+        {
+          "title": "Share to Facebook",
+          "url": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.slalom.com%2Fcontent%2Fslalom%2Fus%2Fen%2Fcareers.html",
+          "location": null
+        },
+        {
+          "title": "Share via Email",
+          "url": "mailto:?body=https%3A%2F%2Fwww.slalom.com%2Fcontent%2Fslalom%2Fus%2Fen%2Fcareers.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T12:54:02.603Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}

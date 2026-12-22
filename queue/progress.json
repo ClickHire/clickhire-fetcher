@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1271,
-    "needs_review": 169,
+    "done": 1293,
+    "needs_review": 172,
     "failed": 4
   },
-  "last_run_id": "50994757495",
-  "run_count": 54,
+  "last_run_id": "51061630241",
+  "run_count": 55,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -10114,8 +10114,183 @@
       "fetched_at": "2026-12-22T06:59:13.150Z",
       "jobs_found": 7,
       "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Scout Motors": {
+      "status": "done",
+      "run_id": "51061630241",
+      "fetched_at": "2026-12-22T12:50:20.907Z",
+      "jobs_found": 8,
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "San Diego Community College District": {
+      "status": "done",
+      "run_id": "51061630241",
+      "fetched_at": "2026-12-22T12:50:27.998Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "SDH Systems": {
+      "status": "done",
+      "run_id": "51061630241",
+      "fetched_at": "2026-12-22T12:50:35.520Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Seaboard Foods": {
+      "status": "done",
+      "run_id": "51061630241",
+      "fetched_at": "2026-12-22T12:50:42.982Z",
+      "jobs_found": 15,
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Seacoast Banking Corporation": {
+      "status": "done",
+      "run_id": "51061630241",
+      "fetched_at": "2026-12-22T12:50:55.583Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Seagate Technology": {
+      "status": "done",
+      "run_id": "51061630241",
+      "fetched_at": "2026-12-22T12:51:10.027Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Security Benefit Life Insurance Company": {
+      "status": "done",
+      "run_id": "51061630241",
+      "fetched_at": "2026-12-22T12:51:16.844Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Security First Insurance": {
+      "status": "done",
+      "run_id": "51061630241",
+      "fetched_at": "2026-12-22T12:51:24.060Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Segra": {
+      "status": "done",
+      "run_id": "51061630241",
+      "fetched_at": "2026-12-22T12:51:34.992Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Seiko Watch of America": {
+      "status": "done",
+      "run_id": "51061630241",
+      "fetched_at": "2026-12-22T12:51:42.209Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Sentara Health": {
+      "status": "done",
+      "run_id": "51061630241",
+      "fetched_at": "2026-12-22T12:51:49.275Z",
+      "jobs_found": 20,
+      "note": "20 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "SentinelOne": {
+      "status": "needs-review",
+      "run_id": "51061630241",
+      "fetched_at": "2026-12-22T12:51:56.488Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 429"
+    },
+    "Sentry Management": {
+      "status": "done",
+      "run_id": "51061630241",
+      "fetched_at": "2026-12-22T12:52:01.653Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "ServiceTitan": {
+      "status": "done",
+      "run_id": "51061630241",
+      "fetched_at": "2026-12-22T12:52:08.797Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Shell": {
+      "status": "done",
+      "run_id": "51061630241",
+      "fetched_at": "2026-12-22T12:52:15.878Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Shentel": {
+      "status": "done",
+      "run_id": "51061630241",
+      "fetched_at": "2026-12-22T12:52:22.855Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Shift4 Payments": {
+      "status": "needs-review",
+      "run_id": "51061630241",
+      "fetched_at": "2026-12-22T12:52:33.021Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 429"
+    },
+    "Shopify (US Engineering)": {
+      "status": "done",
+      "run_id": "51061630241",
+      "fetched_at": "2026-12-22T12:52:38.197Z",
+      "jobs_found": 128,
+      "note": "128 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Silicon Labs": {
+      "status": "needs-review",
+      "run_id": "51061630241",
+      "fetched_at": "2026-12-22T12:53:03.425Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "SingleStore": {
+      "status": "done",
+      "run_id": "51061630241",
+      "fetched_at": "2026-12-22T12:53:08.816Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Sixt": {
+      "status": "done",
+      "run_id": "51061630241",
+      "fetched_at": "2026-12-22T12:53:23.117Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Stauffers of Kissel Hill": {
+      "status": "done",
+      "run_id": "51061630241",
+      "fetched_at": "2026-12-22T12:53:32.978Z",
+      "jobs_found": 15,
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Skydance Games": {
+      "status": "done",
+      "run_id": "51061630241",
+      "fetched_at": "2026-12-22T12:53:40.260Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Skydio": {
+      "status": "done",
+      "run_id": "51061630241",
+      "fetched_at": "2026-12-22T12:53:48.019Z",
+      "jobs_found": 189,
+      "note": "189 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Slalom Consulting": {
+      "status": "done",
+      "run_id": "51061630241",
+      "fetched_at": "2026-12-22T12:54:02.603Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-22T06:59:29.809Z",
+  "updated_at": "2026-12-22T12:54:17.003Z",
   "version": 1
 }
