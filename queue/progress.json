@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1253,
-    "needs_review": 162,
+    "done": 1271,
+    "needs_review": 169,
     "failed": 4
   },
-  "last_run_id": "50938623937",
-  "run_count": 53,
+  "last_run_id": "50994757495",
+  "run_count": 54,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -9939,8 +9939,183 @@
       "fetched_at": "2026-12-22T00:52:44.933Z",
       "jobs_found": 1,
       "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Rishabh Software": {
+      "status": "done",
+      "run_id": "50994757495",
+      "fetched_at": "2026-12-22T06:55:44.309Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "RLI Corp.": {
+      "status": "done",
+      "run_id": "50994757495",
+      "fetched_at": "2026-12-22T06:55:51.662Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Independent Bank Corp": {
+      "status": "done",
+      "run_id": "50994757495",
+      "fetched_at": "2026-12-22T06:55:59.867Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Plex Systems (Rockwell)": {
+      "status": "needs-review",
+      "run_id": "50994757495",
+      "fetched_at": "2026-12-22T06:56:08.227Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Roper Technologies": {
+      "status": "needs-review",
+      "run_id": "50994757495",
+      "fetched_at": "2026-12-22T06:56:13.438Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Rouses Markets": {
+      "status": "done",
+      "run_id": "50994757495",
+      "fetched_at": "2026-12-22T06:56:18.614Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "R Systems Inc.": {
+      "status": "done",
+      "run_id": "50994757495",
+      "fetched_at": "2026-12-22T06:56:27.280Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Rubrik": {
+      "status": "needs-review",
+      "run_id": "50994757495",
+      "fetched_at": "2026-12-22T06:56:36.394Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Ryder Supply Chain Solutions": {
+      "status": "done",
+      "run_id": "50994757495",
+      "fetched_at": "2026-12-22T06:56:41.513Z",
+      "jobs_found": 13,
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Saatva": {
+      "status": "done",
+      "run_id": "50994757495",
+      "fetched_at": "2026-12-22T06:56:51.215Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Safeway": {
+      "status": "done",
+      "run_id": "50994757495",
+      "fetched_at": "2026-12-22T06:57:20.055Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Safilo USA": {
+      "status": "done",
+      "run_id": "50994757495",
+      "fetched_at": "2026-12-22T06:57:28.369Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Saia": {
+      "status": "done",
+      "run_id": "50994757495",
+      "fetched_at": "2026-12-22T06:57:35.303Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "SailPoint Technologies": {
+      "status": "done",
+      "run_id": "50994757495",
+      "fetched_at": "2026-12-22T06:57:46.154Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Saint-Gobain Performance Plastics": {
+      "status": "needs-review",
+      "run_id": "50994757495",
+      "fetched_at": "2026-12-22T06:58:00.459Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Saleen Automotive": {
+      "status": "needs-review",
+      "run_id": "50994757495",
+      "fetched_at": "2026-12-22T06:58:05.685Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 429"
+    },
+    "Samsara": {
+      "status": "done",
+      "run_id": "50994757495",
+      "fetched_at": "2026-12-22T06:58:10.826Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Sanmina Corporation (IT)": {
+      "status": "needs-review",
+      "run_id": "50994757495",
+      "fetched_at": "2026-12-22T06:58:25.294Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Santander Consumer USA": {
+      "status": "done",
+      "run_id": "50994757495",
+      "fetched_at": "2026-12-22T06:58:30.484Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "SAS": {
+      "status": "done",
+      "run_id": "50994757495",
+      "fetched_at": "2026-12-22T06:58:38.527Z",
+      "jobs_found": 13,
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Sasken Technologies (US)": {
+      "status": "done",
+      "run_id": "50994757495",
+      "fetched_at": "2026-12-22T06:58:46.659Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Save A Lot": {
+      "status": "needs-review",
+      "run_id": "50994757495",
+      "fetched_at": "2026-12-22T06:58:53.674Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 429"
+    },
+    "SBA Communications": {
+      "status": "done",
+      "run_id": "50994757495",
+      "fetched_at": "2026-12-22T06:58:58.891Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Scholarship Foundation of Santa Barbara": {
+      "status": "done",
+      "run_id": "50994757495",
+      "fetched_at": "2026-12-22T06:59:05.993Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Schwan's Company": {
+      "status": "done",
+      "run_id": "50994757495",
+      "fetched_at": "2026-12-22T06:59:13.150Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-22T00:52:53.364Z",
+  "updated_at": "2026-12-22T06:59:29.809Z",
   "version": 1
 }

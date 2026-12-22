@@ -1,0 +1,609 @@
+{
+  "summary": {
+    "run_id": "50994757495",
+    "run_at": "2026-12-22T06:59:29.809Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 18,
+    "needs_review": 7,
+    "failed": 0,
+    "raw_found": 61,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1231
+  },
+  "results": [
+    {
+      "company": "Rishabh Software",
+      "careers_url": "https://www.rishabhsoft.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "View Current Openings",
+          "url": "https://careers.rishabhsoft.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T06:55:44.309Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "RLI Corp.",
+      "careers_url": "https://www.rlicorp.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Underwriting",
+          "url": "https://careers.rlicorp.com/underwriting-careers",
+          "location": null
+        },
+        {
+          "title": "Search Careers",
+          "url": "https://wd1.myworkdaysite.com/en-US/recruiting/rlicorp/RLI_Corp_Careers",
+          "location": null
+        },
+        {
+          "title": "careers@rlicorp.com",
+          "url": "mailto:careers@rlicorp.com?subject=Claim%20career%20opportunities",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T06:55:51.662Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Independent Bank Corp",
+      "careers_url": "https://www.rocklandtrust.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Careers@RocklandTrust.com",
+          "url": "mailto:careers@rocklandtrust.com",
+          "location": null
+        },
+        {
+          "title": "Diversity & Inclusion",
+          "url": "https://careers.rocklandtrust.com/diversity-and-inclusion",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T06:55:59.867Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Plex Systems (Rockwell)",
+      "careers_url": "https://www.rockwellautomation.com/en-us/company/careers.html",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T06:56:08.227Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Roper Technologies",
+      "careers_url": "https://www.ropertech.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T06:56:13.438Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Rouses Markets",
+      "careers_url": "https://www.rouses.com/careers-at-rouses/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "ONLINE APPLICATION",
+          "url": "https://jobs.rouses.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T06:56:18.614Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "R Systems Inc.",
+      "careers_url": "https://www.rsystems.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T06:56:27.280Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Rubrik",
+      "careers_url": "https://www.rubrik.com/company/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T06:56:36.394Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Ryder Supply Chain Solutions",
+      "careers_url": "https://www.ryder.com/en-us/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 13,
+      "jobs": [
+        {
+          "title": "Search by Location",
+          "url": "https://www.ryder.com/en-us/careers/jobs-by-location",
+          "location": null
+        },
+        {
+          "title": "Apply For Driver Jobs",
+          "url": "https://ryder-drivers.jobs/",
+          "location": null
+        },
+        {
+          "title": "Apply For Technician Jobs",
+          "url": "https://ryder-mechanics.jobs/",
+          "location": null
+        },
+        {
+          "title": "Apply For Warehouse Jobs",
+          "url": "https://warehouse-ryder.icims.com/jobs/intro?hashed=-435769460&mobile=false&width=940&height=500&bga=true&needsRedirect=false&jan1offset=-300&jun1offset=-240",
+          "location": null
+        },
+        {
+          "title": "SalesJoin our best-in-class sales team today.",
+          "url": "https://ryder.wd5.myworkdayjobs.com/en-US/RyderCareers?jobFamilyGroup=4029a12ca75201201adcce345f79d500",
+          "location": null
+        },
+        {
+          "title": "Management TraineesBe part of a dynamic team equipped to succeed.",
+          "url": "https://ryder-trainees.jobs/",
+          "location": null
+        },
+        {
+          "title": "Fleet ManagementJoin our first-class fleet team.",
+          "url": "https://ryder.wd5.myworkdayjobs.com/en-US/RyderCareers?jobFamilyGroup=4029a12ca75201c419c5ae345f79cd00",
+          "location": null
+        },
+        {
+          "title": "Supply ChainBuild your career working with the nation’s top businesses.",
+          "url": "https://ryder.wd5.myworkdayjobs.com/en-US/RyderCareers?jobFamilyGroup=4029a12ca7520144f0d3d7345f79d700",
+          "location": null
+        },
+        {
+          "title": "CorporateBe the driving force behind our company.",
+          "url": "https://ryder.wd5.myworkdayjobs.com/RyderCareers",
+          "location": null
+        },
+        {
+          "title": "ITCreate solutions that power our business.",
+          "url": "https://ryder.wd5.myworkdayjobs.com/RyderCareers?jobFamilyGroup=4029a12ca752016b0f1881345f79c100",
+          "location": null
+        },
+        {
+          "title": "Recruiting EventsCheck out our recruiting calendar to find events near you.",
+          "url": "https://www.ryder.com/en-us/careers/recruiting-events",
+          "location": null
+        },
+        {
+          "title": "Apply Online",
+          "url": "https://ryder-veterans.jobs/",
+          "location": null
+        },
+        {
+          "title": "Get Started Today",
+          "url": "https://www.ryder.com/en-us/careers/freight-agent",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T06:56:41.513Z",
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Saatva",
+      "careers_url": "https://www.saatva.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Side Sleeper (13)",
+          "url": "https://www.saatva.com/mattresses?sleepPositions=side+sleeper",
+          "location": null
+        },
+        {
+          "title": "Back Sleeper (12)",
+          "url": "https://www.saatva.com/mattresses?sleepPositions=back+sleeper",
+          "location": null
+        },
+        {
+          "title": "Stomach Sleeper (12)",
+          "url": "https://www.saatva.com/mattresses?sleepPositions=stomach+sleeper",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T06:56:51.215Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Safeway",
+      "careers_url": "https://www.safeway.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "I am an employee",
+          "url": "https://eofd.fa.us6.oraclecloud.com/fndSetup/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_SEARCH_RESP",
+          "location": null
+        },
+        {
+          "title": "Browse Our Jobs",
+          "url": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/pages/JobsbyStateandProvince",
+          "location": null
+        },
+        {
+          "title": "I am an employee",
+          "url": "https://eofd.fa.us6.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_SEARCH_RESP",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T06:57:20.055Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Safilo USA",
+      "careers_url": "https://www.safilogroup.com/en/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T06:57:28.369Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Saia",
+      "careers_url": "https://www.saia.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Drivers",
+          "url": "https://jobs.saia.com/driver-jobs",
+          "location": null
+        },
+        {
+          "title": "View All Jobs",
+          "url": "https://jobs.saia.com/search-jobs",
+          "location": null
+        },
+        {
+          "title": "Saved Jobs (0)",
+          "url": "https://jobs.saia.com/saved-jobs",
+          "location": null
+        },
+        {
+          "title": "Visit us on Facebook",
+          "url": "https://www.facebook.com/SaiaCareers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T06:57:35.303Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "SailPoint Technologies",
+      "careers_url": "https://www.sailpoint.com/company/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Sail-U",
+          "url": "https://www.sailpoint.com/company/careers/sail-u",
+          "location": null
+        },
+        {
+          "title": "EngineeringEngineering",
+          "url": "https://www.sailpoint.com/company/careers/engineering",
+          "location": null
+        },
+        {
+          "title": "SalesSales",
+          "url": "https://www.sailpoint.com/company/careers/sales",
+          "location": null
+        },
+        {
+          "title": "Quality of life",
+          "url": "https://www.sailpoint.com/company/careers/quality-of-life",
+          "location": null
+        },
+        {
+          "title": "Benefits & growth",
+          "url": "https://www.sailpoint.com/company/careers/benefits-growth",
+          "location": null
+        },
+        {
+          "title": "Our Austin roots",
+          "url": "https://www.sailpoint.com/company/careers/austin-roots",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T06:57:46.154Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Saint-Gobain Performance Plastics",
+      "careers_url": "https://www.saint-gobain-northamerica.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T06:58:00.459Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Saleen Automotive",
+      "careers_url": "https://www.saleen.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T06:58:05.685Z",
+      "note": "bot-guard: HTTP 429"
+    },
+    {
+      "company": "Samsara",
+      "careers_url": "https://www.samsara.com/company/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Departments",
+          "url": "https://www.samsara.com/company/careers/departments",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://www.samsara.com/company/careers/locations",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.samsara.com/company/careers/benefits",
+          "location": null
+        },
+        {
+          "title": "Emerging Talent",
+          "url": "https://www.samsara.com/company/careers/emerging-talent?search=intern+grad+internship",
+          "location": null
+        },
+        {
+          "title": "View open roles",
+          "url": "https://www.samsara.com/company/careers/roles",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T06:58:10.826Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Sanmina Corporation (IT)",
+      "careers_url": "https://www.sanmina.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T06:58:25.294Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Santander Consumer USA",
+      "careers_url": "https://www.santanderus.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T06:58:30.484Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "SAS",
+      "careers_url": "https://www.sas.com/en_us/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 13,
+      "jobs": [
+        {
+          "title": "Culture",
+          "url": "https://www.sas.com/en_us/careers/culture.html",
+          "location": null
+        },
+        {
+          "title": "Internships",
+          "url": "https://www.sas.com/en_us/careers/students-and-graduates/internships-and-fellowships.html",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://globalcareers-sas.icims.com/jobs/intro",
+          "location": null
+        },
+        {
+          "title": "Entry-Level Programs",
+          "url": "https://www.sas.com/en_us/careers/students-and-graduates/sas-academy.html",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://globalcareers-sas.icims.com/jobs/intro?hashed=-435680032&mobile=false&width=1180&height=500&bga=true&needsRedirect=false&jan1offset=-300&jun1offset=-240",
+          "location": null
+        },
+        {
+          "title": "Join our Talent Community",
+          "url": "https://sas.avature.net/SAStalentcommunity?folderId=7&source=Careers+Page+%28External%29&tags=talentcommunity",
+          "location": null
+        },
+        {
+          "title": "CareersAccessibility@sas.com",
+          "url": "mailto:CareersAccessibility@sas.com",
+          "location": null
+        },
+        {
+          "title": "Global Talent Acquisition Data Privacy Notice",
+          "url": "https://www.sas.com/en_us/careers/talent-acquisition-data-privacy-policy.html",
+          "location": null
+        },
+        {
+          "title": "Read FAQs",
+          "url": "https://www.sas.com/en_us/careers/faq.html",
+          "location": null
+        },
+        {
+          "title": "Email",
+          "url": "mailto:subject=Careers%20%7C%20SAS&body=https%3A%2F%2Fwww.sas.com%2Fen_us%2Fcareers.html",
+          "location": null
+        },
+        {
+          "title": "Facebook",
+          "url": "http://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.sas.com%2Fen_us%2Fcareers.html",
+          "location": null
+        },
+        {
+          "title": "Twitter",
+          "url": "https://twitter.com/intent/tweet?text=Careers%20%7C%20SAS&url=https%3A%2F%2Fwww.sas.com%2Fen_us%2Fcareers.html",
+          "location": null
+        },
+        {
+          "title": "LinkedIn",
+          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.sas.com%2Fen_us%2Fcareers.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T06:58:38.527Z",
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Sasken Technologies (US)",
+      "careers_url": "https://www.sasken.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T06:58:46.659Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Save A Lot",
+      "careers_url": "https://www.savealot.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T06:58:53.674Z",
+      "note": "bot-guard: HTTP 429"
+    },
+    {
+      "company": "SBA Communications",
+      "careers_url": "https://www.sbasite.com/company/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T06:58:58.891Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Scholarship Foundation of Santa Barbara",
+      "careers_url": "https://www.sbscholarship.org/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-22T06:59:05.993Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Schwan's Company",
+      "careers_url": "https://www.schwansjobs.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Career Areas",
+          "url": "https://www.schwansjobs.com/career-areas",
+          "location": null
+        },
+        {
+          "title": "Sr. Supply Chain Manager",
+          "url": "https://www.schwansjobs.com/job/sioux-falls/sr-supply-chain-manager/1011/104766445440",
+          "location": null
+        },
+        {
+          "title": "Route Sales & Delivery",
+          "url": "https://www.schwansjobs.com/job/sioux-falls/route-sales-and-delivery/1011/104669398816",
+          "location": null
+        },
+        {
+          "title": "Utilities Technician I",
+          "url": "https://www.schwansjobs.com/job/sioux-falls/utilities-technician-i/1011/104616109776",
+          "location": null
+        },
+        {
+          "title": "Sanitation Manager",
+          "url": "https://www.schwansjobs.com/job/sioux-falls/sanitation-manager/1011/97806318560",
+          "location": null
+        },
+        {
+          "title": "View Open Positions",
+          "url": "https://www.schwansjobs.com/search-jobs",
+          "location": null
+        },
+        {
+          "title": "career.search@schwans.com",
+          "url": "mailto:career.search@schwans.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-22T06:59:13.150Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}
