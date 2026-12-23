@@ -1,0 +1,872 @@
+{
+  "summary": {
+    "run_id": "51270379553",
+    "run_at": "2026-12-23T06:58:54.214Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 19,
+    "needs_review": 6,
+    "failed": 0,
+    "raw_found": 113,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1131
+  },
+  "results": [
+    {
+      "company": "Tower Hill Insurance Group",
+      "careers_url": "https://www.thig.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "View Open Roles",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/All/28cb2f25-a003-48f8-92c7-6643b2934c7b/Tower-Hill-Insurance-Group-LLC",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T06:54:50.959Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Thoughtworks",
+      "careers_url": "https://www.thoughtworks.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "Application Process",
+          "url": "https://www.thoughtworks.com/careers/our-process",
+          "location": null
+        },
+        {
+          "title": "Graduates and Career Changers",
+          "url": "https://www.thoughtworks.com/careers/graduates",
+          "location": null
+        },
+        {
+          "title": "Learning and Development",
+          "url": "https://www.thoughtworks.com/careers/learning-and-development",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.thoughtworks.com/careers/benefits",
+          "location": null
+        },
+        {
+          "title": "Read Matt’s story",
+          "url": "https://www.thoughtworks.com/insights/blog/careers-at-thoughtworks/a-career-without-a-script",
+          "location": null
+        },
+        {
+          "title": "Read Majo’s story",
+          "url": "https://www.thoughtworks.com/insights/blog/careers-at-thoughtworks/i-used-to-organize-xconf-then-i-took-the-stage-to-talk-about-ai",
+          "location": null
+        },
+        {
+          "title": "Read Katherine’s story",
+          "url": "https://www.thoughtworks.com/insights/blog/careers-at-thoughtworks/from-ecuador-to-india-katherines-journey-as-a-twu-trainer",
+          "location": null
+        },
+        {
+          "title": "Read Barbara’s story",
+          "url": "https://www.thoughtworks.com/insights/blog/careers-at-thoughtworks/the-pms-second-brain-how-to-cut-through-the-ai-noise-and-lead-with-context",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T06:54:58.139Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Tillamook County Creamery Association",
+      "careers_url": "https://www.tillamook.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-23T06:55:05.514Z",
+      "note": "bot-guard: block wording found on page"
+    },
+    {
+      "company": "Together AI",
+      "careers_url": "https://www.together.ai/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-23T06:55:11.432Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Toptal",
+      "careers_url": "https://www.toptal.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-23T06:55:34.109Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Trader Joe's",
+      "careers_url": "https://www.traderjoes.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-23T06:55:44.610Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "TransUnion (Global Technology)",
+      "careers_url": "https://www.transunion.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-23T06:55:49.747Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "TRC Talent Solutions",
+      "careers_url": "https://www.trctalent.com/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Job Seekers",
+          "url": "https://www.trctalent.com/job_seekers/",
+          "location": null
+        },
+        {
+          "title": "Career Resources",
+          "url": "https://www.trctalent.com/new-category/job-seeker-resource/",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://www.trctalent.com/job_seekers",
+          "location": null
+        },
+        {
+          "title": "Refer a Friend",
+          "url": "https://careers.trctalent.com/careers/referfriend",
+          "location": null
+        },
+        {
+          "title": "Career Resources",
+          "url": "http://career/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T06:55:54.903Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Tredence Inc.",
+      "careers_url": "https://www.tredence.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Join Tredence",
+          "url": "https://tredence.ripplehire.com/candidate/?token=rzuz0vttMaz0VxxVzDiY&source=CAREERSITE#list",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T06:56:04.131Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "TreeHouse Foods",
+      "careers_url": "https://www.treehousefoods.com/careers/default.aspx",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "or explore open roles now",
+          "url": "https://treehouse.wd1.myworkdayjobs.com/TreeHouseCareers",
+          "location": null
+        },
+        {
+          "title": "Production",
+          "url": "https://treehouse.wd1.myworkdayjobs.com/TreeHouseCareers?jobFamilyGroup=7875cfabdd8c105c531ef0f55210225c",
+          "location": null
+        },
+        {
+          "title": "Supply Chain",
+          "url": "https://treehouse.wd1.myworkdayjobs.com/TreeHouseCareers?jobFamilyGroup=7875cfabdd8c105c533aae1be88829ce",
+          "location": null
+        },
+        {
+          "title": "R&D",
+          "url": "https://treehouse.wd1.myworkdayjobs.com/TreeHouseCareers?jobFamilyGroup=7875cfabdd8c105c532a1fe06dfe2578",
+          "location": null
+        },
+        {
+          "title": "Quality",
+          "url": "https://treehouse.wd1.myworkdayjobs.com/TreeHouseCareers?jobFamilyGroup=7875cfabdd8c105c5324a9e0ab9723e8",
+          "location": null
+        },
+        {
+          "title": "Finance",
+          "url": "https://treehouse.wd1.myworkdayjobs.com/TreeHouseCareers?jobFamilyGroup=7875cfabdd8c105c52f2f754a7d3169b",
+          "location": null
+        },
+        {
+          "title": "Health & Safety",
+          "url": "https://treehouse.wd1.myworkdayjobs.com/TreeHouseCareers?jobFamilyGroup=6f659a6012321017f08724cb627b8323",
+          "location": null
+        },
+        {
+          "title": "Sales",
+          "url": "https://treehouse.wd1.myworkdayjobs.com/TreeHouseCareers?jobFamilyGroup=7875cfabdd8c105c532fa6be5d2c26f4",
+          "location": null
+        },
+        {
+          "title": "Engineering",
+          "url": "https://treehouse.wd1.myworkdayjobs.com/TreeHouseCareers?jobFamilyGroup=7875cfabdd8c105c52ede3a7227c155b",
+          "location": null
+        },
+        {
+          "title": "Administration",
+          "url": "https://treehouse.wd1.myworkdayjobs.com/TreeHouseCareers?jobFamilyGroup=7875cfabdd8c105c52db9f93352d1090",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T06:56:11.679Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Trianz",
+      "careers_url": "https://www.trianz.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Campus Careers Start your career journey",
+          "url": "https://www.trianz.com/careers/campus",
+          "location": null
+        },
+        {
+          "title": "LEAP Program 26-week career acceleration",
+          "url": "https://www.trianz.com/careers/campus#leap-program",
+          "location": null
+        },
+        {
+          "title": "Trianz Pulse Stay connected while you graduate",
+          "url": "https://www.trianz.com/careers/campus#pulse-community",
+          "location": null
+        },
+        {
+          "title": "Career Opportunities careers@trianz.com",
+          "url": "mailto:careers@trianz.com",
+          "location": null
+        },
+        {
+          "title": "India",
+          "url": "https://recruit.trianz.com/trianz/#!/joblist",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T06:56:19.039Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Tri-Force Consulting Services",
+      "careers_url": "https://www.triforce-inc.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-23T06:56:28.194Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Triumph Foods",
+      "careers_url": "https://www.triumphfoods.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Open Positions",
+          "url": "https://triumphfoods.rec.pro.ukg.net/TRI1520TRIU/JobBoard/9038eb7d-bfdf-4104-bfcc-2fd62eb9f146/?q=&o=postedDateDesc",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://triumphfoods.rec.pro.ukg.net/TRI1520TRIU/JobBoard/9038eb7d-bfdf-4104-bfcc-2fd62eb9f146/Opportunity/OpportunityDetail?opportunityId=e2ddd3d3-6bee-4b68-a725-b588375bb565",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://triumphfoods.rec.pro.ukg.net/TRI1520TRIU/JobBoard/9038eb7d-bfdf-4104-bfcc-2fd62eb9f146/Opportunity/OpportunityDetail?opportunityId=af0f070c-697c-4dbd-90a3-49c8412ac2a0",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://triumphfoods.rec.pro.ukg.net/TRI1520TRIU/JobBoard/9038eb7d-bfdf-4104-bfcc-2fd62eb9f146/Opportunity/OpportunityDetail?opportunityId=11a5374b-8d2f-4ff9-94cb-89b4bd3eae6b",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://triumphfoods.rec.pro.ukg.net/TRI1520TRIU/JobBoard/9038eb7d-bfdf-4104-bfcc-2fd62eb9f146/Opportunity/OpportunityDetail?opportunityId=36c5b148-36c6-4f81-a8ac-996ca1f0c8c7",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T06:56:52.391Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "TRYFACTA, Inc.",
+      "careers_url": "https://www.tryfacta.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Current Openings​",
+          "url": "https://www.tryfacta.com/current-openings",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T06:56:59.648Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Turnberry Solutions",
+      "careers_url": "https://www.turnberrysolutions.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-23T06:57:06.638Z",
+      "note": "bot-guard: block wording found on page"
+    },
+    {
+      "company": "Turner Construction",
+      "careers_url": "https://www.turnerconstruction.com/careers/campus-recruits",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-23T06:57:12.603Z",
+      "note": "bot-guard: block wording found on page"
+    },
+    {
+      "company": "Twilio",
+      "careers_url": "https://www.twilio.com/company/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 25,
+      "jobs": [
+        {
+          "title": "Dashboard",
+          "url": "https://jobs.twilio.com/careers/dashboard",
+          "location": null
+        },
+        {
+          "title": "Profile",
+          "url": "https://jobs.twilio.com/careers/profile",
+          "location": null
+        },
+        {
+          "title": "Join Talent Network",
+          "url": "https://jobs.twilio.com/careers/join",
+          "location": null
+        },
+        {
+          "title": "Manage",
+          "url": "https://jobs.twilio.com/careers/settings",
+          "location": null
+        },
+        {
+          "title": "Director, New Business Sales NorthSalesRemote - United KingdomRemotePosted a day ago",
+          "url": "https://jobs.twilio.com/careers/job/1099557918338",
+          "location": null
+        },
+        {
+          "title": "DevOps Engineer (Observability)EngineeringRemote - United KingdomRemotePosted a day ago",
+          "url": "https://jobs.twilio.com/careers/job/1099557914591",
+          "location": null
+        },
+        {
+          "title": "Senior Strategic Account ExecutiveSalesRemote - USRemotePosted 5 days ago",
+          "url": "https://jobs.twilio.com/careers/job/1099557843783",
+          "location": null
+        },
+        {
+          "title": "AV & Event EngineerITRemote - USPosted 7 days ago",
+          "url": "https://jobs.twilio.com/careers/job/1099557782001",
+          "location": null
+        },
+        {
+          "title": "Senior Program Manager - Disaster RecoverySecurityRemote - USRemotePosted 7 days ago",
+          "url": "https://jobs.twilio.com/careers/job/1099557779615",
+          "location": null
+        },
+        {
+          "title": "Forward Deployed EngineerSolutions EngineeringRemote - JapanRemotePosted 7 days ago",
+          "url": "https://jobs.twilio.com/careers/job/1099557779066",
+          "location": null
+        },
+        {
+          "title": "Presales Engineer (German speaker)SalesRemote - United KingdomRemotePosted 7 days ago",
+          "url": "https://jobs.twilio.com/careers/job/1099557779177",
+          "location": null
+        },
+        {
+          "title": "Software Engineer SupernetworkEngineeringRemote - IrelandRemotePosted 7 days ago",
+          "url": "https://jobs.twilio.com/careers/job/1099557779200",
+          "location": null
+        },
+        {
+          "title": "Software Engineer (L2) SupernetworkEngineeringRemote - EstoniaRemotePosted 7 days ago",
+          "url": "https://jobs.twilio.com/careers/job/1099557779224",
+          "location": null
+        },
+        {
+          "title": "Strategic Account ExecutiveSalesRemote - United KingdomRemotePosted 7 days ago",
+          "url": "https://jobs.twilio.com/careers/job/1099557779266",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.twilio.com/careers/apply?pid=1099557918338",
+          "location": null
+        },
+        {
+          "title": "New Business Account Executive (Benelux)SalesRemote - United KingdomRemotePosted a month ago",
+          "url": "https://jobs.twilio.com/careers/job/1099557141579",
+          "location": null
+        },
+        {
+          "title": "New Business Account Executive SalesRemote - SingaporeRemotePosted 2 years ago",
+          "url": "https://jobs.twilio.com/careers/job/1099537573634",
+          "location": null
+        },
+        {
+          "title": "New Business Account ExecutiveSalesRemote - SingaporeRemotePosted 12 days ago",
+          "url": "https://jobs.twilio.com/careers/job/1099557662956",
+          "location": null
+        },
+        {
+          "title": "New Business Account Executive (French speaker)SalesRemote - United KingdomRemotePosted a month ago",
+          "url": "https://jobs.twilio.com/careers/job/1099557192684",
+          "location": null
+        },
+        {
+          "title": "New Business Account Executive (Hebrew speaker)SalesRemote - United KingdomRemotePosted a month ago",
+          "url": "https://jobs.twilio.com/careers/job/1099557192685",
+          "location": null
+        },
+        {
+          "title": "Senior Manager, Strategic AccountsSalesRemote - USRemotePosted 18 days ago",
+          "url": "https://jobs.twilio.com/careers/job/1099557544582",
+          "location": null
+        },
+        {
+          "title": "Regulated Verticals Senior Strategic Account ExecutiveVertical SalesRemote - USRemotePosted 14 days ago",
+          "url": "https://jobs.twilio.com/careers/job/1099557623579",
+          "location": null
+        },
+        {
+          "title": "Strategic Account Executive (German Speaking)SalesRemote - United KingdomRemotePosted 8 months ago",
+          "url": "https://jobs.twilio.com/careers/job/1099553384995",
+          "location": null
+        },
+        {
+          "title": "Senior Manager, Strategic Accounts AsiaSalesRemote - SingaporeRemotePosted a month ago",
+          "url": "https://jobs.twilio.com/careers/job/1099557141581",
+          "location": null
+        },
+        {
+          "title": "Senior Partner Development ManagerGrowth SalesRemote - JapanRemotePosted 14 days ago",
+          "url": "https://jobs.twilio.com/careers/job/1099557622538",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T06:57:18.800Z",
+      "note": "25 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "TwoTone Creative",
+      "careers_url": "https://www.twotonecreative.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Marketing Jobs for Remarkable People",
+          "url": "https://www.twotonecreative.com/careers/",
+          "location": "West Des Moines, IA, US"
+        },
+        {
+          "title": "Account Manager",
+          "url": "https://www.twotonecreative.com/careers/account-manager/",
+          "location": null
+        },
+        {
+          "title": "Video Manager",
+          "url": "https://www.twotonecreative.com/careers/video-manager/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T06:57:26.670Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Tyler Technologies",
+      "careers_url": "https://www.tylertech.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Job Openings",
+          "url": "https://www.tylertech.com/careers/job-openings",
+          "location": null
+        },
+        {
+          "title": "Register",
+          "url": "https://www.tylertech.com/tyler-registration?returnurl=https%3a%2f%2fwww.tylertech.com%2fcareers",
+          "location": null
+        },
+        {
+          "title": "Meet Our Tyler Family",
+          "url": "https://www.tylertech.com/careers/get-to-know-our-tyler-family",
+          "location": null
+        },
+        {
+          "title": "Check Out Our Benefits",
+          "url": "https://www.tylertech.com/careers/benefits",
+          "location": null
+        },
+        {
+          "title": "Come Work With Us",
+          "url": "https://www.tylertech.com/careers/why-work-at-tyler",
+          "location": null
+        },
+        {
+          "title": "jobs@tylertech.com",
+          "url": "mailto:jobs@tylertech.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T06:57:57.569Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "UBS",
+      "careers_url": "https://www.ubs.com/global/en/careers/professional-careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 26,
+      "jobs": [
+        {
+          "title": "Home",
+          "url": "https://www.ubs.com/global/en/careers.html",
+          "location": null
+        },
+        {
+          "title": "About us",
+          "url": "https://www.ubs.com/global/en/careers/about-us.html",
+          "location": null
+        },
+        {
+          "title": "Early careers",
+          "url": "https://www.ubs.com/global/en/careers/early-careers.html",
+          "location": null
+        },
+        {
+          "title": "Apprentices",
+          "url": "https://www.ubs.com/global/en/careers/apprenticeships.html",
+          "location": null
+        },
+        {
+          "title": "Switzerland",
+          "url": "https://www.ubs.com/global/en/careers/apprenticeships/che.html",
+          "location": null
+        },
+        {
+          "title": "Banking apprenticeship",
+          "url": "https://www.ubs.com/global/en/careers/apprenticeships/che/banking.html",
+          "location": null
+        },
+        {
+          "title": "ICT apprenticeships",
+          "url": "https://www.ubs.com/global/en/careers/apprenticeships/che/ict.html",
+          "location": null
+        },
+        {
+          "title": "BEM – Bank entry programme for high school graduates",
+          "url": "https://www.ubs.com/global/en/careers/apprenticeships/che/bem.html",
+          "location": null
+        },
+        {
+          "title": "IT-way-up",
+          "url": "https://www.ubs.com/global/en/careers/apprenticeships/che/way-up.html",
+          "location": null
+        },
+        {
+          "title": "United Kingdom",
+          "url": "https://www.ubs.com/global/en/careers/apprenticeships/gbr.html",
+          "location": null
+        },
+        {
+          "title": "Search jobs",
+          "url": "https://www.ubs.com/global/en/careers/search-jobs.html",
+          "location": null
+        },
+        {
+          "title": "Learn moreabout Global Wealth Management",
+          "url": "https://www.ubs.com/global/en/careers/professional-careers/global-wealth-management.html",
+          "location": null
+        },
+        {
+          "title": "Learn moreabout Personal and Corporate Banking",
+          "url": "https://www.ubs.com/global/en/careers/professional-careers/personal-and-corporate-banking.html",
+          "location": null
+        },
+        {
+          "title": "Learn moreabout Asset Management",
+          "url": "https://www.ubs.com/global/en/careers/professional-careers/asset-management.html",
+          "location": null
+        },
+        {
+          "title": "Learn moreabout Investment Bank",
+          "url": "https://www.ubs.com/global/en/careers/professional-careers/investment-bank.html",
+          "location": null
+        },
+        {
+          "title": "Learn moreabout Group Functions",
+          "url": "https://www.ubs.com/global/en/careers/professional-careers/group-functions.html",
+          "location": null
+        },
+        {
+          "title": "Explore benefits",
+          "url": "https://www.ubs.com/global/en/careers/about-us/employee-benefits.html",
+          "location": null
+        },
+        {
+          "title": "US careers in our UBS Wealth Advice Center",
+          "url": "https://www.ubs.com/global/en/careers/professional-careers/global-wealth-management/wealth-advice-center.html",
+          "location": null
+        },
+        {
+          "title": "Ready for your next step?",
+          "url": "https://www.ubs.com/global/en/careers/professional-careers/military-veterans-and-spouses.html",
+          "location": null
+        },
+        {
+          "title": "Wealth management is what we do.",
+          "url": "https://www.ubs.com/global/en/careers/professional-careers/global-wealth-management/associate-program-emea.html",
+          "location": null
+        },
+        {
+          "title": "Your career at UBS Card Center",
+          "url": "https://www.ubs.com/global/en/careers/professional-careers/personal-and-corporate-banking/ubs-card-center.html",
+          "location": null
+        },
+        {
+          "title": "Career Comeback",
+          "url": "https://www.ubs.com/global/en/careers/professional-careers/career-comeback.html",
+          "location": null
+        },
+        {
+          "title": "Client Advisor Affluent Talent Program",
+          "url": "https://www.ubs.com/global/en/careers/professional-careers/affluent-talent-program.html",
+          "location": null
+        },
+        {
+          "title": "contact usget in touch",
+          "url": "https://www.ubs.com/global/en/careers/search-jobs/support/request-due-to-adjustment-and-accommodation.html",
+          "location": null
+        },
+        {
+          "title": "checklist for a strong interview.",
+          "url": "https://www.ubs.com/global/en/careers/about-us/stories/2019/job-interview-checklist.html",
+          "location": null
+        },
+        {
+          "title": "Our locationsZurich is where we call home, but you can find us on almost every continent (sorry, Antarctica).",
+          "url": "https://www.ubs.com/global/en/careers/about-us/locations.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T06:58:04.903Z",
+      "note": "26 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "United Community Banks",
+      "careers_url": "https://www.ucbi.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "View Job Openings",
+          "url": "https://careers-ucbi.icims.com/jobs/search?hashed=-625884048&?mode=job&iis=Company+Website&iisn=UCB",
+          "location": null
+        },
+        {
+          "title": "View Openings",
+          "url": "https://careers-ucbi.icims.com/jobs/search?ss=1&searchRelation=keyword_all&searchCategory=8721&?mode=job&iis=Company+Website&iisn=UCB",
+          "location": null
+        },
+        {
+          "title": "View Openings",
+          "url": "https://careers-ucbi.icims.com/jobs/search?ss=1&searchRelation=keyword_all&searchCategory=8723&?mode=job&iis=Company+Website&iisn=UCB",
+          "location": null
+        },
+        {
+          "title": "View Openings",
+          "url": "https://careers-ucbi.icims.com/jobs/search?ss=1&searchRelation=keyword_all&searchCategory=8746&?mode=job&iis=Company+Website&iisn=UCB",
+          "location": null
+        },
+        {
+          "title": "View Openings",
+          "url": "https://careers-ucbi.icims.com/jobs/search?ss=1&searchRelation=keyword_all&searchCategory=17343&?mode=job&iis=Company+Website&iisn=UCB",
+          "location": null
+        },
+        {
+          "title": "View Openings",
+          "url": "https://careers-ucbi.icims.com/jobs/search?ss=1&searchRelation=keyword_all&searchCategory=17350&?mode=job&iis=Company+Website&iisn=UCB",
+          "location": null
+        },
+        {
+          "title": "View Openings",
+          "url": "https://careers-ucbi.icims.com/jobs/search?ss=1&searchRelation=keyword_all&searchCategory=8718&?mode=job&iis=Company+Website&iisn=UCB",
+          "location": null
+        },
+        {
+          "title": "View Openings",
+          "url": "https://careers-ucbi.icims.com/jobs/search?ss=1&searchRelation=keyword_all&searchCategory=8739&?mode=job&iis=Company+Website&iisn=UCB",
+          "location": null
+        },
+        {
+          "title": "Learn more about the Commercial Credit Fellowship Program",
+          "url": "https://www.ucbi.com/careers/fellowship-program",
+          "location": null
+        },
+        {
+          "title": "View the Benefits",
+          "url": "https://www.ucbi.com/careers/benefits",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T06:58:19.361Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "University of Georgia",
+      "careers_url": "https://www.ugajobsearch.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Search Jobs",
+          "url": "https://www.ugajobsearch.com/postings/search",
+          "location": null
+        },
+        {
+          "title": "Faculty",
+          "url": "https://www.ugajobsearch.com/postings/search?utf8=%E2%9C%93&query=&query_v0_posted_at_date=&225=&436=&query_position_type_id%5B%5D=7&query_position_type_id%5B%5D=8&commit=Search",
+          "location": null
+        },
+        {
+          "title": "Staff",
+          "url": "https://www.ugajobsearch.com/postings/search?utf8=%E2%9C%93&query=&query_v0_posted_at_date=&query_position_type_id%5B%5D=2&435=&commit=Search",
+          "location": null
+        },
+        {
+          "title": "Graduate/Research/Students",
+          "url": "https://www.ugajobsearch.com/postings/search?utf8=%E2%9C%93&query=&query_v0_posted_at_date=&query_position_type_id%5B%5D=10&435=&commit=Search",
+          "location": null
+        },
+        {
+          "title": "UGA Departmental Users Login Link",
+          "url": "https://www.ugajobsearch.com/hr",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T06:58:27.108Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "United Global Technologies",
+      "careers_url": "https://www.ugtechnologies.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-23T06:58:34.490Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Unique Comp Inc.",
+      "careers_url": "https://www.uniquecomp.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-23T06:58:41.537Z",
+      "note": "bot-guard: block page title: \"Access Denied\""
+    },
+    {
+      "company": "Upstart",
+      "careers_url": "https://www.upstart.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Open Roles",
+          "url": "https://careers.upstart.com/jobs/search",
+          "location": null
+        },
+        {
+          "title": "We’re proudly digital-first",
+          "url": "https://careers.upstart.com/blogs/upstartblog/how-upstart-s-digital-first-approach-brings-new-hires-together?gh_src=7378fc011us",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T06:58:46.676Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}
