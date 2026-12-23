@@ -1,0 +1,1741 @@
+{
+  "summary": {
+    "run_id": "51336249611",
+    "run_at": "2026-12-23T12:53:25.143Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 19,
+    "needs_review": 6,
+    "failed": 0,
+    "raw_found": 287,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1106
+  },
+  "results": [
+    {
+      "company": "Upwork",
+      "careers_url": "https://www.upwork.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-23T12:50:15.978Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Gannett (USA TODAY Co.)",
+      "careers_url": "https://www.usatodayco.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 14,
+      "jobs": [
+        {
+          "title": "View contractor roles",
+          "url": "https://jobs.dayforcehcm.com/gannett/ContractorOpportunities",
+          "location": null
+        },
+        {
+          "title": "Events",
+          "url": "https://jobs.dayforcehcm.com/en-US/gannett/CANDIDATEPORTAL?searchText=events",
+          "location": null
+        },
+        {
+          "title": "Sales",
+          "url": "https://jobs.dayforcehcm.com/en-US/gannett/CANDIDATEPORTAL?searchText=sales",
+          "location": null
+        },
+        {
+          "title": "Product",
+          "url": "https://jobs.dayforcehcm.com/en-US/gannett/CANDIDATEPORTAL?searchText=product",
+          "location": null
+        },
+        {
+          "title": "Marketing",
+          "url": "https://jobs.dayforcehcm.com/en-US/gannett/CANDIDATEPORTAL?searchText=marketing",
+          "location": null
+        },
+        {
+          "title": "Publishing",
+          "url": "https://jobs.dayforcehcm.com/en-US/gannett/CANDIDATEPORTAL?searchText=publishing",
+          "location": null
+        },
+        {
+          "title": "People",
+          "url": "https://jobs.dayforcehcm.com/en-US/gannett/CANDIDATEPORTAL?searchText=hr",
+          "location": null
+        },
+        {
+          "title": "Finance",
+          "url": "https://jobs.dayforcehcm.com/en-US/gannett/CANDIDATEPORTAL?searchText=finance",
+          "location": null
+        },
+        {
+          "title": "Technology",
+          "url": "https://jobs.dayforcehcm.com/en-US/gannett/CANDIDATEPORTAL?searchText=technology",
+          "location": null
+        },
+        {
+          "title": "News",
+          "url": "https://jobs.dayforcehcm.com/en-US/gannett/CANDIDATEPORTAL?searchText=news",
+          "location": null
+        },
+        {
+          "title": "Legal",
+          "url": "https://jobs.dayforcehcm.com/en-US/gannett/CANDIDATEPORTAL?searchText=legal",
+          "location": null
+        },
+        {
+          "title": "Consumer services",
+          "url": "https://jobs.dayforcehcm.com/en-US/gannett/CANDIDATEPORTAL?searchText=consumer",
+          "location": null
+        },
+        {
+          "title": "Communications",
+          "url": "https://jobs.dayforcehcm.com/en-US/gannett/CANDIDATEPORTAL?searchText=communications",
+          "location": null
+        },
+        {
+          "title": "Explore internships",
+          "url": "https://jobs.dayforcehcm.com/en-US/gannett/GANNETTINTERNSHIPS",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T12:50:21.255Z",
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "USAIG (United States Aircraft Insurance Group)",
+      "careers_url": "https://www.usau.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-23T12:50:29.411Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "UST (UST Global)",
+      "careers_url": "https://www.ust.com/en/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Find your next role at UST Transform your career while transforming lives., opens in a new tab",
+          "url": "https://www.ust.com/en/jobsearch",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T12:50:34.651Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "University of Texas at Austin",
+      "careers_url": "https://www.utexas.edu/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Staff Tuition Assistance Program (STAP); external link",
+          "url": "https://hr.utexas.edu/current/career/staff-tuition-assistance-program",
+          "location": null
+        },
+        {
+          "title": "Student Jobs; external link",
+          "url": "https://hr.utexas.edu/student/finding-student-job",
+          "location": null
+        },
+        {
+          "title": "Faculty Careers; external link",
+          "url": "https://faculty.utexas.edu/career",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T12:50:43.161Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "University of Texas at San Antonio",
+      "careers_url": "https://www.utsa.edu/hr/employment",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Our Careers",
+          "url": "https://www.utsa.edu/people-excellence/careers/index.html",
+          "location": null
+        },
+        {
+          "title": "Faculty Positions",
+          "url": "https://www.utsa.edu/people-excellence/careers/faculty-positions.html",
+          "location": null
+        },
+        {
+          "title": "Staff Positions",
+          "url": "https://www.utsa.edu/people-excellence/careers/staff-positions.html",
+          "location": null
+        },
+        {
+          "title": "Student Positions",
+          "url": "https://www.utsa.edu/people-excellence/careers/student-positions.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T12:50:50.111Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "V3iT Consulting, Inc.",
+      "careers_url": "https://www.v3it.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-23T12:50:57.565Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Valley National Bancorp",
+      "careers_url": "https://www.valley.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Inclusion and Belonging",
+          "url": "https://www.valley.com/about/careers/inclusion-and-belonging",
+          "location": null
+        },
+        {
+          "title": "Job vacancies , opens in a new tab",
+          "url": "https://recruiting.adp.com/srccar/public/RTI.home?c=2169307&d=ExternalCareerSite",
+          "location": null
+        },
+        {
+          "title": "Internship program link",
+          "url": "https://www.valley.com/about/careers/internship-program",
+          "location": null
+        },
+        {
+          "title": "Business Resource Groups (BRGs)",
+          "url": "https://www.valley.com/about/careers/brg",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T12:51:02.806Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Valve Corporation",
+      "careers_url": "https://www.valvesoftware.com/en/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-23T12:51:11.058Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Vanguard (Information Technology)",
+      "careers_url": "https://www.vanguardjobs.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 26,
+      "jobs": [
+        {
+          "title": "Australia",
+          "url": "https://www.vanguardjobs.com/home-aus/",
+          "location": null
+        },
+        {
+          "title": "Canada",
+          "url": "https://www.vanguardjobs.com/home-can/",
+          "location": null
+        },
+        {
+          "title": "Europe",
+          "url": "https://www.vanguardjobs.com/home-eur/",
+          "location": null
+        },
+        {
+          "title": "India",
+          "url": "https://www.vanguardjobs.com/home-india/",
+          "location": null
+        },
+        {
+          "title": "Mexico",
+          "url": "https://www.vanguardjobs.com/home-mex/",
+          "location": null
+        },
+        {
+          "title": "United States",
+          "url": "https://www.vanguardjobs.com/home-us/",
+          "location": null
+        },
+        {
+          "title": "View saved jobs0",
+          "url": "https://www.vanguardjobs.com/job-cart/",
+          "location": null
+        },
+        {
+          "title": "View jobs & apply",
+          "url": "https://www.vanguardjobs.com/job-search-results/",
+          "location": null
+        },
+        {
+          "title": "Our teams",
+          "url": "https://www.vanguardjobs.com/our-teams/",
+          "location": null
+        },
+        {
+          "title": "Early career",
+          "url": "https://www.vanguardjobs.com/early-careers/",
+          "location": null
+        },
+        {
+          "title": "Experienced professionals",
+          "url": "https://www.vanguardjobs.com/experienced-professionals/",
+          "location": null
+        },
+        {
+          "title": "Careers blog",
+          "url": "https://www.vanguardjobs.com/careers-blog/",
+          "location": null
+        },
+        {
+          "title": "Join our Talent Network",
+          "url": "https://www.vanguardjobs.com/profile/join/",
+          "location": null
+        },
+        {
+          "title": "AI Engineer",
+          "url": "https://www.vanguardjobs.com/job/24333137/ai-engineer-charlotte-nc/",
+          "location": null
+        },
+        {
+          "title": "Investment Strategy Analyst, Specialist",
+          "url": "https://www.vanguardjobs.com/job/24342950/investment-strategy-analyst-specialist-charlotte-nc/",
+          "location": null
+        },
+        {
+          "title": "Director, Broker Dealer Supervision Senior Strategist",
+          "url": "https://www.vanguardjobs.com/job/23935093/director-broker-dealer-supervision-senior-strategist-charlotte-nc/",
+          "location": null
+        },
+        {
+          "title": "Financial Advisor",
+          "url": "https://www.vanguardjobs.com/job/24030330/financial-advisor-dallas-tx/",
+          "location": null
+        },
+        {
+          "title": "Read more about: Finding community across borders",
+          "url": "https://www.vanguardjobs.com/career-blog/2026/11/12/finding-community-across-borders/",
+          "location": null
+        },
+        {
+          "title": "Read more about: Building skills, connections, and careers through the BOLD IT Summit",
+          "url": "https://www.vanguardjobs.com/career-blog/2026/12/09/bold-it-summit-career-growth/",
+          "location": null
+        },
+        {
+          "title": "Read more about: Pay it forward: From career growth to opportunity for others",
+          "url": "https://www.vanguardjobs.com/career-blog/2026/12/01/pay-it-forward-from-career-growth-to-opportunity-for-others/",
+          "location": null
+        },
+        {
+          "title": "Read more about: Explore on-campus community opportunities at Vanguard",
+          "url": "https://www.vanguardjobs.com/career-blog/2026/11/19/community-365-opportunities-across-vanguard/",
+          "location": null
+        },
+        {
+          "title": "Benefits & rewards",
+          "url": "https://www.vanguardjobs.com/benefits-rewards/",
+          "location": null
+        },
+        {
+          "title": "Our culture",
+          "url": "https://www.vanguardjobs.com/our-culture/",
+          "location": null
+        },
+        {
+          "title": "Why we're different",
+          "url": "https://www.vanguardjobs.com/why-were-different/",
+          "location": null
+        },
+        {
+          "title": "Students",
+          "url": "https://www.vanguardjobs.com/students/",
+          "location": null
+        },
+        {
+          "title": "Early career",
+          "url": "https://www.vanguardjobs.com/early-career/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T12:51:18.078Z",
+      "note": "26 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Vanta",
+      "careers_url": "https://www.vanta.com/company/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-23T12:51:25.638Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Varonis Systems",
+      "careers_url": "https://www.varonis.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "View job opportunities",
+          "url": "https://careers.varonis.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T12:51:40.509Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Vastek Group",
+      "careers_url": "https://www.vastekgroup.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-23T12:51:55.404Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Vault Insurance",
+      "careers_url": "https://www.vaultinsurance.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Explore Open Careers",
+          "url": "https://www.vaultinsurance.com/career",
+          "location": null
+        },
+        {
+          "title": "Director of Marine - Hybrid in Palm Beach Gardens, FL",
+          "url": "https://www.vaultinsurance.com/career/director-of-marine-hybrid-palm-beach-gardens",
+          "location": null
+        },
+        {
+          "title": "Business Development Manager - Field based in NY/Northern NJ",
+          "url": "https://www.vaultinsurance.com/career/business-development-manager-field-based-in-ny",
+          "location": null
+        },
+        {
+          "title": "Business Development Manager Greater Chicagoland",
+          "url": "https://www.vaultinsurance.com/career/business-development-manager-greater-chicagoland",
+          "location": null
+        },
+        {
+          "title": "Business Development Manager - Denver- Aurora- Centennial",
+          "url": "https://www.vaultinsurance.com/career/business-development-manager-field-based-oh-mi",
+          "location": null
+        },
+        {
+          "title": "West Region Sales Leader - Remote",
+          "url": "https://www.vaultinsurance.com/career/west-region-sales-leader-remote",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T12:52:02.296Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "VDart Inc.",
+      "careers_url": "https://www.vdart.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "View all current opportunities",
+          "url": "http://vdart.com/careers/current-opportunities/",
+          "location": null
+        },
+        {
+          "title": "View our current vacancies",
+          "url": "https://www.vdart.com/internal-vacancies/",
+          "location": null
+        },
+        {
+          "title": "Application Form",
+          "url": "http://vdart.com/careers/internship/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T12:52:09.405Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "VeriSign",
+      "careers_url": "https://www.verisign.com/en_US/company-information/careers/index.xhtml",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-23T12:52:17.140Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Verkada",
+      "careers_url": "https://www.verkada.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 200,
+      "jobs": [
+        {
+          "title": "Business Systems - Product ManagerSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5173135007",
+          "location": null
+        },
+        {
+          "title": "Product Manager, Partner Commerce & EcosystemSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5228832007",
+          "location": null
+        },
+        {
+          "title": "Communications ManagerSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5142130007",
+          "location": null
+        },
+        {
+          "title": "Director/Senior Manager, Government AffairsSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5279827007",
+          "location": null
+        },
+        {
+          "title": "Litigation ParalegalSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5304249007",
+          "location": null
+        },
+        {
+          "title": "Physical Security Operations, Senior ManagerSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5292895007",
+          "location": null
+        },
+        {
+          "title": "Senior Product CounselAustin, TX United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5082756007",
+          "location": null
+        },
+        {
+          "title": "Senior Product CounselSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5082376007",
+          "location": null
+        },
+        {
+          "title": "IT EngineerSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5275159007",
+          "location": null
+        },
+        {
+          "title": "Lead Identity EngineerSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5146680007",
+          "location": null
+        },
+        {
+          "title": "Manager, Finance OperationsSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5319191007",
+          "location": null
+        },
+        {
+          "title": "(Sr) Associate / Manager, Corporate Finance - Capital MarketsSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5308613007",
+          "location": null
+        },
+        {
+          "title": "(Sr) Associate / Manager, Strategic Finance & Business OperationsSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5231662007",
+          "location": null
+        },
+        {
+          "title": "Stock AdministratorSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5140952007",
+          "location": null
+        },
+        {
+          "title": "People Partner, Builders (EPD)San Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5323762007",
+          "location": null
+        },
+        {
+          "title": "Senior Director/ VP, People OperationsSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5170948007",
+          "location": null
+        },
+        {
+          "title": "Senior People Business Partner, SalesSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5186731007",
+          "location": null
+        },
+        {
+          "title": "Strategic Sourcing ManagerSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5277593007",
+          "location": null
+        },
+        {
+          "title": "Lead Product DesignerSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5114867007",
+          "location": null
+        },
+        {
+          "title": "Product DesignerSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5193888007",
+          "location": null
+        },
+        {
+          "title": "Researcher, Customer ExperienceSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5267002007",
+          "location": null
+        },
+        {
+          "title": "Senior Product DesignerSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5193871007",
+          "location": null
+        },
+        {
+          "title": "Packaging Program Manager - TaiwanTaipei, Taiwan",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5308406007",
+          "location": null
+        },
+        {
+          "title": "Visual Production Designer, PackagingTaipei, Taiwan",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5123192007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive (Dallas/Austin - Higher Education)Dallas, TX United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5309874007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive (Dallas-Fort Worth - Education)Dallas, TX United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5282307007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive (Houston - Higher Education)Houston, TX United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5309878007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive (Houston - Local Government)Houston, TX United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5283736007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive (New Jersey - Muni)New Jersey, United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5170725007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive (New York City - Muni)New York City, NY United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5156789007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive (Northern CA - Local Government)San Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5283729007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive (PA - LED)Philadelphia, PA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5245706007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive (Phoenix - LED)Phoenix, AZ United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5312102007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive (Rio Grande Valley - LED)Texas, United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5309868007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive (Southern California - Higher Education)Los Angeles, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5309862007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive (Virginia - ED)Virginia, United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5210779007",
+          "location": null
+        },
+        {
+          "title": "Regional Sales Director, Enterprise - MuniAtlanta, GA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5281762007",
+          "location": null
+        },
+        {
+          "title": "Regional Sales Director (Southern California - Education)Los Angeles, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5299023007",
+          "location": null
+        },
+        {
+          "title": "Regional Vice President, Central - EducationCentral, United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5287286007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive, Montreal Montreal, Canada",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5264933007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive (San Francisco Bay Area)San Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5315181007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive (St. Louis - Corporate)St. Louis, MO United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5199658007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive (Toronto)Toronto, Canada",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5315156007",
+          "location": null
+        },
+        {
+          "title": "Executive Assistant, NYCNew York City, NY United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5268529007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Sales Account Executive, State - VA, WV, NCVirginia, United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5029695007",
+          "location": null
+        },
+        {
+          "title": "State Enterprise Account Executive - MD, PA, DEWashington, D.C. United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5199808007",
+          "location": null
+        },
+        {
+          "title": "State Enterprise Account Executive - VA, WV, NCVirginia, United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5152703007",
+          "location": null
+        },
+        {
+          "title": "Federal Enterprise Account Executive Washington, D.C. United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5198695007",
+          "location": null
+        },
+        {
+          "title": "Federal Enterprise Account Executive (U.S. Navy)Washington, D.C. United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5259049007",
+          "location": null
+        },
+        {
+          "title": "Federal Enterprise Account Executive (Veteran Affairs) Southeast, United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5259963007",
+          "location": null
+        },
+        {
+          "title": "Strategic Account Executive, Federal Government (Australia)Canberra, Australia",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5197606007",
+          "location": null
+        },
+        {
+          "title": "Customer Operations & Logistics Coordinator, Salt Lake CitySalt Lake City, UT United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5219108007",
+          "location": null
+        },
+        {
+          "title": "Customer Operations & Logistics Coordinator, TampaTampa, FL United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5191759007",
+          "location": null
+        },
+        {
+          "title": "Global Sourcing ManagerSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5293617007",
+          "location": null
+        },
+        {
+          "title": "Global Sourcing ManagerTaipei, Taiwan",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5231028007",
+          "location": null
+        },
+        {
+          "title": "Global Sourcing - Masters ProgramSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4128344007",
+          "location": null
+        },
+        {
+          "title": "Reliability Engineering and Quality ManagerSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5300741007",
+          "location": null
+        },
+        {
+          "title": "Supply Chain Internship - TaiwanTaipei, Taiwan",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5331169007",
+          "location": null
+        },
+        {
+          "title": "Supply Chain ManagerTaipei, Taiwan",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5322395007",
+          "location": null
+        },
+        {
+          "title": "Hardware EngineerSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5321096007",
+          "location": null
+        },
+        {
+          "title": "Hardware EngineerTaipei, Taiwan",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5321095007",
+          "location": null
+        },
+        {
+          "title": "Hardware Engineering Program ManagerSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4207342007",
+          "location": null
+        },
+        {
+          "title": "Hardware Engineer (Summer Co-Op 2027)San Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5331186007",
+          "location": null
+        },
+        {
+          "title": "NPI Project ManagerTaipei, Taiwan",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5328173007",
+          "location": null
+        },
+        {
+          "title": "Product Design Mechanical EngineerSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5230236007",
+          "location": null
+        },
+        {
+          "title": "Product Design Mechanical Engineer (Summer Co-op)San Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5326620007",
+          "location": null
+        },
+        {
+          "title": "Channel Marketing AssociateDenver, CO United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5280624007",
+          "location": null
+        },
+        {
+          "title": "Creative ProducerSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5317720007",
+          "location": null
+        },
+        {
+          "title": "Visual DesignerSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5317478007",
+          "location": null
+        },
+        {
+          "title": "Field Marketing Manager, ColombiaBogota, Colombia",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5291597007",
+          "location": null
+        },
+        {
+          "title": "Field Marketing Manager - FranceParis, France",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5205667007",
+          "location": null
+        },
+        {
+          "title": "Regional Field Marketing Manager, CanadaCalgary, Canada",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5205074007",
+          "location": null
+        },
+        {
+          "title": "Regional Field Marketing Manager, CanadaVancouver, Canada",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5205073007",
+          "location": null
+        },
+        {
+          "title": "Regional Field Marketing Manager, CentralChicago, IL United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5329515007",
+          "location": null
+        },
+        {
+          "title": "Regional Field Marketing Manager, CentralAustin, TX United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5315245007",
+          "location": null
+        },
+        {
+          "title": "Regional Field Marketing Manager, EastNew York City, NY United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5329492007",
+          "location": null
+        },
+        {
+          "title": "Regional Field Marketing Manager, EastPhiladelphia, PA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5329495007",
+          "location": null
+        },
+        {
+          "title": "Regional Field Marketing Manager, EastAtlanta, GA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5329502007",
+          "location": null
+        },
+        {
+          "title": "Regional Field Marketing Manager, EastTampa, FL United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5329499007",
+          "location": null
+        },
+        {
+          "title": "Senior Regional Field Marketing Manager, CentralAustin, TX United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5329513007",
+          "location": null
+        },
+        {
+          "title": "Senior Regional Field Marketing Manager, CentralChicago, IL United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5315246007",
+          "location": null
+        },
+        {
+          "title": "Senior Regional Field Marketing Manager, EastTampa, FL United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5085014007",
+          "location": null
+        },
+        {
+          "title": "Senior Regional Field Marketing Manager, EastNew York City, NY United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5082442007",
+          "location": null
+        },
+        {
+          "title": "Senior Regional Field Marketing Manager, EastPhiladelphia, PA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5085013007",
+          "location": null
+        },
+        {
+          "title": "Senior Regional Field Marketing Manager, EastAtlanta, GA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5329485007",
+          "location": null
+        },
+        {
+          "title": "Growth ManagerSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5068617007",
+          "location": null
+        },
+        {
+          "title": "Growth Marketing Manager, Organic & ConversionSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5255690007",
+          "location": null
+        },
+        {
+          "title": "Growth Marketing Manager, Upper FunnelSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5255724007",
+          "location": null
+        },
+        {
+          "title": "Senior Growth Manager, JAPACSydney, Australia",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5140637007",
+          "location": null
+        },
+        {
+          "title": "Senior Growth Manager, New ProductsSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5262815007",
+          "location": null
+        },
+        {
+          "title": "Senior Growth Marketing Manager, Organic and ConversionSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5261383007",
+          "location": null
+        },
+        {
+          "title": "Senior Growth Marketing Manager, Upper FunnelSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5260590007",
+          "location": null
+        },
+        {
+          "title": "Head of Marketing OperationsSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5018852007",
+          "location": null
+        },
+        {
+          "title": "Senior Marketing Operations ManagerSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4714156007",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, Growth Engineering (Applied AI)San Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4525665007",
+          "location": null
+        },
+        {
+          "title": "Localization ManagerSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5224027007",
+          "location": null
+        },
+        {
+          "title": "Product Marketing Manager, SolutionsSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5255097007",
+          "location": null
+        },
+        {
+          "title": "Product Marketing Manager, WorkplaceSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5233774007",
+          "location": null
+        },
+        {
+          "title": "Senior Product Marketing Manager, Privacy and Data SecuritySan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5150337007",
+          "location": null
+        },
+        {
+          "title": "Senior Product Marketing Manager, SolutionsSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5255170007",
+          "location": null
+        },
+        {
+          "title": "Sr. Product Marketing Manager / Lead Product Marketing Manager, AlarmsSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5120893007",
+          "location": null
+        },
+        {
+          "title": "Marketing Development Representative, Southern EuropeLondon",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5070433007",
+          "location": null
+        },
+        {
+          "title": "Marketing (Sales) Development Representative San Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4144772007",
+          "location": null
+        },
+        {
+          "title": "Sales Development Representative - Sydney Sydney, Australia",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4775290007",
+          "location": null
+        },
+        {
+          "title": "MBA Full-Time Hire - Product San Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5275090007",
+          "location": null
+        },
+        {
+          "title": "MBA Full-Time Hire - Product MarketingSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5275094007",
+          "location": null
+        },
+        {
+          "title": "MBA Full-Time Hire - Sales Strategy & OperationsSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5275057007",
+          "location": null
+        },
+        {
+          "title": "MBA Full-Time Hire - Strategic Finance & Business OperationsSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5275085007",
+          "location": null
+        },
+        {
+          "title": "Analyst / Associate, Pricing & Commercial Operations (Bilingual English and German/Dutch)London",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5248315007",
+          "location": null
+        },
+        {
+          "title": "Manager, Pricing & Commercial OperationsSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5326396007",
+          "location": null
+        },
+        {
+          "title": "Manager, Pricing & Commercial OperationsNew York City, NY United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5326397007",
+          "location": null
+        },
+        {
+          "title": "Senior Associate, Pricing & Commercial OperationsNew York City, NY United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5274927007",
+          "location": null
+        },
+        {
+          "title": "Senior Associate, Pricing & Commercial OperationsSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5265168007",
+          "location": null
+        },
+        {
+          "title": "Group Product Manager, Video PlatformSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5268917007",
+          "location": null
+        },
+        {
+          "title": "Lead Product Manager, Access ManagementSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5222017007",
+          "location": null
+        },
+        {
+          "title": "Lead Product Manager, Connectivity / GatewaysSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5252633007",
+          "location": null
+        },
+        {
+          "title": "Lead Product Manager, Intercom CallingSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5273995007",
+          "location": null
+        },
+        {
+          "title": "Lead Product Manager, New Alarms ProductSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4987436007",
+          "location": null
+        },
+        {
+          "title": "Lead Product Manager, Perimeter & Intrusion Security San Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5205130007",
+          "location": null
+        },
+        {
+          "title": "Lead Product Manager, Security TrailersSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5255988007",
+          "location": null
+        },
+        {
+          "title": "Lead Product Manager, Users & PermissionsSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5176478007",
+          "location": null
+        },
+        {
+          "title": "Lead Product Manager, Video PlatformSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5268914007",
+          "location": null
+        },
+        {
+          "title": "Product Growth Manager, Access ControlSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5235933007",
+          "location": null
+        },
+        {
+          "title": "Senior Product Manager, Access ManagementSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5222016007",
+          "location": null
+        },
+        {
+          "title": "Senior Product Manager, Intercom CallingSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5273993007",
+          "location": null
+        },
+        {
+          "title": "Project Architect, Global ServicesNew York City, NY United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4949035007",
+          "location": null
+        },
+        {
+          "title": "Senior Project Engineer, Global ServicesNew York City, NY United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5297293007",
+          "location": null
+        },
+        {
+          "title": "Associate Recruiter San Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5320894007",
+          "location": null
+        },
+        {
+          "title": "Associate Recruiter - MarketingSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5330512007",
+          "location": null
+        },
+        {
+          "title": "RecruiterSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5287753007",
+          "location": null
+        },
+        {
+          "title": "Senior RecruiterSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4980976007",
+          "location": null
+        },
+        {
+          "title": "Senior Recruiter - MarketingAustin, TX United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5302824007",
+          "location": null
+        },
+        {
+          "title": "Staff RecruiterSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5087065007",
+          "location": null
+        },
+        {
+          "title": "Business Recruiter, R4RSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5313409007",
+          "location": null
+        },
+        {
+          "title": "Sales/GTM Recruiter, LATAM (Bilingual)Mexico City, Mexico",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5260974007",
+          "location": null
+        },
+        {
+          "title": "Sales Recruiter, EMEALondon",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5171282007",
+          "location": null
+        },
+        {
+          "title": "Sales Recruiter, Mid-Market (NYC)New York City, NY United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5334094007",
+          "location": null
+        },
+        {
+          "title": "Sales Recruiting ManagerLondon",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5326364007",
+          "location": null
+        },
+        {
+          "title": "Recruiting Program CoordinatorSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5294939007",
+          "location": null
+        },
+        {
+          "title": "Staff Technical RecruiterSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5321594007",
+          "location": null
+        },
+        {
+          "title": "Staff Technical RecruiterSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5253495007",
+          "location": null
+        },
+        {
+          "title": "Senior Technical Recruiter - ProductSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5267859007",
+          "location": null
+        },
+        {
+          "title": "Account Executive, BeneluxLondon",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5256796007",
+          "location": null
+        },
+        {
+          "title": "Account Executive, EMEALondon",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5268248007",
+          "location": null
+        },
+        {
+          "title": "Account Executive, FranceLondon",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4087134007",
+          "location": null
+        },
+        {
+          "title": "Account Executive, New Zealand New Zealand",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4763013007",
+          "location": null
+        },
+        {
+          "title": "Account Executive (Osaka)Osaka, Japan",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4866484007",
+          "location": null
+        },
+        {
+          "title": "Account Executive, SeoulSouth Korea",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4911923007",
+          "location": null
+        },
+        {
+          "title": "Account Executive, SydneySydney, Australia",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4086589007",
+          "location": null
+        },
+        {
+          "title": "Account Executive （TOKYO)Tokyo, Japan",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4140280007",
+          "location": null
+        },
+        {
+          "title": "Account Executive, UKLondon",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4135260007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive, DenmarkDenmark",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5201944007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive - FranceParis, France",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4140486007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive, NSWSydney, Australia",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4140525007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive (Osaka)Osaka, Japan",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5132545007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive, Public Sector North - UKManchester",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5297849007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive, Public Sector South - UKLondon",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5300387007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive, TokyoTokyo, Japan",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4913872007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive, UKLondon",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5303026007",
+          "location": null
+        },
+        {
+          "title": "Regional Sales Director (Manager, Enterprise Sales) , TokyoTokyo, Japan",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5301451007",
+          "location": null
+        },
+        {
+          "title": "Regional Sales Manager, DACH London",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5199323007",
+          "location": null
+        },
+        {
+          "title": "Regional Sales Manager, Northern Europe London",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5268227007",
+          "location": null
+        },
+        {
+          "title": "Account Executive Public Sector, MéxicoMexico City, Mexico",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5291581007",
+          "location": null
+        },
+        {
+          "title": "EDR Manager, LATAMMexico City, Mexico",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5304042007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive, BrazilBrazil",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5291122007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive, ColombiaMexico City, Mexico",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5291075007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive, MéxicoMexico City, Mexico",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4140723007",
+          "location": null
+        },
+        {
+          "title": "Global Enterprise Account ExecutivePhoenix, AZ United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4128860007",
+          "location": null
+        },
+        {
+          "title": "Mid-Market Account Executive, MéxicoMexico City, Mexico",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5291572007",
+          "location": null
+        },
+        {
+          "title": "Regional Sales Manager, MéxicoMexico City, Mexico",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5228046007",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Select, AustinAustin, TX United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4248001007",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Select, New York City (Mid-Market)New York City, NY United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4248006007",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Select, PhoenixPhoenix, AZ United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4247993007",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Select, Salt Lake City (Mid-Market)Salt Lake City, UT United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4247996007",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Select, San MateoSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4388198007",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Territory, ChicagoChicago, IL United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5041521007",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Territory (Mid-Market)Tempe, AZ United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4135236007",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Territory (Mid-Market)Austin, TX United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4087046007",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Territory (Mid-Market)Salt Lake City, UT United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4087051007",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Territory (Mid-Market)Philadelphia, PA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4103490007",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Territory (Mid-Market)New York City, NY United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4103493007",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Territory (Mid-Market)Atlanta, GA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5026955007",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Territory (Mid-Market)San Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5170485007",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Territory (Mid-Market)Los Angeles, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5027198007",
+          "location": null
+        },
+        {
+          "title": "Account Executive, Territory (Mid-Market)St. Petersburg, FL United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4134175007",
+          "location": null
+        },
+        {
+          "title": "Office Coordinator, Atlanta (Fixed-Term/ Part-Time)Atlanta, GA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5326318007",
+          "location": null
+        },
+        {
+          "title": "Office Coordinator, Chicago (Fixed-Term/ Part-Time)Chicago, IL United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5326322007",
+          "location": null
+        },
+        {
+          "title": "Associate Solutions Engineering Program ManagerSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4595354007",
+          "location": null
+        },
+        {
+          "title": "Channel Solutions EngineerDenver, CO United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5271742007",
+          "location": null
+        },
+        {
+          "title": "Channel Solutions EngineerSeattle, WA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5271745007",
+          "location": null
+        },
+        {
+          "title": "Channel Solutions EngineerSan Mateo, CA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5188795007",
+          "location": null
+        },
+        {
+          "title": "Channel Solutions EngineerChicago, IL United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5271734007",
+          "location": null
+        },
+        {
+          "title": "Channel Solutions EngineerAtlanta, GA United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5272647007",
+          "location": null
+        },
+        {
+          "title": "Channel Solutions Engineer, ANZSydney, Australia",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5301442007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Solutions Engineer Italy",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5236672007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Solutions Engineer Ireland",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5236678007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Solutions Engineer, Central CorpNashville, TN United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/4669998007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Solutions Engineer - Finnish SpeakingFinland",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5233268007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Solutions Engineer - German Speaking Vienna, Austria",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5236674007",
+          "location": null
+        },
+        {
+          "title": "Enterprise Solutions Engineering Manager, US EastNew England, United States",
+          "url": "https://job-boards.greenhouse.io/verkada/jobs/5213832007",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T12:52:24.767Z",
+      "note": "200 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "V Group Inc.",
+      "careers_url": "https://www.vgroupinc.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Open Positions - US",
+          "url": "https://www.vgroupinc.com/open-positions-us",
+          "location": null
+        },
+        {
+          "title": "Open Positions - India",
+          "url": "https://www.vgroupinc.com/open-positions-india",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T12:52:32.280Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Victoria's Secret & Co.",
+      "careers_url": "https://www.victoriassecret.com/be/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-23T12:52:39.501Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "CGG",
+      "careers_url": "https://www.viridiengroup.com/company/careers/professionals",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Graduate Roles",
+          "url": "https://www.viridiengroup.com/company/careers/graduate-roles",
+          "location": null
+        },
+        {
+          "title": "View Professional Job Opportunities",
+          "url": "https://cgg.wd103.myworkdayjobs.com/viridiencareers?source=careers_page",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T12:52:46.901Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Virtusa Corporation",
+      "careers_url": "https://www.virtusa.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-23T12:52:54.038Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Vision Information Technologies",
+      "careers_url": "https://www.visionit.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-23T12:52:59.436Z",
+      "note": "bot-guard: block page title: \"Access Denied\""
+    },
+    {
+      "company": "Visionworks",
+      "careers_url": "https://www.visionworks.com/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 14,
+      "jobs": [
+        {
+          "title": "Doctor Practices",
+          "url": "https://www.visionworks.com/doctor-positions.html",
+          "location": null
+        },
+        {
+          "title": "Optical & Clinical",
+          "url": "https://www.visionworks.com/careers-retail.html",
+          "location": null
+        },
+        {
+          "title": "Licensed Opticians",
+          "url": "https://www.visionworks.com/careers-licensed-opticians.html",
+          "location": null
+        },
+        {
+          "title": "Support Center",
+          "url": "https://www.visionworks.com/careers-support-center.html",
+          "location": null
+        },
+        {
+          "title": "Manufacturing",
+          "url": "https://www.visionworks.com/careers-manufacturing.html",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.visionworks.com/careers-benefits.html",
+          "location": null
+        },
+        {
+          "title": "Top Workplaces",
+          "url": "https://www.visionworks.com/careers-top-workplaces.html",
+          "location": null
+        },
+        {
+          "title": "Culture & Values",
+          "url": "https://www.visionworks.com/careers-culture.html",
+          "location": null
+        },
+        {
+          "title": "FAQs",
+          "url": "https://www.visionworks.com/careers-faqs.html",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://www.visionworks.com/careers-retail",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://www.visionworks.com/doctor-positions",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://www.visionworks.com/careers-manufacturing",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://www.visionworks.com/careers-support-center",
+          "location": null
+        },
+        {
+          "title": "CCPA Job Applicant Notice at Collection",
+          "url": "https://vsp.widen.net/view/pdf/hueqndclug/Visionworks-CCPA-Notice-Job-Applicants-_02-19-2025.docx?t.download=true&u=cmjsg1&use=6kxhr",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T12:53:04.655Z",
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Volvo Group",
+      "careers_url": "https://www.volvogroup.com/en/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Students, graduates & internships",
+          "url": "https://www.volvogroup.com/en/careers/students-and-graduates.html",
+          "location": null
+        },
+        {
+          "title": "Working at Volvo Group",
+          "url": "https://www.volvogroup.com/en/careers/working-at-volvo-group.html",
+          "location": null
+        },
+        {
+          "title": "Recruitment focus areas",
+          "url": "https://www.volvogroup.com/en/careers/explore-job-opportunities.html",
+          "location": null
+        },
+        {
+          "title": "Recruitment process",
+          "url": "https://www.volvogroup.com/en/careers/recruitment-process.html",
+          "location": null
+        },
+        {
+          "title": "Gaming",
+          "url": "https://www.volvogroup.com/en/careers/gaming.html",
+          "location": null
+        },
+        {
+          "title": "Job openings",
+          "url": "https://www.volvogroup.com/en/careers/job-openings.html",
+          "location": null
+        },
+        {
+          "title": "Would you like to work at Volvo Group?",
+          "url": "https://jobs.volvogroup.com/?locale=en-EN",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T12:53:11.679Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Vertex Pharmaceuticals (Data & Tech)",
+      "careers_url": "https://www.vrtx.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-23T12:53:19.864Z",
+      "note": "bot-guard: HTTP 403"
+    }
+  ]
+}

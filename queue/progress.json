@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1352,
-    "needs_review": 188,
+    "done": 1371,
+    "needs_review": 194,
     "failed": 4
   },
-  "last_run_id": "51270379553",
-  "run_count": 58,
+  "last_run_id": "51336249611",
+  "run_count": 59,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -10814,8 +10814,183 @@
       "fetched_at": "2026-12-23T06:58:46.676Z",
       "jobs_found": 2,
       "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Upwork": {
+      "status": "needs-review",
+      "run_id": "51336249611",
+      "fetched_at": "2026-12-23T12:50:15.978Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Gannett (USA TODAY Co.)": {
+      "status": "done",
+      "run_id": "51336249611",
+      "fetched_at": "2026-12-23T12:50:21.255Z",
+      "jobs_found": 14,
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "USAIG (United States Aircraft Insurance Group)": {
+      "status": "needs-review",
+      "run_id": "51336249611",
+      "fetched_at": "2026-12-23T12:50:29.411Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "UST (UST Global)": {
+      "status": "done",
+      "run_id": "51336249611",
+      "fetched_at": "2026-12-23T12:50:34.651Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "University of Texas at Austin": {
+      "status": "done",
+      "run_id": "51336249611",
+      "fetched_at": "2026-12-23T12:50:43.161Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "University of Texas at San Antonio": {
+      "status": "done",
+      "run_id": "51336249611",
+      "fetched_at": "2026-12-23T12:50:50.111Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "V3iT Consulting, Inc.": {
+      "status": "needs-review",
+      "run_id": "51336249611",
+      "fetched_at": "2026-12-23T12:50:57.565Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Valley National Bancorp": {
+      "status": "done",
+      "run_id": "51336249611",
+      "fetched_at": "2026-12-23T12:51:02.806Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Valve Corporation": {
+      "status": "done",
+      "run_id": "51336249611",
+      "fetched_at": "2026-12-23T12:51:11.058Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Vanguard (Information Technology)": {
+      "status": "done",
+      "run_id": "51336249611",
+      "fetched_at": "2026-12-23T12:51:18.078Z",
+      "jobs_found": 26,
+      "note": "26 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Vanta": {
+      "status": "done",
+      "run_id": "51336249611",
+      "fetched_at": "2026-12-23T12:51:25.638Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Varonis Systems": {
+      "status": "done",
+      "run_id": "51336249611",
+      "fetched_at": "2026-12-23T12:51:40.509Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Vastek Group": {
+      "status": "done",
+      "run_id": "51336249611",
+      "fetched_at": "2026-12-23T12:51:55.404Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Vault Insurance": {
+      "status": "done",
+      "run_id": "51336249611",
+      "fetched_at": "2026-12-23T12:52:02.296Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "VDart Inc.": {
+      "status": "done",
+      "run_id": "51336249611",
+      "fetched_at": "2026-12-23T12:52:09.405Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "VeriSign": {
+      "status": "done",
+      "run_id": "51336249611",
+      "fetched_at": "2026-12-23T12:52:17.140Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Verkada": {
+      "status": "done",
+      "run_id": "51336249611",
+      "fetched_at": "2026-12-23T12:52:24.767Z",
+      "jobs_found": 200,
+      "note": "200 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "V Group Inc.": {
+      "status": "done",
+      "run_id": "51336249611",
+      "fetched_at": "2026-12-23T12:52:32.280Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Victoria's Secret & Co.": {
+      "status": "done",
+      "run_id": "51336249611",
+      "fetched_at": "2026-12-23T12:52:39.501Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "CGG": {
+      "status": "done",
+      "run_id": "51336249611",
+      "fetched_at": "2026-12-23T12:52:46.901Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Virtusa Corporation": {
+      "status": "needs-review",
+      "run_id": "51336249611",
+      "fetched_at": "2026-12-23T12:52:54.038Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Vision Information Technologies": {
+      "status": "needs-review",
+      "run_id": "51336249611",
+      "fetched_at": "2026-12-23T12:52:59.436Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block page title: \"Access Denied\""
+    },
+    "Visionworks": {
+      "status": "done",
+      "run_id": "51336249611",
+      "fetched_at": "2026-12-23T12:53:04.655Z",
+      "jobs_found": 14,
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Volvo Group": {
+      "status": "done",
+      "run_id": "51336249611",
+      "fetched_at": "2026-12-23T12:53:11.679Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Vertex Pharmaceuticals (Data & Tech)": {
+      "status": "needs-review",
+      "run_id": "51336249611",
+      "fetched_at": "2026-12-23T12:53:19.864Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
     }
   },
-  "updated_at": "2026-12-23T06:58:54.214Z",
+  "updated_at": "2026-12-23T12:53:25.143Z",
   "version": 1
 }
