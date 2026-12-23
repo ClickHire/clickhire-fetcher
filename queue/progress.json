@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1315,
-    "needs_review": 175,
+    "done": 1333,
+    "needs_review": 182,
     "failed": 4
   },
-  "last_run_id": "51139222949",
-  "run_count": 56,
+  "last_run_id": "51212117696",
+  "run_count": 57,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -10464,8 +10464,183 @@
       "fetched_at": "2026-12-22T18:49:38.478Z",
       "jobs_found": 2,
       "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Synchrony Financial (Technology)": {
+      "status": "done",
+      "run_id": "51212117696",
+      "fetched_at": "2026-12-23T00:50:17.168Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Synthesia": {
+      "status": "done",
+      "run_id": "51212117696",
+      "fetched_at": "2026-12-23T00:50:26.503Z",
+      "jobs_found": 14,
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "System One": {
+      "status": "done",
+      "run_id": "51212117696",
+      "fetched_at": "2026-12-23T00:50:34.536Z",
+      "jobs_found": 80,
+      "note": "80 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "TAG Heuer": {
+      "status": "needs-review",
+      "run_id": "51212117696",
+      "fetched_at": "2026-12-23T00:50:45.331Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Take-Two Interactive (Tech)": {
+      "status": "done",
+      "run_id": "51212117696",
+      "fetched_at": "2026-12-23T00:50:50.569Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Talbots": {
+      "status": "needs-review",
+      "run_id": "51212117696",
+      "fetched_at": "2026-12-23T00:50:57.630Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block wording found on page"
+    },
+    "Tanium": {
+      "status": "done",
+      "run_id": "51212117696",
+      "fetched_at": "2026-12-23T00:51:03.201Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Tata Elxsi (US)": {
+      "status": "done",
+      "run_id": "51212117696",
+      "fetched_at": "2026-12-23T00:51:10.474Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Tavant Technologies": {
+      "status": "done",
+      "run_id": "51212117696",
+      "fetched_at": "2026-12-23T00:51:20.058Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Tata Consultancy Services (TCS)": {
+      "status": "needs-review",
+      "run_id": "51212117696",
+      "fetched_at": "2026-12-23T00:51:27.443Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "TE Connectivity": {
+      "status": "needs-review",
+      "run_id": "51212117696",
+      "fetched_at": "2026-12-23T00:51:32.847Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Chicago Public Schools": {
+      "status": "done",
+      "run_id": "51212117696",
+      "fetched_at": "2026-12-23T00:51:38.049Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Teamware Solutions": {
+      "status": "done",
+      "run_id": "51212117696",
+      "fetched_at": "2026-12-23T00:51:45.313Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "TechDemocracy LLC": {
+      "status": "done",
+      "run_id": "51212117696",
+      "fetched_at": "2026-12-23T00:51:52.296Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Technocraft Solutions LLC": {
+      "status": "done",
+      "run_id": "51212117696",
+      "fetched_at": "2026-12-23T00:52:00.052Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Tegna": {
+      "status": "done",
+      "run_id": "51212117696",
+      "fetched_at": "2026-12-23T00:52:09.586Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Teledyne Technologies": {
+      "status": "done",
+      "run_id": "51212117696",
+      "fetched_at": "2026-12-23T00:52:17.081Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Tempus AI": {
+      "status": "needs-review",
+      "run_id": "51212117696",
+      "fetched_at": "2026-12-23T00:52:24.678Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 429"
+    },
+    "Terumo": {
+      "status": "done",
+      "run_id": "51212117696",
+      "fetched_at": "2026-12-23T00:52:29.935Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Tesla (Software & AI Engineering)": {
+      "status": "needs-review",
+      "run_id": "51212117696",
+      "fetched_at": "2026-12-23T00:52:38.615Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Textron (Information Technology)": {
+      "status": "done",
+      "run_id": "51212117696",
+      "fetched_at": "2026-12-23T00:52:43.914Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Thales USA (Digital Identity & Security)": {
+      "status": "needs-review",
+      "run_id": "51212117696",
+      "fetched_at": "2026-12-23T00:52:51.240Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "The Clorox Company": {
+      "status": "done",
+      "run_id": "51212117696",
+      "fetched_at": "2026-12-23T00:52:56.488Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "National Convenience Distributors": {
+      "status": "done",
+      "run_id": "51212117696",
+      "fetched_at": "2026-12-23T00:53:03.526Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Zenith Insurance Company": {
+      "status": "done",
+      "run_id": "51212117696",
+      "fetched_at": "2026-12-23T00:53:10.922Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-22T18:49:46.186Z",
+  "updated_at": "2026-12-23T00:53:18.163Z",
   "version": 1
 }
