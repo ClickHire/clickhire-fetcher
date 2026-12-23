@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1371,
-    "needs_review": 194,
+    "done": 1392,
+    "needs_review": 198,
     "failed": 4
   },
-  "last_run_id": "51336249611",
-  "run_count": 59,
+  "last_run_id": "51409925361",
+  "run_count": 60,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -10989,8 +10989,183 @@
       "fetched_at": "2026-12-23T12:53:19.864Z",
       "jobs_found": 0,
       "note": "bot-guard: HTTP 403"
+    },
+    "V-Soft Consulting Group": {
+      "status": "done",
+      "run_id": "51409925361",
+      "fetched_at": "2026-12-23T18:44:31.639Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "VSP Vision": {
+      "status": "done",
+      "run_id": "51409925361",
+      "fetched_at": "2026-12-23T18:44:39.415Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "vTech Solution Inc.": {
+      "status": "done",
+      "run_id": "51409925361",
+      "fetched_at": "2026-12-23T18:44:46.609Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Ventures Unlimited Inc. (VUI)": {
+      "status": "done",
+      "run_id": "51409925361",
+      "fetched_at": "2026-12-23T18:44:53.333Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "W3R Consulting": {
+      "status": "done",
+      "run_id": "51409925361",
+      "fetched_at": "2026-12-23T18:45:00.215Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "WaFd": {
+      "status": "done",
+      "run_id": "51409925361",
+      "fetched_at": "2026-12-23T18:45:07.652Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Wall Street Careers": {
+      "status": "done",
+      "run_id": "51409925361",
+      "fetched_at": "2026-12-23T18:45:14.591Z",
+      "jobs_found": 91,
+      "note": "91 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Warby Parker": {
+      "status": "needs-review",
+      "run_id": "51409925361",
+      "fetched_at": "2026-12-23T18:45:21.719Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Wawanesa General Insurance Company": {
+      "status": "done",
+      "run_id": "51409925361",
+      "fetched_at": "2026-12-23T18:45:26.857Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Waystar": {
+      "status": "done",
+      "run_id": "51409925361",
+      "fetched_at": "2026-12-23T18:45:33.692Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Moon Rabbit": {
+      "status": "done",
+      "run_id": "51409925361",
+      "fetched_at": "2026-12-23T18:45:40.519Z",
+      "jobs_found": 8,
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Weatherford": {
+      "status": "needs-review",
+      "run_id": "51409925361",
+      "fetched_at": "2026-12-23T18:45:48.738Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Webster Financial": {
+      "status": "done",
+      "run_id": "51409925361",
+      "fetched_at": "2026-12-23T18:45:53.898Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Wellington Management": {
+      "status": "done",
+      "run_id": "51409925361",
+      "fetched_at": "2026-12-23T18:46:03.882Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Wells Fargo (Technology)": {
+      "status": "done",
+      "run_id": "51409925361",
+      "fetched_at": "2026-12-23T18:46:10.827Z",
+      "jobs_found": 30,
+      "note": "30 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "WesBanco": {
+      "status": "needs-review",
+      "run_id": "51409925361",
+      "fetched_at": "2026-12-23T18:46:24.980Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block wording found on page"
+    },
+    "WESCO International": {
+      "status": "needs-review",
+      "run_id": "51409925361",
+      "fetched_at": "2026-12-23T18:46:35.174Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Wesfarmers": {
+      "status": "done",
+      "run_id": "51409925361",
+      "fetched_at": "2026-12-23T18:46:40.322Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "WE Soda": {
+      "status": "done",
+      "run_id": "51409925361",
+      "fetched_at": "2026-12-23T18:46:50.492Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Western Alliance Bancorporation": {
+      "status": "done",
+      "run_id": "51409925361",
+      "fetched_at": "2026-12-23T18:46:58.634Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Westfield Insurance": {
+      "status": "done",
+      "run_id": "51409925361",
+      "fetched_at": "2026-12-23T18:47:05.742Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Whatnot": {
+      "status": "done",
+      "run_id": "51409925361",
+      "fetched_at": "2026-12-23T18:47:12.582Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Whirlpool Corporation (Global IT)": {
+      "status": "done",
+      "run_id": "51409925361",
+      "fetched_at": "2026-12-23T18:47:19.717Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "William Blair": {
+      "status": "done",
+      "run_id": "51409925361",
+      "fetched_at": "2026-12-23T18:47:27.154Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Williams-Sonoma": {
+      "status": "done",
+      "run_id": "51409925361",
+      "fetched_at": "2026-12-23T18:47:37.781Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
     }
   },
-  "updated_at": "2026-12-23T12:53:25.143Z",
+  "updated_at": "2026-12-23T18:47:44.868Z",
   "version": 1
 }

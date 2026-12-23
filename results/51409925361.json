@@ -1,0 +1,1105 @@
+{
+  "summary": {
+    "run_id": "51409925361",
+    "run_at": "2026-12-23T18:47:44.868Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 21,
+    "needs_review": 4,
+    "failed": 0,
+    "raw_found": 160,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1081
+  },
+  "results": [
+    {
+      "company": "V-Soft Consulting Group",
+      "careers_url": "https://www.vsoftconsulting.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-23T18:44:31.639Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "VSP Vision",
+      "careers_url": "https://www.vsp.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-23T18:44:39.415Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "vTech Solution Inc.",
+      "careers_url": "https://www.vtechsolution.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-23T18:44:46.609Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Ventures Unlimited Inc. (VUI)",
+      "careers_url": "https://www.vui-inc.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-23T18:44:53.333Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "W3R Consulting",
+      "careers_url": "https://www.w3r.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Job Opportunities",
+          "url": "https://w3r.com/job-board/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T18:45:00.215Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "WaFd",
+      "careers_url": "https://www.wafdbank.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-23T18:45:07.652Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Wall Street Careers",
+      "careers_url": "https://www.wallstreetcareers.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 91,
+      "jobs": [
+        {
+          "title": "Career Quiz",
+          "url": "https://www.wallstreetcareers.com/finance-career-quiz",
+          "location": null
+        },
+        {
+          "title": "Retained Search",
+          "url": "https://about.wallstreetcareers.com/retained-search",
+          "location": null
+        },
+        {
+          "title": "Interim Consulting",
+          "url": "https://about.wallstreetcareers.com/interim-consulting",
+          "location": null
+        },
+        {
+          "title": "Post a Job",
+          "url": "https://www.wallstreetcareers.com/post-a-job",
+          "location": null
+        },
+        {
+          "title": "Upload Resume & AI Match Open Roles",
+          "url": "https://www.wallstreetcareers.com/registration/job-seeker",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/quantitative-finance-jobs-2026-roles-salaries-and-how-to-get-hired",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/wall-street-careers-applicant-tracking-system-ats-employers",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/finance-hiring-specialist-job-board-vs-linkedin-indeed",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/best-resume-resources-finance-jobs-2026",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/wall-street-careers-vs-linkedin-indeed-finance-jobs",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/how-to-get-a-job-on-wall-street",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/corporate-pension-jobs-2026",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/buyside-fintech-jobs-2026",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/fund-administration-jobs-2026",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/crypto-digital-asset-jobs-2026",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/clo-jobs-2026",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/bdc-jobs-2026",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/university-endowment-jobs-2026",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/insurance-investment-jobs-2026",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/private-credit-jobs-2026",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/alternative-investment-jobs-2026",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/investment-banking-jobs-2026",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/asset-management-jobs-2026",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/pension-fund-jobs-2026",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/sovereign-wealth-fund-jobs-2026",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/private-equity-jobs-2026",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/hedge-fund-jobs-2026-list",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/family-office-jobs-2026-list",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/hedge-fund-careers-2026",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/family-office-jobs-2026",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/venture-capital-jobs-2026",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/highest-paying-finance-jobs-2026",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/asset-management-careers-2026",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/private-credit-jobs-salary-guide-2026-compensation-growth-career-paths",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/hedge-fund-job-salary-guide-2026-compensation-breakdown-by-role",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/fintech-vs-traditional-finance-jobs-career-growth-compensation-and-work-culture",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/ai-on-wall-street-which-finance-jobs-are-safe-and-which-are-at-risk-",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/recruiting-solutions-with-oren-gold-wall-street-careers",
+          "location": null
+        },
+        {
+          "title": "Read Guide →",
+          "url": "https://www.wallstreetcareers.com/blog/buyside-job-board-debuts",
+          "location": null
+        },
+        {
+          "title": "Fund Operations Analyst/Associate",
+          "url": "https://www.wallstreetcareers.com/jobs/724589044-fund-operations-analyst-associate",
+          "location": null
+        },
+        {
+          "title": "Full-time",
+          "url": "https://www.wallstreetcareers.com/jobs/full-time",
+          "location": null
+        },
+        {
+          "title": "Stamford, Connecticut, United States",
+          "url": "https://www.wallstreetcareers.com/jobs/in-stamford-connecticut-united-states",
+          "location": null
+        },
+        {
+          "title": "Fund Administrator",
+          "url": "https://www.wallstreetcareers.com/jobs/fund-administrator",
+          "location": null
+        },
+        {
+          "title": "Save job",
+          "url": "https://www.wallstreetcareers.com/account/saved-jobs/save/724589044",
+          "location": null
+        },
+        {
+          "title": "Associate Manager or Senior Associate, Events",
+          "url": "https://www.wallstreetcareers.com/jobs/898735884-associate-manager-or-senior-associate-events",
+          "location": null
+        },
+        {
+          "title": "Private Credit",
+          "url": "https://www.wallstreetcareers.com/jobs/private-credit",
+          "location": null
+        },
+        {
+          "title": "Associate",
+          "url": "https://www.wallstreetcareers.com/jobs/associate",
+          "location": null
+        },
+        {
+          "title": "Save job",
+          "url": "https://www.wallstreetcareers.com/account/saved-jobs/save/898735884",
+          "location": null
+        },
+        {
+          "title": "Analyst, Events",
+          "url": "https://www.wallstreetcareers.com/jobs/898735883-analyst-events",
+          "location": null
+        },
+        {
+          "title": "Analyst",
+          "url": "https://www.wallstreetcareers.com/jobs/analyst",
+          "location": null
+        },
+        {
+          "title": "Save job",
+          "url": "https://www.wallstreetcareers.com/account/saved-jobs/save/898735883",
+          "location": null
+        },
+        {
+          "title": "Principal, Structured CRE/BPL Resi Desk Strat",
+          "url": "https://www.wallstreetcareers.com/jobs/897260537-principal-structured-cre-bpl-resi-desk-strat",
+          "location": null
+        },
+        {
+          "title": "Alternative Investments",
+          "url": "https://www.wallstreetcareers.com/jobs/alternative-investments",
+          "location": null
+        },
+        {
+          "title": "Save job",
+          "url": "https://www.wallstreetcareers.com/account/saved-jobs/save/897260537",
+          "location": null
+        },
+        {
+          "title": "Trade Operations Analyst",
+          "url": "https://www.wallstreetcareers.com/jobs/895798736-trade-operations-analyst",
+          "location": null
+        },
+        {
+          "title": "Boston; Massachusetts",
+          "url": "https://www.wallstreetcareers.com/jobs/in-boston-massachusetts-united-states",
+          "location": null
+        },
+        {
+          "title": "Operations",
+          "url": "https://www.wallstreetcareers.com/jobs/operations",
+          "location": null
+        },
+        {
+          "title": "Save job",
+          "url": "https://www.wallstreetcareers.com/account/saved-jobs/save/895798736",
+          "location": null
+        },
+        {
+          "title": "Private Wealth Associate",
+          "url": "https://www.wallstreetcareers.com/jobs/895555695-private-wealth-associate",
+          "location": null
+        },
+        {
+          "title": "Los Angeles, California",
+          "url": "https://www.wallstreetcareers.com/jobs/in-los-angeles-california-united-states",
+          "location": null
+        },
+        {
+          "title": "Asset Management",
+          "url": "https://www.wallstreetcareers.com/jobs/asset-management",
+          "location": null
+        },
+        {
+          "title": "Save job",
+          "url": "https://www.wallstreetcareers.com/account/saved-jobs/save/895555695",
+          "location": null
+        },
+        {
+          "title": "Manager, Renewal Specialists",
+          "url": "https://www.wallstreetcareers.com/jobs/895441712-manager-renewal-specialists",
+          "location": null
+        },
+        {
+          "title": "United States of America, Frisco, Texas",
+          "url": "https://www.wallstreetcareers.com/jobs/in-frisco-texas-united-states",
+          "location": null
+        },
+        {
+          "title": "Market Data Provider",
+          "url": "https://www.wallstreetcareers.com/jobs/market-data-provider",
+          "location": null
+        },
+        {
+          "title": "Save job",
+          "url": "https://www.wallstreetcareers.com/account/saved-jobs/save/895441712",
+          "location": null
+        },
+        {
+          "title": "Senior Manager, Subscriptions Strategy",
+          "url": "https://www.wallstreetcareers.com/jobs/895441711-senior-manager-subscriptions-strategy",
+          "location": null
+        },
+        {
+          "title": "United Kingdom, London",
+          "url": "https://www.wallstreetcareers.com/jobs/in-london-greater-london-england-united-kingdom",
+          "location": null
+        },
+        {
+          "title": "Save job",
+          "url": "https://www.wallstreetcareers.com/account/saved-jobs/save/895441711",
+          "location": null
+        },
+        {
+          "title": "Senior Manager, Subscriptions Strategy",
+          "url": "https://www.wallstreetcareers.com/jobs/895441710-senior-manager-subscriptions-strategy",
+          "location": null
+        },
+        {
+          "title": "United States of America, New York, New York",
+          "url": "https://www.wallstreetcareers.com/jobs/in-new-york-new-york-united-states",
+          "location": null
+        },
+        {
+          "title": "Save job",
+          "url": "https://www.wallstreetcareers.com/account/saved-jobs/save/895441710",
+          "location": null
+        },
+        {
+          "title": "Procurement Analyst",
+          "url": "https://www.wallstreetcareers.com/jobs/895417634-procurement-analyst",
+          "location": null
+        },
+        {
+          "title": "Hedge Fund",
+          "url": "https://www.wallstreetcareers.com/jobs/hedge-fund",
+          "location": null
+        },
+        {
+          "title": "Save job",
+          "url": "https://www.wallstreetcareers.com/account/saved-jobs/save/895417634",
+          "location": null
+        },
+        {
+          "title": "Contact Us",
+          "url": "https://www.wallstreetcareers.com/contact",
+          "location": null
+        },
+        {
+          "title": "Privacy",
+          "url": "https://www.wallstreetcareers.com/privacy-policy",
+          "location": null
+        },
+        {
+          "title": "Terms of Service",
+          "url": "https://www.wallstreetcareers.com/terms-of-service",
+          "location": null
+        },
+        {
+          "title": "Retained Search",
+          "url": "https://www.wallstreetcareers.com/retained-search",
+          "location": null
+        },
+        {
+          "title": "Interim Consulting",
+          "url": "https://www.wallstreetcareers.com/interim-consulting",
+          "location": null
+        },
+        {
+          "title": "Outsourcing",
+          "url": "https://www.wallstreetcareers.com/outsourcing",
+          "location": null
+        },
+        {
+          "title": "Outplacement",
+          "url": "https://www.wallstreetcareers.com/outplacement",
+          "location": null
+        },
+        {
+          "title": "Create Your Profile",
+          "url": "https://wallstreetcareers.com/registration/job-seeker",
+          "location": null
+        },
+        {
+          "title": "Post a Job",
+          "url": "https://wallstreetcareers.com/post-a-job",
+          "location": null
+        },
+        {
+          "title": "Pricing",
+          "url": "https://wallstreetcareers.com/pricing",
+          "location": null
+        },
+        {
+          "title": "Create Company Profile",
+          "url": "https://wallstreetcareers.com/registration/employer",
+          "location": null
+        },
+        {
+          "title": "About us",
+          "url": "https://wallstreetcareers.com/about",
+          "location": null
+        },
+        {
+          "title": "Services",
+          "url": "https://wallstreetcareers.com/retained-search",
+          "location": null
+        },
+        {
+          "title": "Contact us",
+          "url": "https://wallstreetcareers.com/contact",
+          "location": null
+        },
+        {
+          "title": "Privacy Policy",
+          "url": "https://wallstreetcareers.com/privacy-policy",
+          "location": null
+        },
+        {
+          "title": "Terms of Service",
+          "url": "https://wallstreetcareers.com/terms-of-service",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T18:45:14.591Z",
+      "note": "91 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Warby Parker",
+      "careers_url": "https://www.warbyparker.com/careers/all-jobs",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-23T18:45:21.719Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Wawanesa General Insurance Company",
+      "careers_url": "https://www.wawanesa.com/jobs/apply",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 11,
+      "jobs": [
+        {
+          "title": "Français",
+          "url": "https://www.wawanesa.com/jobs/apply?language_id=102",
+          "location": null
+        },
+        {
+          "title": "About us",
+          "url": "https://www.wawanesa.com/jobs/who-we-are/about-us",
+          "location": null
+        },
+        {
+          "title": "Community",
+          "url": "https://www.wawanesa.com/jobs/who-we-are/community",
+          "location": null
+        },
+        {
+          "title": "Diversity, Equity, Inclusion & Belonging",
+          "url": "https://www.wawanesa.com/jobs/who-we-are/deib",
+          "location": null
+        },
+        {
+          "title": "Sustainability",
+          "url": "https://www.wawanesa.com/jobs/who-we-are/sustainability",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.wawanesa.com/jobs/what-we-offer/benefits",
+          "location": null
+        },
+        {
+          "title": "Career development",
+          "url": "https://www.wawanesa.com/jobs/what-we-offer/career-development",
+          "location": null
+        },
+        {
+          "title": "Pay and perks",
+          "url": "https://www.wawanesa.com/jobs/what-we-offer/pay-and-perks",
+          "location": null
+        },
+        {
+          "title": "Wellness programming",
+          "url": "https://www.wawanesa.com/jobs/what-we-offer/wellness",
+          "location": null
+        },
+        {
+          "title": "jobs@wawanesa.com",
+          "url": "mailto:jobs@wawanesa.com",
+          "location": null
+        },
+        {
+          "title": "Search jobs",
+          "url": "https://jobs.wawanesa.com/search/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T18:45:26.857Z",
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Waystar",
+      "careers_url": "https://www.waystar.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-23T18:45:33.692Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Moon Rabbit",
+      "careers_url": "https://www.wearemoonrabbit.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "Apply now",
+          "url": "https://www.wearemoonrabbit.com/job-posts/senior-account-executive-2",
+          "location": null
+        },
+        {
+          "title": "Apply now",
+          "url": "https://www.wearemoonrabbit.com/job-posts/join-our-talent-community",
+          "location": null
+        },
+        {
+          "title": "Apply now",
+          "url": "https://www.wearemoonrabbit.com/job-posts/group-art-supervisor-2",
+          "location": null
+        },
+        {
+          "title": "Apply now",
+          "url": "https://www.wearemoonrabbit.com/job-posts/group-copy-supervisor-2",
+          "location": null
+        },
+        {
+          "title": "Apply now",
+          "url": "https://www.wearemoonrabbit.com/job-posts/senior-project-manager-2",
+          "location": null
+        },
+        {
+          "title": "Apply now",
+          "url": "https://www.wearemoonrabbit.com/job-posts/developer",
+          "location": null
+        },
+        {
+          "title": "Apply now",
+          "url": "https://www.wearemoonrabbit.com/job-posts/project-manager",
+          "location": null
+        },
+        {
+          "title": "Apply now",
+          "url": "https://www.wearemoonrabbit.com/job-posts/vp-account-director",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T18:45:40.519Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Weatherford",
+      "careers_url": "https://www.weatherford.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-23T18:45:48.738Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Webster Financial",
+      "careers_url": "https://www.websterbank.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Open the Careers page.",
+          "url": "https://www.websterbank.com/webster-bank-careers/",
+          "location": null
+        },
+        {
+          "title": "Click to open the Careers page.",
+          "url": "https://careers.websteronline.com/?_ga=2.94772764.189422972.1684158652-296609041.1617124185",
+          "location": null
+        },
+        {
+          "title": "santandercareers.com - opens in a new tab",
+          "url": "https://www.santandercareers.com/career-areas",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T18:45:53.898Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Wellington Management",
+      "careers_url": "https://www.wellington.com/en/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "VIEW JOBS",
+          "url": "https://wellington.wd5.myworkdayjobs.com/External",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T18:46:03.882Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Wells Fargo (Technology)",
+      "careers_url": "https://www.wellsfargojobs.com/en/jobs/?category=Technology",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 30,
+      "jobs": [
+        {
+          "title": "Saved Jobs 0",
+          "url": "https://www.wellsfargojobs.com/en/jobs/saved-jobs/",
+          "location": null
+        },
+        {
+          "title": "Early Careers",
+          "url": "https://www.wellsfargojobs.com/en/early-careers/",
+          "location": null
+        },
+        {
+          "title": "Undergraduate Programs",
+          "url": "https://www.wellsfargojobs.com/en/early-careers/undergraduate-programs/",
+          "location": null
+        },
+        {
+          "title": "Graduate Programs",
+          "url": "https://www.wellsfargojobs.com/en/early-careers/graduate-programs/",
+          "location": null
+        },
+        {
+          "title": "Application Process",
+          "url": "https://www.wellsfargojobs.com/en/early-careers/application-process/",
+          "location": null
+        },
+        {
+          "title": "APAC Programs",
+          "url": "https://www.wellsfargojobs.com/en/early-careers/international-programs/apac-programs/",
+          "location": null
+        },
+        {
+          "title": "EMEA Programs",
+          "url": "https://www.wellsfargojobs.com/en/early-careers/international-programs/emea-programs/",
+          "location": null
+        },
+        {
+          "title": "India Programs",
+          "url": "https://www.wellsfargojobs.com/en/early-careers/international-programs/india-programs/",
+          "location": null
+        },
+        {
+          "title": "Create a Job Alert",
+          "url": "https://www.wellsfargojobs.com/en/create-a-job-alert/",
+          "location": null
+        },
+        {
+          "title": "Contract Positions",
+          "url": "https://www.wellsfargojobs.com/en/contract-positions/",
+          "location": null
+        },
+        {
+          "title": "Principal Engineer Java | OpenLink Endur | Commodities Trading Technology",
+          "url": "https://www.wellsfargojobs.com/en/jobs/r-592466/principal-engineer-java-openlink-endur-commodities-trading-technology/",
+          "location": null
+        },
+        {
+          "title": "Personal Banker Gessner & Braeswood",
+          "url": "https://www.wellsfargojobs.com/en/jobs/r-593299/personal-banker-gessner-braeswood/",
+          "location": null
+        },
+        {
+          "title": "Personal Banker-Universal Branch Format Sharp's Run Plaza",
+          "url": "https://www.wellsfargojobs.com/en/jobs/r-593371/personal-banker-universal-branch-format-sharp-s-run-plaza/",
+          "location": null
+        },
+        {
+          "title": "Relationship Banker - Oceanview Plaza",
+          "url": "https://www.wellsfargojobs.com/en/jobs/r-593464/relationship-banker-oceanview-plaza/",
+          "location": null
+        },
+        {
+          "title": "Teller 30 hour Boerne and MB",
+          "url": "https://www.wellsfargojobs.com/en/jobs/r-594094/teller-30-hour-boerne-and-mb/",
+          "location": null
+        },
+        {
+          "title": "Institutional Investment Operations Representative",
+          "url": "https://www.wellsfargojobs.com/en/jobs/r-581861/institutional-investment-operations-representative/",
+          "location": null
+        },
+        {
+          "title": "Personal Banker Lake Worth",
+          "url": "https://www.wellsfargojobs.com/en/jobs/r-593450/personal-banker-lake-worth/",
+          "location": null
+        },
+        {
+          "title": "Personal Banker Stratford",
+          "url": "https://www.wellsfargojobs.com/en/jobs/r-593857/personal-banker-stratford/",
+          "location": null
+        },
+        {
+          "title": "Sourcing Associate",
+          "url": "https://www.wellsfargojobs.com/en/jobs/r-587757/sourcing-associate/",
+          "location": null
+        },
+        {
+          "title": "Senior Sourcing Coordinator (Quality Assurance)",
+          "url": "https://www.wellsfargojobs.com/en/jobs/r-588240/senior-sourcing-coordinator-quality-assurance/",
+          "location": null
+        },
+        {
+          "title": "Software Engineering Manager",
+          "url": "https://www.wellsfargojobs.com/en/jobs/r-580307/software-engineering-manager/",
+          "location": null
+        },
+        {
+          "title": "Personal Banker Salem Main",
+          "url": "https://www.wellsfargojobs.com/en/jobs/r-590470/personal-banker-salem-main/",
+          "location": null
+        },
+        {
+          "title": "Teller Part Time Fairhope",
+          "url": "https://www.wellsfargojobs.com/en/jobs/r-593552/teller-part-time-fairhope/",
+          "location": null
+        },
+        {
+          "title": "Principal Engineer Java | Spring Boot | Microservices | Capital Markets Technology",
+          "url": "https://www.wellsfargojobs.com/en/jobs/r-592468/principal-engineer-java-spring-boot-microservices-capital-markets-technology/",
+          "location": null
+        },
+        {
+          "title": "Personal Banker Dunn Commons",
+          "url": "https://www.wellsfargojobs.com/en/jobs/r-593238/personal-banker-dunn-commons/",
+          "location": null
+        },
+        {
+          "title": "Personal Banker - Wheaton",
+          "url": "https://www.wellsfargojobs.com/en/jobs/r-594056/personal-banker-wheaton/",
+          "location": null
+        },
+        {
+          "title": "Personal Banker Gloucester Township",
+          "url": "https://www.wellsfargojobs.com/en/jobs/r-593870/personal-banker-gloucester-township/",
+          "location": null
+        },
+        {
+          "title": "Senior Premier Banker Omaha District",
+          "url": "https://www.wellsfargojobs.com/en/jobs/r-591411/senior-premier-banker-omaha-district/",
+          "location": null
+        },
+        {
+          "title": "Personal Banker-Galt Ocean Mile-Fort Lauderdale, FL",
+          "url": "https://www.wellsfargojobs.com/en/jobs/r-591777/personal-banker-galt-ocean-mile-fort-lauderdale-fl/",
+          "location": null
+        },
+        {
+          "title": "Teller Part Time South Meadows",
+          "url": "https://www.wellsfargojobs.com/en/jobs/r-594419/teller-part-time-south-meadows/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T18:46:10.827Z",
+      "note": "30 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "WesBanco",
+      "careers_url": "https://www.wesbanco.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-23T18:46:24.980Z",
+      "note": "bot-guard: block wording found on page"
+    },
+    {
+      "company": "WESCO International",
+      "careers_url": "https://www.wesco.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-23T18:46:35.174Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Wesfarmers",
+      "careers_url": "https://www.wesfarmers.com.au/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Current opportunities",
+          "url": "https://www.wesfarmers.com.au/util/careers/current-opportunities",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T18:46:40.322Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "WE Soda",
+      "careers_url": "https://www.wesoda.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Careers at WE Soda",
+          "url": "https://www.wesoda.com/careers/careers-at-we-soda",
+          "location": null
+        },
+        {
+          "title": "Life at WE Soda",
+          "url": "https://www.wesoda.com/careers/life-at-we-soda",
+          "location": null
+        },
+        {
+          "title": "Our locations",
+          "url": "https://www.wesoda.com/careers/our-locations",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T18:46:50.492Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Western Alliance Bancorporation",
+      "careers_url": "https://www.westernalliancebank.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Find Your Next Opportunity",
+          "url": "https://westernalliancebank.wd5.myworkdayjobs.com/WAB",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T18:46:58.634Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Westfield Insurance",
+      "careers_url": "https://www.westfieldinsurance.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Interning at Westfield",
+          "url": "https://www.westfieldinsurance.com/careers/internships-and-recent-graduates",
+          "location": null
+        },
+        {
+          "title": "Project SEARCH",
+          "url": "https://www.westfieldinsurance.com/careers/project-search",
+          "location": null
+        },
+        {
+          "title": "VIEW CAREER Opportunities",
+          "url": "https://www.westfieldinsurance.com/careers/career-opportunities",
+          "location": null
+        },
+        {
+          "title": "EEO Policy",
+          "url": "https://edge.sitecorecloud.io/ohiofarmers63b6-westfieldind832-prod-385a/media/project/westfieldinsurance/westfieldinsurance/pdfs/indexedpdfs/careers/eeo-policy-statement-elargent-signature_2018.pdf",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T18:47:05.742Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Whatnot",
+      "careers_url": "https://www.whatnot.com/en-AU/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Working & Whatnot",
+          "url": "https://www.whatnot.com/en-AU/careers/working-and-whatnot",
+          "location": null
+        },
+        {
+          "title": "Discover Jobs",
+          "url": "https://www.whatnot.com/en-AU/careers/discover",
+          "location": null
+        },
+        {
+          "title": "Read Whatnot Ireland Limited’s 2026 gender pay gap report",
+          "url": "https://www.whatnot.com/careers/ireland-gender-pay-gap-report-2026.pdf",
+          "location": null
+        },
+        {
+          "title": "See additional opportunities",
+          "url": "https://www.whatnot.com/en-AU/careers/discover/1212",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T18:47:12.582Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Whirlpool Corporation (Global IT)",
+      "careers_url": "https://www.whirlpoolcareers.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Work with Us",
+          "url": "https://www.whirlpoolcareers.com/work-with-us/jobs-redirect.html",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://jobs.whirlpool.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-23T18:47:19.717Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "William Blair",
+      "careers_url": "https://www.williamblair.com/Careers.aspx",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-23T18:47:27.154Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Williams-Sonoma",
+      "careers_url": "https://www.williams-sonomainc.com/careers/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-23T18:47:37.781Z",
+      "note": "board read, no job links found"
+    }
+  ]
+}
