@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1392,
-    "needs_review": 198,
+    "done": 1411,
+    "needs_review": 204,
     "failed": 4
   },
-  "last_run_id": "51409925361",
-  "run_count": 60,
+  "last_run_id": "51476375044",
+  "run_count": 61,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -11164,8 +11164,183 @@
       "fetched_at": "2026-12-23T18:47:37.781Z",
       "jobs_found": 0,
       "note": "board read, no job links found"
+    },
+    "Williams Companies": {
+      "status": "done",
+      "run_id": "51476375044",
+      "fetched_at": "2026-12-24T00:48:53.745Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Edison Insurance": {
+      "status": "done",
+      "run_id": "51476375044",
+      "fetched_at": "2026-12-24T00:49:01.010Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Wine.com": {
+      "status": "needs-review",
+      "run_id": "51476375044",
+      "fetched_at": "2026-12-24T00:49:08.754Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Wintrust Financial": {
+      "status": "done",
+      "run_id": "51476375044",
+      "fetched_at": "2026-12-24T00:49:14.116Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "WinWire Technologies": {
+      "status": "done",
+      "run_id": "51476375044",
+      "fetched_at": "2026-12-24T00:49:21.331Z",
+      "jobs_found": 39,
+      "note": "39 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "WisdomTree": {
+      "status": "needs-review",
+      "run_id": "51476375044",
+      "fetched_at": "2026-12-24T00:49:47.300Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Wiz": {
+      "status": "done",
+      "run_id": "51476375044",
+      "fetched_at": "2026-12-24T00:49:52.460Z",
+      "jobs_found": 81,
+      "note": "81 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Woodman's Markets": {
+      "status": "done",
+      "run_id": "51476375044",
+      "fetched_at": "2026-12-24T00:49:59.388Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Workiva": {
+      "status": "done",
+      "run_id": "51476375044",
+      "fetched_at": "2026-12-24T00:50:17.007Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Worldwide Express": {
+      "status": "done",
+      "run_id": "51476375044",
+      "fetched_at": "2026-12-24T00:50:31.350Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Xerox": {
+      "status": "done",
+      "run_id": "51476375044",
+      "fetched_at": "2026-12-24T00:50:46.820Z",
+      "jobs_found": 12,
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Xoriant Corporation": {
+      "status": "needs-review",
+      "run_id": "51476375044",
+      "fetched_at": "2026-12-24T00:50:54.386Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "YASH Technologies": {
+      "status": "needs-review",
+      "run_id": "51476375044",
+      "fetched_at": "2026-12-24T00:51:00.379Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Yelp": {
+      "status": "done",
+      "run_id": "51476375044",
+      "fetched_at": "2026-12-24T00:51:05.601Z",
+      "jobs_found": 39,
+      "note": "39 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Yokogawa Corporation of America (IT)": {
+      "status": "done",
+      "run_id": "51476375044",
+      "fetched_at": "2026-12-24T00:51:21.082Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Zdaas LLC": {
+      "status": "done",
+      "run_id": "51476375044",
+      "fetched_at": "2026-12-24T00:51:31.771Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Zensar Technologies": {
+      "status": "done",
+      "run_id": "51476375044",
+      "fetched_at": "2026-12-24T00:51:41.635Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Ziff Davis (Tech & Cyber Media)": {
+      "status": "done",
+      "run_id": "51476375044",
+      "fetched_at": "2026-12-24T00:51:51.322Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Zillow Group": {
+      "status": "needs-review",
+      "run_id": "51476375044",
+      "fetched_at": "2026-12-24T00:51:59.366Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Zions Bancorporation": {
+      "status": "done",
+      "run_id": "51476375044",
+      "fetched_at": "2026-12-24T00:52:04.877Z",
+      "jobs_found": 16,
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Zocdoc": {
+      "status": "needs-review",
+      "run_id": "51476375044",
+      "fetched_at": "2026-12-24T00:52:20.156Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Zuora": {
+      "status": "done",
+      "run_id": "51476375044",
+      "fetched_at": "2026-12-24T00:52:25.364Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Zurich Insurance Group": {
+      "status": "done",
+      "run_id": "51476375044",
+      "fetched_at": "2026-12-24T00:52:32.635Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Zurich North America": {
+      "status": "done",
+      "run_id": "51476375044",
+      "fetched_at": "2026-12-24T00:52:39.752Z",
+      "jobs_found": 21,
+      "note": "21 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Equitable": {
+      "status": "done",
+      "run_id": "51476375044",
+      "fetched_at": "2026-12-24T00:52:46.880Z",
+      "jobs_found": 8,
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-23T18:47:44.868Z",
+  "updated_at": "2026-12-24T00:52:54.595Z",
   "version": 1
 }

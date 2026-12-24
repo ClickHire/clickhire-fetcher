@@ -1,0 +1,1587 @@
+{
+  "summary": {
+    "run_id": "51476375044",
+    "run_at": "2026-12-24T00:52:54.595Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 19,
+    "needs_review": 6,
+    "failed": 0,
+    "raw_found": 256,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1056
+  },
+  "results": [
+    {
+      "company": "Williams Companies",
+      "careers_url": "https://www.williams.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Job Openings",
+          "url": "https://williams.wd5.myworkdayjobs.com/External",
+          "location": null
+        },
+        {
+          "title": "Total Rewards",
+          "url": "https://www.williams.com/careers/total-rewards/",
+          "location": null
+        },
+        {
+          "title": "Employees & Retirees",
+          "url": "https://www.williams.com/careers/employees/",
+          "location": null
+        },
+        {
+          "title": "Equal Employment Opportunity",
+          "url": "https://www.williams.com/careers/equal-employment-opportunity/",
+          "location": null
+        },
+        {
+          "title": "Power Innovation Jobs",
+          "url": "https://williams.wd5.myworkdayjobs.com/PowerExternal",
+          "location": null
+        },
+        {
+          "title": "Join our talent network",
+          "url": "https://williams.wd5.myworkdayjobs.com/en-US/External/introduceYourself",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T00:48:53.745Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Edison Insurance",
+      "careers_url": "https://www.windwardrisk.com/contact-us/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T00:49:01.010Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Wine.com",
+      "careers_url": "https://www.wine.com/content/about-us/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T00:49:08.754Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Wintrust Financial",
+      "careers_url": "https://www.wintrust.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "SEARCH JOBS",
+          "url": "https://careers.wintrust.com/",
+          "location": null
+        },
+        {
+          "title": "Careers Home navigation button",
+          "url": "https://www.wintrust.com/careers.html",
+          "location": null
+        },
+        {
+          "title": "About Us navigation button",
+          "url": "https://www.wintrust.com/careers/about-us.html",
+          "location": null
+        },
+        {
+          "title": "Students navigation button",
+          "url": "https://www.wintrust.com/careers/students.html",
+          "location": null
+        },
+        {
+          "title": "Search Jobs navigation button",
+          "url": "http://careers.wintrust.com/",
+          "location": null
+        },
+        {
+          "title": "VIEW JOBS, opens in a new tab",
+          "url": "https://wintrust.wd1.myworkdayjobs.com/Search",
+          "location": null
+        },
+        {
+          "title": "View the EEO is the Law and Applicant Rights Posters",
+          "url": "https://www.wintrust.com/careers/equal-opportunities.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T00:49:14.116Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "WinWire Technologies",
+      "careers_url": "https://www.winwire.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 39,
+      "jobs": [
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/project-manager-application-development/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/technical-architect-infrastructure-multi-cloud-including-azure/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/module-lead-2/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/senior-software-design-engineer/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/aws-lead/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/architect-power-bi/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/technical-lead/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/vice-president-of-new-sales/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/azure-infrastructure-architect/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/aws-cloud-technical-architect-gen-ai/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/senior-software-engineer-java-python-ai/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/technical-architect-net/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/sr-technical-lead-aws-cloud-engineering/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/data-engineer/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/aws-data-architect/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/technical-lead-veeva/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/senior-software-design-engineer-databricks-and-aws/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/sr-tech-lead-app-dev/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/copilot-developer/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/copilot-architect/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/business-coordinator/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/senior-program-manager-life-sciences/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/lead-data-scientist/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/business-analyst/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/sr-business-analyst/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/senior-software-development-engineer-data-and-analytics/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/technical-architect-net-full-stack/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/technical-architect-data-engineering-analytics/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/technical-architect-power-bi/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/technical-lead-net-full-stack/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/technical-lead-fabric-data-engineering/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/sr-technical-lead-app-dev/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/module-lead-fabric-data-engineering/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/data-engineers/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/senior-software-design-engineer-net-fullstack/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/project-manager/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/microsoft-copilot-sme-technical-consultant/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/business-analyst-crm/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://www.winwire.com/jobs/business-analyst-ai-data-statics-scientific/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T00:49:21.331Z",
+      "note": "39 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "WisdomTree",
+      "careers_url": "https://www.wisdomtree.com/corporate/careers-at-wisdomtree",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T00:49:47.300Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Wiz",
+      "careers_url": "https://www.wiz.io/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 81,
+      "jobs": [
+        {
+          "title": "Pricing",
+          "url": "https://www.wiz.io/pricing?cta_source=careers&cta_page=/careers&cta_placement=nav",
+          "location": null
+        },
+        {
+          "title": "Get a demo",
+          "url": "https://www.wiz.io/demo?cta_source=careers&cta_page=/careers&cta_placement=nav",
+          "location": null
+        },
+        {
+          "title": "Applied Data Scientist Expert CTO/Threat & AI ResearchTel Aviv",
+          "url": "https://www.wiz.io/careers/job/4621534006/applied-data-scientist-expert?gh_jid=4621534006",
+          "location": null
+        },
+        {
+          "title": "Applied Security ResearcherCTO/CTOTel Aviv",
+          "url": "https://www.wiz.io/careers/job/4692874006/applied-security-researcher?gh_jid=4692874006",
+          "location": null
+        },
+        {
+          "title": "Backend EngineerEngineering/Engineering Tel Aviv",
+          "url": "https://www.wiz.io/careers/job/4615162006/backend-engineer?gh_jid=4615162006",
+          "location": null
+        },
+        {
+          "title": "Commercial Strategy & Operations Manager, AMER Field OperationsSales/RevOpsRemote - USA",
+          "url": "https://www.wiz.io/careers/job/4737417006/commercial-strategy-operations-manager-amer-field-operations?gh_jid=4737417006",
+          "location": null
+        },
+        {
+          "title": "CTO Operations EngineerCTO/Solutions & OpsTel Aviv",
+          "url": "https://www.wiz.io/careers/job/4650468006/cto-operations-engineer?gh_jid=4650468006",
+          "location": null
+        },
+        {
+          "title": "Designated Support EngineerSupport/Support Remote - Ireland",
+          "url": "https://www.wiz.io/careers/job/4734398006/designated-support-engineer?gh_jid=4734398006",
+          "location": null
+        },
+        {
+          "title": "DevOps EngineerEngineering/DevOpsTel Aviv",
+          "url": "https://www.wiz.io/careers/job/4615172006/dev-ops-engineer?gh_jid=4615172006",
+          "location": null
+        },
+        {
+          "title": "DevOps Engineer (NYC)Engineering/DevOpsNew York City",
+          "url": "https://www.wiz.io/careers/job/4615184006/dev-ops-engineer-nyc?gh_jid=4615184006",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account ExecutiveSales/Field SalesTel Aviv",
+          "url": "https://www.wiz.io/careers/job/4663668006/enterprise-account-executive?gh_jid=4663668006",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive, TorontoSales/Field SalesToronto, Ontario",
+          "url": "https://www.wiz.io/careers/job/4733656006/enterprise-account-executive-toronto?gh_jid=4733656006",
+          "location": null
+        },
+        {
+          "title": "Executive Assistant, CTO & ProductProduct/ProductTel Aviv",
+          "url": "https://www.wiz.io/careers/job/4721409006/executive-assistant-cto-product?gh_jid=4721409006",
+          "location": null
+        },
+        {
+          "title": "Expert Backend EngineerEngineering/Engineering New York City",
+          "url": "https://www.wiz.io/careers/job/4615213006/expert-backend-engineer?gh_jid=4615213006",
+          "location": null
+        },
+        {
+          "title": "Expert Backend EngineerEngineering/Engineering Tel Aviv",
+          "url": "https://www.wiz.io/careers/job/4615211006/expert-backend-engineer?gh_jid=4615211006",
+          "location": null
+        },
+        {
+          "title": "Expert Backend Engineer Engineering/EngineeringLondon, UK",
+          "url": "https://www.wiz.io/careers/job/4614638006/expert-backend-engineer?gh_jid=4614638006",
+          "location": null
+        },
+        {
+          "title": "Expert Frontend EngineerEngineering/Engineering Tel Aviv",
+          "url": "https://www.wiz.io/careers/job/4615218006/expert-frontend-engineer?gh_jid=4615218006",
+          "location": null
+        },
+        {
+          "title": "Federal Account ExecutiveSales/Field SalesWashington, D.C.",
+          "url": "https://www.wiz.io/careers/job/4720328006/federal-account-executive?gh_jid=4720328006",
+          "location": null
+        },
+        {
+          "title": "FinOps Engineer Product/ProductTel Aviv",
+          "url": "https://www.wiz.io/careers/job/4726277006/fin-ops-engineer?gh_jid=4726277006",
+          "location": null
+        },
+        {
+          "title": "Global Director, Security Outcome Architects (SOA)Advanced Services/Advanced Services New York City",
+          "url": "https://www.wiz.io/careers/job/4735492006/global-director-security-outcome-architects-soa?gh_jid=4735492006",
+          "location": null
+        },
+        {
+          "title": "Growth Account Executive - EastSales/Field SalesRemote - USA",
+          "url": "https://www.wiz.io/careers/job/4717735006/growth-account-executive-east?gh_jid=4717735006",
+          "location": null
+        },
+        {
+          "title": "Head of Partner MarketingMarketing/Field MarketingRemote - USA",
+          "url": "https://www.wiz.io/careers/job/4730112006/head-of-partner-marketing?gh_jid=4730112006",
+          "location": null
+        },
+        {
+          "title": "Incident ResponderEngineering/Threat & Risk ServicesTel Aviv",
+          "url": "https://www.wiz.io/careers/job/4690860006/incident-responder?gh_jid=4690860006",
+          "location": null
+        },
+        {
+          "title": "Incident ResponderEngineering/Threat & Risk ServicesLondon, UK",
+          "url": "https://www.wiz.io/careers/job/4690856006/incident-responder?gh_jid=4690856006",
+          "location": null
+        },
+        {
+          "title": "Low Level EngineerEngineering/Engineering Tel Aviv",
+          "url": "https://www.wiz.io/careers/job/4378449006/low-level-engineer?gh_jid=4378449006",
+          "location": null
+        },
+        {
+          "title": "Majors Account Executive - Conglomerates, West IndiaSales/Field SalesMumbai, India",
+          "url": "https://www.wiz.io/careers/job/4712673006/majors-account-executive-conglomerates-west-india?gh_jid=4712673006",
+          "location": null
+        },
+        {
+          "title": "Majors Account Executive - South IndiaSales/Field SalesBengaluru, India",
+          "url": "https://www.wiz.io/careers/job/4734401006/majors-account-executive-south-india?gh_jid=4734401006",
+          "location": null
+        },
+        {
+          "title": "Manager, Solutions Support Engineering - São Paulo (SP), BrazilSupport/SupportRemote - Brazil",
+          "url": "https://www.wiz.io/careers/job/4709330006/manager-solutions-support-engineering-s-o-paulo-sp-brazil?gh_jid=4709330006",
+          "location": null
+        },
+        {
+          "title": "Marketing Operations ManagerSales/RevOpsBengaluru, India",
+          "url": "https://www.wiz.io/careers/job/4733539006/marketing-operations-manager?gh_jid=4733539006",
+          "location": null
+        },
+        {
+          "title": "Marketing Operations ManagerSales/RevOpsRemote - Singapore",
+          "url": "https://www.wiz.io/careers/job/4733538006/marketing-operations-manager?gh_jid=4733538006",
+          "location": null
+        },
+        {
+          "title": "Marketing Operations ManagerSales/RevOpsRemote - Australia",
+          "url": "https://www.wiz.io/careers/job/4720621006/marketing-operations-manager?gh_jid=4720621006",
+          "location": null
+        },
+        {
+          "title": "Marketing Operations ManagerSales/RevOpsLondon, UK; Remote - United Kingdom",
+          "url": "https://www.wiz.io/careers/job/4733586006/marketing-operations-manager?gh_jid=4733586006",
+          "location": null
+        },
+        {
+          "title": "Mid-Enterprise Account Executive, PNWSales/Field SalesPortland, Oregon; Seattle, Washington",
+          "url": "https://www.wiz.io/careers/job/4736895006/mid-enterprise-account-executive-pnw?gh_jid=4736895006",
+          "location": null
+        },
+        {
+          "title": "Mid-Enterprise Account Executive - South IndiaSales/Field SalesBengaluru, India",
+          "url": "https://www.wiz.io/careers/job/4684255006/mid-enterprise-account-executive-south-india?gh_jid=4684255006",
+          "location": null
+        },
+        {
+          "title": "Mid-Enterprise Account Executive - West IndiaSales/Field SalesMumbai, India",
+          "url": "https://www.wiz.io/careers/job/4685271006/mid-enterprise-account-executive-west-india?gh_jid=4685271006",
+          "location": null
+        },
+        {
+          "title": "Office CoordinatorOperations/Global Employee Experience & IL OpsTel Aviv",
+          "url": "https://www.wiz.io/careers/job/4732446006/office-coordinator?gh_jid=4732446006",
+          "location": null
+        },
+        {
+          "title": "Principal Solutions EngineerSales/SETel Aviv",
+          "url": "https://www.wiz.io/careers/job/4691241006/principal-solutions-engineer?gh_jid=4691241006",
+          "location": null
+        },
+        {
+          "title": "Product DesignerProduct/ProductTel Aviv",
+          "url": "https://www.wiz.io/careers/job/4599708006/product-designer?gh_jid=4599708006",
+          "location": null
+        },
+        {
+          "title": "Product Enablement Program ManagerMarketing/Brand & ProductRemote - USA",
+          "url": "https://www.wiz.io/careers/job/4730882006/product-enablement-program-manager?gh_jid=4730882006",
+          "location": null
+        },
+        {
+          "title": "Product Manager, AI Product/ProductTel Aviv",
+          "url": "https://www.wiz.io/careers/job/4004237006/product-manager-ai?gh_jid=4004237006",
+          "location": null
+        },
+        {
+          "title": "Product Technical Architect, CTO OfficeCTO/CTOTel Aviv",
+          "url": "https://www.wiz.io/careers/job/4615226006/product-technical-architect-cto-office?gh_jid=4615226006",
+          "location": null
+        },
+        {
+          "title": "Regional Director, Sales - North IndiaSales/Field SalesDelhi, India",
+          "url": "https://www.wiz.io/careers/job/4700380006/regional-director-sales-north-india?gh_jid=4700380006",
+          "location": null
+        },
+        {
+          "title": "Regional Partner ManagerSales/ChannelsRemote - Japan",
+          "url": "https://www.wiz.io/careers/job/4685263006/regional-partner-manager?gh_jid=4685263006",
+          "location": null
+        },
+        {
+          "title": "Regional Partner Manager, MSP (Central- und Northern Europe)Sales/ChannelsRemote - Germany",
+          "url": "https://www.wiz.io/careers/job/4704415006/regional-partner-manager-msp-central-und-northern-europe?gh_jid=4704415006",
+          "location": null
+        },
+        {
+          "title": "Regional Vice President, Korea Sales/Field SalesRemote - South Korea",
+          "url": "https://www.wiz.io/careers/job/4671764006/regional-vice-president-korea?gh_jid=4671764006",
+          "location": null
+        },
+        {
+          "title": "Regional Vice President, Sales, NordicsSales/Field SalesRemote - Netherlands",
+          "url": "https://www.wiz.io/careers/job/4733594006/regional-vice-president-sales-nordics?gh_jid=4733594006",
+          "location": null
+        },
+        {
+          "title": "Security Engineer Security/Product SecurityTel Aviv",
+          "url": "https://www.wiz.io/careers/job/4422889006/security-engineer?gh_jid=4422889006",
+          "location": null
+        },
+        {
+          "title": "Security Engineer - ProductSecurity/Product SecurityLondon, UK; Remote - United Kingdom",
+          "url": "https://www.wiz.io/careers/job/4704730006/security-engineer-product?gh_jid=4704730006",
+          "location": null
+        },
+        {
+          "title": "Security Engineer - ProductSecurity/Product SecurityMadrid, Spain; Remote - Spain",
+          "url": "https://www.wiz.io/careers/job/4707179006/security-engineer-product?gh_jid=4707179006",
+          "location": null
+        },
+        {
+          "title": "Security Engineer - ProductSecurity/Product SecurityRemote - Ireland",
+          "url": "https://www.wiz.io/careers/job/4707180006/security-engineer-product?gh_jid=4707180006",
+          "location": null
+        },
+        {
+          "title": "Security Engineer - ProductSecurity/Product SecurityAmsterdam, Netherlands; Remote - Netherlands",
+          "url": "https://www.wiz.io/careers/job/4707177006/security-engineer-product?gh_jid=4707177006",
+          "location": null
+        },
+        {
+          "title": "Security Engineer - ProductSecurity/Product SecurityParis, France; Remote - France",
+          "url": "https://www.wiz.io/careers/job/4707178006/security-engineer-product?gh_jid=4707178006",
+          "location": null
+        },
+        {
+          "title": "Security Engineer, Product & Production InfrastructureSecurity/Product SecurityRemote - USA",
+          "url": "https://www.wiz.io/careers/job/4711762006/security-engineer-product-production-infrastructure?gh_jid=4711762006",
+          "location": null
+        },
+        {
+          "title": "Security Operations SpecialistIT & Security/Physical Security & Enterprise ResilienceTel Aviv",
+          "url": "https://www.wiz.io/careers/job/4718925006/security-operations-specialist?gh_jid=4718925006",
+          "location": null
+        },
+        {
+          "title": "Security Researcher CTO/Threat & AI ResearchTel Aviv",
+          "url": "https://www.wiz.io/careers/job/4681239006/security-researcher?gh_jid=4681239006",
+          "location": null
+        },
+        {
+          "title": "Senior Customer Assurance AnalystSecurity/GRCRemote - USA",
+          "url": "https://www.wiz.io/careers/job/4728651006/senior-customer-assurance-analyst?gh_jid=4728651006",
+          "location": null
+        },
+        {
+          "title": "Senior Manager, Public Sector Compliance OperationsSecurity/Public SectorRemote - USA",
+          "url": "https://www.wiz.io/careers/job/4736606006/senior-manager-public-sector-compliance-operations?gh_jid=4736606006",
+          "location": null
+        },
+        {
+          "title": "Senior Product Marketing ManagerMarketing/Brand & ProductRemote - USA",
+          "url": "https://www.wiz.io/careers/job/4561216006/senior-product-marketing-manager?gh_jid=4561216006",
+          "location": null
+        },
+        {
+          "title": "Senior Solutions Engineer - South IndiaSales/SEBengaluru, India",
+          "url": "https://www.wiz.io/careers/job/4728256006/senior-solutions-engineer-south-india?gh_jid=4728256006",
+          "location": null
+        },
+        {
+          "title": "Senior Technical Product Marketing ManagerMarketing/Brand & ProductRemote - USA",
+          "url": "https://www.wiz.io/careers/job/4439983006/senior-technical-product-marketing-manager?gh_jid=4439983006",
+          "location": null
+        },
+        {
+          "title": "Software Engineer - CTO OfficeCTO/Threat & AI ResearchTel Aviv",
+          "url": "https://www.wiz.io/careers/job/4650548006/software-engineer-cto-office?gh_jid=4650548006",
+          "location": null
+        },
+        {
+          "title": "Solutions EngineerSales/SERemote - Japan",
+          "url": "https://www.wiz.io/careers/job/4665302006/solutions-engineer?gh_jid=4665302006",
+          "location": null
+        },
+        {
+          "title": "Solutions Engineer - West IndiaSales/SEMumbai, India",
+          "url": "https://www.wiz.io/careers/job/4694462006/solutions-engineer-west-india?gh_jid=4694462006",
+          "location": null
+        },
+        {
+          "title": "Solutions Support EngineerSupport/Support Remote - India",
+          "url": "https://www.wiz.io/careers/job/4714932006/solutions-support-engineer?gh_jid=4714932006",
+          "location": null
+        },
+        {
+          "title": "Solutions Support Engineer, (Cloud Security & AI) Support/Support Remote - Japan",
+          "url": "https://www.wiz.io/careers/job/4734396006/solutions-support-engineer-cloud-security-ai?gh_jid=4734396006",
+          "location": null
+        },
+        {
+          "title": "Solutions Support Engineer, São Paulo (SP), BrazilSupport/Support Remote - Brazil",
+          "url": "https://www.wiz.io/careers/job/4710117006/solutions-support-engineer-s-o-paulo-sp-brazil?gh_jid=4710117006",
+          "location": null
+        },
+        {
+          "title": "Sr. Solutions Engineer - North IndiaSales/SEDelhi, India",
+          "url": "https://www.wiz.io/careers/job/4736123006/sr-solutions-engineer-north-india?gh_jid=4736123006",
+          "location": null
+        },
+        {
+          "title": "Strategic Events ManagerMarketing/Strategic & Corporate EventsNew York City",
+          "url": "https://www.wiz.io/careers/job/4737076006/strategic-events-manager?gh_jid=4737076006",
+          "location": null
+        },
+        {
+          "title": "Technical Account ManagerTechnical Solutions Management/Technical Solutions ManagementParis, France",
+          "url": "https://www.wiz.io/careers/job/4732491006/technical-account-manager?gh_jid=4732491006",
+          "location": null
+        },
+        {
+          "title": "Technical Account ManagerTechnical Solutions Management/Technical Solutions Management Remote - Japan",
+          "url": "https://www.wiz.io/careers/job/4682671006/technical-account-manager?gh_jid=4682671006",
+          "location": null
+        },
+        {
+          "title": "Technical Account Manager, ANZTechnical Solutions Management/Technical Solutions Management Remote - Australia",
+          "url": "https://www.wiz.io/careers/job/4730442006/technical-account-manager-anz?gh_jid=4730442006",
+          "location": null
+        },
+        {
+          "title": "Technical Account Manager, UKTechnical Solutions Management/Technical Solutions ManagementRemote - United Kingdom",
+          "url": "https://www.wiz.io/careers/job/4732488006/technical-account-manager-uk?gh_jid=4732488006",
+          "location": null
+        },
+        {
+          "title": "Technical Escalation & Incident Response EngineerCTO/CTONew York City",
+          "url": "https://www.wiz.io/careers/job/4717894006/technical-escalation-incident-response-engineer?gh_jid=4717894006",
+          "location": null
+        },
+        {
+          "title": "Technical Product AssociateProduct/ProductTel Aviv",
+          "url": "https://www.wiz.io/careers/job/4615170006/technical-product-associate?gh_jid=4615170006",
+          "location": null
+        },
+        {
+          "title": "Technical Product Marketing ManagerMarketing/Brand & ProductTel Aviv",
+          "url": "https://www.wiz.io/careers/job/4710823006/technical-product-marketing-manager?gh_jid=4710823006",
+          "location": null
+        },
+        {
+          "title": "Technical WriterProduct/ProductTel Aviv",
+          "url": "https://www.wiz.io/careers/job/4701311006/technical-writer?gh_jid=4701311006",
+          "location": null
+        },
+        {
+          "title": "Threat Detection Researcher (Cloud) CTO/Threat & AI ResearchTel Aviv",
+          "url": "https://www.wiz.io/careers/job/4566780006/threat-detection-researcher-cloud?gh_jid=4566780006",
+          "location": null
+        },
+        {
+          "title": "Threat Detection Researcher (Windows/Linux/MacOS)CTO/Threat & AI ResearchNew York City",
+          "url": "https://www.wiz.io/careers/job/4693950006/threat-detection-researcher-windows-linux-mac-os?gh_jid=4693950006",
+          "location": null
+        },
+        {
+          "title": "Threat Detection Researcher (Windows/Linux/MacOS) CTO/Threat & AI ResearchTel Aviv",
+          "url": "https://www.wiz.io/careers/job/4670481006/threat-detection-researcher-windows-linux-mac-os?gh_jid=4670481006",
+          "location": null
+        },
+        {
+          "title": "Threat ResearcherCTO/Threat & AI ResearchTel Aviv",
+          "url": "https://www.wiz.io/careers/job/4707600006/threat-researcher?gh_jid=4707600006",
+          "location": null
+        },
+        {
+          "title": "Vulnerability Research EngineerCTO/Threat & AI ResearchTel Aviv",
+          "url": "https://www.wiz.io/careers/job/4717435006/vulnerability-research-engineer?gh_jid=4717435006",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T00:49:52.460Z",
+      "note": "81 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Woodman's Markets",
+      "careers_url": "https://www.woodmans-food.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T00:49:59.388Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Workiva",
+      "careers_url": "https://www.workiva.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "(opens in a new tab)",
+          "url": "https://www.workiva.com/careers/culture",
+          "location": null
+        },
+        {
+          "title": "(opens in a new tab)",
+          "url": "https://www.workiva.com/careers/benefits",
+          "location": null
+        },
+        {
+          "title": "(opens in a new tab)",
+          "url": "https://www.workiva.com/careers/internships",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T00:50:17.007Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Worldwide Express",
+      "careers_url": "https://www.wwex.com/company/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Explore Careers(opens in new tab)",
+          "url": "https://jobs.dayforcehcm.com/en-US/wwex/CANDIDATEPORTAL",
+          "location": null
+        },
+        {
+          "title": "explore opportunities like franchise ownership",
+          "url": "https://www.wwex.com/shipping-resources/wwex-group-career-kurt-watkins-qa",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T00:50:31.350Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Xerox",
+      "careers_url": "https://www.xerox.com/en-us/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 12,
+      "jobs": [
+        {
+          "title": "Xerox Careers Contacts: Xerox Careers Contacts",
+          "url": "https://www.xerox.com/en-us/jobs/contacts",
+          "location": null
+        },
+        {
+          "title": "Former Xerox Employees",
+          "url": "https://www.xerox.com/en-us/jobs/alumni",
+          "location": null
+        },
+        {
+          "title": "Learn more: Meet Our Team: Real Stories and Employee Experiences at Xerox",
+          "url": "https://www.xerox.com/en-us/jobs/employee-profiles/employee-testimonials",
+          "location": null
+        },
+        {
+          "title": "Learn more: Xerox Employee Benefits: Total Value-Benefit Offerings to Meet Every Need",
+          "url": "https://www.xerox.com/en-us/jobs/employee-benefits",
+          "location": null
+        },
+        {
+          "title": "Learn more: Xerox Learning and Development",
+          "url": "https://www.xerox.com/en-us/jobs/learning-and-development",
+          "location": null
+        },
+        {
+          "title": "Learn more: Global Connection and Belonging",
+          "url": "https://www.xerox.com/en-us/jobs/connection",
+          "location": null
+        },
+        {
+          "title": "Launching Your Career at Xerox - Learn more",
+          "url": "https://www.xerox.com/en-us/jobs/student-internship-program",
+          "location": null
+        },
+        {
+          "title": "Notice regarding fraudulent job offers: Fraudulent Job Offer Information - Xerox",
+          "url": "https://www.xerox.com/en-us/about/fraudulent-job-offer-information",
+          "location": null
+        },
+        {
+          "title": "Tweet (opens in new window)",
+          "url": "https://twitter.com/intent/tweet?url=https%3A%2F%2Fwww.xerox.com%2Fen-us%2Fjobs&text=Xerox%20Careers%3A%20Grow%20Your%20Skills%20%26%20Career%20-%20Xerox%20-%20Xerox%20careers%20allow%20ideas%20and%20people%20to%20thrive.%20Discover%20your%20future%20with%20Xerox%20and%20allow%20them%20to%20help%20grow%20your%20skills%20and%20advance%20your%20career.",
+          "location": null
+        },
+        {
+          "title": "Share on Facebook (opens in new window)",
+          "url": "https://www.facebook.com/share.php?u=https%3A%2F%2Fwww.xerox.com%2Fen-us%2Fjobs",
+          "location": null
+        },
+        {
+          "title": "Share on LinkedIn (opens in new window)",
+          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.xerox.com%2Fen-us%2Fjobs",
+          "location": null
+        },
+        {
+          "title": "Share with an Email",
+          "url": "mailto:?subject=Xerox%20Careers%3A%20Grow%20Your%20Skills%20%26%20Career%20-%20Xerox&body=Xerox%20Careers%3A%20Grow%20Your%20Skills%20%26%20Career%20-%20Xerox%0Ahttps%3A%2F%2Fwww.xerox.com%2Fen-us%2Fjobs%0A%0AXerox%20careers%20allow%20ideas%20and%20people%20to%20thrive.%20Discover%20your%20future%20with%20Xerox%20and%20allow%20them%20to%20help%20grow%20your%20skills%20and%20advance%20your%20career.%0A",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T00:50:46.820Z",
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Xoriant Corporation",
+      "careers_url": "https://www.xoriant.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T00:50:54.386Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "YASH Technologies",
+      "careers_url": "https://www.yash.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T00:51:00.379Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Yelp",
+      "careers_url": "https://www.yelp.careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 39,
+      "jobs": [
+        {
+          "title": "Company Logo",
+          "url": "https://www.yelp.careers/us/en/",
+          "location": null
+        },
+        {
+          "title": "Home",
+          "url": "https://www.yelp.careers/us/en/home",
+          "location": null
+        },
+        {
+          "title": "See the benefits and perks of working at Yelp",
+          "url": "https://www.yelp.careers/us/en/benefits-at-yelp",
+          "location": null
+        },
+        {
+          "title": "See the culture at Yelp",
+          "url": "https://www.yelp.careers/us/en/culture-at-yelp",
+          "location": null
+        },
+        {
+          "title": "See how we work remotely",
+          "url": "https://www.yelp.careers/us/en/how-we-work-yelp",
+          "location": null
+        },
+        {
+          "title": "Brand Sales Roles",
+          "url": "https://www.yelp.careers/us/en/preparing-for-your-brand-sales-role-interview",
+          "location": null
+        },
+        {
+          "title": "Preparing for Your Enterprise Sales Role Interview",
+          "url": "https://www.yelp.careers/us/en/preparing-for-your-enterprise-sales-role-interview",
+          "location": null
+        },
+        {
+          "title": "Preparing for Your Inside Sales Representative Interview",
+          "url": "https://www.yelp.careers/us/en/preparing-for-your-inside-sales-representative-interview",
+          "location": null
+        },
+        {
+          "title": "Preparing for Your Partner Sales Role Interview",
+          "url": "https://www.yelp.careers/us/en/preparing-for-your-partner-sales-role-interview",
+          "location": null
+        },
+        {
+          "title": "Restaurant Sales Roles",
+          "url": "https://www.yelp.careers/us/en/preparing-for-your-restaurant-sales-role-interview",
+          "location": null
+        },
+        {
+          "title": "Sales Manager",
+          "url": "https://www.yelp.careers/us/en/preparing-for-your-sales-manager-interview",
+          "location": null
+        },
+        {
+          "title": "Preparing for Your General & Administrative Role Interview",
+          "url": "https://www.yelp.careers/us/en/preparing-for-your-general-administrative-role-interview",
+          "location": null
+        },
+        {
+          "title": "Preparing for Your Tech Role Interview",
+          "url": "https://www.yelp.careers/us/en/preparing-for-your-tech-role-interview",
+          "location": null
+        },
+        {
+          "title": "Hear employee testimonials from our Local Sales team",
+          "url": "https://www.yelp.careers/us/en/local-sales-employee-stories",
+          "location": null
+        },
+        {
+          "title": "Hear employee stories from our Local Sales Leadership team",
+          "url": "https://www.yelp.careers/us/en/sales-leadership-career-stories",
+          "location": null
+        },
+        {
+          "title": "Yelp Jobs in Canada",
+          "url": "https://www.yelp.careers/us/en/yelp-jobs-in-canada",
+          "location": null
+        },
+        {
+          "title": "Yelp Jobs in Germany",
+          "url": "https://www.yelp.careers/us/en/yelp-jobs-in-germany",
+          "location": null
+        },
+        {
+          "title": "Yelp jobs in Ireland",
+          "url": "https://www.yelp.careers/us/en/yelp-jobs-in-ireland",
+          "location": null
+        },
+        {
+          "title": "Mexico",
+          "url": "https://www.yelp.careers/us/en/yelp-jobs-in-mexico",
+          "location": null
+        },
+        {
+          "title": "Yelp Jobs in the United Kingdom",
+          "url": "https://www.yelp.careers/us/en/yelp-jobs-in-the-united-kingdom",
+          "location": null
+        },
+        {
+          "title": "Yelp Jobs in the United States",
+          "url": "https://www.yelp.careers/us/en/yelp-jobs-in-the-united-states",
+          "location": null
+        },
+        {
+          "title": "Business Technology Jobs",
+          "url": "https://www.yelp.careers/us/en/c/business-technology-jobs",
+          "location": null
+        },
+        {
+          "title": "Community Jobs",
+          "url": "https://www.yelp.careers/us/en/c/community-jobs",
+          "location": null
+        },
+        {
+          "title": "Data Science & Analytics Jobs",
+          "url": "https://www.yelp.careers/us/en/c/data-science-analytics-jobs",
+          "location": null
+        },
+        {
+          "title": "Engineering Jobs",
+          "url": "https://www.yelp.careers/us/en/c/engineering-jobs",
+          "location": null
+        },
+        {
+          "title": "General & Administrative Jobs",
+          "url": "https://www.yelp.careers/us/en/c/general-administrative-jobs",
+          "location": null
+        },
+        {
+          "title": "Jobs in IT",
+          "url": "https://www.yelp.careers/us/en/c/it-jobs",
+          "location": null
+        },
+        {
+          "title": "Marketing Jobs",
+          "url": "https://www.yelp.careers/us/en/c/marketing-jobs",
+          "location": null
+        },
+        {
+          "title": "Product Design Jobs",
+          "url": "https://www.yelp.careers/us/en/c/product-design-jobs",
+          "location": null
+        },
+        {
+          "title": "Product Management Jobs",
+          "url": "https://www.yelp.careers/us/en/c/product-management-jobs",
+          "location": null
+        },
+        {
+          "title": "Sales & Customer Success Jobs",
+          "url": "https://www.yelp.careers/us/en/c/sales-customer-success-jobs",
+          "location": null
+        },
+        {
+          "title": "Learn about Local Sales Careers at Yelp",
+          "url": "https://www.yelp.careers/us/en/local-sales-careers-at-yelp",
+          "location": null
+        },
+        {
+          "title": "Upcoming events for Yelp Careers",
+          "url": "https://www.yelp.careers/us/en/events",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://www.yelp.careers/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Cookie Settings",
+          "url": "https://www.yelp.careers/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Explore Corporate Careers",
+          "url": "https://www.yelp.careers/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "Other 1 Job",
+          "url": "https://www.yelp.careers/us/en/c/other-jobs",
+          "location": null
+        },
+        {
+          "title": "Achieving big milestones and career growth on Yelp’s Local Sales team",
+          "url": "https://blog.yelp.com/life-at-yelp/achieving-big-milestones-and-career-growth-on-yelps-local-sales-team/",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://www.yelp.careers/us/en/request-personal-information",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T00:51:05.601Z",
+      "note": "39 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Yokogawa Corporation of America (IT)",
+      "careers_url": "https://www.yokogawa.com/us/about/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Who we are",
+          "url": "https://www.yokogawa.com/us/about/careers/who-we-are/",
+          "location": null
+        },
+        {
+          "title": "STEMPOWERMENT Camp",
+          "url": "https://www.yokogawa.com/us/about/careers/stempowerment-camp/",
+          "location": null
+        },
+        {
+          "title": "View Current Job Listings",
+          "url": "https://wd3.myworkdaysite.com/recruiting/yokogawa/yokogawa-career-site",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T00:51:21.082Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Zdaas LLC",
+      "careers_url": "https://www.zdaas.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T00:51:31.771Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Zensar Technologies",
+      "careers_url": "https://www.zensar.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Zensar Learning Academy",
+          "url": "https://www.zensar.com/careers/learning-academy",
+          "location": null
+        },
+        {
+          "title": "Z@Z: Gen Z At Zensar",
+          "url": "https://www.zensar.com/careers/genz-at-zensar",
+          "location": null
+        },
+        {
+          "title": "Know more",
+          "url": "https://www.zensar.com/careers/recruitment-fraud-alert",
+          "location": null
+        },
+        {
+          "title": "EnLiven Program",
+          "url": "https://www.zensar.com/newsroom/press-releases/zensar039s-enliven-initiative-to-help-women-join-the-workforce-after-a-career-break",
+          "location": null
+        },
+        {
+          "title": "Media releaseUS creative agency Indigo Slate announces European expansion with London office openingLearn more",
+          "url": "https://www.zensar.com/newsroom/press-releases/us-creative-agency-indigo-slate-announces-european-expansion-london-office-opening",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T00:51:41.635Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Ziff Davis (Tech & Cyber Media)",
+      "careers_url": "https://www.ziffdavis.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Employee Benefits",
+          "url": "https://www.ziffdavis.com/careers/employee-benefits",
+          "location": null
+        },
+        {
+          "title": "ReStart",
+          "url": "https://www.ziffdavis.com/careers/restart",
+          "location": null
+        },
+        {
+          "title": "Read our jobs advisory",
+          "url": "https://www.ziffdavis.com/general/jobsadvisory",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T00:51:51.322Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Zillow Group",
+      "careers_url": "https://www.zillowgroup.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T00:51:59.366Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Zions Bancorporation",
+      "careers_url": "https://www.zionsbank.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 16,
+      "jobs": [
+        {
+          "title": "Search Jobs",
+          "url": "https://careers.zionsbank.com/jobs/search/",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.zionsbank.com/personal/careers/benefits",
+          "location": null
+        },
+        {
+          "title": "Everyone Counts",
+          "url": "https://www.zionsbank.com/personal/careers/everyone-counts",
+          "location": null
+        },
+        {
+          "title": "Culture",
+          "url": "https://www.zionsbank.com/personal/careers/culture",
+          "location": null
+        },
+        {
+          "title": "Early Career Development",
+          "url": "https://www.zionsbank.com/personal/careers/early-career",
+          "location": null
+        },
+        {
+          "title": "careers@zionsbancorp.com",
+          "url": "mailto:careers@zionsbancorp.com",
+          "location": null
+        },
+        {
+          "title": "Banking",
+          "url": "https://careers.zionsbank.com/page/zfnb-banking-322",
+          "location": null
+        },
+        {
+          "title": "Customer Service and Support",
+          "url": "https://careers.zionsbank.com/page/zfnb-customer-service-and-support-292",
+          "location": null
+        },
+        {
+          "title": "Finance",
+          "url": "https://careers.zionsbank.com/page/zfnb-finance-and-accounting-308",
+          "location": null
+        },
+        {
+          "title": "Human Resources",
+          "url": "https://careers.zionsbank.com/page/human-resources-167",
+          "location": null
+        },
+        {
+          "title": "Lending",
+          "url": "https://careers.zionsbank.com/page/zfnb-lending-330",
+          "location": null
+        },
+        {
+          "title": "Marketing and Communications",
+          "url": "https://careers.zionsbank.com/page/marketing-and-communications-168",
+          "location": null
+        },
+        {
+          "title": "Risk and Compliance",
+          "url": "https://careers.zionsbank.com/page/zfnb-risk-and-compliance-300",
+          "location": null
+        },
+        {
+          "title": "Technology and Operations",
+          "url": "https://careers.zionsbank.com/page/technology-and-operations-155",
+          "location": null
+        },
+        {
+          "title": "Wealth Management and Trust",
+          "url": "https://careers.zionsbank.com/page/zfnb-wealth-management-and-trust-279",
+          "location": null
+        },
+        {
+          "title": "Latest Jobs",
+          "url": "https://careers.zionsbank.com/latest-jobs",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T00:52:04.877Z",
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Zocdoc",
+      "careers_url": "https://www.zocdoc.com/about/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T00:52:20.156Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Zuora",
+      "careers_url": "https://www.zuora.com/about/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T00:52:25.364Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Zurich Insurance Group",
+      "careers_url": "https://www.zurich.com/careers/experienced-hires",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 11,
+      "jobs": [
+        {
+          "title": "Job search",
+          "url": "https://www.careers.zurich.com/go/Next-Generation-Careers/8578702/",
+          "location": null
+        },
+        {
+          "title": "Join us",
+          "url": "https://www.careers.zurich.com/search/?createNewAlert=false&q=&optionsFacetsDD_department=Actuarial%20%26%20Pricing%20Analytics",
+          "location": null
+        },
+        {
+          "title": "Join us",
+          "url": "https://www.careers.zurich.com/search/?createNewAlert=false&q=&optionsFacetsDD_department=Claims",
+          "location": null
+        },
+        {
+          "title": "Join us",
+          "url": "https://www.careers.zurich.com/search/?createNewAlert=false&q=&optionsFacetsDD_department=Underwriting",
+          "location": null
+        },
+        {
+          "title": "Join us",
+          "url": "https://www.careers.zurich.com/search/?createNewAlert=false&q=&optionsFacetsDD_department=Information%20Technology",
+          "location": null
+        },
+        {
+          "title": "Join us",
+          "url": "https://www.careers.zurich.com/search/?createNewAlert=false&q=&optionsFacetsDD_department=Risk%20Engineering",
+          "location": null
+        },
+        {
+          "title": "Join us",
+          "url": "https://www.careers.zurich.com/search/?q=&locationsearch=",
+          "location": null
+        },
+        {
+          "title": "Join us",
+          "url": "https://www.careers.zurich.com/",
+          "location": null
+        },
+        {
+          "title": "Find out more",
+          "url": "https://www.zurich.com/careers/hiring-process",
+          "location": null
+        },
+        {
+          "title": "Find out more",
+          "url": "https://www.zurich.com/careers/students-and-early-careers",
+          "location": null
+        },
+        {
+          "title": "Find out more",
+          "url": "https://www.zurich.com/careers/frequently-asked-questions",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T00:52:32.635Z",
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Zurich North America",
+      "careers_url": "https://www.zurichna.com/en/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 21,
+      "jobs": [
+        {
+          "title": "Zurich Apprenticeship Program",
+          "url": "https://www.zurichna.com/careers/apprentices",
+          "location": null
+        },
+        {
+          "title": "Benefits and compensation at Zurich",
+          "url": "https://www.zurichna.com/careers/benefits",
+          "location": null
+        },
+        {
+          "title": "Experienced professionals",
+          "url": "https://www.zurichna.com/careers/experienced-professionals",
+          "location": null
+        },
+        {
+          "title": "Underwriting",
+          "url": "https://www.zurichna.com/careers/experienced-professionals/underwriting",
+          "location": null
+        },
+        {
+          "title": "Claims",
+          "url": "https://www.zurichna.com/careers/experienced-professionals/claims",
+          "location": null
+        },
+        {
+          "title": "IT Careers",
+          "url": "https://www.zurichna.com/careers/experienced-professionals/it-jobs",
+          "location": null
+        },
+        {
+          "title": "Inclusion & Belonging",
+          "url": "https://www.zurichna.com/careers/inclusion",
+          "location": null
+        },
+        {
+          "title": "Internships",
+          "url": "https://www.zurichna.com/careers/interns",
+          "location": null
+        },
+        {
+          "title": "Training",
+          "url": "https://www.zurichna.com/careers/training",
+          "location": null
+        },
+        {
+          "title": "Veterans",
+          "url": "https://www.zurichna.com/careers/veterans",
+          "location": null
+        },
+        {
+          "title": "Career FAQs",
+          "url": "https://www.zurichna.com/careers/faq",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://www.careers.zurich.com/search/?q=&locationsearch=US",
+          "location": null
+        },
+        {
+          "title": "Share on Whatsapp",
+          "url": "https://wa.me/?text=https://www.zurichna.com/careers",
+          "location": null
+        },
+        {
+          "title": "Share on Facebook",
+          "url": "http://www.facebook.com/sharer.php?u=https://www.zurichna.com/careers",
+          "location": null
+        },
+        {
+          "title": "Share on LinkedIn",
+          "url": "http://www.linkedin.com/sharing/share-offsite/?url=https://www.zurichna.com/careers",
+          "location": null
+        },
+        {
+          "title": "Share on X",
+          "url": "http://x.com/share?text=Insurance%20careers%20at%20Zurich%20U.S.&url=https://www.zurichna.com/careers",
+          "location": null
+        },
+        {
+          "title": "Share by email",
+          "url": "mailto:?subject=Insurance%20careers%20at%20Zurich%20U.S.&body=https://www.zurichna.com/careers%0ADiscover%20insurance%20careers%20at%20Zurich%20for%20a%20range%20of%20disciplines,%20such%20as%20actuarial%20jobs,%20underwriting%20jobs,%20risk%20engineer%20jobs,%20data%20analyst%20jobs,%20and%20more.",
+          "location": null
+        },
+        {
+          "title": "Share on Reddit",
+          "url": "https://reddit.com/submit?url=https://www.zurichna.com/careers",
+          "location": null
+        },
+        {
+          "title": "Join our Talent Community",
+          "url": "https://www.careers.zurich.com/lp/ZNA%20Talent%20Community/4a2e65f491b0540b/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "click here",
+          "url": "https://edge.sitecorecloud.io/zurichinsura267-zwpzna-prod-c557/media/project/zurich-headless/zna/docs/careers/job-candidate-privacy-notice.pdf",
+          "location": null
+        },
+        {
+          "title": "click here",
+          "url": "https://edge.sitecorecloud.io/zurichinsura267-zwpzna-prod-c557/media/project/zurich-headless/zna/docs/careers/federal-notice_applicants-2024_duplicated.pdf",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T00:52:39.752Z",
+      "note": "21 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Equitable",
+      "careers_url": "https://www1.equitable.com/careers-at-equitable",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "Corporate careers",
+          "url": "https://www1.equitable.com/careers-at-equitable/corporate-careers-at-equitable",
+          "location": null
+        },
+        {
+          "title": "Equitable Advisors",
+          "url": "https://www1.equitable.com/careers-at-equitable/equitable-advisors",
+          "location": null
+        },
+        {
+          "title": "Search jobs at Equitable",
+          "url": "https://equitable.taleo.net/careersection/eqh_1/jobsearch.ftl?lang=en&portal=36105020509",
+          "location": null
+        },
+        {
+          "title": "Jumpstart your career",
+          "url": "https://www1.equitable.com/careers-at-equitable/early-career-opportunities-at-equitable",
+          "location": null
+        },
+        {
+          "title": "Employee Spotlight",
+          "url": "https://www1.equitable.com/careers-at-equitable/employee-spotlight",
+          "location": null
+        },
+        {
+          "title": "Why join Equitable Advisors?",
+          "url": "https://www1.equitable.com/about-us/careers/equitable-advisors",
+          "location": null
+        },
+        {
+          "title": "Experienced Advisors",
+          "url": "https://www1.equitable.com/about-us/careers/equitable-advisors/experienced-financial-professionals",
+          "location": null
+        },
+        {
+          "title": "Early career Financial Professionals",
+          "url": "https://www1.equitable.com/about-us/careers/equitable-advisors/new-financial-advisors",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T00:52:46.880Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}
