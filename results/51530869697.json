@@ -1,0 +1,759 @@
+{
+  "summary": {
+    "run_id": "51530869697",
+    "run_at": "2026-12-24T06:59:44.257Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 22,
+    "needs_review": 3,
+    "failed": 0,
+    "raw_found": 91,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1031
+  },
+  "results": [
+    {
+      "company": "Deloitte Consulting LLP",
+      "careers_url": "https://www2.deloitte.com/us/en/careers/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 23,
+      "jobs": [
+        {
+          "title": "Recognition",
+          "url": "https://www.deloitte.com/us/en/careers/deloitte-life/awards-and-recognition.html?icid=top_awards-and-recognition",
+          "location": null
+        },
+        {
+          "title": "Careers home",
+          "url": "https://www.deloitte.com/us/en/careers/careers.html?icid=top_careers",
+          "location": null
+        },
+        {
+          "title": "Early careers and students",
+          "url": "https://www.deloitte.com/us/en/careers/student-careers.html?icid=top_student-careers",
+          "location": null
+        },
+        {
+          "title": "Experienced professionals",
+          "url": "https://www.deloitte.com/us/en/careers/experienced-professionals.html?icid=top_experienced-professionals",
+          "location": null
+        },
+        {
+          "title": "Life at Deloitte",
+          "url": "https://www.deloitte.com/us/en/careers/life-at-deloitte.html?icid=top_life-at-deloitte",
+          "location": null
+        },
+        {
+          "title": "Alumni",
+          "url": "https://www.deloitte.com/us/en/careers/alumni.html?icid=top_alumni",
+          "location": null
+        },
+        {
+          "title": "Search jobs",
+          "url": "https://apply.deloitte.com/careers/SearchJobs?sort=relevancy",
+          "location": null
+        },
+        {
+          "title": "Audit & Assurance",
+          "url": "https://www.deloitte.com/us/en/careers/join-deloitte/audit-careers.html?icid=lnc_audit-&-assurance",
+          "location": null
+        },
+        {
+          "title": "Consultative Offerings",
+          "url": "https://www.deloitte.com/us/en/careers/join-deloitte/consultative-offerings-careers.html?icid=lnc_consultative-offerings",
+          "location": null
+        },
+        {
+          "title": "Internal Services",
+          "url": "https://www.deloitte.com/us/en/careers/join-deloitte/internal-services-careers.html?icid=lnc_internal-services",
+          "location": null
+        },
+        {
+          "title": "Government & Public Services",
+          "url": "https://www.deloitte.com/us/en/careers/join-deloitte/government-and-public-services-careers.html?icid=lnc_government-&-public-services",
+          "location": null
+        },
+        {
+          "title": "Tax",
+          "url": "https://www.deloitte.com/us/en/careers/join-deloitte/tax-careers.html?icid=lnc_tax",
+          "location": null
+        },
+        {
+          "title": "US Delivery Center",
+          "url": "https://www.deloitte.com/us/en/careers/join-deloitte/us-delivery-center-careers.html?icid=lnc_us-delivery-center",
+          "location": null
+        },
+        {
+          "title": "Early careers and students",
+          "url": "https://www.deloitte.com/us/en/careers/student-careers.html?icid=lnc_early-careers-and-students",
+          "location": null
+        },
+        {
+          "title": "Experienced professionals",
+          "url": "https://www.deloitte.com/us/en/careers/experienced-professionals.html?icid=lnc_experienced-professionals",
+          "location": null
+        },
+        {
+          "title": "Life at Deloitte",
+          "url": "https://www.deloitte.com/us/en/careers/life-at-deloitte.html?icid=lnc_life-at-deloitte",
+          "location": null
+        },
+        {
+          "title": "Early careers",
+          "url": "https://www.deloitte.com/us/en/careers/student-careers.html",
+          "location": null
+        },
+        {
+          "title": "Experienced professionals",
+          "url": "https://www.deloitte.com/us/en/careers/experienced-professionals.html",
+          "location": null
+        },
+        {
+          "title": "Life at Deloitte",
+          "url": "https://www.deloitte.com/us/en/careers/life-at-deloitte.html",
+          "location": null
+        },
+        {
+          "title": "Careers home",
+          "url": "https://www.deloitte.com/us/en/careers/careers.html?icid=bn_careers",
+          "location": null
+        },
+        {
+          "title": "Job Search opens in new window",
+          "url": "https://www.deloitte.com/us/en/careers/job-search.html",
+          "location": null
+        },
+        {
+          "title": "Alumni",
+          "url": "https://www.deloitte.com/us/en/careers/alumni.html?icid=bn_alumni",
+          "location": null
+        },
+        {
+          "title": "Legal information for Job Seekers",
+          "url": "https://www.deloitte.com/us/en/legal/join-deloitte-legal-information-for-job-seekers.html?icid=bn_join-deloitte-legal-information-for-job-seekers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T06:55:58.110Z",
+      "note": "23 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Wakefern Food Corporation",
+      "careers_url": "https://www2.wakefern.com/careers/internships-leaders-in-training/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Mission",
+          "url": "https://www2.wakefern.com/careers/mission/",
+          "location": null
+        },
+        {
+          "title": "Culture",
+          "url": "https://www2.wakefern.com/careers/culture/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T06:56:06.363Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "X-Team",
+      "careers_url": "https://x-team.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Open Roles",
+          "url": "https://jobs.x-team.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T06:56:13.606Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "xAI",
+      "careers_url": "https://x.ai/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "SI Enterprise SalesRemote, United StatesStrategic Account Executive, Retail, Hospitality and Entertainment",
+          "url": "https://boards.greenhouse.io/spacex/jobs/8996097002?gh_jid=8996097002",
+          "location": null
+        },
+        {
+          "title": "Ads / AlgoPalo Alto, CAMachine Learning Engineer, Recommendation Systems",
+          "url": "https://boards.greenhouse.io/spacex/jobs/8975375002?gh_jid=8975375002",
+          "location": null
+        },
+        {
+          "title": "Ads / AlgoPalo Alto, CAMachine Learning Engineer, Ads",
+          "url": "https://boards.greenhouse.io/spacex/jobs/8975377002?gh_jid=8975377002",
+          "location": null
+        },
+        {
+          "title": "Starmind Supply ChainMemphis, TNSourcing Specialist, Construction (SpaceXSI)",
+          "url": "https://boards.greenhouse.io/spacex/jobs/8997577002?gh_jid=8997577002",
+          "location": null
+        },
+        {
+          "title": "Legal and Environmental Operations - StarbaseWashington, DCTrade Compliance Analyst",
+          "url": "https://boards.greenhouse.io/spacex/jobs/8997546002?gh_jid=8997546002",
+          "location": null
+        },
+        {
+          "title": "Legal and Environmental Operations - StarbaseHawthorne, CATrade Compliance Analyst",
+          "url": "https://boards.greenhouse.io/spacex/jobs/8984332002?gh_jid=8984332002",
+          "location": null
+        },
+        {
+          "title": "SI Enterprise SalesNew York City, NYStrategic Account Executive",
+          "url": "https://boards.greenhouse.io/spacex/jobs/8993158002?gh_jid=8993158002",
+          "location": null
+        },
+        {
+          "title": "Supercompute Power Generation - MemphisSouthaven, MSPower Systems Specialist – Modeling & Studies",
+          "url": "https://boards.greenhouse.io/spacex/jobs/8994666002?gh_jid=8994666002",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T06:56:21.044Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Ziply Fiber",
+      "careers_url": "https://ziplyfiber.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T06:56:30.229Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "11:11 Systems",
+      "careers_url": "https://1111systems.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T06:56:38.171Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "247.ai",
+      "careers_url": "https://247.ai",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T06:56:45.260Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "2K",
+      "careers_url": "https://2k.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T06:56:53.626Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "3i Infotech",
+      "careers_url": "https://3i-infotech.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "careers@3i-infotech.com",
+          "url": "mailto:careers@3i-infotech.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T06:56:58.753Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "42Gears",
+      "careers_url": "https://42gears.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T06:57:21.784Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "4flow",
+      "careers_url": "https://careers.4flow.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "All Jobs",
+          "url": "https://careers.4flow.com/search",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T06:57:29.447Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "4i Apps",
+      "careers_url": "https://4iapps.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T06:57:38.601Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "AB InBev",
+      "careers_url": "https://ab-inbev.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T06:57:50.607Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "ABB",
+      "careers_url": "https://careers.abb",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 37,
+      "jobs": [
+        {
+          "title": "Company Logo",
+          "url": "https://careers.abb/us/en/home",
+          "location": null
+        },
+        {
+          "title": "Life at ABB",
+          "url": "https://careers.abb/us/en/life-at-abb",
+          "location": null
+        },
+        {
+          "title": "ABB Locations",
+          "url": "https://careers.abb/us/en/abb-locations",
+          "location": null
+        },
+        {
+          "title": "Employee stories",
+          "url": "https://careers.abb/us/en/employee-stories",
+          "location": null
+        },
+        {
+          "title": "ABB Career Blog",
+          "url": "https://careers.abb/global/en/blog",
+          "location": null
+        },
+        {
+          "title": "Events",
+          "url": "https://careers.abb/us/en/events",
+          "location": null
+        },
+        {
+          "title": "Engineering Careers",
+          "url": "https://careers.abb/us/en/engineering-careers",
+          "location": null
+        },
+        {
+          "title": "Sales and Marketing Careers",
+          "url": "https://careers.abb/us/en/sales-careers",
+          "location": null
+        },
+        {
+          "title": "Service Careers",
+          "url": "https://careers.abb/us/en/service-careers",
+          "location": null
+        },
+        {
+          "title": "Research and Development Careers",
+          "url": "https://careers.abb/us/en/r-d-careers",
+          "location": null
+        },
+        {
+          "title": "Digital Careers",
+          "url": "https://careers.abb/us/en/digital-careers",
+          "location": null
+        },
+        {
+          "title": "Early careers",
+          "url": "https://careers.abb/us/en/early-careers",
+          "location": null
+        },
+        {
+          "title": "Rotational early talent programs",
+          "url": "https://careers.abb/us/en/rotational-early-talent-programs",
+          "location": null
+        },
+        {
+          "title": "How to apply",
+          "url": "https://careers.abb/us/en/how-to-apply",
+          "location": null
+        },
+        {
+          "title": "Search results",
+          "url": "https://careers.abb/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.abb/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "follow us on facebook",
+          "url": "https://www.facebook.com/ABBCareer/",
+          "location": null
+        },
+        {
+          "title": "follow us on instagram",
+          "url": "https://www.instagram.com/abbcareer/",
+          "location": null
+        },
+        {
+          "title": "follow us on youtube",
+          "url": "https://www.youtube.com/@abbcareer",
+          "location": null
+        },
+        {
+          "title": "Quality & Operational Excellence 667 Jobs",
+          "url": "https://careers.abb/us/en/c/quality-operational-excellence-jobs",
+          "location": null
+        },
+        {
+          "title": "Sales, Marketing & Communication 467 Jobs",
+          "url": "https://careers.abb/us/en/c/sales-marketing-communication-jobs",
+          "location": null
+        },
+        {
+          "title": "Service 273 Jobs",
+          "url": "https://careers.abb/us/en/c/service-jobs",
+          "location": null
+        },
+        {
+          "title": "Engineering 180 Jobs",
+          "url": "https://careers.abb/us/en/c/engineering-jobs",
+          "location": null
+        },
+        {
+          "title": "Administration & Support 167 Jobs",
+          "url": "https://careers.abb/us/en/c/administration-support-jobs",
+          "location": null
+        },
+        {
+          "title": "Research & Development 146 Jobs",
+          "url": "https://careers.abb/us/en/c/research-development-jobs",
+          "location": null
+        },
+        {
+          "title": "Project Management 90 Jobs",
+          "url": "https://careers.abb/us/en/c/project-management-jobs",
+          "location": null
+        },
+        {
+          "title": "Information Systems 65 Jobs",
+          "url": "https://careers.abb/us/en/c/information-systems-jobs",
+          "location": null
+        },
+        {
+          "title": "Finance 53 Jobs",
+          "url": "https://careers.abb/us/en/c/finance-jobs",
+          "location": null
+        },
+        {
+          "title": "Other 45 Jobs",
+          "url": "https://careers.abb/us/en/c/other-jobs",
+          "location": null
+        },
+        {
+          "title": "Human Resources 24 Jobs",
+          "url": "https://careers.abb/us/en/c/human-resources-jobs",
+          "location": null
+        },
+        {
+          "title": "Sustainability 19 Jobs",
+          "url": "https://careers.abb/us/en/c/sustainability-jobs",
+          "location": null
+        },
+        {
+          "title": "Management, Strategy & Consulting 15 Jobs",
+          "url": "https://careers.abb/us/en/c/management-strategy-consulting-jobs",
+          "location": null
+        },
+        {
+          "title": "Legal 4 Jobs",
+          "url": "https://careers.abb/us/en/c/legal-jobs",
+          "location": null
+        },
+        {
+          "title": "ABB Locations",
+          "url": "https://careers.abb/global/en/abb-locations",
+          "location": null
+        },
+        {
+          "title": "Fraud Warning",
+          "url": "https://careers.abb/us/en/fraud-warning",
+          "location": null
+        },
+        {
+          "title": "Equal Employment Opportunity and Affirmative Action",
+          "url": "https://careers.abb/us/en/equal-employment-opportunity-and-affirmative-action",
+          "location": null
+        },
+        {
+          "title": "Change cookie settings",
+          "url": "https://careers.abb/us/en/cookiesettings",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T06:57:57.845Z",
+      "note": "37 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "ABBYY",
+      "careers_url": "https://abbyy.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Life at ABBYY",
+          "url": "https://www.abbyy.com/company/careers/working-at-abbyy/",
+          "location": null
+        },
+        {
+          "title": "Open Roles",
+          "url": "https://www.abbyy.com/company/careers/open-roles/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T06:58:13.975Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Acceldata",
+      "careers_url": "https://acceldata.io",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Open Interview Process",
+          "url": "https://www.acceldata.io/careers/open-interview",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T06:58:22.326Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Accellor",
+      "careers_url": "https://accellor.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T06:58:30.708Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Accelya",
+      "careers_url": "https://w3.accelya.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T06:58:38.011Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Accion Labs",
+      "careers_url": "https://accionlabs.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T06:58:45.991Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Accredible",
+      "careers_url": "https://careers.accredible.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Read the blog",
+          "url": "https://www.accredible.com/blog/3-reasons-why-you-should-attend-building-career-pathways-and-learner-outcomes-with-skills-based-training",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T06:58:53.202Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "ACG World",
+      "careers_url": "https://careers.acg-world.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T06:59:11.770Z",
+      "note": "page load timed out (page.goto: net::ERR_CERT_DATE_INVALID at https://careers.acg-world.com/)"
+    },
+    {
+      "company": "Acuity Analytics (Acuity Knowledge Partners)",
+      "careers_url": "https://acuityanalytics.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "All Jobs (explore tech & non-tech jobs across global locations)",
+          "url": "https://www.acuityanalytics.com/out?url=https%3A%2F%2Facuitykp.darwinbox.com%2Fms%2Fcandidate%2Fcareers",
+          "location": null
+        },
+        {
+          "title": "Technology Jobs (explore tech jobs in EMEA)",
+          "url": "https://www.acuityanalytics.com/out?url=https%3A%2F%2Fascent.applytojob.com%2Fapply",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T06:59:13.405Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Ada",
+      "careers_url": "https://ada.cx",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T06:59:22.529Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Adecco",
+      "careers_url": "https://careers.adeccogroup.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 12,
+      "jobs": [
+        {
+          "title": "Saved Jobs",
+          "url": "https://careers.adeccogroup.com/en/saved-jobs",
+          "location": null
+        },
+        {
+          "title": "Careers With Us",
+          "url": "https://careers.adeccogroup.com/en/careers-with-us",
+          "location": null
+        },
+        {
+          "title": "Jobs at Adecco",
+          "url": "https://careers.adeccogroup.com/en/adecco-jobs",
+          "location": null
+        },
+        {
+          "title": "Jobs at Akkodis",
+          "url": "https://careers.adeccogroup.com/en/akkodis-jobs",
+          "location": null
+        },
+        {
+          "title": "Jobs at LHH",
+          "url": "https://careers.adeccogroup.com/en/lhh-jobs",
+          "location": null
+        },
+        {
+          "title": "Jobs at Ezra",
+          "url": "https://careers.adeccogroup.com/en/search-jobs",
+          "location": null
+        },
+        {
+          "title": "Jobs at Pontoon",
+          "url": "https://careers.adeccogroup.com/en/pontoon-jobs",
+          "location": null
+        },
+        {
+          "title": "CHARGE DE RECRUTEMENT H/F Cambrai, France",
+          "url": "https://careers.adeccogroup.com/en/job/cambrai/charge-de-recrutement-h-f/26094/104969157856",
+          "location": null
+        },
+        {
+          "title": "The Adecco Group Manager External Communications.",
+          "url": "https://careers.adeccogroup.com/en/job/united-states/the-adecco-group-manager-external-communications/37746/104934150576",
+          "location": null
+        },
+        {
+          "title": "Talent specialist NL Groot-Bijgaarden, Belgium",
+          "url": "https://careers.adeccogroup.com/en/job/groot-bijgaarden/talent-specialist-nl/37746/104973914000",
+          "location": null
+        },
+        {
+          "title": "Privacy Notice",
+          "url": "https://careers.adeccogroup.com/en/privacy-policy",
+          "location": null
+        },
+        {
+          "title": "More information about your cookies, opens in a new tab",
+          "url": "https://careers.adeccogroup.com/en/cookie-policy",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T06:59:27.672Z",
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Adtran",
+      "careers_url": "https://adtran.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T06:59:35.578Z",
+      "note": "board read, no job links found"
+    }
+  ]
+}

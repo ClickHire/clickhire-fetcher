@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1411,
-    "needs_review": 204,
+    "done": 1433,
+    "needs_review": 207,
     "failed": 4
   },
-  "last_run_id": "51476375044",
-  "run_count": 61,
+  "last_run_id": "51530869697",
+  "run_count": 62,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -11339,8 +11339,183 @@
       "fetched_at": "2026-12-24T00:52:46.880Z",
       "jobs_found": 8,
       "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Deloitte Consulting LLP": {
+      "status": "done",
+      "run_id": "51530869697",
+      "fetched_at": "2026-12-24T06:55:58.110Z",
+      "jobs_found": 23,
+      "note": "23 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Wakefern Food Corporation": {
+      "status": "done",
+      "run_id": "51530869697",
+      "fetched_at": "2026-12-24T06:56:06.363Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "X-Team": {
+      "status": "done",
+      "run_id": "51530869697",
+      "fetched_at": "2026-12-24T06:56:13.606Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "xAI": {
+      "status": "done",
+      "run_id": "51530869697",
+      "fetched_at": "2026-12-24T06:56:21.044Z",
+      "jobs_found": 8,
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Ziply Fiber": {
+      "status": "done",
+      "run_id": "51530869697",
+      "fetched_at": "2026-12-24T06:56:30.229Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "11:11 Systems": {
+      "status": "done",
+      "run_id": "51530869697",
+      "fetched_at": "2026-12-24T06:56:38.171Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "247.ai": {
+      "status": "done",
+      "run_id": "51530869697",
+      "fetched_at": "2026-12-24T06:56:45.260Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "2K": {
+      "status": "needs-review",
+      "run_id": "51530869697",
+      "fetched_at": "2026-12-24T06:56:53.626Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "3i Infotech": {
+      "status": "done",
+      "run_id": "51530869697",
+      "fetched_at": "2026-12-24T06:56:58.753Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "42Gears": {
+      "status": "done",
+      "run_id": "51530869697",
+      "fetched_at": "2026-12-24T06:57:21.784Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "4flow": {
+      "status": "done",
+      "run_id": "51530869697",
+      "fetched_at": "2026-12-24T06:57:29.447Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "4i Apps": {
+      "status": "done",
+      "run_id": "51530869697",
+      "fetched_at": "2026-12-24T06:57:38.601Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "AB InBev": {
+      "status": "done",
+      "run_id": "51530869697",
+      "fetched_at": "2026-12-24T06:57:50.607Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "ABB": {
+      "status": "done",
+      "run_id": "51530869697",
+      "fetched_at": "2026-12-24T06:57:57.845Z",
+      "jobs_found": 37,
+      "note": "37 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "ABBYY": {
+      "status": "done",
+      "run_id": "51530869697",
+      "fetched_at": "2026-12-24T06:58:13.975Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Acceldata": {
+      "status": "done",
+      "run_id": "51530869697",
+      "fetched_at": "2026-12-24T06:58:22.326Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Accellor": {
+      "status": "done",
+      "run_id": "51530869697",
+      "fetched_at": "2026-12-24T06:58:30.708Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Accelya": {
+      "status": "done",
+      "run_id": "51530869697",
+      "fetched_at": "2026-12-24T06:58:38.011Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Accion Labs": {
+      "status": "done",
+      "run_id": "51530869697",
+      "fetched_at": "2026-12-24T06:58:45.991Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Accredible": {
+      "status": "done",
+      "run_id": "51530869697",
+      "fetched_at": "2026-12-24T06:58:53.202Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "ACG World": {
+      "status": "needs-review",
+      "run_id": "51530869697",
+      "fetched_at": "2026-12-24T06:59:11.770Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: net::ERR_CERT_DATE_INVALID at https://careers.acg-world.com/)"
+    },
+    "Acuity Analytics (Acuity Knowledge Partners)": {
+      "status": "done",
+      "run_id": "51530869697",
+      "fetched_at": "2026-12-24T06:59:13.405Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Ada": {
+      "status": "needs-review",
+      "run_id": "51530869697",
+      "fetched_at": "2026-12-24T06:59:22.529Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Adecco": {
+      "status": "done",
+      "run_id": "51530869697",
+      "fetched_at": "2026-12-24T06:59:27.672Z",
+      "jobs_found": 12,
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Adtran": {
+      "status": "done",
+      "run_id": "51530869697",
+      "fetched_at": "2026-12-24T06:59:35.578Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
     }
   },
-  "updated_at": "2026-12-24T00:52:54.595Z",
+  "updated_at": "2026-12-24T06:59:44.257Z",
   "version": 1
 }
