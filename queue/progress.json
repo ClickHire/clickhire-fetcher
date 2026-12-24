@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1457,
-    "needs_review": 208,
+    "done": 1480,
+    "needs_review": 210,
     "failed": 4
   },
-  "last_run_id": "51588294867",
-  "run_count": 63,
+  "last_run_id": "51645544162",
+  "run_count": 64,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -11689,8 +11689,183 @@
       "fetched_at": "2026-12-24T12:53:36.639Z",
       "jobs_found": 0,
       "note": "board read, no job links found"
+    },
+    "Ascendion": {
+      "status": "done",
+      "run_id": "51645544162",
+      "fetched_at": "2026-12-24T18:39:54.303Z",
+      "jobs_found": 25,
+      "note": "25 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Aspire Systems": {
+      "status": "done",
+      "run_id": "51645544162",
+      "fetched_at": "2026-12-24T18:40:02.176Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "ASSA ABLOY Group": {
+      "status": "done",
+      "run_id": "51645544162",
+      "fetched_at": "2026-12-24T18:40:38.323Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Atlan": {
+      "status": "done",
+      "run_id": "51645544162",
+      "fetched_at": "2026-12-24T18:40:46.715Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Atlas Copco": {
+      "status": "done",
+      "run_id": "51645544162",
+      "fetched_at": "2026-12-24T18:40:54.932Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "AutoRABIT": {
+      "status": "done",
+      "run_id": "51645544162",
+      "fetched_at": "2026-12-24T18:41:02.418Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Auzmor": {
+      "status": "done",
+      "run_id": "51645544162",
+      "fetched_at": "2026-12-24T18:41:10.243Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Avaloq": {
+      "status": "done",
+      "run_id": "51645544162",
+      "fetched_at": "2026-12-24T18:41:17.352Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Axtria": {
+      "status": "done",
+      "run_id": "51645544162",
+      "fetched_at": "2026-12-24T18:41:25.673Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Azumo": {
+      "status": "done",
+      "run_id": "51645544162",
+      "fetched_at": "2026-12-24T18:41:34.389Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Backbase": {
+      "status": "done",
+      "run_id": "51645544162",
+      "fetched_at": "2026-12-24T18:41:41.600Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Bain & Company": {
+      "status": "needs-review",
+      "run_id": "51645544162",
+      "fetched_at": "2026-12-24T18:41:49.794Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Barracuda Networks": {
+      "status": "done",
+      "run_id": "51645544162",
+      "fetched_at": "2026-12-24T18:41:55.164Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "BCG": {
+      "status": "done",
+      "run_id": "51645544162",
+      "fetched_at": "2026-12-24T18:42:25.179Z",
+      "jobs_found": 65,
+      "note": "65 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Beghou Consulting": {
+      "status": "done",
+      "run_id": "51645544162",
+      "fetched_at": "2026-12-24T18:42:47.468Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Beroe": {
+      "status": "done",
+      "run_id": "51645544162",
+      "fetched_at": "2026-12-24T18:42:54.659Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Better": {
+      "status": "done",
+      "run_id": "51645544162",
+      "fetched_at": "2026-12-24T18:43:01.954Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Bidgely": {
+      "status": "done",
+      "run_id": "51645544162",
+      "fetched_at": "2026-12-24T18:43:09.056Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Bitdefender": {
+      "status": "done",
+      "run_id": "51645544162",
+      "fetched_at": "2026-12-24T18:43:27.293Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Bitly": {
+      "status": "done",
+      "run_id": "51645544162",
+      "fetched_at": "2026-12-24T18:43:35.496Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Bloomreach": {
+      "status": "needs-review",
+      "run_id": "51645544162",
+      "fetched_at": "2026-12-24T18:44:01.595Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "BlueStacks": {
+      "status": "done",
+      "run_id": "51645544162",
+      "fetched_at": "2026-12-24T18:44:06.861Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "BMC Software": {
+      "status": "done",
+      "run_id": "51645544162",
+      "fetched_at": "2026-12-24T18:44:14.245Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "BOLD": {
+      "status": "done",
+      "run_id": "51645544162",
+      "fetched_at": "2026-12-24T18:44:22.042Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Boomi": {
+      "status": "done",
+      "run_id": "51645544162",
+      "fetched_at": "2026-12-24T18:44:29.485Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
     }
   },
-  "updated_at": "2026-12-24T12:53:48.185Z",
+  "updated_at": "2026-12-24T18:44:38.357Z",
   "version": 1
 }

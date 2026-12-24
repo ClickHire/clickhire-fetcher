@@ -1,0 +1,818 @@
+{
+  "summary": {
+    "run_id": "51645544162",
+    "run_at": "2026-12-24T18:44:38.357Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 23,
+    "needs_review": 2,
+    "failed": 0,
+    "raw_found": 103,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 981
+  },
+  "results": [
+    {
+      "company": "Ascendion",
+      "careers_url": "https://jobs.ascendion.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 25,
+      "jobs": [
+        {
+          "title": "Dashboard",
+          "url": "https://jobs.ascendion.com/careers/dashboard",
+          "location": null
+        },
+        {
+          "title": "Profile",
+          "url": "https://jobs.ascendion.com/careers/profile",
+          "location": null
+        },
+        {
+          "title": "Join Talent Network",
+          "url": "https://jobs.ascendion.com/careers/join?domain=ascendion.com",
+          "location": null
+        },
+        {
+          "title": "Manage",
+          "url": "https://jobs.ascendion.com/careers/settings",
+          "location": null
+        },
+        {
+          "title": "Lead Java Fullstack EngineerBengaluru, KA, IN + 4 moreCompany PriorityHybridFlexible LocationPosted 7 days ago",
+          "url": "https://jobs.ascendion.com/careers/job/1970324837662647",
+          "location": null
+        },
+        {
+          "title": "Entry Level AssociateVadodara, GJ, INCompany PriorityPosted 17 days ago",
+          "url": "https://jobs.ascendion.com/careers/job/1970324837560785",
+          "location": null
+        },
+        {
+          "title": "AI EngineerBengaluru, KA, IN + 4 moreCompany PriorityHybridFlexible LocationPosted 22 days ago",
+          "url": "https://jobs.ascendion.com/careers/job/1970324837505633",
+          "location": null
+        },
+        {
+          "title": "Power Platform DeveloperBengaluru, KA, IN + 4 moreCompany PriorityHybridFlexible LocationPosted a month ago",
+          "url": "https://jobs.ascendion.com/careers/job/1970324837577502",
+          "location": null
+        },
+        {
+          "title": "Senior AssociatePune, MH, INCompany PriorityHybridPosted 2 months ago",
+          "url": "https://jobs.ascendion.com/careers/job/1970324837507555",
+          "location": null
+        },
+        {
+          "title": "Snowflake ArchitectBengaluru, KA, IN + 3 moreCompany PriorityHybridPosted 3 months ago",
+          "url": "https://jobs.ascendion.com/careers/job/1970324837560728",
+          "location": null
+        },
+        {
+          "title": "Entry Level AssociateVadodara, GJ, INCompany PriorityPosted 3 months ago",
+          "url": "https://jobs.ascendion.com/careers/job/1970324837506985",
+          "location": null
+        },
+        {
+          "title": "Experience Engineering LeaderBengaluru, KA, IN + 1 moreCompany PriorityPosted 3 months ago",
+          "url": "https://jobs.ascendion.com/careers/job/1970324837510286",
+          "location": null
+        },
+        {
+          "title": "Service DesignerRemoteCompany PriorityRemoteFlexible LocationPosted 4 months ago",
+          "url": "https://jobs.ascendion.com/careers/job/1970324837513585",
+          "location": null
+        },
+        {
+          "title": "Senior Manager – Growth Marketing, IndiaBengaluru, KA, INPosted 5 hours ago",
+          "url": "https://jobs.ascendion.com/careers/job/1970324837565219",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.ascendion.com/careers/apply?pid=1970324837662647",
+          "location": null
+        },
+        {
+          "title": "Java Fullstack EngineerBengaluru, KA, INHybridPosted 10 days ago",
+          "url": "https://jobs.ascendion.com/careers/job/1970324837658292",
+          "location": null
+        },
+        {
+          "title": "Java Fullstack EngineerBengaluru, KA, INHybridPosted 10 days ago",
+          "url": "https://jobs.ascendion.com/careers/job/1970324837658293",
+          "location": null
+        },
+        {
+          "title": ".Net Fullstack Engineer Hyderabad, TS, INHybridPosted 23 days ago",
+          "url": "https://jobs.ascendion.com/careers/job/1970324837633100",
+          "location": null
+        },
+        {
+          "title": ".NET Fullstack Engineer (ADF)Bengaluru, KA, IN + 3 morePosted 14 days ago",
+          "url": "https://jobs.ascendion.com/careers/job/1970324837655532",
+          "location": null
+        },
+        {
+          "title": "Java Backend EngineerBengaluru, KA, IN + 3 morePosted a month ago",
+          "url": "https://jobs.ascendion.com/careers/job/1970324837595908",
+          "location": null
+        },
+        {
+          "title": "Lead GenAI EngineerBengaluru, KA, IN + 2 moreHybridFlexible LocationPosted 3 months ago",
+          "url": "https://jobs.ascendion.com/careers/job/1970324837524014",
+          "location": null
+        },
+        {
+          "title": "Full StackBengaluru, KA, INPosted 24 days ago",
+          "url": "https://jobs.ascendion.com/careers/job/1970324837629639",
+          "location": null
+        },
+        {
+          "title": "Full Stack DeveloperBengaluru, KA, INHybridPosted 9 days ago",
+          "url": "https://jobs.ascendion.com/careers/job/1970324837661794",
+          "location": null
+        },
+        {
+          "title": "QA EngineerBengaluru, KA, INPosted 23 days ago",
+          "url": "https://jobs.ascendion.com/careers/job/1970324837633927",
+          "location": null
+        },
+        {
+          "title": "QA EngineerBengaluru, KA, INPosted 23 days ago",
+          "url": "https://jobs.ascendion.com/careers/job/1970324837633928",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T18:39:54.303Z",
+      "note": "25 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Aspire Systems",
+      "careers_url": "https://aspiresys.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Life at Aspire",
+          "url": "https://www.aspiresys.com/careers/life-at-aspire",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T18:40:02.176Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "ASSA ABLOY Group",
+      "careers_url": "https://assaabloy.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Go to career page",
+          "url": "https://www.assaabloy.com/us/en/about-us/career",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T18:40:38.323Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Atlan",
+      "careers_url": "https://atlan.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T18:40:46.715Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Atlas Copco",
+      "careers_url": "https://atlascopco.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T18:40:54.932Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "AutoRABIT",
+      "careers_url": "https://autorabit.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T18:41:02.418Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Auzmor",
+      "careers_url": "https://auzmor.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Career page",
+          "url": "https://auzmor.com/features/customized-career-pages/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T18:41:10.243Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Avaloq",
+      "careers_url": "https://avaloq.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Job openings",
+          "url": "https://www.avaloq.com/careers/job-openings",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T18:41:17.352Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Axtria",
+      "careers_url": "https://axtria.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Explore opportunities",
+          "url": "https://www.axtria.com/axtria-careers/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T18:41:25.673Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Azumo",
+      "careers_url": "https://azumo.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Robotics & Automation News: Feature on high-paying AI roles that did not exist five years ago",
+          "url": "https://roboticsandautomationnews.com/2025/07/05/the-creation-of-new-ai-careers-4-high-paying-roles-that-didnt-even-exist-five-years-ago/92922/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T18:41:34.389Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Backbase",
+      "careers_url": "https://backbase.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Tailored value propositions",
+          "url": "https://www.backbase.com/segments/retail-banking/tailored-value-propositions",
+          "location": null
+        },
+        {
+          "title": "Holistic wealth management propositions",
+          "url": "https://www.backbase.com/segments/private-banking/holistic-wealth-propositions",
+          "location": null
+        },
+        {
+          "title": "Holistic wealth propositions",
+          "url": "https://www.backbase.com/segments/wealth-management/holistic-wealth-propositions",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T18:41:41.600Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Bain & Company",
+      "careers_url": "https://bain.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T18:41:49.794Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Barracuda Networks",
+      "careers_url": "https://barracuda.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T18:41:55.164Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "BCG",
+      "careers_url": "https://careers.bcg.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 65,
+      "jobs": [
+        {
+          "title": "About Working At BCG",
+          "url": "https://careers.bcg.com/global/en/work-at-bcg",
+          "location": null
+        },
+        {
+          "title": "Culture",
+          "url": "https://careers.bcg.com/global/en/culture",
+          "location": null
+        },
+        {
+          "title": "employee-benefits",
+          "url": "https://careers.bcg.com/global/en/employee-benefits",
+          "location": null
+        },
+        {
+          "title": "Job Simulations",
+          "url": "https://careers.bcg.com/global/en/virtual-experience",
+          "location": null
+        },
+        {
+          "title": "Experienced Professionals",
+          "url": "https://careers.bcg.com/global/en/experienced-professionals",
+          "location": null
+        },
+        {
+          "title": "Early Careers",
+          "url": "https://careers.bcg.com/global/en/early-careers",
+          "location": null
+        },
+        {
+          "title": "Internship Opportunities",
+          "url": "https://careers.bcg.com/global/en/internship-opportunities",
+          "location": null
+        },
+        {
+          "title": "Students & Campus Programs",
+          "url": "https://careers.bcg.com/global/en/on-campus",
+          "location": null
+        },
+        {
+          "title": "Career Journeys",
+          "url": "https://careers.bcg.com/global/en/career-growth-opportunities",
+          "location": null
+        },
+        {
+          "title": "Business Building and Incubation",
+          "url": "https://careers.bcg.com/global/en/teams/business-building-start-up-incubation",
+          "location": null
+        },
+        {
+          "title": "Business Operations",
+          "url": "https://careers.bcg.com/global/en/teams/business-operations",
+          "location": null
+        },
+        {
+          "title": "Climate and Sustainability",
+          "url": "https://careers.bcg.com/global/en/teams/climate-sustainability",
+          "location": null
+        },
+        {
+          "title": "Consulting",
+          "url": "https://careers.bcg.com/global/en/teams/consulting",
+          "location": null
+        },
+        {
+          "title": "Data Science and Analytics",
+          "url": "https://careers.bcg.com/global/en/teams/data-analytics",
+          "location": null
+        },
+        {
+          "title": "Design Strategy",
+          "url": "https://careers.bcg.com/global/en/teams/design",
+          "location": null
+        },
+        {
+          "title": "Expertise and Insights",
+          "url": "https://careers.bcg.com/global/en/teams/expertise-insights",
+          "location": null
+        },
+        {
+          "title": "Finance",
+          "url": "https://careers.bcg.com/global/en/teams/finance",
+          "location": null
+        },
+        {
+          "title": "Legal, Risk, and Compliance",
+          "url": "https://careers.bcg.com/global/en/teams/legal-risk-compliance",
+          "location": null
+        },
+        {
+          "title": "Marketing and Communications",
+          "url": "https://careers.bcg.com/global/en/teams/marketing-communications",
+          "location": null
+        },
+        {
+          "title": "People and HR",
+          "url": "https://careers.bcg.com/global/en/teams/human-resources",
+          "location": null
+        },
+        {
+          "title": "Product Management",
+          "url": "https://careers.bcg.com/global/en/teams/product-management",
+          "location": null
+        },
+        {
+          "title": "Social Impact",
+          "url": "https://careers.bcg.com/global/en/teams/social-impact",
+          "location": null
+        },
+        {
+          "title": "Technology and Engineering",
+          "url": "https://careers.bcg.com/global/en/teams/engineering-technology",
+          "location": null
+        },
+        {
+          "title": "Interview Process",
+          "url": "https://careers.bcg.com/global/en/interview-process",
+          "location": null
+        },
+        {
+          "title": "Case Interview Preparation",
+          "url": "https://careers.bcg.com/global/en/case-interview-preparation",
+          "location": null
+        },
+        {
+          "title": "Using AI in Your Application",
+          "url": "https://careers.bcg.com/global/en/careers-in-ai/using-ai-application-process",
+          "location": null
+        },
+        {
+          "title": "How BCG Hires with AI",
+          "url": "https://careers.bcg.com/global/en/careers-in-ai/responsible-ai-in-hiring",
+          "location": null
+        },
+        {
+          "title": "Blog",
+          "url": "https://careers.bcg.com/global/en/blog",
+          "location": null
+        },
+        {
+          "title": "Events",
+          "url": "https://careers.bcg.com/global/en/events",
+          "location": null
+        },
+        {
+          "title": "Location",
+          "url": "https://careers.bcg.com/global/en/location",
+          "location": null
+        },
+        {
+          "title": "BCG's recruiting privacy policy",
+          "url": "https://careers.bcg.com/global/en/bcg-recruitment-privacy-policy",
+          "location": null
+        },
+        {
+          "title": "EXPLORE OUR FAQS Opening in new tab",
+          "url": "https://careers.bcg.com/global/en/work-at-bcg/faqs",
+          "location": null
+        },
+        {
+          "title": "SEARCH & APPLY Opening in new tab",
+          "url": "https://www.expandresearch.com/careers/join-us/",
+          "location": null
+        },
+        {
+          "title": "SEARCH & APPLY Opening in new tab",
+          "url": "https://www.inverto.com/en/career/",
+          "location": null
+        },
+        {
+          "title": "Inverto | Principal, Procurement Job ID is 56450",
+          "url": "https://careers.bcg.com/global/en/job/56450/Inverto-Principal-Procurement",
+          "location": null
+        },
+        {
+          "title": "Apply Now for Inverto | Principal, Procurement",
+          "url": "https://experiencedtalent.bcg.com/careerhub/explore/jobs/790313576610?post_onboarding_pid=790313576610&amp%3Bshow_apply=1&amp%3Bprofile_type=candidate&amp%3Bcustomredirect=1",
+          "location": null
+        },
+        {
+          "title": "Senior Analyst - BCG Vantage - Marketing Job ID is 59592",
+          "url": "https://careers.bcg.com/global/en/job/59592/Senior-Analyst-BCG-Vantage-Marketing",
+          "location": null
+        },
+        {
+          "title": "Apply Now for Senior Analyst - BCG Vantage - Marketing",
+          "url": "https://experiencedtalent.bcg.com/careerhub/explore/jobs/790318627703?post_onboarding_pid=790318627703&amp%3Bshow_apply=1&amp%3Bprofile_type=candidate&amp%3Bcustomredirect=1",
+          "location": null
+        },
+        {
+          "title": "Senior Manager - BCG Vantage, CPG Growth & Activation Job ID is 63810",
+          "url": "https://careers.bcg.com/global/en/job/63810/Senior-Manager-BCG-Vantage-CPG-Growth-Activation",
+          "location": null
+        },
+        {
+          "title": "Apply Now for Senior Manager - BCG Vantage, CPG Growth & Activation",
+          "url": "https://experiencedtalent.bcg.com/careerhub/explore/jobs/790319500115?post_onboarding_pid=790319500115&amp%3Bshow_apply=1&amp%3Bprofile_type=candidate&amp%3Bcustomredirect=1",
+          "location": null
+        },
+        {
+          "title": "Delivery AI Product Analyst, OrgBuilder, United States - X Delivery Job ID is 61435",
+          "url": "https://careers.bcg.com/global/en/job/61435/Delivery-AI-Product-Analyst-OrgBuilder-United-States-X-Delivery",
+          "location": null
+        },
+        {
+          "title": "Apply Now for Delivery AI Product Analyst, OrgBuilder, United States - X Delivery",
+          "url": "https://experiencedtalent.bcg.com/careerhub/explore/jobs/790319261858?post_onboarding_pid=790319261858&amp%3Bshow_apply=1&amp%3Bprofile_type=candidate&amp%3Bcustomredirect=1",
+          "location": null
+        },
+        {
+          "title": "Senior Manager- BCG Vantage, Marketing, Sales & Pricing (MSP) Job ID is 60052",
+          "url": "https://careers.bcg.com/global/en/job/60052/Senior-Manager-BCG-Vantage-Marketing-Sales-Pricing-MSP",
+          "location": null
+        },
+        {
+          "title": "Apply Now for Senior Manager- BCG Vantage, Marketing, Sales & Pricing (MSP)",
+          "url": "https://experiencedtalent.bcg.com/careerhub/explore/jobs/790318857908?post_onboarding_pid=790318857908&amp%3Bshow_apply=1&amp%3Bprofile_type=candidate&amp%3Bcustomredirect=1",
+          "location": null
+        },
+        {
+          "title": "Temporary - Talent Acquisition Assistant Job ID is 65693",
+          "url": "https://careers.bcg.com/global/en/job/65693/Temporary-Talent-Acquisition-Assistant",
+          "location": null
+        },
+        {
+          "title": "Apply Now for Temporary - Talent Acquisition Assistant",
+          "url": "https://experiencedtalent.bcg.com/careerhub/explore/jobs/790319632057?post_onboarding_pid=790319632057&amp%3Bshow_apply=1&amp%3Bprofile_type=candidate&amp%3Bcustomredirect=1",
+          "location": null
+        },
+        {
+          "title": "Manager – BCG Vantage – Risk & Compliance (Commodities Trading & Markets) Job ID is 60372",
+          "url": "https://careers.bcg.com/global/en/job/60372/Manager-BCG-Vantage-Risk-Compliance-Commodities-Trading-Markets",
+          "location": null
+        },
+        {
+          "title": "Apply Now for Manager – BCG Vantage – Risk & Compliance (Commodities Trading & Markets)",
+          "url": "https://experiencedtalent.bcg.com/careerhub/explore/jobs/790319068082?post_onboarding_pid=790319068082&amp%3Bshow_apply=1&amp%3Bprofile_type=candidate&amp%3Bcustomredirect=1",
+          "location": null
+        },
+        {
+          "title": "Inverto | Managing Director, Procurement Job ID is 56449",
+          "url": "https://careers.bcg.com/global/en/job/56449/Inverto-Managing-Director-Procurement",
+          "location": null
+        },
+        {
+          "title": "Apply Now for Inverto | Managing Director, Procurement",
+          "url": "https://experiencedtalent.bcg.com/careerhub/explore/jobs/790313576279?post_onboarding_pid=790313576279&amp%3Bshow_apply=1&amp%3Bprofile_type=candidate&amp%3Bcustomredirect=1",
+          "location": null
+        },
+        {
+          "title": "Manager - BCG Vantage, Consumer Job ID is 58995",
+          "url": "https://careers.bcg.com/global/en/job/58995/Manager-BCG-Vantage-Consumer",
+          "location": null
+        },
+        {
+          "title": "Apply Now for Manager - BCG Vantage, Consumer",
+          "url": "https://experiencedtalent.bcg.com/careerhub/explore/jobs/790317671114?post_onboarding_pid=790317671114&amp%3Bshow_apply=1&amp%3Bprofile_type=candidate&amp%3Bcustomredirect=1",
+          "location": null
+        },
+        {
+          "title": "(Associate/Senior) AI Product Manager/Owner, Salesforce, United States - BCG X Job ID is 59578",
+          "url": "https://careers.bcg.com/global/en/job/59578/-Associate-Senior-AI-Product-Manager-Owner-Salesforce-United-States-BCG-X",
+          "location": null
+        },
+        {
+          "title": "Apply Now for (Associate/Senior) AI Product Manager/Owner, Salesforce, United States - BCG X",
+          "url": "https://experiencedtalent.bcg.com/careerhub/explore/jobs/790318613605?post_onboarding_pid=790318613605&amp%3Bshow_apply=1&amp%3Bprofile_type=candidate&amp%3Bcustomredirect=1",
+          "location": null
+        },
+        {
+          "title": "View previous page",
+          "url": "https://careers.bcg.com/global/en/search-results?from=10&s=1&rk=page-targeted-jobs-page14-ds-duY3Mexu",
+          "location": null
+        },
+        {
+          "title": "Page 1",
+          "url": "https://careers.bcg.com/global/en/search-results?s=1&rk=page-targeted-jobs-page14-ds-duY3Mexu",
+          "location": null
+        },
+        {
+          "title": "Page 4",
+          "url": "https://careers.bcg.com/global/en/search-results?from=30&s=1&rk=page-targeted-jobs-page14-ds-duY3Mexu",
+          "location": null
+        },
+        {
+          "title": "Page 5",
+          "url": "https://careers.bcg.com/global/en/search-results?from=40&s=1&rk=page-targeted-jobs-page14-ds-duY3Mexu",
+          "location": null
+        },
+        {
+          "title": "Page 6",
+          "url": "https://careers.bcg.com/global/en/search-results?from=50&s=1&rk=page-targeted-jobs-page14-ds-duY3Mexu",
+          "location": null
+        },
+        {
+          "title": "Page 7",
+          "url": "https://careers.bcg.com/global/en/search-results?from=60&s=1&rk=page-targeted-jobs-page14-ds-duY3Mexu",
+          "location": null
+        },
+        {
+          "title": "Page 8",
+          "url": "https://careers.bcg.com/global/en/search-results?from=70&s=1&rk=page-targeted-jobs-page14-ds-duY3Mexu",
+          "location": null
+        },
+        {
+          "title": "Page 9",
+          "url": "https://careers.bcg.com/global/en/search-results?from=80&s=1&rk=page-targeted-jobs-page14-ds-duY3Mexu",
+          "location": null
+        },
+        {
+          "title": "Page 10",
+          "url": "https://careers.bcg.com/global/en/search-results?from=90&s=1&rk=page-targeted-jobs-page14-ds-duY3Mexu",
+          "location": null
+        },
+        {
+          "title": "opens BCGs tik tok in new window",
+          "url": "https://www.tiktok.com/@bcg_careers?",
+          "location": null
+        },
+        {
+          "title": "Personal Data Request",
+          "url": "https://careers.bcg.com/global/en/emailpersonalinfo",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T18:42:25.179Z",
+      "note": "65 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Beghou Consulting",
+      "careers_url": "https://beghou.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T18:42:47.468Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Beroe",
+      "careers_url": "https://beroeinc.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T18:42:54.659Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Better",
+      "careers_url": "https://better.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T18:43:01.954Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Bidgely",
+      "careers_url": "https://bidgely.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T18:43:09.056Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Bitdefender",
+      "careers_url": "https://bitdefender.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T18:43:27.293Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Bitly",
+      "careers_url": "https://bitly.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T18:43:35.496Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Bloomreach",
+      "careers_url": "https://bloomreach.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T18:44:01.595Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "BlueStacks",
+      "careers_url": "https://bluestacks.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T18:44:06.861Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "BMC Software",
+      "careers_url": "https://bmc.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Job Scheduling",
+          "url": "https://www.bmc.com/it-solutions/job-scheduling.html",
+          "location": null
+        },
+        {
+          "title": "Workload Automation",
+          "url": "https://www.bmc.com/it-solutions/job-scheduling-workload-automation.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T18:44:14.245Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "BOLD",
+      "careers_url": "https://bold.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Work Here",
+          "url": "https://www.bold.com/bold-jobs",
+          "location": null
+        },
+        {
+          "title": "Work Here",
+          "url": "https://www.bold.com/bold-jobs/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T18:44:22.042Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Boomi",
+      "careers_url": "https://boomi.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T18:44:29.485Z",
+      "note": "board read, no job links found"
+    }
+  ]
+}
