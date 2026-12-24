@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1433,
-    "needs_review": 207,
+    "done": 1457,
+    "needs_review": 208,
     "failed": 4
   },
-  "last_run_id": "51530869697",
-  "run_count": 62,
+  "last_run_id": "51588294867",
+  "run_count": 63,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -11514,8 +11514,183 @@
       "fetched_at": "2026-12-24T06:59:35.578Z",
       "jobs_found": 0,
       "note": "board read, no job links found"
+    },
+    "Aera Technology": {
+      "status": "done",
+      "run_id": "51588294867",
+      "fetched_at": "2026-12-24T12:49:11.747Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Aeries Technology": {
+      "status": "done",
+      "run_id": "51588294867",
+      "fetched_at": "2026-12-24T12:49:18.727Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Agilisium": {
+      "status": "done",
+      "run_id": "51588294867",
+      "fetched_at": "2026-12-24T12:49:27.420Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Agnisys": {
+      "status": "done",
+      "run_id": "51588294867",
+      "fetched_at": "2026-12-24T12:49:34.672Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Agoda": {
+      "status": "done",
+      "run_id": "51588294867",
+      "fetched_at": "2026-12-24T12:49:52.730Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "AiDASH": {
+      "status": "done",
+      "run_id": "51588294867",
+      "fetched_at": "2026-12-24T12:50:04.520Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Alibaba Group": {
+      "status": "done",
+      "run_id": "51588294867",
+      "fetched_at": "2026-12-24T12:50:13.015Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Allianz": {
+      "status": "done",
+      "run_id": "51588294867",
+      "fetched_at": "2026-12-24T12:50:22.912Z",
+      "jobs_found": 39,
+      "note": "39 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Allison Transmission": {
+      "status": "done",
+      "run_id": "51588294867",
+      "fetched_at": "2026-12-24T12:50:30.260Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Alter Domus": {
+      "status": "done",
+      "run_id": "51588294867",
+      "fetched_at": "2026-12-24T12:50:38.101Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Altimetrik": {
+      "status": "done",
+      "run_id": "51588294867",
+      "fetched_at": "2026-12-24T12:50:53.844Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Amagi": {
+      "status": "done",
+      "run_id": "51588294867",
+      "fetched_at": "2026-12-24T12:51:13.456Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Amway": {
+      "status": "done",
+      "run_id": "51588294867",
+      "fetched_at": "2026-12-24T12:51:24.170Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "ANZ": {
+      "status": "done",
+      "run_id": "51588294867",
+      "fetched_at": "2026-12-24T12:51:32.053Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Appen": {
+      "status": "done",
+      "run_id": "51588294867",
+      "fetched_at": "2026-12-24T12:51:39.315Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Appinventiv": {
+      "status": "done",
+      "run_id": "51588294867",
+      "fetched_at": "2026-12-24T12:51:46.369Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "AppLogic Networks": {
+      "status": "done",
+      "run_id": "51588294867",
+      "fetched_at": "2026-12-24T12:52:19.310Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Appypie": {
+      "status": "done",
+      "run_id": "51588294867",
+      "fetched_at": "2026-12-24T12:52:27.075Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Aptean": {
+      "status": "done",
+      "run_id": "51588294867",
+      "fetched_at": "2026-12-24T12:52:34.046Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Aptiv": {
+      "status": "done",
+      "run_id": "51588294867",
+      "fetched_at": "2026-12-24T12:52:48.520Z",
+      "jobs_found": 19,
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Arcadis NV": {
+      "status": "done",
+      "run_id": "51588294867",
+      "fetched_at": "2026-12-24T12:53:02.825Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Arcesium": {
+      "status": "needs-review",
+      "run_id": "51588294867",
+      "fetched_at": "2026-12-24T12:53:17.282Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 429"
+    },
+    "ArmorCode": {
+      "status": "done",
+      "run_id": "51588294867",
+      "fetched_at": "2026-12-24T12:53:22.473Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Arrcus": {
+      "status": "done",
+      "run_id": "51588294867",
+      "fetched_at": "2026-12-24T12:53:29.539Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Aryaka Networks": {
+      "status": "done",
+      "run_id": "51588294867",
+      "fetched_at": "2026-12-24T12:53:36.639Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
     }
   },
-  "updated_at": "2026-12-24T06:59:44.257Z",
+  "updated_at": "2026-12-24T12:53:48.185Z",
   "version": 1
 }

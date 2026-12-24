@@ -1,0 +1,700 @@
+{
+  "summary": {
+    "run_id": "51588294867",
+    "run_at": "2026-12-24T12:53:48.185Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 24,
+    "needs_review": 1,
+    "failed": 0,
+    "raw_found": 80,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 1006
+  },
+  "results": [
+    {
+      "company": "Aera Technology",
+      "careers_url": "https://aeratechnology.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T12:49:11.747Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Aeries Technology",
+      "careers_url": "https://aeriestechnology.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T12:49:18.727Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Agilisium",
+      "careers_url": "https://agilisium.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Explore Opportunities",
+          "url": "https://www.agilisium.com/people-and-careers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T12:49:27.420Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Agnisys",
+      "careers_url": "https://agnisys.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T12:49:34.672Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Agoda",
+      "careers_url": "https://careersatagoda.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T12:49:52.730Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "AiDASH",
+      "careers_url": "https://aidash.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T12:50:04.520Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Alibaba Group",
+      "careers_url": "https://talent.alibaba.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T12:50:13.015Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Allianz",
+      "careers_url": "https://careers.allianz.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 39,
+      "jobs": [
+        {
+          "title": "Employee Login",
+          "url": "https://internal-careers.allianz.com/?isInternalUser=true&locale=en_GB",
+          "location": null
+        },
+        {
+          "title": "Explore Allianz",
+          "url": "https://careers.allianz.com/global/en/explore-allianz",
+          "location": null
+        },
+        {
+          "title": "Who we are",
+          "url": "https://careers.allianz.com/global/en/who-we-are",
+          "location": null
+        },
+        {
+          "title": "Inclusive Workplace",
+          "url": "https://careers.allianz.com/global/en/inclusive-workplace",
+          "location": null
+        },
+        {
+          "title": "Life at Allianz",
+          "url": "https://careers.allianz.com/global/en/life-at-allianz",
+          "location": null
+        },
+        {
+          "title": "Our People",
+          "url": "https://careers.allianz.com/global/en/our-people",
+          "location": null
+        },
+        {
+          "title": "Olympic & Paralympic Partnership",
+          "url": "https://careers.allianz.com/global/en/olympic-paralympic-movements",
+          "location": null
+        },
+        {
+          "title": "Sustainability",
+          "url": "https://careers.allianz.com/global/en/sustainability",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://careers.allianz.com/global/en/benefits",
+          "location": null
+        },
+        {
+          "title": "Career Development",
+          "url": "https://careers.allianz.com/global/en/career-development",
+          "location": null
+        },
+        {
+          "title": "Health & Well-being",
+          "url": "https://careers.allianz.com/global/en/health-and-well-being",
+          "location": null
+        },
+        {
+          "title": "Hybrid working",
+          "url": "https://careers.allianz.com/global/en/hybrid-working",
+          "location": null
+        },
+        {
+          "title": "Open Jobs",
+          "url": "https://careers.allianz.com/global/en/search-results",
+          "location": null
+        },
+        {
+          "title": "Your Journey",
+          "url": "https://careers.allianz.com/global/en/your-journey",
+          "location": null
+        },
+        {
+          "title": "Locations & Units",
+          "url": "https://careers.allianz.com/global/en/locations-business-units",
+          "location": null
+        },
+        {
+          "title": "Application Tips",
+          "url": "https://careers.allianz.com/global/en/application-tips",
+          "location": null
+        },
+        {
+          "title": "Job Fields",
+          "url": "https://careers.allianz.com/global/en/job-fields",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.allianz.com/global/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Find Student roles",
+          "url": "https://careers.allianz.com/global/en/students",
+          "location": null
+        },
+        {
+          "title": "Find Entry Level Roles",
+          "url": "https://careers.allianz.com/global/en/entry-level",
+          "location": null
+        },
+        {
+          "title": "Find Professional Roles",
+          "url": "https://careers.allianz.com/global/en/professionals",
+          "location": null
+        },
+        {
+          "title": "Actuarial",
+          "url": "https://careers.allianz.com/global/en/actuarial-jobs",
+          "location": null
+        },
+        {
+          "title": "Audit, Compliance, Risk",
+          "url": "https://careers.allianz.com/global/en/audit-compliance-risk-jobs",
+          "location": null
+        },
+        {
+          "title": "Consulting",
+          "url": "https://careers.allianz.com/global/en/consulting-jobs",
+          "location": null
+        },
+        {
+          "title": "Investment Management",
+          "url": "https://careers.allianz.com/global/en/investment-management-jobs",
+          "location": null
+        },
+        {
+          "title": "AI, Technology & Data",
+          "url": "https://careers.allianz.com/global/en/technology-and-data-jobs",
+          "location": null
+        },
+        {
+          "title": "Meet our people",
+          "url": "https://careers.allianz.com/global/en/customer-trust-stories",
+          "location": null
+        },
+        {
+          "title": "Explore our interview checklist",
+          "url": "https://careers.allianz.com/global/en/interview-checklist",
+          "location": null
+        },
+        {
+          "title": "Explore our scholarship opportunities",
+          "url": "https://careers.allianz.com/global/en/allianz-scholarship",
+          "location": null
+        },
+        {
+          "title": "Explore our Gap Year Program",
+          "url": "https://careers.allianz.com/de/de/power-of-four",
+          "location": null
+        },
+        {
+          "title": "Read more about AI skills at Allianz",
+          "url": "https://careers.allianz.com/global/en/ai-skills-at-allianz",
+          "location": null
+        },
+        {
+          "title": "Read more about employee photoshoot project",
+          "url": "https://careers.allianz.com/global/en/employee-photoshoot-copy",
+          "location": null
+        },
+        {
+          "title": "Join our talent community",
+          "url": "https://careers.allianz.com/global/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "facebook",
+          "url": "https://en-gb.facebook.com/AllianzCareers/",
+          "location": null
+        },
+        {
+          "title": "FAQ",
+          "url": "https://careers.allianz.com/global/en/faq",
+          "location": null
+        },
+        {
+          "title": "Credits",
+          "url": "https://careers.allianz.com/global/en/credits",
+          "location": null
+        },
+        {
+          "title": "Privacy Notice",
+          "url": "https://careers.allianz.com/global/en/privacy-notice",
+          "location": null
+        },
+        {
+          "title": "Terms of Use",
+          "url": "https://careers.allianz.com/global/en/terms-of-use",
+          "location": null
+        },
+        {
+          "title": "Accessibility",
+          "url": "https://careers.allianz.com/global/en/accessibility",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T12:50:22.912Z",
+      "note": "39 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Allison Transmission",
+      "careers_url": "https://allisontransmission.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Find Your Job at Allison",
+          "url": "https://allisontransmission.com/careers/find-your-job-at-allison",
+          "location": null
+        },
+        {
+          "title": "Experienced Professionals",
+          "url": "https://allisontransmission.com/careers/find-your-job-at-allison/experienced-professionals",
+          "location": null
+        },
+        {
+          "title": "Emerging Professionals",
+          "url": "https://allisontransmission.com/careers/find-your-job-at-allison/emerging-professionals",
+          "location": null
+        },
+        {
+          "title": "Manufacturing / Production + Skilled Trades Careers",
+          "url": "https://allisontransmission.com/careers/find-your-job-at-allison/manufacturing---skilled-trades",
+          "location": null
+        },
+        {
+          "title": "Internships + Co-Op Opportunities",
+          "url": "https://allisontransmission.com/careers/find-your-job-at-allison/internships--co-op-opportunities",
+          "location": null
+        },
+        {
+          "title": "Allison Careers for Veterans",
+          "url": "https://allisontransmission.com/careers/find-your-job-at-allison/allison-careers-for-veterans",
+          "location": null
+        },
+        {
+          "title": "Life at Allison",
+          "url": "https://allisontransmission.com/careers/life-at-allison",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T12:50:30.260Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Alter Domus",
+      "careers_url": "https://alterdomus.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "CareersWe're hiring",
+          "url": "https://careers.alterdomus.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T12:50:38.101Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Altimetrik",
+      "careers_url": "https://altimetrik.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T12:50:53.844Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Amagi",
+      "careers_url": "https://amagi.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T12:51:13.456Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Amway",
+      "careers_url": "https://amwayglobal.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T12:51:24.170Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "ANZ",
+      "careers_url": "https://anz.com.au",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T12:51:32.053Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Appen",
+      "careers_url": "https://appen.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T12:51:39.315Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Appinventiv",
+      "careers_url": "https://appinventiv.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Start Your Career with Us",
+          "url": "https://appinventiv.com/career/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T12:51:46.369Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "AppLogic Networks",
+      "careers_url": "https://applogicnetworks.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Open Roles →",
+          "url": "https://recruiting2.ultipro.com/PRO1053PROC/JobBoard/d6eed263-4950-420d-b9f8-5b1a441c931e/?q=&o=postedDateDesc&w=&wc=&we=&wpst=&__hstc=193608690.4a0c31ed9e7a68f2cb07e6776939f39e.1751891280122.1765440618234.1765450716282.67&__hssc=193608690.2.1765450716282&hsCtaTracking=0f41d4e4-b14a-4e2b-9c03-27647129728e%7C77909c85-8849-49a3-9050-1d34dac6569a",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T12:52:19.310Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Appypie",
+      "careers_url": "https://appypie.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T12:52:27.075Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Aptean",
+      "careers_url": "https://aptean.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T12:52:34.046Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Aptiv",
+      "careers_url": "https://aptiv.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 19,
+      "jobs": [
+        {
+          "title": "Global Locations",
+          "url": "https://www.aptiv.com/en/jobs/working-here/global-locations",
+          "location": null
+        },
+        {
+          "title": "Working Here",
+          "url": "https://www.aptiv.com/en/jobs/working-here",
+          "location": null
+        },
+        {
+          "title": "Grow@Aptiv",
+          "url": "https://www.aptiv.com/en/jobs/working-here/grow-at-aptiv",
+          "location": null
+        },
+        {
+          "title": "Our Story",
+          "url": "https://www.aptiv.com/en/jobs/working-here/our-story",
+          "location": null
+        },
+        {
+          "title": "Winning Culture",
+          "url": "https://www.aptiv.com/en/jobs/working-here/winning-culture",
+          "location": null
+        },
+        {
+          "title": "Interview Guide",
+          "url": "https://www.aptiv.com/en/jobs/working-here/interview-guide",
+          "location": null
+        },
+        {
+          "title": "FAQ",
+          "url": "https://www.aptiv.com/en/jobs/working-here/faq",
+          "location": null
+        },
+        {
+          "title": "Key Hiring Areas",
+          "url": "https://www.aptiv.com/en/jobs/key-hiring-areas",
+          "location": null
+        },
+        {
+          "title": "Software",
+          "url": "https://www.aptiv.com/en/jobs/key-hiring-areas/software",
+          "location": null
+        },
+        {
+          "title": "AI/ML",
+          "url": "https://www.aptiv.com/en/jobs/search?keyword=ai/ml",
+          "location": null
+        },
+        {
+          "title": "Hardware",
+          "url": "https://www.aptiv.com/en/jobs/key-hiring-areas/hardware",
+          "location": null
+        },
+        {
+          "title": "Manufacturing",
+          "url": "https://www.aptiv.com/en/jobs/key-hiring-areas/manufacturing",
+          "location": null
+        },
+        {
+          "title": "Systems and Project Management",
+          "url": "https://www.aptiv.com/en/jobs/key-hiring-areas/systems-and-pm",
+          "location": null
+        },
+        {
+          "title": "Agile",
+          "url": "https://www.aptiv.com/en/jobs/key-hiring-areas/agile",
+          "location": null
+        },
+        {
+          "title": "Corporate Functions",
+          "url": "https://www.aptiv.com/en/jobs/key-hiring-areas/corporate-functions",
+          "location": null
+        },
+        {
+          "title": "Aptiv Early Talent",
+          "url": "https://www.aptiv.com/en/jobs/students/aptiv-early-talent",
+          "location": null
+        },
+        {
+          "title": "MFG-PRO Manufacturing Graduate Program EMEA",
+          "url": "https://www.aptiv.com/en/jobs/students/manufacturing-graduate-program",
+          "location": null
+        },
+        {
+          "title": "Leadership Development Programs",
+          "url": "https://www.aptiv.com/en/jobs/students/leadership-development-programs",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://www.aptiv.com/en/jobs/search",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T12:52:48.520Z",
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Arcadis NV",
+      "careers_url": "https://careers.arcadis.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 11,
+      "jobs": [
+        {
+          "title": "Professionals",
+          "url": "https://careers.arcadis.com/professionals/",
+          "location": null
+        },
+        {
+          "title": "Graduates and Students",
+          "url": "https://careers.arcadis.com/graduates-and-students/",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://careers.arcadis.com/locations/",
+          "location": null
+        },
+        {
+          "title": "Life at Arcadis",
+          "url": "https://careers.arcadis.com/life-at-arcadis/",
+          "location": null
+        },
+        {
+          "title": "Diversity & Inclusion",
+          "url": "https://careers.arcadis.com/diversity-and-inclusion/",
+          "location": null
+        },
+        {
+          "title": "FAQs",
+          "url": "https://careers.arcadis.com/faqs/",
+          "location": null
+        },
+        {
+          "title": "Join Talent Community",
+          "url": "https://jobs.arcadis.com/careers/join?domain=arcadis.com&hl=en",
+          "location": null
+        },
+        {
+          "title": "Rail & Highways Create lasting impact through infrastructure projects that connect communities and keep people moving.",
+          "url": "https://careers.arcadis.com/rail-highways-transit-jobs/",
+          "location": null
+        },
+        {
+          "title": "Water & Energy Help protect vital resources and accelerate the transition to a more sustainable future.",
+          "url": "https://careers.arcadis.com/water-energy-transition-jobs/",
+          "location": null
+        },
+        {
+          "title": "Join now",
+          "url": "https://jobs.arcadis.com/careers/join?domain=arcadis.com",
+          "location": null
+        },
+        {
+          "title": "Privacy Policy",
+          "url": "https://www.arcadis.com/en/privacy-for-job-applicants",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-24T12:53:02.825Z",
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Arcesium",
+      "careers_url": "https://arcesium.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T12:53:17.282Z",
+      "note": "bot-guard: HTTP 429"
+    },
+    {
+      "company": "ArmorCode",
+      "careers_url": "https://armorcode.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T12:53:22.473Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Arrcus",
+      "careers_url": "https://arrcus.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T12:53:29.539Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Aryaka Networks",
+      "careers_url": "https://aryaka.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-24T12:53:36.639Z",
+      "note": "board read, no job links found"
+    }
+  ]
+}
