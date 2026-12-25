@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1480,
-    "needs_review": 210,
+    "done": 1502,
+    "needs_review": 213,
     "failed": 4
   },
-  "last_run_id": "51645544162",
-  "run_count": 64,
+  "last_run_id": "51696765673",
+  "run_count": 65,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -11864,8 +11864,183 @@
       "fetched_at": "2026-12-24T18:44:29.485Z",
       "jobs_found": 0,
       "note": "board read, no job links found"
+    },
+    "Bounteous x Accolite": {
+      "status": "done",
+      "run_id": "51696765673",
+      "fetched_at": "2026-12-25T00:49:50.633Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Branch": {
+      "status": "done",
+      "run_id": "51696765673",
+      "fetched_at": "2026-12-25T00:50:16.882Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Brevo": {
+      "status": "done",
+      "run_id": "51696765673",
+      "fetched_at": "2026-12-25T00:50:26.006Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "BrickRed Systems": {
+      "status": "done",
+      "run_id": "51696765673",
+      "fetched_at": "2026-12-25T00:50:33.610Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Bridgestone Americas": {
+      "status": "done",
+      "run_id": "51696765673",
+      "fetched_at": "2026-12-25T00:50:42.157Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Bright Money": {
+      "status": "done",
+      "run_id": "51696765673",
+      "fetched_at": "2026-12-25T00:51:13.079Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Brillio": {
+      "status": "done",
+      "run_id": "51696765673",
+      "fetched_at": "2026-12-25T00:51:24.190Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Bristlecone": {
+      "status": "done",
+      "run_id": "51696765673",
+      "fetched_at": "2026-12-25T00:51:31.458Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Brivo": {
+      "status": "done",
+      "run_id": "51696765673",
+      "fetched_at": "2026-12-25T00:51:38.425Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Broadcom": {
+      "status": "done",
+      "run_id": "51696765673",
+      "fetched_at": "2026-12-25T00:51:47.466Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "BrowserStack": {
+      "status": "done",
+      "run_id": "51696765673",
+      "fetched_at": "2026-12-25T00:51:58.373Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Bruker": {
+      "status": "done",
+      "run_id": "51696765673",
+      "fetched_at": "2026-12-25T00:52:05.493Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "BT Group": {
+      "status": "done",
+      "run_id": "51696765673",
+      "fetched_at": "2026-12-25T00:52:14.407Z",
+      "jobs_found": 9,
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "C5i (Course5 Intelligence)": {
+      "status": "done",
+      "run_id": "51696765673",
+      "fetched_at": "2026-12-25T00:52:22.778Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Cactus Communications": {
+      "status": "needs-review",
+      "run_id": "51696765673",
+      "fetched_at": "2026-12-25T00:52:32.131Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: Timeout 20000ms exceeded.)"
+    },
+    "Calsoft": {
+      "status": "done",
+      "run_id": "51696765673",
+      "fetched_at": "2026-12-25T00:52:53.186Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Cannon Design": {
+      "status": "done",
+      "run_id": "51696765673",
+      "fetched_at": "2026-12-25T00:53:00.773Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "CapeStart": {
+      "status": "needs-review",
+      "run_id": "51696765673",
+      "fetched_at": "2026-12-25T00:53:08.739Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://careers.capestart.com/)"
+    },
+    "Capillary Technologies": {
+      "status": "needs-review",
+      "run_id": "51696765673",
+      "fetched_at": "2026-12-25T00:53:09.977Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Catchpoint": {
+      "status": "done",
+      "run_id": "51696765673",
+      "fetched_at": "2026-12-25T00:53:15.251Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "CData Software": {
+      "status": "done",
+      "run_id": "51696765673",
+      "fetched_at": "2026-12-25T00:53:22.425Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "CDM Smith": {
+      "status": "done",
+      "run_id": "51696765673",
+      "fetched_at": "2026-12-25T00:53:36.878Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Cedar": {
+      "status": "done",
+      "run_id": "51696765673",
+      "fetched_at": "2026-12-25T00:53:48.704Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Celebal Technologies": {
+      "status": "done",
+      "run_id": "51696765673",
+      "fetched_at": "2026-12-25T00:53:57.467Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Celigo": {
+      "status": "done",
+      "run_id": "51696765673",
+      "fetched_at": "2026-12-25T00:54:06.109Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
     }
   },
-  "updated_at": "2026-12-24T18:44:38.357Z",
+  "updated_at": "2026-12-25T00:54:14.210Z",
   "version": 1
 }

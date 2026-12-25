@@ -1,0 +1,387 @@
+{
+  "summary": {
+    "run_id": "51696765673",
+    "run_at": "2026-12-25T00:54:14.210Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 22,
+    "needs_review": 3,
+    "failed": 0,
+    "raw_found": 18,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 956
+  },
+  "results": [
+    {
+      "company": "Bounteous x Accolite",
+      "careers_url": "https://bounteous.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T00:49:50.633Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Branch",
+      "careers_url": "https://branch.io",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Culture",
+          "url": "https://www.branch.io/careers/culture/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-25T00:50:16.882Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Brevo",
+      "careers_url": "https://jobs.brevo.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "See open positions",
+          "url": "https://www.brevo.com/careers/open-positions/",
+          "location": null
+        },
+        {
+          "title": "Our Story",
+          "url": "https://www.brevo.com/careers/our-story/",
+          "location": null
+        },
+        {
+          "title": "Our Teams",
+          "url": "https://www.brevo.com/careers/our-teams/",
+          "location": null
+        },
+        {
+          "title": "Our Offices",
+          "url": "https://www.brevo.com/careers/our-offices/",
+          "location": null
+        },
+        {
+          "title": "We are Brevo",
+          "url": "https://www.brevo.com/careers/we-are-brevo/",
+          "location": null
+        },
+        {
+          "title": "Recruiting privacy policy",
+          "url": "https://www.brevo.com/careers/recruiting-privacy-policy",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-25T00:50:26.006Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "BrickRed Systems",
+      "careers_url": "https://brickredsys.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Career",
+          "url": "https://brickredsys.com/career/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-25T00:50:33.610Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Bridgestone Americas",
+      "careers_url": "https://bridgestoneamericas.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T00:50:42.157Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Bright Money",
+      "careers_url": "https://brightmoney.co",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T00:51:13.079Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Brillio",
+      "careers_url": "https://brillio.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Explore Careers →",
+          "url": "https://careers.brillio.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-25T00:51:24.190Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Bristlecone",
+      "careers_url": "https://bristlecone.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T00:51:31.458Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Brivo",
+      "careers_url": "https://careers.brivo.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T00:51:38.425Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Broadcom",
+      "careers_url": "https://broadcom.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T00:51:47.466Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "BrowserStack",
+      "careers_url": "https://browserstack.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T00:51:58.373Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Bruker",
+      "careers_url": "https://bruker.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T00:52:05.493Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "BT Group",
+      "careers_url": "https://jobs.bt.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 9,
+      "jobs": [
+        {
+          "title": "HER",
+          "url": "https://jobs.bt.com/lp/HER/1bff33b6ac656809/",
+          "location": null
+        },
+        {
+          "title": "Search roles",
+          "url": "https://jobs.bt.com/search/?q=&locationsearch=&searchResultView=LIST",
+          "location": null
+        },
+        {
+          "title": "Find out more",
+          "url": "https://jobs.bt.com/content/Experienced-Professionals/",
+          "location": null
+        },
+        {
+          "title": "Find out more",
+          "url": "https://jobs.bt.com/content/Students-and-Graduates/",
+          "location": null
+        },
+        {
+          "title": "Find out more",
+          "url": "https://jobs.bt.com/content/Life-at-BT-Group/",
+          "location": null
+        },
+        {
+          "title": "Find out more",
+          "url": "https://jobs.bt.com/EE/",
+          "location": null
+        },
+        {
+          "title": "#EECareers",
+          "url": "https://www.instagram.com/explore/tags/EECareers/",
+          "location": null
+        },
+        {
+          "title": "Visit our Facebook page",
+          "url": "https://www.facebook.com/BTCareers/",
+          "location": null
+        },
+        {
+          "title": "Privacy policy",
+          "url": "https://groupextranet.bt.com/CareersImages/Documents/BT%20Recruitment%20Privacy%20Notice%20v4%20September%202026.pdf",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-25T00:52:14.407Z",
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "C5i (Course5 Intelligence)",
+      "careers_url": "https://c5i.ai",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T00:52:22.778Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Cactus Communications",
+      "careers_url": "https://jobs.cactusglobal.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T00:52:32.131Z",
+      "note": "page load timed out (page.goto: Timeout 20000ms exceeded.)"
+    },
+    {
+      "company": "Calsoft",
+      "careers_url": "https://calsoftinc.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T00:52:53.186Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Cannon Design",
+      "careers_url": "https://cannondesign.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T00:53:00.773Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "CapeStart",
+      "careers_url": "https://careers.capestart.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T00:53:08.739Z",
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://careers.capestart.com/)"
+    },
+    {
+      "company": "Capillary Technologies",
+      "careers_url": "https://capillarytech.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T00:53:09.977Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Catchpoint",
+      "careers_url": "https://catchpoint.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T00:53:15.251Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "CData Software",
+      "careers_url": "https://cdata.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T00:53:22.425Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "CDM Smith",
+      "careers_url": "https://cdmsmith.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T00:53:36.878Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Cedar",
+      "careers_url": "https://getcedar.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T00:53:48.704Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Celebal Technologies",
+      "careers_url": "https://celebaltech.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T00:53:57.467Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Celigo",
+      "careers_url": "https://celigo.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T00:54:06.109Z",
+      "note": "board read, no job links found"
+    }
+  ]
+}
