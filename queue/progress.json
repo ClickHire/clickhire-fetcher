@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1502,
-    "needs_review": 213,
+    "done": 1523,
+    "needs_review": 217,
     "failed": 4
   },
-  "last_run_id": "51696765673",
-  "run_count": 65,
+  "last_run_id": "51743348314",
+  "run_count": 66,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -12039,8 +12039,183 @@
       "fetched_at": "2026-12-25T00:54:06.109Z",
       "jobs_found": 0,
       "note": "board read, no job links found"
+    },
+    "Celonis": {
+      "status": "done",
+      "run_id": "51743348314",
+      "fetched_at": "2026-12-25T06:57:52.768Z",
+      "jobs_found": 8,
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Certa": {
+      "status": "done",
+      "run_id": "51743348314",
+      "fetched_at": "2026-12-25T06:57:59.571Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Charles River": {
+      "status": "done",
+      "run_id": "51743348314",
+      "fetched_at": "2026-12-25T06:58:06.413Z",
+      "jobs_found": 47,
+      "note": "47 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Checkmarx": {
+      "status": "done",
+      "run_id": "51743348314",
+      "fetched_at": "2026-12-25T06:58:24.406Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Checkout.com": {
+      "status": "done",
+      "run_id": "51743348314",
+      "fetched_at": "2026-12-25T06:58:36.628Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Chronus": {
+      "status": "done",
+      "run_id": "51743348314",
+      "fetched_at": "2026-12-25T06:58:43.643Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Cimpress": {
+      "status": "done",
+      "run_id": "51743348314",
+      "fetched_at": "2026-12-25T06:58:50.400Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Citadel Securities": {
+      "status": "needs-review",
+      "run_id": "51743348314",
+      "fetched_at": "2026-12-25T06:59:01.883Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Citco": {
+      "status": "done",
+      "run_id": "51743348314",
+      "fetched_at": "2026-12-25T06:59:07.053Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Civica": {
+      "status": "needs-review",
+      "run_id": "51743348314",
+      "fetched_at": "2026-12-25T06:59:14.685Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Clearwater Analytics (Enfusion)": {
+      "status": "done",
+      "run_id": "51743348314",
+      "fetched_at": "2026-12-25T06:59:19.846Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Clinisys": {
+      "status": "done",
+      "run_id": "51743348314",
+      "fetched_at": "2026-12-25T06:59:30.387Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "CloudBees": {
+      "status": "done",
+      "run_id": "51743348314",
+      "fetched_at": "2026-12-25T06:59:37.848Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "CNH": {
+      "status": "done",
+      "run_id": "51743348314",
+      "fetched_at": "2026-12-25T06:59:44.979Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "CommerceIQ": {
+      "status": "done",
+      "run_id": "51743348314",
+      "fetched_at": "2026-12-25T06:59:58.543Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Commonwealth Bank": {
+      "status": "done",
+      "run_id": "51743348314",
+      "fetched_at": "2026-12-25T07:00:05.563Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Commure": {
+      "status": "done",
+      "run_id": "51743348314",
+      "fetched_at": "2026-12-25T07:00:12.501Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Computacenter": {
+      "status": "done",
+      "run_id": "51743348314",
+      "fetched_at": "2026-12-25T07:00:30.329Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Comscore": {
+      "status": "done",
+      "run_id": "51743348314",
+      "fetched_at": "2026-12-25T07:00:38.652Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "ConcertAI": {
+      "status": "done",
+      "run_id": "51743348314",
+      "fetched_at": "2026-12-25T07:00:46.036Z",
+      "jobs_found": 12,
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Contra": {
+      "status": "done",
+      "run_id": "51743348314",
+      "fetched_at": "2026-12-25T07:00:53.212Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Copart": {
+      "status": "needs-review",
+      "run_id": "51743348314",
+      "fetched_at": "2026-12-25T07:01:00.358Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: Timeout 20000ms exceeded.)"
+    },
+    "Copeland": {
+      "status": "done",
+      "run_id": "51743348314",
+      "fetched_at": "2026-12-25T07:01:21.409Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Cotiviti": {
+      "status": "done",
+      "run_id": "51743348314",
+      "fetched_at": "2026-12-25T07:01:29.286Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Crestron": {
+      "status": "needs-review",
+      "run_id": "51743348314",
+      "fetched_at": "2026-12-25T07:01:36.639Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block wording found on page"
     }
   },
-  "updated_at": "2026-12-25T00:54:14.210Z",
+  "updated_at": "2026-12-25T07:01:43.011Z",
   "version": 1
 }

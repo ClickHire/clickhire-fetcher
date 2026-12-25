@@ -1,0 +1,702 @@
+{
+  "summary": {
+    "run_id": "51743348314",
+    "run_at": "2026-12-25T07:01:43.011Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 21,
+    "needs_review": 4,
+    "failed": 0,
+    "raw_found": 80,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 931
+  },
+  "results": [
+    {
+      "company": "Celonis",
+      "careers_url": "https://careers.celonis.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "Open positions",
+          "url": "https://careers.celonis.com/join-us/open-positions",
+          "location": null
+        },
+        {
+          "title": "Early Careers",
+          "url": "https://careers.celonis.com/early-careers",
+          "location": null
+        },
+        {
+          "title": "Senior Digital Transformation & Process Optimisation Consultant - Public Sector",
+          "url": "https://careers.celonis.com/join-us/open-positions/job-detail?jobId=8228356003",
+          "location": null
+        },
+        {
+          "title": "Senior Digital Transformation & Process Optimisation Consultant - Public Sector",
+          "url": "https://careers.celonis.com/join-us/open-positions/job-detail?jobId=8240746003",
+          "location": null
+        },
+        {
+          "title": "Senior Management & Technology Consultant (AI-focus) - Public Sector",
+          "url": "https://careers.celonis.com/join-us/open-positions/job-detail?jobId=8228357003",
+          "location": null
+        },
+        {
+          "title": "Senior Management & Technology Consultant (AI-focus) - Public Sector",
+          "url": "https://careers.celonis.com/join-us/open-positions/job-detail?jobId=8240748003",
+          "location": null
+        },
+        {
+          "title": "Senior PreSales and Solution Consultant - Public Sector",
+          "url": "https://careers.celonis.com/join-us/open-positions/job-detail?jobId=8228358003",
+          "location": null
+        },
+        {
+          "title": "Senior PreSales and Solution Consultant - Public Sector",
+          "url": "https://careers.celonis.com/join-us/open-positions/job-detail?jobId=8240749003",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-25T06:57:52.768Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Certa",
+      "careers_url": "https://certa.ai",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T06:57:59.571Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Charles River",
+      "careers_url": "https://jobs.criver.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 47,
+      "jobs": [
+        {
+          "title": "About Us",
+          "url": "https://jobs.criver.com/about-us/",
+          "location": null
+        },
+        {
+          "title": "Why Work Here",
+          "url": "https://jobs.criver.com/why-work-here/",
+          "location": null
+        },
+        {
+          "title": "Career Areas",
+          "url": "https://jobs.criver.com/career-areas/",
+          "location": null
+        },
+        {
+          "title": "CDMO Divestiture",
+          "url": "https://jobs.criver.com/cdmo-divestiture/",
+          "location": null
+        },
+        {
+          "title": "Lab Sciences",
+          "url": "https://jobs.criver.com/laboratory-sciences/",
+          "location": null
+        },
+        {
+          "title": "Veterinary Jobs",
+          "url": "https://jobs.criver.com/veterinary-jobs/",
+          "location": null
+        },
+        {
+          "title": "Students and New Graduates",
+          "url": "https://jobs.criver.com/students-and-new-grads/",
+          "location": null
+        },
+        {
+          "title": "Candidate Resources",
+          "url": "https://jobs.criver.com/candidate-resources/",
+          "location": null
+        },
+        {
+          "title": "Sign into your applicant account (Opens in a new tab)",
+          "url": "https://career4.successfactors.com/career?company=charlesrivP&site=&lang=en_US&requestParams=&jobPipeline=Direct&clientId=jobs2web&navBarLevel=MY%5fPROFILE&_s.crb=2TCqr9QHZPM%2blCjNnoPBse8wzdwPXaWnbnf3s6fabEg%3d",
+          "location": null
+        },
+        {
+          "title": "Chinese (CN)",
+          "url": "https://jobs.criver.com/zh-hans/",
+          "location": null
+        },
+        {
+          "title": "Dutch (NL)",
+          "url": "https://jobs.criver.com/nl/",
+          "location": null
+        },
+        {
+          "title": "English (UK)",
+          "url": "https://jobs.criver.com/en-gb/",
+          "location": null
+        },
+        {
+          "title": "Finnish (FI)",
+          "url": "https://jobs.criver.com/fi/",
+          "location": null
+        },
+        {
+          "title": "French (CA)",
+          "url": "https://jobs.criver.com/fr_CA/",
+          "location": null
+        },
+        {
+          "title": "French (FR)",
+          "url": "https://jobs.criver.com/fr/",
+          "location": null
+        },
+        {
+          "title": "German (DE)",
+          "url": "https://jobs.criver.com/de/",
+          "location": null
+        },
+        {
+          "title": "Hungarian (HU)",
+          "url": "https://jobs.criver.com/hu/",
+          "location": null
+        },
+        {
+          "title": "Italian (IT)",
+          "url": "https://jobs.criver.com/it/",
+          "location": null
+        },
+        {
+          "title": "Portuguese (BR)",
+          "url": "https://jobs.criver.com/pt-br/",
+          "location": null
+        },
+        {
+          "title": "Spanish (ES)",
+          "url": "https://jobs.criver.com/es/",
+          "location": null
+        },
+        {
+          "title": "All Jobs",
+          "url": "https://jobs.criver.com/job-search-results/",
+          "location": null
+        },
+        {
+          "title": "Scientific and Technical Careers",
+          "url": "https://jobs.criver.com/job-search-results/?keyword=Scientific%20and%20Technical",
+          "location": null
+        },
+        {
+          "title": "Commercial and Corporate Functions",
+          "url": "https://jobs.criver.com/job-search-results/?keyword=Commercial%20and%20Corporate%20Functions",
+          "location": null
+        },
+        {
+          "title": "Canada (68)",
+          "url": "https://jobs.criver.com/job-search-results/?primary_country=CA",
+          "location": null
+        },
+        {
+          "title": "Mexico (0)",
+          "url": "https://jobs.criver.com/job-search-results/?primary_country=MX",
+          "location": null
+        },
+        {
+          "title": "United States (164)",
+          "url": "https://jobs.criver.com/job-search-results/?primary_country=US",
+          "location": null
+        },
+        {
+          "title": "Belgium (0)",
+          "url": "https://jobs.criver.com/job-search-results/?primary_country=BE",
+          "location": null
+        },
+        {
+          "title": "Denmark (0)",
+          "url": "https://jobs.criver.com/job-search-results/?primary_country=DK",
+          "location": null
+        },
+        {
+          "title": "Finland (0)",
+          "url": "https://jobs.criver.com/job-search-results/?primary_country=FI",
+          "location": null
+        },
+        {
+          "title": "France (39)",
+          "url": "https://jobs.criver.com/job-search-results/?primary_country=FR",
+          "location": null
+        },
+        {
+          "title": "Germany (14)",
+          "url": "https://jobs.criver.com/job-search-results/?primary_country=DE",
+          "location": null
+        },
+        {
+          "title": "Hungary (1)",
+          "url": "https://jobs.criver.com/job-search-results/?primary_country=HU",
+          "location": null
+        },
+        {
+          "title": "Ireland (8)",
+          "url": "https://jobs.criver.com/job-search-results/?primary_country=IE",
+          "location": null
+        },
+        {
+          "title": "Italy (8)",
+          "url": "https://jobs.criver.com/job-search-results/?primary_country=IT",
+          "location": null
+        },
+        {
+          "title": "The Netherlands (7)",
+          "url": "https://jobs.criver.com/job-search-results/?primary_country=NL",
+          "location": null
+        },
+        {
+          "title": "Poland (0)",
+          "url": "https://jobs.criver.com/job-search-results/?primary_country=PL",
+          "location": null
+        },
+        {
+          "title": "Spain (4)",
+          "url": "https://jobs.criver.com/job-search-results/?primary_country=ES",
+          "location": null
+        },
+        {
+          "title": "Sweden (0)",
+          "url": "https://jobs.criver.com/job-search-results/?primary_country=SE",
+          "location": null
+        },
+        {
+          "title": "Switzerland (0)",
+          "url": "https://jobs.criver.com/job-search-results/?primary_country=CH",
+          "location": null
+        },
+        {
+          "title": "United Kingdom (15)",
+          "url": "https://jobs.criver.com/job-search-results/?primary_country=GB",
+          "location": null
+        },
+        {
+          "title": "Beijing (3)",
+          "url": "https://jobs.criver.com/job-search-results/?primary_city=Beijing",
+          "location": null
+        },
+        {
+          "title": "Chengdu (1)",
+          "url": "https://jobs.criver.com/job-search-results/?primary_city=Chengdu",
+          "location": null
+        },
+        {
+          "title": "India (4)",
+          "url": "https://jobs.criver.com/job-search-results/?primary_country=IN",
+          "location": null
+        },
+        {
+          "title": "Malaysia (0)",
+          "url": "https://jobs.criver.com/job-search-results/?primary_country=MY",
+          "location": null
+        },
+        {
+          "title": "Shanghai (2)",
+          "url": "https://jobs.criver.com/job-search-results/?primary_city=Shanghai",
+          "location": null
+        },
+        {
+          "title": "Search Remote Opportunities",
+          "url": "https://jobs.criver.com/job-search-results/?location_type=Remote",
+          "location": null
+        },
+        {
+          "title": "Site Map",
+          "url": "https://jobs.criver.com/sitemap/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-25T06:58:06.413Z",
+      "note": "47 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Checkmarx",
+      "careers_url": "https://checkmarx.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T06:58:24.406Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Checkout.com",
+      "careers_url": "https://checkout.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Early Careers #NextGenYour future starts here. Learn, grow and make an impact from day one.",
+          "url": "https://www.checkout.com/early-careers",
+          "location": null
+        },
+        {
+          "title": "Voices of CheckoutIn their words, see how our people are shaping the future of payments.",
+          "url": "https://www.checkout.com/careers-blog",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-25T06:58:36.628Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Chronus",
+      "careers_url": "https://chronus.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T06:58:43.643Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Cimpress",
+      "careers_url": "https://cimpress.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T06:58:50.400Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Citadel Securities",
+      "careers_url": "https://citadelsecurities.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T06:59:01.883Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Citco",
+      "careers_url": "https://citco.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Careers FAQ",
+          "url": "https://www.citco.com/careers/careers-faq",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-25T06:59:07.053Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Civica",
+      "careers_url": "https://civica.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T06:59:14.685Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Clearwater Analytics (Enfusion)",
+      "careers_url": "https://cwan.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T06:59:19.846Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Clinisys",
+      "careers_url": "https://clinisys.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "View vacancies",
+          "url": "https://careers.clinisys.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-25T06:59:30.387Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "CloudBees",
+      "careers_url": "https://cloudbees.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T06:59:37.848Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "CNH",
+      "careers_url": "https://join.cnh.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "EARLY CAREERS",
+          "url": "https://join.cnh.com/content/early-careers/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Explore SENIOR ENGINEER WARRANTY DATA ANALYSIS position",
+          "url": "https://join.cnh.com/job/Gurgaon-SENIOR-ENGINEER-WARRANTY-DATA-ANALYSIS/1382305255/?feedId=433555",
+          "location": null
+        },
+        {
+          "title": "Explore Senior Engineer Vehicle Data Analysis position",
+          "url": "https://join.cnh.com/job/Gurgaon-Senior-Engineer-Vehicle-Data-Analysis/1382304355/?feedId=433555",
+          "location": null
+        },
+        {
+          "title": "Explore Electrical & Electronics Maintenance (Assembly & Paint Shop) position",
+          "url": "https://join.cnh.com/job/Pithampur-Electrical-&-Electronics-Maintenance-%28Assembly-&-Paint-Shop%29/1382172455/?feedId=433555",
+          "location": null
+        },
+        {
+          "title": "Explore Senior Electrical Test Engineer position",
+          "url": "https://join.cnh.com/job/Sioux-Falls-Senior-Electrical-Test-Engineer-SD-57101/1382231555/?feedId=433555",
+          "location": null
+        },
+        {
+          "title": "Explore Pricing Analyst position",
+          "url": "https://join.cnh.com/job/Racine-Pricing-Analyst-WI-53401/1382284155/?feedId=433555",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-25T06:59:44.979Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "CommerceIQ",
+      "careers_url": "https://commerceiq.ai",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T06:59:58.543Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Commonwealth Bank",
+      "careers_url": "https://commbank.com.au",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Careers at CommBank",
+          "url": "https://www.commbank.com.au/about-us/careers.html?ei=CB-footer_careers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-25T07:00:05.563Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Commure",
+      "careers_url": "https://commure.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T07:00:12.501Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Computacenter",
+      "careers_url": "https://computacenter.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Read news article",
+          "url": "https://www.computacenter.com/resources/news/everest-group-positions-computacenter-as-a-major-contender-in-data-and-ai-services-across-europe",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-25T07:00:30.329Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Comscore",
+      "careers_url": "https://comscore.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T07:00:38.652Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "ConcertAI",
+      "careers_url": "https://careers.concertai.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 12,
+      "jobs": [
+        {
+          "title": "General Application: Don't see what you're looking for? Apply here!United StatesView role",
+          "url": "https://job-boards.greenhouse.io/concertai/jobs/4323568009",
+          "location": null
+        },
+        {
+          "title": "Product Manager I, Cadence SuitePlymouth Meeting, PennsylvaniaView role",
+          "url": "https://job-boards.greenhouse.io/concertai/jobs/4417552009",
+          "location": null
+        },
+        {
+          "title": "Sales Manager, JapanRemote - JapanView role",
+          "url": "https://job-boards.greenhouse.io/concertai/jobs/4313547009",
+          "location": null
+        },
+        {
+          "title": "Senior Analyst, Brand Solutions (Commercial Analytics)Plymouth Meeting, PennsylvaniaView role",
+          "url": "https://job-boards.greenhouse.io/concertai/jobs/4505693009",
+          "location": null
+        },
+        {
+          "title": "Senior Client Solutions Consultant, Commercial DataPlymouth Meeting, PennsylvaniaView role",
+          "url": "https://job-boards.greenhouse.io/concertai/jobs/4421547009",
+          "location": null
+        },
+        {
+          "title": "(Senior) Client Success PartnerPlymouth Meeting, PennsylvaniaView role",
+          "url": "https://job-boards.greenhouse.io/concertai/jobs/4407440009",
+          "location": null
+        },
+        {
+          "title": "Senior Client Success PartnerPlymouth Meeting, PennsylvaniaView role",
+          "url": "https://job-boards.greenhouse.io/concertai/jobs/4478758009",
+          "location": null
+        },
+        {
+          "title": "(Senior) Principal Solution Consultant, Patient Access SolutionsPlymouth Meeting, PennsylvaniaView role",
+          "url": "https://job-boards.greenhouse.io/concertai/jobs/4479384009",
+          "location": null
+        },
+        {
+          "title": "Senior Principal Solutions ConsultantPlymouth Meeting, PennsylvaniaView role",
+          "url": "https://job-boards.greenhouse.io/concertai/jobs/4468546009",
+          "location": null
+        },
+        {
+          "title": "Senior Product Manager, Provider Decision Intelligence & Trial MatchingCambridge, MassachusettsView role",
+          "url": "https://job-boards.greenhouse.io/concertai/jobs/4508980009",
+          "location": null
+        },
+        {
+          "title": "Senior Project Manager, Commercial SolutionsPlymouth Meeting, PennsylvaniaView role",
+          "url": "https://job-boards.greenhouse.io/concertai/jobs/4417167009",
+          "location": null
+        },
+        {
+          "title": "Strategic Account ExecutivePlymouth Meeting, PennsylvaniaView role",
+          "url": "https://job-boards.greenhouse.io/concertai/jobs/4467138009",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-25T07:00:46.036Z",
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Contra",
+      "careers_url": "https://contra.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Find jobs",
+          "url": "https://contra.com/features/find-freelance-jobs",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-25T07:00:53.212Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Copart",
+      "careers_url": "https://copart.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T07:01:00.358Z",
+      "note": "page load timed out (page.goto: Timeout 20000ms exceeded.)"
+    },
+    {
+      "company": "Copeland",
+      "careers_url": "https://copeland.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T07:01:21.409Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Cotiviti",
+      "careers_url": "https://cotiviti.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T07:01:29.286Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Crestron",
+      "careers_url": "https://crestron.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T07:01:36.639Z",
+      "note": "bot-guard: block wording found on page"
+    }
+  ]
+}
