@@ -1,0 +1,494 @@
+{
+  "summary": {
+    "run_id": "51787008526",
+    "run_at": "2026-12-25T12:49:37.954Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 20,
+    "needs_review": 5,
+    "failed": 0,
+    "raw_found": 39,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 906
+  },
+  "results": [
+    {
+      "company": "Crisil",
+      "careers_url": "https://crisil.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Explore life at Crisil",
+          "url": "https://www.crisil.com/content/crisilcom/en/home/careers/life-crisil.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-25T12:44:54.261Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Cvent",
+      "careers_url": "https://cvent.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T12:45:03.568Z",
+      "note": "bot-guard: block wording found on page"
+    },
+    {
+      "company": "Cybage",
+      "careers_url": "https://cybage.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Open Positions",
+          "url": "https://www.cybage.com/careers/open-positions",
+          "location": null
+        },
+        {
+          "title": "Why Join Cybage",
+          "url": "https://www.cybage.com/careers/why-join-cybage",
+          "location": null
+        },
+        {
+          "title": "Diversity & Inclusion",
+          "url": "https://www.cybage.com/careers/diversity-inclusion",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-25T12:45:09.351Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Cyncly",
+      "careers_url": "https://cyncly.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "JobRunnerManage commercial flooring jobs",
+          "url": "https://www.cyncly.com/products/job-runner",
+          "location": null
+        },
+        {
+          "title": "Working at Cyncly",
+          "url": "https://www.cyncly.com/careers/working-at-cyncly",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-25T12:45:24.557Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Cyntexa",
+      "careers_url": "https://cyntexa.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "careers@cyntexa.com",
+          "url": "mailto:careers@cyntexa.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-25T12:45:39.701Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Danfoss",
+      "careers_url": "https://danfoss.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T12:45:49.250Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Darwinbox",
+      "careers_url": "https://darwinbox.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T12:45:58.502Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Dashlane",
+      "careers_url": "https://dashlane.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T12:46:09.132Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Dashworks",
+      "careers_url": "https://dashworks.ai",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T12:46:17.148Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Datamatics",
+      "careers_url": "https://datamatics.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T12:46:25.167Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Dataminr",
+      "careers_url": "https://dataminr.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T12:46:40.359Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "DBS",
+      "careers_url": "https://dbs.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T12:46:45.597Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "DeepIntent",
+      "careers_url": "https://deepintent.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T12:46:53.814Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Deepwatch",
+      "careers_url": "https://deepwatch.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T12:47:39.766Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Deltatre",
+      "careers_url": "https://deltatre.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T12:47:51.683Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Deltek",
+      "careers_url": "https://careers.deltek.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 21,
+      "jobs": [
+        {
+          "title": "Check Application (Legacy Site) - Opens in a new tab",
+          "url": "https://sjobs.brassring.com/TGnewUI/Search/Home/Home?partnerid=25397&siteid=5259#home",
+          "location": null
+        },
+        {
+          "title": "Accounting Customer Support Analyst",
+          "url": "https://careers.deltek.com/job/24243367/accounting-customer-support-analyst-remote/",
+          "location": null
+        },
+        {
+          "title": "Senior Salesforce Revenue Cloud (ARM) Engineer",
+          "url": "https://careers.deltek.com/job/24343396/senior-salesforce-revenue-cloud-arm-engineer-remote/",
+          "location": null
+        },
+        {
+          "title": "Senior AI Product Manager",
+          "url": "https://careers.deltek.com/job/23626994/senior-ai-product-manager-remote/",
+          "location": null
+        },
+        {
+          "title": "Associate Sales Development Representative",
+          "url": "https://careers.deltek.com/job/24340536/associate-sales-development-representative-onsite/",
+          "location": null
+        },
+        {
+          "title": "Associate Sales Development Representative",
+          "url": "https://careers.deltek.com/job/24340535/associate-sales-development-representative-onsite/",
+          "location": null
+        },
+        {
+          "title": "Senior Integrated Campaigns Manager",
+          "url": "https://careers.deltek.com/job/24339849/senior-integrated-campaigns-manager-remote/",
+          "location": null
+        },
+        {
+          "title": "Principal Partner Manager",
+          "url": "https://careers.deltek.com/job/24337667/principal-partner-manager-onsite/",
+          "location": null
+        },
+        {
+          "title": "Senior User Experience Designer",
+          "url": "https://careers.deltek.com/job/24335785/senior-user-experience-designer/",
+          "location": null
+        },
+        {
+          "title": "Senior Accounting Support Services Analyst",
+          "url": "https://careers.deltek.com/job/23478916/senior-accounting-support-services-analyst-remote/",
+          "location": null
+        },
+        {
+          "title": "Senior Account Executive, Enterprise - Replicon",
+          "url": "https://careers.deltek.com/job/24329495/senior-account-executive-enterprise-replicon-remote/",
+          "location": null
+        },
+        {
+          "title": "Early Careers Program Leader",
+          "url": "https://careers.deltek.com/job/24329006/early-careers-program-leader/",
+          "location": null
+        },
+        {
+          "title": "Director, Federal Sales",
+          "url": "https://careers.deltek.com/job/24329005/director-federal-sales/",
+          "location": null
+        },
+        {
+          "title": "Sales Development Intern",
+          "url": "https://careers.deltek.com/job/24329004/sales-development-intern/",
+          "location": null
+        },
+        {
+          "title": "Senior Account Executive, Enterprise - Replicon",
+          "url": "https://careers.deltek.com/job/24327867/senior-account-executive-enterprise-replicon-remote/",
+          "location": null
+        },
+        {
+          "title": "Senior Master Data Management Data Analyst",
+          "url": "https://careers.deltek.com/job/24326862/senior-master-data-management-data-analyst-remote/",
+          "location": null
+        },
+        {
+          "title": "Senior Account Executive, Strategic GovCon",
+          "url": "https://careers.deltek.com/job/24326283/senior-account-executive-strategic-govcon/",
+          "location": null
+        },
+        {
+          "title": "Senior Account Executive, Strategic GovCon",
+          "url": "https://careers.deltek.com/job/24326282/senior-account-executive-strategic-govcon/",
+          "location": null
+        },
+        {
+          "title": "Sr Data Scientist",
+          "url": "https://careers.deltek.com/job/24055089/sr-data-scientist-onsite/",
+          "location": null
+        },
+        {
+          "title": "Costpoint Product Manager",
+          "url": "https://careers.deltek.com/job/24321233/costpoint-product-manager-remote/",
+          "location": null
+        },
+        {
+          "title": "Solution Sales Director",
+          "url": "https://careers.deltek.com/job/24316203/solution-sales-director/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-25T12:47:59.753Z",
+      "note": "21 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Dentsu Group",
+      "careers_url": "https://dentsu.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "People & Culture",
+          "url": "https://www.dentsu.com/us/en/careers/people-culture",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-25T12:48:06.973Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Deutsche Bank",
+      "careers_url": "https://careers.db.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "Explore how we create anenvironment that allows everyone to unleash their full potential. more",
+          "url": "https://careers.db.com/this-is-db/",
+          "location": null
+        },
+        {
+          "title": "to inclusive culture Discover how we are placing inclusion at the heart of our culture",
+          "url": "https://careers.db.com/explore-the-bank/working-environment/inclusive-culture/index?language_id=1",
+          "location": null
+        },
+        {
+          "title": "to careers in technology Discover careers in technology",
+          "url": "https://careers.db.com/explore-the-bank/careers-in-technology/index?language_id=1",
+          "location": null
+        },
+        {
+          "title": "More about Women in Technology Discover how we’re challenging the gender imbalance in technology",
+          "url": "https://careers.db.com/explore-the-bank/careers-in-technology/women-in-technology/",
+          "location": null
+        },
+        {
+          "title": "Professionals Professionals",
+          "url": "https://careers.db.com/professionals/index?language_id=1#/professional/",
+          "location": null
+        },
+        {
+          "title": "Students and Graduates Students and Graduates",
+          "url": "https://careers.db.com/students-graduates/index?language_id=1#/graduate/",
+          "location": null
+        },
+        {
+          "title": "Apprentices School leavers",
+          "url": "https://careers.db.com/School-leavers-uk/index?language_id=1",
+          "location": null
+        },
+        {
+          "title": "Data Privacy Statement",
+          "url": "https://careers.db.com/data-privacy?language_id=1#/",
+          "location": null
+        },
+        {
+          "title": "Sitemap",
+          "url": "https://careers.db.com/tools/sitemap?language_id=1",
+          "location": null
+        },
+        {
+          "title": "Contact",
+          "url": "https://careers.db.com/tools/contact?language_id=1",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-25T12:48:15.188Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Dialpad",
+      "careers_url": "https://dialpad.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T12:48:41.395Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "DNV",
+      "careers_url": "https://dnv.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T12:48:52.916Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "doola",
+      "careers_url": "https://doola.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T12:48:58.093Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Dover",
+      "careers_url": "https://careers.dovercorporation.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T12:49:09.751Z",
+      "note": "bot-guard: HTTP 429"
+    },
+    {
+      "company": "DP World",
+      "careers_url": "https://dpworld.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T12:49:15.367Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Dr. Martens",
+      "careers_url": "https://drmartens.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T12:49:23.397Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Druva",
+      "careers_url": "https://druva.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T12:49:28.937Z",
+      "note": "board read, no job links found"
+    }
+  ]
+}

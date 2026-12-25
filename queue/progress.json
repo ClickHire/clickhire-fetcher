@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1523,
-    "needs_review": 217,
+    "done": 1543,
+    "needs_review": 222,
     "failed": 4
   },
-  "last_run_id": "51743348314",
-  "run_count": 66,
+  "last_run_id": "51787008526",
+  "run_count": 67,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -12214,8 +12214,183 @@
       "fetched_at": "2026-12-25T07:01:36.639Z",
       "jobs_found": 0,
       "note": "bot-guard: block wording found on page"
+    },
+    "Crisil": {
+      "status": "done",
+      "run_id": "51787008526",
+      "fetched_at": "2026-12-25T12:44:54.261Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Cvent": {
+      "status": "needs-review",
+      "run_id": "51787008526",
+      "fetched_at": "2026-12-25T12:45:03.568Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block wording found on page"
+    },
+    "Cybage": {
+      "status": "done",
+      "run_id": "51787008526",
+      "fetched_at": "2026-12-25T12:45:09.351Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Cyncly": {
+      "status": "done",
+      "run_id": "51787008526",
+      "fetched_at": "2026-12-25T12:45:24.557Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Cyntexa": {
+      "status": "done",
+      "run_id": "51787008526",
+      "fetched_at": "2026-12-25T12:45:39.701Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Danfoss": {
+      "status": "done",
+      "run_id": "51787008526",
+      "fetched_at": "2026-12-25T12:45:49.250Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Darwinbox": {
+      "status": "done",
+      "run_id": "51787008526",
+      "fetched_at": "2026-12-25T12:45:58.502Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Dashlane": {
+      "status": "done",
+      "run_id": "51787008526",
+      "fetched_at": "2026-12-25T12:46:09.132Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Dashworks": {
+      "status": "done",
+      "run_id": "51787008526",
+      "fetched_at": "2026-12-25T12:46:17.148Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Datamatics": {
+      "status": "done",
+      "run_id": "51787008526",
+      "fetched_at": "2026-12-25T12:46:25.167Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Dataminr": {
+      "status": "needs-review",
+      "run_id": "51787008526",
+      "fetched_at": "2026-12-25T12:46:40.359Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "DBS": {
+      "status": "done",
+      "run_id": "51787008526",
+      "fetched_at": "2026-12-25T12:46:45.597Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "DeepIntent": {
+      "status": "done",
+      "run_id": "51787008526",
+      "fetched_at": "2026-12-25T12:46:53.814Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Deepwatch": {
+      "status": "done",
+      "run_id": "51787008526",
+      "fetched_at": "2026-12-25T12:47:39.766Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Deltatre": {
+      "status": "done",
+      "run_id": "51787008526",
+      "fetched_at": "2026-12-25T12:47:51.683Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Deltek": {
+      "status": "done",
+      "run_id": "51787008526",
+      "fetched_at": "2026-12-25T12:47:59.753Z",
+      "jobs_found": 21,
+      "note": "21 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Dentsu Group": {
+      "status": "done",
+      "run_id": "51787008526",
+      "fetched_at": "2026-12-25T12:48:06.973Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Deutsche Bank": {
+      "status": "done",
+      "run_id": "51787008526",
+      "fetched_at": "2026-12-25T12:48:15.188Z",
+      "jobs_found": 10,
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Dialpad": {
+      "status": "done",
+      "run_id": "51787008526",
+      "fetched_at": "2026-12-25T12:48:41.395Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "DNV": {
+      "status": "needs-review",
+      "run_id": "51787008526",
+      "fetched_at": "2026-12-25T12:48:52.916Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "doola": {
+      "status": "done",
+      "run_id": "51787008526",
+      "fetched_at": "2026-12-25T12:48:58.093Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Dover": {
+      "status": "needs-review",
+      "run_id": "51787008526",
+      "fetched_at": "2026-12-25T12:49:09.751Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 429"
+    },
+    "DP World": {
+      "status": "done",
+      "run_id": "51787008526",
+      "fetched_at": "2026-12-25T12:49:15.367Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Dr. Martens": {
+      "status": "needs-review",
+      "run_id": "51787008526",
+      "fetched_at": "2026-12-25T12:49:23.397Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Druva": {
+      "status": "done",
+      "run_id": "51787008526",
+      "fetched_at": "2026-12-25T12:49:28.937Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
     }
   },
-  "updated_at": "2026-12-25T07:01:43.011Z",
+  "updated_at": "2026-12-25T12:49:37.954Z",
   "version": 1
 }
