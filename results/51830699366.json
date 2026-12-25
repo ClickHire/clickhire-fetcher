@@ -1,0 +1,827 @@
+{
+  "summary": {
+    "run_id": "51830699366",
+    "run_at": "2026-12-25T18:45:14.554Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 23,
+    "needs_review": 2,
+    "failed": 0,
+    "raw_found": 105,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 881
+  },
+  "results": [
+    {
+      "company": "dunnhumby",
+      "careers_url": "https://dunnhumby.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T18:41:02.961Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "eClerx",
+      "careers_url": "https://eclerx.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T18:41:11.170Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "EdgeVerve Systems",
+      "careers_url": "https://edgeverve.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T18:41:18.117Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "EmbedUR Systems",
+      "careers_url": "https://embedur.ai",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T18:41:24.033Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Emeritus",
+      "careers_url": "https://careers.emeritus.org",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 9,
+      "jobs": [
+        {
+          "title": "Why Join",
+          "url": "https://careers.emeritus.org/why-join/",
+          "location": null
+        },
+        {
+          "title": "Culture",
+          "url": "https://careers.emeritus.org/culture/",
+          "location": null
+        },
+        {
+          "title": "Our Impact",
+          "url": "https://careers.emeritus.org/our-impact/",
+          "location": null
+        },
+        {
+          "title": "Teams",
+          "url": "https://careers.emeritus.org/teams/",
+          "location": null
+        },
+        {
+          "title": "Resources",
+          "url": "https://careers.emeritus.org/featured/",
+          "location": null
+        },
+        {
+          "title": "Begin your high-growth career as a Cyber Ninja with the online MIT xPRO Cybersecurity program",
+          "url": "https://cio.economictimes.indiatimes.com/news/digital-security/begin-your-high-growth-career-as-a-cyber-ninja-with-the-online-mit-xpro-cybersecurity-program/89843873",
+          "location": null
+        },
+        {
+          "title": "Blog",
+          "url": "https://careers.emeritus.org/resources/?post_types=post",
+          "location": null
+        },
+        {
+          "title": "Videos",
+          "url": "https://careers.emeritus.org/resources/?post_types=video",
+          "location": null
+        },
+        {
+          "title": "Downloads",
+          "url": "https://careers.emeritus.org/resources/?post_types=downloads",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-25T18:41:44.191Z",
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Entrata India",
+      "careers_url": "https://entrata.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T18:41:52.744Z",
+      "note": "bot-guard: block wording found on page"
+    },
+    {
+      "company": "Epiq",
+      "careers_url": "https://epiqglobal.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T18:41:58.526Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Esko",
+      "careers_url": "https://jobs.veralto.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 26,
+      "jobs": [
+        {
+          "title": "Home",
+          "url": "https://jobs.veralto.com/global/en/home",
+          "location": null
+        },
+        {
+          "title": "Life at Veralto",
+          "url": "https://jobs.veralto.com/global/en/life-at-veralto",
+          "location": null
+        },
+        {
+          "title": "Esko",
+          "url": "https://jobs.veralto.com/global/en/esko",
+          "location": null
+        },
+        {
+          "title": "FOBA",
+          "url": "https://jobs.veralto.com/global/en/foba",
+          "location": null
+        },
+        {
+          "title": "Laetus",
+          "url": "https://jobs.veralto.com/global/en/laetus",
+          "location": null
+        },
+        {
+          "title": "Linx",
+          "url": "https://jobs.veralto.com/global/en/linx",
+          "location": null
+        },
+        {
+          "title": "Videojet",
+          "url": "https://jobs.veralto.com/global/en/videojet",
+          "location": null
+        },
+        {
+          "title": "X-Rite Pantone",
+          "url": "https://jobs.veralto.com/global/en/x-rite-pantone",
+          "location": null
+        },
+        {
+          "title": "ChemTreat",
+          "url": "https://jobs.veralto.com/global/en/chemtreat",
+          "location": null
+        },
+        {
+          "title": "Hach",
+          "url": "https://jobs.veralto.com/global/en/hach",
+          "location": null
+        },
+        {
+          "title": "McCrometer",
+          "url": "https://jobs.veralto.com/global/en/mccrometer",
+          "location": null
+        },
+        {
+          "title": "Trojan Technologies",
+          "url": "https://jobs.veralto.com/global/en/trojan-technologies",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://jobs.veralto.com/global/en/search-results",
+          "location": null
+        },
+        {
+          "title": "recruitment scams section",
+          "url": "https://jobs.veralto.com/global/en/fraudulent-offers",
+          "location": null
+        },
+        {
+          "title": "Sales",
+          "url": "https://jobs.veralto.com/global/en/c/sales-jobs",
+          "location": null
+        },
+        {
+          "title": "Customer Support",
+          "url": "https://jobs.veralto.com/global/en/c/customer-support-jobs",
+          "location": null
+        },
+        {
+          "title": "Engineering",
+          "url": "https://jobs.veralto.com/global/en/c/engineering-jobs",
+          "location": null
+        },
+        {
+          "title": "Digital Product Development",
+          "url": "https://jobs.veralto.com/global/en/c/digital-product-development-jobs",
+          "location": null
+        },
+        {
+          "title": "Manufacturing & Operations",
+          "url": "https://jobs.veralto.com/global/en/c/manufacturing-operations-jobs",
+          "location": null
+        },
+        {
+          "title": "Finance & Accounting",
+          "url": "https://jobs.veralto.com/global/en/c/finance-accounting-jobs",
+          "location": null
+        },
+        {
+          "title": "Marketing & Communications",
+          "url": "https://jobs.veralto.com/global/en/c/marketing-communications-jobs",
+          "location": null
+        },
+        {
+          "title": "Information Technology",
+          "url": "https://jobs.veralto.com/global/en/c/information-technology-jobs",
+          "location": null
+        },
+        {
+          "title": "Supply Chain & Logistics",
+          "url": "https://jobs.veralto.com/global/en/c/supply-chain-logistics-jobs",
+          "location": null
+        },
+        {
+          "title": "Sign up Join our Talent Community",
+          "url": "https://jobs.veralto.com/global/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://jobs.veralto.com/global/en/emailpersonalinfo",
+          "location": null
+        },
+        {
+          "title": "Accommodations and EEO",
+          "url": "https://jobs.veralto.com/global/en/accommodations-and-eeo",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-25T18:42:07.255Z",
+      "note": "26 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Evalueserve",
+      "careers_url": "https://evalueserve.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T18:42:15.538Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Evolent",
+      "careers_url": "https://evolent.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T18:42:30.184Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Factspan",
+      "careers_url": "https://factspan.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Explore Openings",
+          "url": "https://www.factspan.com/current-opening-jobs/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-25T18:42:39.088Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "FischerJordan",
+      "careers_url": "https://fischerjordan.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T18:42:50.053Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Flexera",
+      "careers_url": "https://flexera.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T18:42:57.018Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Fortanix",
+      "careers_url": "https://fortanix.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T18:43:12.464Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Fortive",
+      "careers_url": "https://careers.fortive.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "JOIN OUR TALENT COMMUNITY",
+          "url": "https://fortive.eightfold.ai/careers/join",
+          "location": null
+        },
+        {
+          "title": "JOIN NOW",
+          "url": "https://fortive.eightfold.ai/careers/join?domain=fortive.com&hl=en",
+          "location": null
+        },
+        {
+          "title": "Student Opportunities",
+          "url": "https://careers.fortive.com/students-early-careers/",
+          "location": null
+        },
+        {
+          "title": "Recruitment Fraud",
+          "url": "https://careers.fortive.com/be-alert-job-scams-and-recruitment-fraud",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-25T18:43:19.708Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Fractal",
+      "careers_url": "https://fractal.ai",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T18:43:26.832Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Franke",
+      "careers_url": "https://jobs.franke.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Deutsch (Deutschland)",
+          "url": "https://jobs.franke.com/?locale=de_DE",
+          "location": null
+        },
+        {
+          "title": "English (United States)",
+          "url": "https://jobs.franke.com/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Français (France)",
+          "url": "https://jobs.franke.com/?locale=fr_FR",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-25T18:43:41.446Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Fueled",
+      "careers_url": "https://fueled.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T18:43:54.275Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Fyle",
+      "careers_url": "https://fylehq.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T18:44:01.200Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "G-P",
+      "careers_url": "https://www.globalization-partners.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 33,
+      "jobs": [
+        {
+          "title": "Finance AssociateMexico (Remote-First)Read full description",
+          "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8178748003",
+          "location": null
+        },
+        {
+          "title": "HR Project Delivery ManagerPhilippines (Remote-First)Read full description",
+          "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8018764003",
+          "location": null
+        },
+        {
+          "title": "HR Project Delivery ManagerMalaysia (Remote-First)Read full description",
+          "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8009464003",
+          "location": null
+        },
+        {
+          "title": "HR SpecialistAustralia (Remote-First)Read full description",
+          "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/7994501003",
+          "location": null
+        },
+        {
+          "title": "HR Specialist - 1 year fixed termItaly (Remote-First)Read full description",
+          "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8199302003",
+          "location": null
+        },
+        {
+          "title": "HR Specialist - 1 Year fixed term (French Speaker)Italy (Remote-First)Read full description",
+          "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8008270003",
+          "location": null
+        },
+        {
+          "title": "HR Specialist - 1 Year fixed term (French Speaker)Romania (Remote-First)Read full description",
+          "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8174612003",
+          "location": null
+        },
+        {
+          "title": "HR Specialist - Southern EuropeItaly (Remote-First)Read full description",
+          "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8009951003",
+          "location": null
+        },
+        {
+          "title": "Human Resources SpecialistColombia (Remote-First)Read full description",
+          "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8207636003",
+          "location": null
+        },
+        {
+          "title": "Human Resources SpecialistIndia (Remote-First)Read full description",
+          "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8223246003",
+          "location": null
+        },
+        {
+          "title": "Operations Enablement LeadSpain (Remote-First)Read full description",
+          "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8231595003",
+          "location": null
+        },
+        {
+          "title": "Operations Enablement Lead Ireland (Remote-First)Read full description",
+          "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8231598003",
+          "location": null
+        },
+        {
+          "title": "Operations Enablement Lead United Kingdom (Remote-First)Read full description",
+          "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8231601003",
+          "location": null
+        },
+        {
+          "title": "Support Specialist (Time & Attendance) - 1 year fixed term contractPhilippines (Remote-First)Read full description",
+          "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8047108003",
+          "location": null
+        },
+        {
+          "title": "Senior Application Security Engineer Ireland (Remote-First)Read full description",
+          "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/7997048003",
+          "location": null
+        },
+        {
+          "title": "Global IT Cloud Systems ManagerUnited States (Remote-First)Read full description",
+          "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8222183003",
+          "location": null
+        },
+        {
+          "title": "Principal Software Engineer - Marketing Technology Canada (Remote-First)Read full description",
+          "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8040171003",
+          "location": null
+        },
+        {
+          "title": "Principal Software Engineer - Marketing Technology United States (Remote-First)Read full description",
+          "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8040163003",
+          "location": null
+        },
+        {
+          "title": "Senior Application Security EngineerUnited Kingdom (Remote-First)Read full description",
+          "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/7997051003",
+          "location": null
+        },
+        {
+          "title": "Sr. IT Help Desk Support SpecialistIreland (Remote-First)Read full description",
+          "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8237762003",
+          "location": null
+        },
+        {
+          "title": "Employment CounselMalaysia (Remote-First)Read full description",
+          "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8037678003",
+          "location": null
+        },
+        {
+          "title": "Employment CounselPhilippines (Remote-First)Read full description",
+          "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8041191003",
+          "location": null
+        },
+        {
+          "title": "General Talent Community - Taiwan (Disability Inclusion Initiative)Taiwan (Remote-First)Read full description",
+          "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/7419621003",
+          "location": null
+        },
+        {
+          "title": "Customer Success ManagerChina (Remote-First)Read full description",
+          "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8208359003",
+          "location": null
+        },
+        {
+          "title": "Digital Sales RepresentativeBrazil (Remote-First)Read full description",
+          "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8199381003",
+          "location": null
+        },
+        {
+          "title": "Sr Partner Manager - EMEANetherlands (Remote-First)Read full description",
+          "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8208346003",
+          "location": null
+        },
+        {
+          "title": "Sr Sales Executive - GIAIreland (Remote-First)Read full description",
+          "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8005122003",
+          "location": null
+        },
+        {
+          "title": "Sr Sales Executive - GIAUnited Kingdom (Remote-First)Read full description",
+          "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/7985416003",
+          "location": null
+        },
+        {
+          "title": "AI Engineer IUnited Kingdom (Remote-First)Read full description",
+          "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8034413003",
+          "location": null
+        },
+        {
+          "title": "AI Engineer IIreland (Remote-First)Read full description",
+          "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8034410003",
+          "location": null
+        },
+        {
+          "title": "Principal Software Engineer - AI PlatformIndia (Remote-First)Read full description",
+          "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/7782392003",
+          "location": null
+        },
+        {
+          "title": "Senior Data Engineer — Data PlatformPoland (Remote-First)Read full description",
+          "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8208284003",
+          "location": null
+        },
+        {
+          "title": "Staff AI Engineer India (Remote-First)Read full description",
+          "url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/7704105003",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-25T18:44:16.671Z",
+      "note": "33 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Generac",
+      "careers_url": "https://generac.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Careers at Generac",
+          "url": "https://careers.generac.com/en/",
+          "location": null
+        },
+        {
+          "title": "Careers at Generac Dealers",
+          "url": "https://www.generacdealercareers.com/us/en/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-25T18:44:24.825Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "GEP Worldwide",
+      "careers_url": "https://gep.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Explore Global Careers Opportunities",
+          "url": "https://geppeoplecentral.darwinbox.com/ms/candidatev2/main/careers/home",
+          "location": null
+        },
+        {
+          "title": "Campus Connect",
+          "url": "https://www.gep.com/careers/join-us/campus-connect",
+          "location": null
+        },
+        {
+          "title": "GEP Per Se",
+          "url": "https://www.gep.com/careers/the-gep-life/the-gepper-blog",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-25T18:44:32.434Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Getinge",
+      "careers_url": "https://careers.getinge.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 23,
+      "jobs": [
+        {
+          "title": "Our people",
+          "url": "https://www.getinge.com/int/careers/our-people/",
+          "location": null
+        },
+        {
+          "title": "Jobs by Location",
+          "url": "https://careers.getinge.com/go/Jobs-by-Location/9108801/",
+          "location": null
+        },
+        {
+          "title": "Deutsch",
+          "url": "https://careers.getinge.com/?locale=de_DE",
+          "location": null
+        },
+        {
+          "title": "English (United Kingdom & Ireland)",
+          "url": "https://careers.getinge.com/?locale=en_GB",
+          "location": null
+        },
+        {
+          "title": "English (Global)",
+          "url": "https://careers.getinge.com/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Español",
+          "url": "https://careers.getinge.com/?locale=es_ES",
+          "location": null
+        },
+        {
+          "title": "Français",
+          "url": "https://careers.getinge.com/?locale=fr_FR",
+          "location": null
+        },
+        {
+          "title": "Italiano",
+          "url": "https://careers.getinge.com/?locale=it_IT",
+          "location": null
+        },
+        {
+          "title": "日本語",
+          "url": "https://careers.getinge.com/?locale=ja_JP",
+          "location": null
+        },
+        {
+          "title": "Polski",
+          "url": "https://careers.getinge.com/?locale=pl_PL",
+          "location": null
+        },
+        {
+          "title": "Português",
+          "url": "https://careers.getinge.com/?locale=pt_BR",
+          "location": null
+        },
+        {
+          "title": "Svenska",
+          "url": "https://careers.getinge.com/?locale=sv_SE",
+          "location": null
+        },
+        {
+          "title": "Türkçe",
+          "url": "https://careers.getinge.com/?locale=tr_TR",
+          "location": null
+        },
+        {
+          "title": "简体中文",
+          "url": "https://careers.getinge.com/?locale=zh_CN",
+          "location": null
+        },
+        {
+          "title": "Sales",
+          "url": "https://careers.getinge.com/go/Sales/9109601/",
+          "location": null
+        },
+        {
+          "title": "Service",
+          "url": "https://careers.getinge.com/go/Service/9109701/",
+          "location": null
+        },
+        {
+          "title": "Quality and Regulatory Affairs",
+          "url": "https://careers.getinge.com/go/Quality-and-Regulatory-Affairs/9109501/",
+          "location": null
+        },
+        {
+          "title": "Manufacturing & R&D",
+          "url": "https://careers.getinge.com/go/Manufacturing-&-R&D/9109101/",
+          "location": null
+        },
+        {
+          "title": "Digital Health",
+          "url": "https://careers.getinge.com/go/Digital-Health/9098301/",
+          "location": null
+        },
+        {
+          "title": "Corporate Functions",
+          "url": "https://careers.getinge.com/go/Corporate-Functions/9108901/",
+          "location": null
+        },
+        {
+          "title": "Apply for your next opportunity here",
+          "url": "https://careers.getinge.com/careeropportunities/search/?isInternalUser=true",
+          "location": null
+        },
+        {
+          "title": "Create Job Alert",
+          "url": "https://careers.getinge.com/search/?jobAlerts=true",
+          "location": null
+        },
+        {
+          "title": "Click here",
+          "url": "https://career5.successfactors.eu/career?company=GetingeProd&site=&requestParams=&jobPipeline=RCM%20Redirect&clientId=jobs2web&navBarLevel=MY%5fPROFILE",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-25T18:44:41.713Z",
+      "note": "23 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Ghost",
+      "careers_url": "https://careers.ghost.org",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "careers mailing list",
+          "url": "https://careers.ghost.io/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-25T18:44:54.514Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "GHX",
+      "careers_url": "https://ghx.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-25T18:45:02.813Z",
+      "note": "board read, no job links found"
+    }
+  ]
+}

@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1543,
-    "needs_review": 222,
+    "done": 1566,
+    "needs_review": 224,
     "failed": 4
   },
-  "last_run_id": "51787008526",
-  "run_count": 67,
+  "last_run_id": "51830699366",
+  "run_count": 68,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -12389,8 +12389,183 @@
       "fetched_at": "2026-12-25T12:49:28.937Z",
       "jobs_found": 0,
       "note": "board read, no job links found"
+    },
+    "dunnhumby": {
+      "status": "done",
+      "run_id": "51830699366",
+      "fetched_at": "2026-12-25T18:41:02.961Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "eClerx": {
+      "status": "done",
+      "run_id": "51830699366",
+      "fetched_at": "2026-12-25T18:41:11.170Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "EdgeVerve Systems": {
+      "status": "needs-review",
+      "run_id": "51830699366",
+      "fetched_at": "2026-12-25T18:41:18.117Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "EmbedUR Systems": {
+      "status": "done",
+      "run_id": "51830699366",
+      "fetched_at": "2026-12-25T18:41:24.033Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Emeritus": {
+      "status": "done",
+      "run_id": "51830699366",
+      "fetched_at": "2026-12-25T18:41:44.191Z",
+      "jobs_found": 9,
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Entrata India": {
+      "status": "needs-review",
+      "run_id": "51830699366",
+      "fetched_at": "2026-12-25T18:41:52.744Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block wording found on page"
+    },
+    "Epiq": {
+      "status": "done",
+      "run_id": "51830699366",
+      "fetched_at": "2026-12-25T18:41:58.526Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Esko": {
+      "status": "done",
+      "run_id": "51830699366",
+      "fetched_at": "2026-12-25T18:42:07.255Z",
+      "jobs_found": 26,
+      "note": "26 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Evalueserve": {
+      "status": "done",
+      "run_id": "51830699366",
+      "fetched_at": "2026-12-25T18:42:15.538Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Evolent": {
+      "status": "done",
+      "run_id": "51830699366",
+      "fetched_at": "2026-12-25T18:42:30.184Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Factspan": {
+      "status": "done",
+      "run_id": "51830699366",
+      "fetched_at": "2026-12-25T18:42:39.088Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "FischerJordan": {
+      "status": "done",
+      "run_id": "51830699366",
+      "fetched_at": "2026-12-25T18:42:50.053Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Flexera": {
+      "status": "done",
+      "run_id": "51830699366",
+      "fetched_at": "2026-12-25T18:42:57.018Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Fortanix": {
+      "status": "done",
+      "run_id": "51830699366",
+      "fetched_at": "2026-12-25T18:43:12.464Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Fortive": {
+      "status": "done",
+      "run_id": "51830699366",
+      "fetched_at": "2026-12-25T18:43:19.708Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Fractal": {
+      "status": "done",
+      "run_id": "51830699366",
+      "fetched_at": "2026-12-25T18:43:26.832Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Franke": {
+      "status": "done",
+      "run_id": "51830699366",
+      "fetched_at": "2026-12-25T18:43:41.446Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Fueled": {
+      "status": "done",
+      "run_id": "51830699366",
+      "fetched_at": "2026-12-25T18:43:54.275Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Fyle": {
+      "status": "done",
+      "run_id": "51830699366",
+      "fetched_at": "2026-12-25T18:44:01.200Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "G-P": {
+      "status": "done",
+      "run_id": "51830699366",
+      "fetched_at": "2026-12-25T18:44:16.671Z",
+      "jobs_found": 33,
+      "note": "33 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Generac": {
+      "status": "done",
+      "run_id": "51830699366",
+      "fetched_at": "2026-12-25T18:44:24.825Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "GEP Worldwide": {
+      "status": "done",
+      "run_id": "51830699366",
+      "fetched_at": "2026-12-25T18:44:32.434Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Getinge": {
+      "status": "done",
+      "run_id": "51830699366",
+      "fetched_at": "2026-12-25T18:44:41.713Z",
+      "jobs_found": 23,
+      "note": "23 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Ghost": {
+      "status": "done",
+      "run_id": "51830699366",
+      "fetched_at": "2026-12-25T18:44:54.514Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "GHX": {
+      "status": "done",
+      "run_id": "51830699366",
+      "fetched_at": "2026-12-25T18:45:02.813Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
     }
   },
-  "updated_at": "2026-12-25T12:49:37.954Z",
+  "updated_at": "2026-12-25T18:45:14.554Z",
   "version": 1
 }
