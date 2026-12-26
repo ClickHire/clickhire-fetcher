@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1590,
-    "needs_review": 225,
+    "done": 1613,
+    "needs_review": 227,
     "failed": 4
   },
-  "last_run_id": "51873075835",
-  "run_count": 69,
+  "last_run_id": "51911129108",
+  "run_count": 70,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -12739,8 +12739,183 @@
       "fetched_at": "2026-12-26T00:52:43.823Z",
       "jobs_found": 0,
       "note": "board read, no job links found"
+    },
+    "Impetus": {
+      "status": "done",
+      "run_id": "51911129108",
+      "fetched_at": "2026-12-26T06:46:50.604Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "InApp": {
+      "status": "done",
+      "run_id": "51911129108",
+      "fetched_at": "2026-12-26T06:46:58.229Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Infineon": {
+      "status": "done",
+      "run_id": "51911129108",
+      "fetched_at": "2026-12-26T06:47:07.056Z",
+      "jobs_found": 28,
+      "note": "28 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Infinite Computer Solutions": {
+      "status": "done",
+      "run_id": "51911129108",
+      "fetched_at": "2026-12-26T06:47:15.230Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Infocepts": {
+      "status": "needs-review",
+      "run_id": "51911129108",
+      "fetched_at": "2026-12-26T06:47:26.243Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Infrrd": {
+      "status": "done",
+      "run_id": "51911129108",
+      "fetched_at": "2026-12-26T06:47:31.459Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Ingersoll Rand": {
+      "status": "done",
+      "run_id": "51911129108",
+      "fetched_at": "2026-12-26T06:47:39.707Z",
+      "jobs_found": 17,
+      "note": "17 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "InMobi": {
+      "status": "done",
+      "run_id": "51911129108",
+      "fetched_at": "2026-12-26T06:47:50.008Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Innovaccer": {
+      "status": "done",
+      "run_id": "51911129108",
+      "fetched_at": "2026-12-26T06:47:57.877Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Innovapptive": {
+      "status": "done",
+      "run_id": "51911129108",
+      "fetched_at": "2026-12-26T06:48:07.635Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "insightsoftware": {
+      "status": "done",
+      "run_id": "51911129108",
+      "fetched_at": "2026-12-26T06:48:16.379Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Insurity": {
+      "status": "done",
+      "run_id": "51911129108",
+      "fetched_at": "2026-12-26T06:48:23.681Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Intentwise": {
+      "status": "done",
+      "run_id": "51911129108",
+      "fetched_at": "2026-12-26T06:48:31.797Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Intralox": {
+      "status": "done",
+      "run_id": "51911129108",
+      "fetched_at": "2026-12-26T06:48:39.934Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "IP Infusion": {
+      "status": "done",
+      "run_id": "51911129108",
+      "fetched_at": "2026-12-26T06:48:47.022Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "iQuanti": {
+      "status": "needs-review",
+      "run_id": "51911129108",
+      "fetched_at": "2026-12-26T06:48:54.300Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: Timeout 20000ms exceeded.)"
+    },
+    "Irdeto": {
+      "status": "done",
+      "run_id": "51911129108",
+      "fetched_at": "2026-12-26T06:49:15.348Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "iSolved": {
+      "status": "done",
+      "run_id": "51911129108",
+      "fetched_at": "2026-12-26T06:49:29.450Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Ivalua": {
+      "status": "done",
+      "run_id": "51911129108",
+      "fetched_at": "2026-12-26T06:49:36.824Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Jade Global": {
+      "status": "done",
+      "run_id": "51911129108",
+      "fetched_at": "2026-12-26T06:49:44.869Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "JLR (Jaguar Land Rover)": {
+      "status": "done",
+      "run_id": "51911129108",
+      "fetched_at": "2026-12-26T06:49:53.040Z",
+      "jobs_found": 47,
+      "note": "47 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "JPMorgan Chase": {
+      "status": "done",
+      "run_id": "51911129108",
+      "fetched_at": "2026-12-26T06:50:03.928Z",
+      "jobs_found": 13,
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Kanini": {
+      "status": "done",
+      "run_id": "51911129108",
+      "fetched_at": "2026-12-26T06:50:29.797Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Kantar": {
+      "status": "done",
+      "run_id": "51911129108",
+      "fetched_at": "2026-12-26T06:50:38.408Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Kaseya": {
+      "status": "done",
+      "run_id": "51911129108",
+      "fetched_at": "2026-12-26T06:50:46.507Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
     }
   },
-  "updated_at": "2026-12-26T00:53:02.839Z",
+  "updated_at": "2026-12-26T06:50:53.655Z",
   "version": 1
 }

@@ -1,0 +1,883 @@
+{
+  "summary": {
+    "run_id": "51911129108",
+    "run_at": "2026-12-26T06:50:53.655Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 23,
+    "needs_review": 2,
+    "failed": 0,
+    "raw_found": 116,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 831
+  },
+  "results": [
+    {
+      "company": "Impetus",
+      "careers_url": "https://impetus.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T06:46:50.604Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "InApp",
+      "careers_url": "https://inapp.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Life@InApp",
+          "url": "https://inapp.com/careers/life-at-inapp/",
+          "location": null
+        },
+        {
+          "title": "Current Job Openings",
+          "url": "https://inapp.com/careers/job-openings/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T06:46:58.229Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Infineon",
+      "careers_url": "https://jobs.infineon.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 28,
+      "jobs": [
+        {
+          "title": "My Activity",
+          "url": "https://jobs.infineon.com/careers/dashboard",
+          "location": null
+        },
+        {
+          "title": "Profile",
+          "url": "https://jobs.infineon.com/careers/profile",
+          "location": null
+        },
+        {
+          "title": "FAQs",
+          "url": "https://www.infineon.com/careers/how-to-apply",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.infineon.com/careers/global-career-development-and-benefits",
+          "location": null
+        },
+        {
+          "title": "Join Talent Network",
+          "url": "https://jobs.infineon.com/careers/join?domain=infineon.com",
+          "location": null
+        },
+        {
+          "title": "Manage",
+          "url": "https://jobs.infineon.com/careers/settings",
+          "location": null
+        },
+        {
+          "title": "Senior Engineer Chip VerificationHanoiHRC1940364OnsiteFlexible Location",
+          "url": "https://jobs.infineon.com/careers/job/563808972568392",
+          "location": null
+        },
+        {
+          "title": "Technical Translator InternShanghai, 上海HRC1926630Onsite",
+          "url": "https://jobs.infineon.com/careers/job/563808972531509",
+          "location": null
+        },
+        {
+          "title": "Internship - Talent Acquisition (Emerging Talent)BangkokHRC1954240Onsite",
+          "url": "https://jobs.infineon.com/careers/job/563808972677837",
+          "location": null
+        },
+        {
+          "title": "Industrial Trainee - Talent AcquisitionKulimHRC1954164Onsite",
+          "url": "https://jobs.infineon.com/careers/job/563808972677688",
+          "location": null
+        },
+        {
+          "title": "Staff Supervisor Production ShopfloorSamut PrakanHRC1953893Onsite",
+          "url": "https://jobs.infineon.com/careers/job/563808972677519",
+          "location": null
+        },
+        {
+          "title": "Senior Project Leader SoftwareBangalore MG (India)HRC1451677HybridHybridFlexible Location",
+          "url": "https://jobs.infineon.com/careers/job/563808968539638",
+          "location": null
+        },
+        {
+          "title": "Director Software Program ManagementBangaloreHRC1876235Onsite",
+          "url": "https://jobs.infineon.com/careers/job/563808972414141",
+          "location": null
+        },
+        {
+          "title": "Lead Principal Engineer Unit Process DevelopmentMelakaHRC1946663Onsite",
+          "url": "https://jobs.infineon.com/careers/job/563808972640487",
+          "location": null
+        },
+        {
+          "title": "Project Manager Project ManagementMelakaHRC1938206Onsite",
+          "url": "https://jobs.infineon.com/careers/job/563808972565301",
+          "location": null
+        },
+        {
+          "title": "Staff Specialist Logistics PlanningWuxi, 无锡HRC1910700Onsite",
+          "url": "https://jobs.infineon.com/careers/job/563808972448875",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.infineon.com/careers/apply?pid=563808972568392",
+          "location": null
+        },
+        {
+          "title": "Diversity & Inclusion",
+          "url": "https://www.infineon.com/cms/en/careers/diversity-and-inclusion/",
+          "location": null
+        },
+        {
+          "title": "Staff / Senior Staff Engineer Chip Verification SingaporeHRC1844197Onsite",
+          "url": "https://jobs.infineon.com/careers/job/563808972204279",
+          "location": null
+        },
+        {
+          "title": "Senior Engineer – Digital Verification and MethodologyHanoiHRC1923983OnsiteFlexible Location",
+          "url": "https://jobs.infineon.com/careers/job/563808972501190",
+          "location": null
+        },
+        {
+          "title": "Senior Engineer - Digital IP VerificationHanoiHRC1927142OnsiteFlexible Location",
+          "url": "https://jobs.infineon.com/careers/job/563808972535621",
+          "location": null
+        },
+        {
+          "title": "Senior Staff Engineer - Digital IP VerificationHanoiHRC1927154OnsiteFlexible Location",
+          "url": "https://jobs.infineon.com/careers/job/563808972535619",
+          "location": null
+        },
+        {
+          "title": "Internship - Chip VerificationHanoi (Vietnam)HRC1594668_1OnsiteFlexible Location",
+          "url": "https://jobs.infineon.com/careers/job/563808970407220",
+          "location": null
+        },
+        {
+          "title": "Senior Staff Engineer, Digital Verification and MethodologyLexington, KY, USAHRC1818268HybridHybrid",
+          "url": "https://jobs.infineon.com/careers/job/563808972103693",
+          "location": null
+        },
+        {
+          "title": "Senior/Staff Engineer - Digital VerificationHanoiHRC1594314OnsiteFlexible Location",
+          "url": "https://jobs.infineon.com/careers/job/563808970261273",
+          "location": null
+        },
+        {
+          "title": "Staff Engineer - Digital IP VerificationHanoiHRC1927146OnsiteFlexible Location",
+          "url": "https://jobs.infineon.com/careers/job/563808972535622",
+          "location": null
+        },
+        {
+          "title": "Mixed-Signal Verification InternShanghai, 上海HRC1805864OnsiteFlexible Location",
+          "url": "https://jobs.infineon.com/careers/job/563808972039349",
+          "location": null
+        },
+        {
+          "title": "Senior Staff Verification Engineer (f/m/div)BelgradeHRC1907538HybridHybrid",
+          "url": "https://jobs.infineon.com/careers/job/563808972432045",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T06:47:07.056Z",
+      "note": "28 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Infinite Computer Solutions",
+      "careers_url": "https://infinite.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Join Us",
+          "url": "https://careers.infinite.com/TGNewUI/Search/Home/Home?partnerid=26656&siteid=5008#home",
+          "location": null
+        },
+        {
+          "title": "Join Us",
+          "url": "https://sjobs.brassring.com/TGNewUI/Search/Home/Home?partnerid=26656&siteid=5008#home",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T06:47:15.230Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Infocepts",
+      "careers_url": "https://infocepts.ai",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T06:47:26.243Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Infrrd",
+      "careers_url": "https://infrrd.ai",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Open Positions",
+          "url": "https://www.infrrd.ai/open-positions",
+          "location": null
+        },
+        {
+          "title": "Read the full blog article",
+          "url": "https://www.infrrd.ai/blog/mortgage-qc-audit-has-two-jobs",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T06:47:31.459Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Ingersoll Rand",
+      "careers_url": "https://careers.irco.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 17,
+      "jobs": [
+        {
+          "title": "Deutsch (Deutschland)",
+          "url": "https://careers.irco.com/?locale=de_DE",
+          "location": null
+        },
+        {
+          "title": "English (United Kingdom)",
+          "url": "https://careers.irco.com/?locale=en_GB",
+          "location": null
+        },
+        {
+          "title": "English (United States)",
+          "url": "https://careers.irco.com/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Español (España)",
+          "url": "https://careers.irco.com/?locale=es_ES",
+          "location": null
+        },
+        {
+          "title": "Español (México)",
+          "url": "https://careers.irco.com/?locale=es_MX",
+          "location": null
+        },
+        {
+          "title": "Suomi (Suomi)",
+          "url": "https://careers.irco.com/?locale=fi_FI",
+          "location": null
+        },
+        {
+          "title": "Français (Canada)",
+          "url": "https://careers.irco.com/?locale=fr_CA",
+          "location": null
+        },
+        {
+          "title": "Français (France)",
+          "url": "https://careers.irco.com/?locale=fr_FR",
+          "location": null
+        },
+        {
+          "title": "Italiano (Italia)",
+          "url": "https://careers.irco.com/?locale=it_IT",
+          "location": null
+        },
+        {
+          "title": "日本語 (日本)",
+          "url": "https://careers.irco.com/?locale=ja_JP",
+          "location": null
+        },
+        {
+          "title": "한국어 (대한민국)",
+          "url": "https://careers.irco.com/?locale=ko_KR",
+          "location": null
+        },
+        {
+          "title": "Polski",
+          "url": "https://careers.irco.com/?locale=pl_PL",
+          "location": null
+        },
+        {
+          "title": "Português (Brasil)",
+          "url": "https://careers.irco.com/?locale=pt_BR",
+          "location": null
+        },
+        {
+          "title": "简体中文 (中国大陆)",
+          "url": "https://careers.irco.com/?locale=zh_CN",
+          "location": null
+        },
+        {
+          "title": "繁體中文(台灣)",
+          "url": "https://careers.irco.com/?locale=zh_TW",
+          "location": null
+        },
+        {
+          "title": "View all Jobs",
+          "url": "https://careers.irco.com/go/View-all-Jobs/8874900/",
+          "location": null
+        },
+        {
+          "title": "Job Openings in US and Canada",
+          "url": "https://ir-jobs.dzconnex.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T06:47:39.707Z",
+      "note": "17 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "InMobi",
+      "careers_url": "https://inmobi.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T06:47:50.008Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Innovaccer",
+      "careers_url": "https://innovaccer.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T06:47:57.877Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Innovapptive",
+      "careers_url": "https://innovapptive.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T06:48:07.635Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "insightsoftware",
+      "careers_url": "https://insightsoftware.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T06:48:16.379Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Insurity",
+      "careers_url": "https://insurity.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T06:48:23.681Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Intentwise",
+      "careers_url": "https://intentwise.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T06:48:31.797Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Intralox",
+      "careers_url": "https://intralox.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T06:48:39.934Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "IP Infusion",
+      "careers_url": "https://ipinfusion.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T06:48:47.022Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "iQuanti",
+      "careers_url": "https://iquanti.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T06:48:54.300Z",
+      "note": "page load timed out (page.goto: Timeout 20000ms exceeded.)"
+    },
+    {
+      "company": "Irdeto",
+      "careers_url": "https://careers.irdeto.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "English (United States)",
+          "url": "https://careers.irdeto.com/?locale=en_US",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T06:49:15.348Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "iSolved",
+      "careers_url": "https://isolvedhcm.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Read the Blog",
+          "url": "https://www.isolvedhcm.com/blog/ai-and-adaptability-position-isolved-as-a-leader-in-nucleus-research-hcm-value-matrix",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T06:49:29.450Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Ivalua",
+      "careers_url": "https://ivalua.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T06:49:36.824Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Jade Global",
+      "careers_url": "https://jadeglobal.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T06:49:44.869Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "JLR (Jaguar Land Rover)",
+      "careers_url": "https://jaguarlandrovercareers.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 47,
+      "jobs": [
+        {
+          "title": "Range Rover",
+          "url": "https://careers.jlr.com/our-brands/range-rover",
+          "location": null
+        },
+        {
+          "title": "Discovery",
+          "url": "https://careers.jlr.com/our-brands/discovery",
+          "location": null
+        },
+        {
+          "title": "Defender",
+          "url": "https://careers.jlr.com/our-brands/defender",
+          "location": null
+        },
+        {
+          "title": "Jaguar",
+          "url": "https://careers.jlr.com/our-brands/jaguar",
+          "location": null
+        },
+        {
+          "title": "Corporate",
+          "url": "https://careers.jlr.com/working-at-jlr/our-teams/corporate",
+          "location": null
+        },
+        {
+          "title": "Creative",
+          "url": "https://careers.jlr.com/working-at-jlr/our-teams/creative",
+          "location": null
+        },
+        {
+          "title": "Engineering",
+          "url": "https://careers.jlr.com/working-at-jlr/our-teams/engineering",
+          "location": null
+        },
+        {
+          "title": "Manufacturing",
+          "url": "https://careers.jlr.com/working-at-jlr/our-teams/manufacturing",
+          "location": null
+        },
+        {
+          "title": "Maintenance Technicians",
+          "url": "https://careers.jlr.com/working-at-jlr/bring-your-skills-to-us/maintenance-technicians",
+          "location": null
+        },
+        {
+          "title": "Armed Forces",
+          "url": "https://careers.jlr.com/working-at-jlr/bring-your-skills-to-us/armed-forces",
+          "location": null
+        },
+        {
+          "title": "Castle Bromwich",
+          "url": "https://careers.jlr.com/where-we-are/united-kingdom/castle-bromwich",
+          "location": null
+        },
+        {
+          "title": "Gaydon",
+          "url": "https://careers.jlr.com/where-we-are/united-kingdom/gaydon",
+          "location": null
+        },
+        {
+          "title": "Halewood (Liverpool)",
+          "url": "https://careers.jlr.com/where-we-are/united-kingdom/halewood-liverpool",
+          "location": null
+        },
+        {
+          "title": "Hams Hall (Birmingham)",
+          "url": "https://careers.jlr.com/where-we-are/united-kingdom/hams-hall-birmingham",
+          "location": null
+        },
+        {
+          "title": "Kenilworth (Fen End)",
+          "url": "https://careers.jlr.com/where-we-are/united-kingdom/kenilworth-fen-end",
+          "location": null
+        },
+        {
+          "title": "Manchester",
+          "url": "https://careers.jlr.com/where-we-are/united-kingdom/manchester",
+          "location": null
+        },
+        {
+          "title": "Ryton-on-Dunsmore (Oxford Road)",
+          "url": "https://careers.jlr.com/where-we-are/united-kingdom/ryton-on-dunsmore-oxford-road",
+          "location": null
+        },
+        {
+          "title": "Solihull",
+          "url": "https://careers.jlr.com/where-we-are/united-kingdom/solihull",
+          "location": null
+        },
+        {
+          "title": "Whitley",
+          "url": "https://careers.jlr.com/where-we-are/united-kingdom/whitley",
+          "location": null
+        },
+        {
+          "title": "Wolverhampton",
+          "url": "https://careers.jlr.com/where-we-are/united-kingdom/wolverhampton",
+          "location": null
+        },
+        {
+          "title": "Rome, Bologna, Italy",
+          "url": "https://careers.jlr.com/where-we-are/europe/bologna-italy",
+          "location": null
+        },
+        {
+          "title": "Budapest, Hungary",
+          "url": "https://careers.jlr.com/where-we-are/europe/budapest-hungary",
+          "location": null
+        },
+        {
+          "title": "Kronberg, Munich, Essen, Germany",
+          "url": "https://careers.jlr.com/where-we-are/europe/kronberg-munich-essen-germany",
+          "location": null
+        },
+        {
+          "title": "Madrid, Spain",
+          "url": "https://careers.jlr.com/where-we-are/europe/madrid-spain",
+          "location": null
+        },
+        {
+          "title": "Nitra, Slovakia",
+          "url": "https://careers.jlr.com/where-we-are/europe/nitra-slovakia",
+          "location": null
+        },
+        {
+          "title": "Shannon, Ireland",
+          "url": "https://careers.jlr.com/where-we-are/europe/shannon-ireland",
+          "location": null
+        },
+        {
+          "title": "Mahwah, NJ, USA",
+          "url": "https://careers.jlr.com/where-we-are/americas/mahwah-new-jersey",
+          "location": null
+        },
+        {
+          "title": "Mississauga, ON, Canada",
+          "url": "https://careers.jlr.com/where-we-are/americas/mississauga-ontario",
+          "location": null
+        },
+        {
+          "title": "Portland, OR, USA",
+          "url": "https://careers.jlr.com/where-we-are/americas/portland-oregon",
+          "location": null
+        },
+        {
+          "title": "Shanghai, China",
+          "url": "https://careers.jlr.com/where-we-are/asia/shanghai",
+          "location": null
+        },
+        {
+          "title": "Our Guide to Early Careers",
+          "url": "https://careers.jlr.com/early-careers/early-careers/our-guide-to-early-careers",
+          "location": null
+        },
+        {
+          "title": "Supporting Your Application",
+          "url": "https://careers.jlr.com/early-careers/early-careers/supporting-your-application",
+          "location": null
+        },
+        {
+          "title": "UK Apprentices",
+          "url": "https://careers.jlr.com/early-careers/uk-opportunities/uk-apprentices",
+          "location": null
+        },
+        {
+          "title": "UK Undergraduates",
+          "url": "https://careers.jlr.com/early-careers/uk-opportunities/uk-undergraduates",
+          "location": null
+        },
+        {
+          "title": "UK Graduates",
+          "url": "https://careers.jlr.com/early-careers/uk-opportunities/uk-graduates",
+          "location": null
+        },
+        {
+          "title": "China Opportunities",
+          "url": "https://careers.jlr.com/early-careers/global-opportunities/china",
+          "location": null
+        },
+        {
+          "title": "Ireland Opportunities",
+          "url": "https://careers.jlr.com/early-careers/global-opportunities/ireland",
+          "location": null
+        },
+        {
+          "title": "Education & Community Outreach (UK)",
+          "url": "https://careers.jlr.com/early-careers/schools/education-community-outreach-uk",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://www.jaguarlandrovercareers.com/search",
+          "location": null
+        },
+        {
+          "title": "Supporting Your Application",
+          "url": "https://careers.jlr.com/find-job/supporting-your-application",
+          "location": null
+        },
+        {
+          "title": "SUPPORTING YOU",
+          "url": "https://careers.jlr.com/supporting-you",
+          "location": null
+        },
+        {
+          "title": "Search jobs",
+          "url": "https://www.jaguarlandrovercareers.com/search/?q=",
+          "location": null
+        },
+        {
+          "title": "Watch us on YouTube",
+          "url": "https://www.youtube.com/user/JLRCareers",
+          "location": null
+        },
+        {
+          "title": "Disclaimer.",
+          "url": "https://careers.jlr.com/information/disclaimer",
+          "location": null
+        },
+        {
+          "title": "Privacy policy.",
+          "url": "https://careers.jlr.com/information/privacy-policy",
+          "location": null
+        },
+        {
+          "title": "Accessibility.",
+          "url": "https://careers.jlr.com/information/accessibility",
+          "location": null
+        },
+        {
+          "title": "Our use of cookies.",
+          "url": "https://careers.jlr.com/information/our-use-cookies",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T06:49:53.040Z",
+      "note": "47 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "JPMorgan Chase",
+      "careers_url": "https://careers.jpmorgan.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 13,
+      "jobs": [
+        {
+          "title": "Work with us",
+          "url": "https://www.jpmorganchase.com/careers/work-with-us",
+          "location": null
+        },
+        {
+          "title": "Grow with us",
+          "url": "https://www.jpmorganchase.com/careers/grow-with-us",
+          "location": null
+        },
+        {
+          "title": "How we hire",
+          "url": "https://www.jpmorganchase.com/careers/how-we-hire",
+          "location": null
+        },
+        {
+          "title": "Explore opportunities",
+          "url": "https://www.jpmorganchase.com/careers/explore-opportunities",
+          "location": null
+        },
+        {
+          "title": "Students and graduates",
+          "url": "https://www.jpmorganchase.com/careers/explore-opportunities/students-and-graduates",
+          "location": null
+        },
+        {
+          "title": "undefined,undefined",
+          "url": "https://www.jpmorganchase.com/newsroom/stories/by-closing-the-skills-gap-and-opening-doors-jpmorganchase-is-helping-to-strengthen-miamis-workforce-pipeline",
+          "location": null
+        },
+        {
+          "title": "undefined,undefined",
+          "url": "https://www.jpmorganchase.com/newsroom/stories/how-jpmorganchase-is-building-career-pathways-for-atlantans",
+          "location": null
+        },
+        {
+          "title": "undefined,undefined",
+          "url": "https://www.jpmorganchase.com/newsroom/stories/removing-barriers-for-jobseekers-in-the-dc-area",
+          "location": null
+        },
+        {
+          "title": "Explore pathways for professionals",
+          "url": "https://www.jpmorganchase.com/careers/explore-opportunities/professional-pathways",
+          "location": null
+        },
+        {
+          "title": "Explore employee benefits",
+          "url": "https://www.jpmorganchase.com/careers/work-with-us#benefits",
+          "location": null
+        },
+        {
+          "title": "Careers and skills",
+          "url": "https://www.jpmorganchase.com/impact/careers-and-skills",
+          "location": null
+        },
+        {
+          "title": "Equal opportunities",
+          "url": "https://www.jpmorganchase.com/careers/how-we-hire/equal-opportunities",
+          "location": null
+        },
+        {
+          "title": "Recruitment scams warning",
+          "url": "https://www.jpmorganchase.com/careers/how-we-hire/recruitment-scams-warnings",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T06:50:03.928Z",
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Kanini",
+      "careers_url": "https://kanini.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Open Positions",
+          "url": "https://kanini.com/careers/open-positions/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T06:50:29.797Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Kantar",
+      "careers_url": "https://careers.kantar.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Early Careers",
+          "url": "https://careers.kantar.com/opportunities/early-careers",
+          "location": null
+        },
+        {
+          "title": "Job Search",
+          "url": "https://careers.kantar.com/job-search",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T06:50:38.408Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Kaseya",
+      "careers_url": "https://kaseya.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T06:50:46.507Z",
+      "note": "board read, no job links found"
+    }
+  ]
+}
