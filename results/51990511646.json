@@ -1,0 +1,623 @@
+{
+  "summary": {
+    "run_id": "51990511646",
+    "run_at": "2026-12-26T18:39:27.785Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 23,
+    "needs_review": 2,
+    "failed": 0,
+    "raw_found": 64,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 781
+  },
+  "results": [
+    {
+      "company": "McCormick",
+      "careers_url": "https://careers.mccormick.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 22,
+      "jobs": [
+        {
+          "title": "Corporate Jobs",
+          "url": "https://careers.mccormick.com/go/Corporate-Jobs/8553600/",
+          "location": null
+        },
+        {
+          "title": "Engineering Jobs",
+          "url": "https://careers.mccormick.com/go/Engineering-Jobs/8554700/",
+          "location": null
+        },
+        {
+          "title": "Finance Jobs",
+          "url": "https://careers.mccormick.com/go/Finance-Jobs/8883400/",
+          "location": null
+        },
+        {
+          "title": "Information Technology Jobs",
+          "url": "https://careers.mccormick.com/go/Information-Technology-Jobs/8555800/",
+          "location": null
+        },
+        {
+          "title": "Manufacturing and Operations Jobs",
+          "url": "https://careers.mccormick.com/go/Manufacturing-and-Operations-Jobs/8558000/",
+          "location": null
+        },
+        {
+          "title": "Quality Assurance Jobs",
+          "url": "https://careers.mccormick.com/go/Quality-Assurance-Jobs/8559100/",
+          "location": null
+        },
+        {
+          "title": "Research and Development Jobs",
+          "url": "https://careers.mccormick.com/go/Research-and-Development-Jobs/8560200/",
+          "location": null
+        },
+        {
+          "title": "Sales and Marketing Jobs",
+          "url": "https://careers.mccormick.com/go/Sales-and-Marketing-Jobs/8561300/",
+          "location": null
+        },
+        {
+          "title": "Shared Services Jobs",
+          "url": "https://careers.mccormick.com/go/Shared-Services-Jobs/8562400/",
+          "location": null
+        },
+        {
+          "title": "Supply Chain Jobs",
+          "url": "https://careers.mccormick.com/go/Supply-Chain-Jobs/8563500/",
+          "location": null
+        },
+        {
+          "title": "View All Jobs",
+          "url": "https://careers.mccormick.com/go/View-All-Jobs-US/9771300/",
+          "location": null
+        },
+        {
+          "title": "English (United Kingdom)",
+          "url": "https://careers.mccormick.com/?locale=en_GB",
+          "location": null
+        },
+        {
+          "title": "English (United States)",
+          "url": "https://careers.mccormick.com/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Español (España)",
+          "url": "https://careers.mccormick.com/?locale=es_ES",
+          "location": null
+        },
+        {
+          "title": "Español (México)",
+          "url": "https://careers.mccormick.com/?locale=es_MX",
+          "location": null
+        },
+        {
+          "title": "Français (France)",
+          "url": "https://careers.mccormick.com/?locale=fr_FR",
+          "location": null
+        },
+        {
+          "title": "हिंदी (इंडिया)",
+          "url": "https://careers.mccormick.com/?locale=hi_IN",
+          "location": null
+        },
+        {
+          "title": "Polski",
+          "url": "https://careers.mccormick.com/?locale=pl_PL",
+          "location": null
+        },
+        {
+          "title": "Português (Portugal)",
+          "url": "https://careers.mccormick.com/?locale=pt_PT",
+          "location": null
+        },
+        {
+          "title": "ภาษาไทย (ประเทศไทย)",
+          "url": "https://careers.mccormick.com/?locale=th_TH",
+          "location": null
+        },
+        {
+          "title": "Türkçe (Türkiye)",
+          "url": "https://careers.mccormick.com/?locale=tr_TR",
+          "location": null
+        },
+        {
+          "title": "简体中文 (中国大陆)",
+          "url": "https://careers.mccormick.com/?locale=zh_CN",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T18:34:33.707Z",
+      "note": "22 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Media.net",
+      "careers_url": "https://careers.media.net",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "careers@media.net",
+          "url": "mailto:careers@media.net",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T18:34:42.059Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Mediaocean",
+      "careers_url": "https://mediaocean.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T18:34:49.855Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Mercans",
+      "careers_url": "https://mercans.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T18:35:01.802Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "MetricStream",
+      "careers_url": "https://metricstream.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T18:35:11.311Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "micro1",
+      "careers_url": "https://jobs.micro1.ai",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Dec 22, 2026Pediatric ClinicianRequired skillsPediatricsEHR chart reviewPreventive care guidelines1+Pay: $70-100/h",
+          "url": "https://jobs.micro1.ai/post/56f60576-cc05-4348-8a6c-58b7f2b3f995",
+          "location": null
+        },
+        {
+          "title": "Dec 22, 2026Outpatient CoderRequired skillsICD-10CPTE/M Leveling1+Pay: $50-70/h",
+          "url": "https://jobs.micro1.ai/post/d729cf11-665a-4baf-b905-a88b723c2e20",
+          "location": null
+        },
+        {
+          "title": "Dec 22, 2026Inpatient CoderRequired skillsICD-10-CMDRGEMR1+Pay: $50-70/h",
+          "url": "https://jobs.micro1.ai/post/c2f141bf-7cc4-4b87-ad75-45e19698c795",
+          "location": null
+        },
+        {
+          "title": "Dec 22, 2026Venture Capital AttorneyRequired skillsFund ManagementFund FormationContract Redlining1+Pay: $90-150/h",
+          "url": "https://jobs.micro1.ai/post/ef0ad974-0587-4f7e-95b4-c3665c59fb02",
+          "location": null
+        },
+        {
+          "title": "Dec 21, 2026Family PhysicianRequired skillsFamily MedicineOutpatientPrimary Care2+Pay: $70-115/h",
+          "url": "https://jobs.micro1.ai/post/2859665c-c149-4ef1-bfad-96b38c1be6c6",
+          "location": null
+        },
+        {
+          "title": "Dec 19, 2026Veterans ProgramRequired skillsanalytical thinkingproblem-solvingdecision-making7+Pay: $50-100/h",
+          "url": "https://jobs.micro1.ai/post/b06fa280-dbd8-4239-934b-0fa567df3980",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T18:35:18.196Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Microland",
+      "careers_url": "https://careers.microland.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T18:35:25.367Z",
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://careers.microland.com/)"
+    },
+    {
+      "company": "Milliman",
+      "careers_url": "https://careers.milliman.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Search jobsNavigation Arrow",
+          "url": "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/?q=&o=postedDateDesc",
+          "location": null
+        },
+        {
+          "title": "Search jobsNavigation Arrow",
+          "url": "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/?q=&amp;o=postedDateDesc",
+          "location": null
+        },
+        {
+          "title": "Learn moreNavigation Arrow",
+          "url": "https://careers.milliman.com/en/Careers-for-Veterans-at-Milliman",
+          "location": null
+        },
+        {
+          "title": "Learn moreNavigation Arrow",
+          "url": "https://careers.milliman.com/en/Careers-for-all-abilities",
+          "location": null
+        },
+        {
+          "title": "Current job openingsNavigation Arrow",
+          "url": "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/?q=&o=postedDateDesc&f4=tlP5Z3EEwVWxR0HKJOEtnA",
+          "location": null
+        },
+        {
+          "title": "Milliman EEO Letter",
+          "url": "https://media.milliman.com/v1/media/edge/images/millimaninc5660-milliman6442-prod27d5-0001/media/Careers-Imagery/PDFs/2025-2026-Milliman-EEO-Letter.pdf",
+          "location": null
+        },
+        {
+          "title": "Careers Home",
+          "url": "https://careers.milliman.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T18:35:26.648Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Mindtickle",
+      "careers_url": "https://mindtickle.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Join the team",
+          "url": "https://jobs.lever.co/mindtickle",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T18:35:35.986Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "miniOrange",
+      "careers_url": "https://miniorange.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T18:35:42.909Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Miracle Software Systems",
+      "careers_url": "https://careers.miraclesoft.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T18:35:56.106Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Mitratech",
+      "careers_url": "https://mitratech.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T18:36:01.410Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "MoEngage",
+      "careers_url": "https://moengage.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T18:36:10.097Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Monotype",
+      "careers_url": "https://monotype.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T18:36:17.820Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Motional",
+      "careers_url": "https://motional.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Open Positions",
+          "url": "https://motional.com/open-positions",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T18:36:27.635Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "MTX",
+      "careers_url": "https://mtxb2b.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T18:36:34.683Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Mu Sigma",
+      "careers_url": "https://mu-sigma.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Career",
+          "url": "https://www.mu-sigma.com/career/",
+          "location": null
+        },
+        {
+          "title": "FAQs",
+          "url": "https://www.mu-sigma.com/career/#comm-faq",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T18:36:42.913Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "National Australia Bank",
+      "careers_url": "https://nab.com.au",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Open an account online",
+          "url": "https://www.nab.com.au/personal/bank-accounts/opening-a-new-personal-account",
+          "location": null
+        },
+        {
+          "title": "Why work at NAB",
+          "url": "https://www.nab.com.au/about-us/careers/benefits",
+          "location": null
+        },
+        {
+          "title": "Search and apply for jobs",
+          "url": "https://careers.nab.com.au/en/listing/",
+          "location": null
+        },
+        {
+          "title": "Our business areas",
+          "url": "https://www.nab.com.au/about-us/careers/business-areas",
+          "location": null
+        },
+        {
+          "title": "Graduate jobs and early careers",
+          "url": "https://www.nab.com.au/about-us/careers/early-careers",
+          "location": null
+        },
+        {
+          "title": "First Nations careers",
+          "url": "https://www.nab.com.au/about-us/careers/first-nations-careers",
+          "location": null
+        },
+        {
+          "title": "Careers at NAB , opens in new window",
+          "url": "https://careers.nab.com.au/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T18:37:14.380Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "NAVEX",
+      "careers_url": "https://navex.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Hello, future team member",
+          "url": "https://jobs.dayforcehcm.com/en-US/navex/JobOpenings",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T18:37:26.744Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "NEC Corporation India",
+      "careers_url": "https://careers.nec.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 15,
+      "jobs": [
+        {
+          "title": "Diverse and Rewarding Careers at NEC",
+          "url": "https://careers.nec.com/content/Diverse-and-Rewarding-Careers-at-NEC/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Job Search Map",
+          "url": "https://careers.nec.com/go/Job-Search-Map/8984702/",
+          "location": null
+        },
+        {
+          "title": "All Jobs",
+          "url": "https://careers.nec.com/go/All-Jobs/8770902/",
+          "location": null
+        },
+        {
+          "title": "العَرَبِيَّة (السعودية)",
+          "url": "https://careers.nec.com/?locale=ar_SA",
+          "location": null
+        },
+        {
+          "title": "Deutsch (Deutschland)",
+          "url": "https://careers.nec.com/?locale=de_DE",
+          "location": null
+        },
+        {
+          "title": "English (United Kingdom)",
+          "url": "https://careers.nec.com/?locale=en_GB",
+          "location": null
+        },
+        {
+          "title": "English (United States)",
+          "url": "https://careers.nec.com/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Español (México)",
+          "url": "https://careers.nec.com/?locale=es_MX",
+          "location": null
+        },
+        {
+          "title": "日本語 (日本)",
+          "url": "https://careers.nec.com/?locale=ja_JP",
+          "location": null
+        },
+        {
+          "title": "Português (Brasil)",
+          "url": "https://careers.nec.com/?locale=pt_BR",
+          "location": null
+        },
+        {
+          "title": "ภาษาไทย (ประเทศไทย)",
+          "url": "https://careers.nec.com/?locale=th_TH",
+          "location": null
+        },
+        {
+          "title": "Tiếng Việt (Việt Nam)",
+          "url": "https://careers.nec.com/?locale=vi_VN",
+          "location": null
+        },
+        {
+          "title": "简体中文 (中国大陆)",
+          "url": "https://careers.nec.com/?locale=zh_CN",
+          "location": null
+        },
+        {
+          "title": "繁體中文(台灣)",
+          "url": "https://careers.nec.com/?locale=zh_TW",
+          "location": null
+        },
+        {
+          "title": "Diverse and Rewarding Careers at NEC GB",
+          "url": "https://careers.nec.com/content/-Diverse-and-Rewarding-Careers-at-NEC-GB/?locale=en_GB",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T18:38:03.218Z",
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Netcore Cloud",
+      "careers_url": "https://netcore.ai",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T18:38:15.434Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Netcracker",
+      "careers_url": "https://netcracker.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T18:38:31.323Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Netradyne",
+      "careers_url": "https://netradyne.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T18:38:40.741Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Neurealm",
+      "careers_url": "https://neurealm.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T18:38:48.707Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Newgen Software Technologies",
+      "careers_url": "https://newgensoft.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Digital Account Opening",
+          "url": "https://newgensoft.com/solutions/industries/financial-institutions/digital-account-opening/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T18:39:00.050Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}

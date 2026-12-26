@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1635,
-    "needs_review": 230,
+    "done": 1658,
+    "needs_review": 232,
     "failed": 4
   },
-  "last_run_id": "51948963953",
-  "run_count": 71,
+  "last_run_id": "51990511646",
+  "run_count": 72,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -13089,8 +13089,183 @@
       "fetched_at": "2026-12-26T12:44:03.109Z",
       "jobs_found": 0,
       "note": "page load timed out (page.goto: Timeout 20000ms exceeded.)"
+    },
+    "McCormick": {
+      "status": "done",
+      "run_id": "51990511646",
+      "fetched_at": "2026-12-26T18:34:33.707Z",
+      "jobs_found": 22,
+      "note": "22 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Media.net": {
+      "status": "done",
+      "run_id": "51990511646",
+      "fetched_at": "2026-12-26T18:34:42.059Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Mediaocean": {
+      "status": "done",
+      "run_id": "51990511646",
+      "fetched_at": "2026-12-26T18:34:49.855Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Mercans": {
+      "status": "done",
+      "run_id": "51990511646",
+      "fetched_at": "2026-12-26T18:35:01.802Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "MetricStream": {
+      "status": "done",
+      "run_id": "51990511646",
+      "fetched_at": "2026-12-26T18:35:11.311Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "micro1": {
+      "status": "done",
+      "run_id": "51990511646",
+      "fetched_at": "2026-12-26T18:35:18.196Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Microland": {
+      "status": "needs-review",
+      "run_id": "51990511646",
+      "fetched_at": "2026-12-26T18:35:25.367Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://careers.microland.com/)"
+    },
+    "Milliman": {
+      "status": "done",
+      "run_id": "51990511646",
+      "fetched_at": "2026-12-26T18:35:26.648Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Mindtickle": {
+      "status": "done",
+      "run_id": "51990511646",
+      "fetched_at": "2026-12-26T18:35:35.986Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "miniOrange": {
+      "status": "done",
+      "run_id": "51990511646",
+      "fetched_at": "2026-12-26T18:35:42.909Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Miracle Software Systems": {
+      "status": "needs-review",
+      "run_id": "51990511646",
+      "fetched_at": "2026-12-26T18:35:56.106Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Mitratech": {
+      "status": "done",
+      "run_id": "51990511646",
+      "fetched_at": "2026-12-26T18:36:01.410Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "MoEngage": {
+      "status": "done",
+      "run_id": "51990511646",
+      "fetched_at": "2026-12-26T18:36:10.097Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Monotype": {
+      "status": "done",
+      "run_id": "51990511646",
+      "fetched_at": "2026-12-26T18:36:17.820Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Motional": {
+      "status": "done",
+      "run_id": "51990511646",
+      "fetched_at": "2026-12-26T18:36:27.635Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "MTX": {
+      "status": "done",
+      "run_id": "51990511646",
+      "fetched_at": "2026-12-26T18:36:34.683Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Mu Sigma": {
+      "status": "done",
+      "run_id": "51990511646",
+      "fetched_at": "2026-12-26T18:36:42.913Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "National Australia Bank": {
+      "status": "done",
+      "run_id": "51990511646",
+      "fetched_at": "2026-12-26T18:37:14.380Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "NAVEX": {
+      "status": "done",
+      "run_id": "51990511646",
+      "fetched_at": "2026-12-26T18:37:26.744Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "NEC Corporation India": {
+      "status": "done",
+      "run_id": "51990511646",
+      "fetched_at": "2026-12-26T18:38:03.218Z",
+      "jobs_found": 15,
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Netcore Cloud": {
+      "status": "done",
+      "run_id": "51990511646",
+      "fetched_at": "2026-12-26T18:38:15.434Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Netcracker": {
+      "status": "done",
+      "run_id": "51990511646",
+      "fetched_at": "2026-12-26T18:38:31.323Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Netradyne": {
+      "status": "done",
+      "run_id": "51990511646",
+      "fetched_at": "2026-12-26T18:38:40.741Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Neurealm": {
+      "status": "done",
+      "run_id": "51990511646",
+      "fetched_at": "2026-12-26T18:38:48.707Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Newgen Software Technologies": {
+      "status": "done",
+      "run_id": "51990511646",
+      "fetched_at": "2026-12-26T18:39:00.050Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-26T12:44:24.176Z",
+  "updated_at": "2026-12-26T18:39:27.785Z",
   "version": 1
 }
