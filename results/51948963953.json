@@ -1,0 +1,526 @@
+{
+  "summary": {
+    "run_id": "51948963953",
+    "run_at": "2026-12-26T12:44:24.176Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 22,
+    "needs_review": 3,
+    "failed": 0,
+    "raw_found": 45,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 806
+  },
+  "results": [
+    {
+      "company": "Kellton",
+      "careers_url": "https://kellton.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Jobs",
+          "url": "https://www.kellton.com/job-list",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T12:40:18.509Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Keywords Studios",
+      "careers_url": "https://keywordsstudios.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Browse careers",
+          "url": "https://www.keywordsstudios.com/en/careers/browse-careers/",
+          "location": null
+        },
+        {
+          "title": "My shortlist",
+          "url": "https://www.keywordsstudios.com/en/careers/browse-careers/my-shortlist/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T12:40:35.781Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Kibo Commerce",
+      "careers_url": "https://kibocommerce.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T12:40:46.838Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Knorr-Bremse",
+      "careers_url": "https://careers.knorr-bremse.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 11,
+      "jobs": [
+        {
+          "title": "Čeština (Česká republika)",
+          "url": "https://careers.knorr-bremse.com/?locale=cs_CZ",
+          "location": null
+        },
+        {
+          "title": "Dansk (Danmark)",
+          "url": "https://careers.knorr-bremse.com/?locale=da_DK",
+          "location": null
+        },
+        {
+          "title": "Deutsch (Deutschland)",
+          "url": "https://careers.knorr-bremse.com/?locale=de_DE",
+          "location": null
+        },
+        {
+          "title": "English (United States)",
+          "url": "https://careers.knorr-bremse.com/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Español (España)",
+          "url": "https://careers.knorr-bremse.com/?locale=es_ES",
+          "location": null
+        },
+        {
+          "title": "Español (México)",
+          "url": "https://careers.knorr-bremse.com/?locale=es_MX",
+          "location": null
+        },
+        {
+          "title": "Français (Canada)",
+          "url": "https://careers.knorr-bremse.com/?locale=fr_CA",
+          "location": null
+        },
+        {
+          "title": "Magyar (Magyarország)",
+          "url": "https://careers.knorr-bremse.com/?locale=hu_HU",
+          "location": null
+        },
+        {
+          "title": "Polski (Polska)",
+          "url": "https://careers.knorr-bremse.com/?locale=pl_PL",
+          "location": null
+        },
+        {
+          "title": "简体中文 (中国大陆)",
+          "url": "https://careers.knorr-bremse.com/?locale=zh_CN",
+          "location": null
+        },
+        {
+          "title": "Career Development",
+          "url": "https://careers.knorr-bremse.com/content/content-career/?locale=en_US",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T12:40:54.302Z",
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "LatentView Analytics",
+      "careers_url": "https://latentview.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T12:41:03.554Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "LeadAngel",
+      "careers_url": "https://leadangel.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T12:41:11.909Z",
+      "note": "page load timed out (page.goto: Timeout 20000ms exceeded.)"
+    },
+    {
+      "company": "Leapwork",
+      "careers_url": "https://leapwork.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T12:41:32.962Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Lennox",
+      "careers_url": "https://lennox.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T12:41:40.146Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Level AI",
+      "careers_url": "https://thelevel.ai",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T12:41:48.496Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "LG Ad Solutions (Alphonso)",
+      "careers_url": "https://lgads.tv",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T12:41:55.416Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "LG Electronics",
+      "careers_url": "https://globalcareers.lge.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T12:42:03.199Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Liebherr",
+      "careers_url": "https://liebherr.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "Careers at Liebherr",
+          "url": "https://www.liebherr.com/en-us/careers/careers-4294637",
+          "location": null
+        },
+        {
+          "title": "Job vacancies",
+          "url": "https://www.liebherr.com/en-us/careers/job-vacancies-4294645",
+          "location": null
+        },
+        {
+          "title": "Contact",
+          "url": "https://www.liebherr.com/en-us/careers/contact-4294769",
+          "location": null
+        },
+        {
+          "title": "We as an employer",
+          "url": "https://www.liebherr.com/en-us/careers/we-as-an-employer-4294694",
+          "location": null
+        },
+        {
+          "title": "Employee experiences",
+          "url": "https://www.liebherr.com/en-us/careers/we-as-an-employer/employee-experiences-4294698",
+          "location": null
+        },
+        {
+          "title": "Professionals",
+          "url": "https://www.liebherr.com/en-us/careers/professionals-4294648",
+          "location": null
+        },
+        {
+          "title": "Young professionals",
+          "url": "https://www.liebherr.com/en-us/careers/young-professionals-4294668",
+          "location": null
+        },
+        {
+          "title": "Students",
+          "url": "https://www.liebherr.com/en-us/careers/students-4294676",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T12:42:14.916Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "LogicMonitor",
+      "careers_url": "https://logicmonitor.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T12:42:23.761Z",
+      "note": "bot-guard: block wording found on page"
+    },
+    {
+      "company": "LSEG",
+      "careers_url": "https://lseg.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T12:42:29.592Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Lumel",
+      "careers_url": "https://lumel.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T12:42:37.181Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Lytx",
+      "careers_url": "https://lytx.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T12:42:45.776Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Macquarie Group",
+      "careers_url": "https://macquarie.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 12,
+      "jobs": [
+        {
+          "title": "Explore careers",
+          "url": "https://www.macquarie.com/us/en/careers.html",
+          "location": null
+        },
+        {
+          "title": "Why Macquarie",
+          "url": "https://www.macquarie.com/us/en/careers/why-macquarie.html",
+          "location": null
+        },
+        {
+          "title": "Operating and central service groups",
+          "url": "https://www.macquarie.com/us/en/careers/operating-and-central-service-groups.html",
+          "location": null
+        },
+        {
+          "title": "Our people",
+          "url": "https://www.macquarie.com/us/en/careers/our-people.html#americas",
+          "location": null
+        },
+        {
+          "title": "Benefits and wellbeing",
+          "url": "https://www.macquarie.com/us/en/careers/benefits.html",
+          "location": null
+        },
+        {
+          "title": "Graduates and Interns",
+          "url": "https://www.macquarie.com/us/en/careers/graduates-and-interns.html",
+          "location": null
+        },
+        {
+          "title": "Recruitment process",
+          "url": "https://www.macquarie.com/us/en/careers/recruitment-process.html",
+          "location": null
+        },
+        {
+          "title": "Frequently asked questions",
+          "url": "https://www.macquarie.com/us/en/careers/faqs.html",
+          "location": null
+        },
+        {
+          "title": "Contact our team",
+          "url": "https://www.macquarie.com/us/en/careers/contact-our-team.html",
+          "location": null
+        },
+        {
+          "title": "Learn more about careers",
+          "url": "https://www.macquarie.com/careers.html",
+          "location": null
+        },
+        {
+          "title": "Q&A with Joseph Dabo: The US Army Veteran advancing eDiscovery software solutions",
+          "url": "https://www.macquarie.com/careers/our-people/q-and-a-with-joseph-dabo-the-us-army-veteran-advancing-ediscovery-software-solutions.html",
+          "location": null
+        },
+        {
+          "title": "Joanne Preece: Building community in risk management",
+          "url": "https://www.macquarie.com/careers/our-people/joanne-preece-building-community-in-risk-management.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T12:42:54.699Z",
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Magna International",
+      "careers_url": "https://magna.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Apply to Open Positions",
+          "url": "https://www.magna.com/careers/open-positions",
+          "location": null
+        },
+        {
+          "title": "Students",
+          "url": "https://www.magna.com/careers/students",
+          "location": null
+        },
+        {
+          "title": "Join our Talent Community",
+          "url": "https://www.magna.com/careers/join-our-talent-community",
+          "location": null
+        },
+        {
+          "title": "Beware of Fraudulent Job Offers",
+          "url": "https://www.magna.com/careers/beware-of-fraudulent-job-offers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T12:43:10.201Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Mahindra & Mahindra",
+      "careers_url": "https://mahindra.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Find A Job",
+          "url": "https://jobs.mahindracareers.com/",
+          "location": null
+        },
+        {
+          "title": "SOAR - Seamless Opportunity For Amazing Returnship",
+          "url": "https://www.mahindra.com/career/SOAR",
+          "location": null
+        },
+        {
+          "title": "https://www.mahindra.com/career",
+          "url": "https://www.mahindra.com/career",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T12:43:17.616Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "MAQ Software",
+      "careers_url": "https://maqsoftware.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T12:43:24.627Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Marmon Technologies",
+      "careers_url": "https://marmon.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "The Marmon Career Path",
+          "url": "https://www.marmon.com/your-career-path/",
+          "location": null
+        },
+        {
+          "title": "Marmon Early Careers",
+          "url": "https://www.marmon.com/your-career-path/early-careers/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T12:43:31.507Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Mastery Logistics",
+      "careers_url": "https://mastery.net",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T12:43:39.381Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "MathCo",
+      "careers_url": "https://mathco.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Learning & Development",
+          "url": "https://mathco.com/careers/learning-and-development/",
+          "location": null
+        },
+        {
+          "title": "Diversity, Equity & Inclusion",
+          "url": "https://mathco.com/careers/diversity-equity-and-inclusion/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T12:43:48.209Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "MaxIQ",
+      "careers_url": "https://getmaxiq.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T12:43:55.447Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "McAfee",
+      "careers_url": "https://careers.mcafee.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T12:44:03.109Z",
+      "note": "page load timed out (page.goto: Timeout 20000ms exceeded.)"
+    }
+  ]
+}

@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1613,
-    "needs_review": 227,
+    "done": 1635,
+    "needs_review": 230,
     "failed": 4
   },
-  "last_run_id": "51911129108",
-  "run_count": 70,
+  "last_run_id": "51948963953",
+  "run_count": 71,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -12914,8 +12914,183 @@
       "fetched_at": "2026-12-26T06:50:46.507Z",
       "jobs_found": 0,
       "note": "board read, no job links found"
+    },
+    "Kellton": {
+      "status": "done",
+      "run_id": "51948963953",
+      "fetched_at": "2026-12-26T12:40:18.509Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Keywords Studios": {
+      "status": "done",
+      "run_id": "51948963953",
+      "fetched_at": "2026-12-26T12:40:35.781Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Kibo Commerce": {
+      "status": "done",
+      "run_id": "51948963953",
+      "fetched_at": "2026-12-26T12:40:46.838Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Knorr-Bremse": {
+      "status": "done",
+      "run_id": "51948963953",
+      "fetched_at": "2026-12-26T12:40:54.302Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "LatentView Analytics": {
+      "status": "done",
+      "run_id": "51948963953",
+      "fetched_at": "2026-12-26T12:41:03.554Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "LeadAngel": {
+      "status": "needs-review",
+      "run_id": "51948963953",
+      "fetched_at": "2026-12-26T12:41:11.909Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: Timeout 20000ms exceeded.)"
+    },
+    "Leapwork": {
+      "status": "done",
+      "run_id": "51948963953",
+      "fetched_at": "2026-12-26T12:41:32.962Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Lennox": {
+      "status": "done",
+      "run_id": "51948963953",
+      "fetched_at": "2026-12-26T12:41:40.146Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Level AI": {
+      "status": "done",
+      "run_id": "51948963953",
+      "fetched_at": "2026-12-26T12:41:48.496Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "LG Ad Solutions (Alphonso)": {
+      "status": "done",
+      "run_id": "51948963953",
+      "fetched_at": "2026-12-26T12:41:55.416Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "LG Electronics": {
+      "status": "done",
+      "run_id": "51948963953",
+      "fetched_at": "2026-12-26T12:42:03.199Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Liebherr": {
+      "status": "done",
+      "run_id": "51948963953",
+      "fetched_at": "2026-12-26T12:42:14.916Z",
+      "jobs_found": 8,
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "LogicMonitor": {
+      "status": "needs-review",
+      "run_id": "51948963953",
+      "fetched_at": "2026-12-26T12:42:23.761Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block wording found on page"
+    },
+    "LSEG": {
+      "status": "done",
+      "run_id": "51948963953",
+      "fetched_at": "2026-12-26T12:42:29.592Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Lumel": {
+      "status": "done",
+      "run_id": "51948963953",
+      "fetched_at": "2026-12-26T12:42:37.181Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Lytx": {
+      "status": "done",
+      "run_id": "51948963953",
+      "fetched_at": "2026-12-26T12:42:45.776Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Macquarie Group": {
+      "status": "done",
+      "run_id": "51948963953",
+      "fetched_at": "2026-12-26T12:42:54.699Z",
+      "jobs_found": 12,
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Magna International": {
+      "status": "done",
+      "run_id": "51948963953",
+      "fetched_at": "2026-12-26T12:43:10.201Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Mahindra & Mahindra": {
+      "status": "done",
+      "run_id": "51948963953",
+      "fetched_at": "2026-12-26T12:43:17.616Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "MAQ Software": {
+      "status": "done",
+      "run_id": "51948963953",
+      "fetched_at": "2026-12-26T12:43:24.627Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Marmon Technologies": {
+      "status": "done",
+      "run_id": "51948963953",
+      "fetched_at": "2026-12-26T12:43:31.507Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Mastery Logistics": {
+      "status": "done",
+      "run_id": "51948963953",
+      "fetched_at": "2026-12-26T12:43:39.381Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "MathCo": {
+      "status": "done",
+      "run_id": "51948963953",
+      "fetched_at": "2026-12-26T12:43:48.209Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "MaxIQ": {
+      "status": "done",
+      "run_id": "51948963953",
+      "fetched_at": "2026-12-26T12:43:55.447Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "McAfee": {
+      "status": "needs-review",
+      "run_id": "51948963953",
+      "fetched_at": "2026-12-26T12:44:03.109Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: Timeout 20000ms exceeded.)"
     }
   },
-  "updated_at": "2026-12-26T06:50:53.655Z",
+  "updated_at": "2026-12-26T12:44:24.176Z",
   "version": 1
 }
