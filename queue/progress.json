@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1566,
-    "needs_review": 224,
+    "done": 1590,
+    "needs_review": 225,
     "failed": 4
   },
-  "last_run_id": "51830699366",
-  "run_count": 68,
+  "last_run_id": "51873075835",
+  "run_count": 69,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -12564,8 +12564,183 @@
       "fetched_at": "2026-12-25T18:45:02.813Z",
       "jobs_found": 0,
       "note": "board read, no job links found"
+    },
+    "Gigamon": {
+      "status": "done",
+      "run_id": "51873075835",
+      "fetched_at": "2026-12-26T00:48:37.265Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "GlobalLogic": {
+      "status": "done",
+      "run_id": "51873075835",
+      "fetched_at": "2026-12-26T00:48:45.546Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Granicus": {
+      "status": "done",
+      "run_id": "51873075835",
+      "fetched_at": "2026-12-26T00:48:53.376Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Grazitti Interactive": {
+      "status": "done",
+      "run_id": "51873075835",
+      "fetched_at": "2026-12-26T00:49:00.329Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Greenway Health": {
+      "status": "done",
+      "run_id": "51873075835",
+      "fetched_at": "2026-12-26T00:49:15.293Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "GroundTruth": {
+      "status": "done",
+      "run_id": "51873075835",
+      "fetched_at": "2026-12-26T00:49:26.207Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "GSK": {
+      "status": "done",
+      "run_id": "51873075835",
+      "fetched_at": "2026-12-26T00:49:34.139Z",
+      "jobs_found": 40,
+      "note": "40 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "GSPANN Technologies": {
+      "status": "done",
+      "run_id": "51873075835",
+      "fetched_at": "2026-12-26T00:49:45.105Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "HackerEarth": {
+      "status": "done",
+      "run_id": "51873075835",
+      "fetched_at": "2026-12-26T00:49:52.123Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "HackerRank": {
+      "status": "done",
+      "run_id": "51873075835",
+      "fetched_at": "2026-12-26T00:50:00.547Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Happiest Minds Technologies": {
+      "status": "done",
+      "run_id": "51873075835",
+      "fetched_at": "2026-12-26T00:50:16.761Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Harness": {
+      "status": "done",
+      "run_id": "51873075835",
+      "fetched_at": "2026-12-26T00:50:24.923Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Headout": {
+      "status": "done",
+      "run_id": "51873075835",
+      "fetched_at": "2026-12-26T00:50:33.356Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "HealthAsyst": {
+      "status": "done",
+      "run_id": "51873075835",
+      "fetched_at": "2026-12-26T00:50:41.632Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "HERE Technologies": {
+      "status": "needs-review",
+      "run_id": "51873075835",
+      "fetched_at": "2026-12-26T00:50:50.310Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: Timeout 20000ms exceeded.)"
+    },
+    "HeroDevs": {
+      "status": "done",
+      "run_id": "51873075835",
+      "fetched_at": "2026-12-26T00:51:11.371Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Hexagon": {
+      "status": "done",
+      "run_id": "51873075835",
+      "fetched_at": "2026-12-26T00:51:19.490Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Hexaview Technologies": {
+      "status": "done",
+      "run_id": "51873075835",
+      "fetched_at": "2026-12-26T00:51:26.669Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "HighRadius": {
+      "status": "done",
+      "run_id": "51873075835",
+      "fetched_at": "2026-12-26T00:51:35.376Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Hitachi Energy": {
+      "status": "done",
+      "run_id": "51873075835",
+      "fetched_at": "2026-12-26T00:51:48.850Z",
+      "jobs_found": 9,
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Hitachi Vantara": {
+      "status": "done",
+      "run_id": "51873075835",
+      "fetched_at": "2026-12-26T00:51:56.166Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "HTC Global Services": {
+      "status": "done",
+      "run_id": "51873075835",
+      "fetched_at": "2026-12-26T00:52:05.384Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "ICEYE": {
+      "status": "done",
+      "run_id": "51873075835",
+      "fetched_at": "2026-12-26T00:52:17.833Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Ideas2IT": {
+      "status": "done",
+      "run_id": "51873075835",
+      "fetched_at": "2026-12-26T00:52:35.908Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Impact Analytics": {
+      "status": "done",
+      "run_id": "51873075835",
+      "fetched_at": "2026-12-26T00:52:43.823Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
     }
   },
-  "updated_at": "2026-12-25T18:45:14.554Z",
+  "updated_at": "2026-12-26T00:53:02.839Z",
   "version": 1
 }

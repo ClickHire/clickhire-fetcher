@@ -1,0 +1,594 @@
+{
+  "summary": {
+    "run_id": "51873075835",
+    "run_at": "2026-12-26T00:53:02.839Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 24,
+    "needs_review": 1,
+    "failed": 0,
+    "raw_found": 59,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 856
+  },
+  "results": [
+    {
+      "company": "Gigamon",
+      "careers_url": "https://gigamon.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Join the Team",
+          "url": "https://jobs.jobvite.com/gigamon",
+          "location": null
+        },
+        {
+          "title": "Careers In India",
+          "url": "https://www.gigamon.com/company/careers/india.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T00:48:37.265Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "GlobalLogic",
+      "careers_url": "https://globallogic.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Open Positions",
+          "url": "https://www.globallogic.com/career-search-page/",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.globallogic.com/careers/why-globallogic/benefits/",
+          "location": null
+        },
+        {
+          "title": "Employee Value Proposition & Culture",
+          "url": "https://www.globallogic.com/careers/why-globallogic/culture/",
+          "location": null
+        },
+        {
+          "title": "Professional Development",
+          "url": "https://www.globallogic.com/careers/why-globallogic/learning-development/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T00:48:45.546Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Granicus",
+      "careers_url": "https://granicus.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T00:48:53.376Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Grazitti Interactive",
+      "careers_url": "https://grazitti.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T00:49:00.329Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Greenway Health",
+      "careers_url": "https://greenwayhealth.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T00:49:15.293Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "GroundTruth",
+      "careers_url": "https://groundtruth.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T00:49:26.207Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "GSK",
+      "careers_url": "https://jobs.gsk.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 40,
+      "jobs": [
+        {
+          "title": "Spotlight on Global policy positions",
+          "url": "https://www.gsk.com/en-gb/company/policy-positions",
+          "location": null
+        },
+        {
+          "title": "Search jobs",
+          "url": "https://us.gsk.com/en-us/careers/search-jobs/",
+          "location": null
+        },
+        {
+          "title": "Life at GSK",
+          "url": "https://us.gsk.com/en-us/careers/life-at-gsk/",
+          "location": null
+        },
+        {
+          "title": "Employment rights under federal law",
+          "url": "https://us.gsk.com/en-us/careers/life-at-gsk/employment-rights-under-federal-law/",
+          "location": null
+        },
+        {
+          "title": "Experienced professionals",
+          "url": "https://us.gsk.com/en-us/careers/experienced-professionals/",
+          "location": null
+        },
+        {
+          "title": "Shape the future of cancer care",
+          "url": "https://us.gsk.com/en-us/careers/experienced-professionals/shape-the-future-of-cancer-care/",
+          "location": null
+        },
+        {
+          "title": "A career in Boston",
+          "url": "https://us.gsk.com/en-us/careers/experienced-professionals/a-career-in-boston/",
+          "location": null
+        },
+        {
+          "title": "Early careers",
+          "url": "https://us.gsk.com/en-us/careers/early-careers/",
+          "location": null
+        },
+        {
+          "title": "Apprentices",
+          "url": "https://us.gsk.com/en-us/careers/early-careers/apprentices/",
+          "location": null
+        },
+        {
+          "title": "Internships and co-ops",
+          "url": "https://us.gsk.com/en-us/careers/early-careers/internships-and-co-ops/",
+          "location": null
+        },
+        {
+          "title": "Scientific leadership program",
+          "url": "https://us.gsk.com/en-us/careers/early-careers/scientific-leadership-program/",
+          "location": null
+        },
+        {
+          "title": "Veterans at GSK",
+          "url": "https://us.gsk.com/en-us/careers/veterans-at-gsk/",
+          "location": null
+        },
+        {
+          "title": "Spotlight on Global how we hire",
+          "url": "https://www.gsk.com/en-gb/careers/how-we-hire/",
+          "location": null
+        },
+        {
+          "title": "Spotlight on Global graduate program",
+          "url": "https://www.gsk.com/en-gb/careers/early-talent/future-leaders-graduate-programme",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://jobs.gsk.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Administrative Services",
+          "url": "https://jobs.gsk.com/us/en/c/administrative-services-jobs",
+          "location": null
+        },
+        {
+          "title": "Commercial",
+          "url": "https://jobs.gsk.com/us/en/c/commercial-jobs",
+          "location": null
+        },
+        {
+          "title": "Commercial Operations",
+          "url": "https://jobs.gsk.com/us/en/c/commercial-operations-jobs",
+          "location": null
+        },
+        {
+          "title": "Communications and Government Affairs",
+          "url": "https://jobs.gsk.com/us/en/c/communications-and-government-affairs-jobs",
+          "location": null
+        },
+        {
+          "title": "Digital and Technology",
+          "url": "https://jobs.gsk.com/us/en/c/digital-and-technology-jobs",
+          "location": null
+        },
+        {
+          "title": "Engineering",
+          "url": "https://jobs.gsk.com/us/en/c/engineering-jobs",
+          "location": null
+        },
+        {
+          "title": "Environmental, Health, Safety & Sustainability",
+          "url": "https://jobs.gsk.com/us/en/c/environmental-health-safety-sustainability-jobs",
+          "location": null
+        },
+        {
+          "title": "Epidemiology and Health Outcomes",
+          "url": "https://jobs.gsk.com/us/en/c/epidemiology-and-health-outcomes-jobs",
+          "location": null
+        },
+        {
+          "title": "Finance",
+          "url": "https://jobs.gsk.com/us/en/c/finance-jobs",
+          "location": null
+        },
+        {
+          "title": "Governance, Ethics and Assurance",
+          "url": "https://jobs.gsk.com/us/en/c/governance-ethics-and-assurance-jobs",
+          "location": null
+        },
+        {
+          "title": "Legal, Compliance and Corporate Security",
+          "url": "https://jobs.gsk.com/us/en/c/legal-compliance-and-corporate-security-jobs",
+          "location": null
+        },
+        {
+          "title": "Manufacturing",
+          "url": "https://jobs.gsk.com/us/en/c/manufacturing-jobs",
+          "location": null
+        },
+        {
+          "title": "Manufacturing Science and Technology",
+          "url": "https://jobs.gsk.com/us/en/c/manufacturing-science-and-technology-jobs",
+          "location": null
+        },
+        {
+          "title": "Marketing",
+          "url": "https://jobs.gsk.com/us/en/c/marketing-jobs",
+          "location": null
+        },
+        {
+          "title": "Medical and Clinical",
+          "url": "https://jobs.gsk.com/us/en/c/medical-and-clinical-jobs",
+          "location": null
+        },
+        {
+          "title": "Other",
+          "url": "https://jobs.gsk.com/us/en/c/other-jobs",
+          "location": null
+        },
+        {
+          "title": "Procurement",
+          "url": "https://jobs.gsk.com/us/en/c/procurement-jobs",
+          "location": null
+        },
+        {
+          "title": "Project Management",
+          "url": "https://jobs.gsk.com/us/en/c/project-management-jobs",
+          "location": null
+        },
+        {
+          "title": "Quality",
+          "url": "https://jobs.gsk.com/us/en/c/quality-jobs",
+          "location": null
+        },
+        {
+          "title": "Regulatory",
+          "url": "https://jobs.gsk.com/us/en/c/regulatory-jobs",
+          "location": null
+        },
+        {
+          "title": "Sales",
+          "url": "https://jobs.gsk.com/us/en/c/sales-jobs",
+          "location": null
+        },
+        {
+          "title": "Science and Technology",
+          "url": "https://jobs.gsk.com/us/en/c/science-and-technology-jobs",
+          "location": null
+        },
+        {
+          "title": "Supply Chain & Logistics",
+          "url": "https://jobs.gsk.com/us/en/c/supply-chain-logistics-jobs",
+          "location": null
+        },
+        {
+          "title": "Workplace, Real Estate and Facilities",
+          "url": "https://jobs.gsk.com/us/en/c/workplace-real-estate-and-facilities-jobs",
+          "location": null
+        },
+        {
+          "title": "Cookie settings on jobs.gsk.com",
+          "url": "https://jobs.gsk.com/us/en/cookiesettings",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T00:49:34.139Z",
+      "note": "40 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "GSPANN Technologies",
+      "careers_url": "https://careers.gspann.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Jobs for Freshers",
+          "url": "https://careers.gspann.com/jobs-for-freshers",
+          "location": null
+        },
+        {
+          "title": "Jobs for Experienced",
+          "url": "https://careers.gspann.com/jobs-for-experienced",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T00:49:45.105Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "HackerEarth",
+      "careers_url": "https://hackerearth.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T00:49:52.123Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "HackerRank",
+      "careers_url": "https://hackerrank.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T00:50:00.547Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Happiest Minds Technologies",
+      "careers_url": "https://jobs.happiestminds.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Careers Home",
+          "url": "https://careers.happiestminds.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T00:50:16.761Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Harness",
+      "careers_url": "https://harness.io",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "AI SCA",
+          "url": "https://www.harness.io/products/application-security-testing/software-composition-analysis",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T00:50:24.923Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Headout",
+      "careers_url": "https://headout.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T00:50:33.356Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "HealthAsyst",
+      "careers_url": "https://healthasyst.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T00:50:41.632Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "HERE Technologies",
+      "careers_url": "https://careers.here.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T00:50:50.310Z",
+      "note": "page load timed out (page.goto: Timeout 20000ms exceeded.)"
+    },
+    {
+      "company": "HeroDevs",
+      "careers_url": "https://herodevs.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T00:51:11.371Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Hexagon",
+      "careers_url": "https://hexagon.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T00:51:19.490Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Hexaview Technologies",
+      "careers_url": "https://hexaviewtech.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T00:51:26.669Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "HighRadius",
+      "careers_url": "https://highradius.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T00:51:35.376Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Hitachi Energy",
+      "careers_url": "https://hitachienergy.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 9,
+      "jobs": [
+        {
+          "title": "Jobs",
+          "url": "https://www.hitachienergy.com/search?q=jobs",
+          "location": null
+        },
+        {
+          "title": "Open Jobs",
+          "url": "https://www.hitachienergy.com/careers/open-jobs",
+          "location": null
+        },
+        {
+          "title": "About Us",
+          "url": "https://www.hitachienergy.com/careers/about-us",
+          "location": null
+        },
+        {
+          "title": "Why Work With Us",
+          "url": "https://www.hitachienergy.com/careers/about-us/why-work-with-us",
+          "location": null
+        },
+        {
+          "title": "Experienced Professionals",
+          "url": "https://www.hitachienergy.com/careers/about-us/experienced-professionals",
+          "location": null
+        },
+        {
+          "title": "Early Career",
+          "url": "https://www.hitachienergy.com/careers/about-us/early-career",
+          "location": null
+        },
+        {
+          "title": "Recruitment Process",
+          "url": "https://www.hitachienergy.com/careers/about-us/recruitment-process",
+          "location": null
+        },
+        {
+          "title": "Diversity, Opportunity and Inclusion",
+          "url": "https://www.hitachienergy.com/careers/about-us/diversity-opportunity-inclusion",
+          "location": null
+        },
+        {
+          "title": "Protect yourself from recruitment fraud We are committed to helping you stay safe during your job search. Learn more",
+          "url": "https://www.hitachienergy.com/careers/about-us/recruitment-process/recruitment-fraud-awareness",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-26T00:51:48.850Z",
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Hitachi Vantara",
+      "careers_url": "https://hitachivantara.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T00:51:56.166Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "HTC Global Services",
+      "careers_url": "https://htcinc.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T00:52:05.384Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "ICEYE",
+      "careers_url": "https://iceye.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T00:52:17.833Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Ideas2IT",
+      "careers_url": "https://ideas2it.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T00:52:35.908Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Impact Analytics",
+      "careers_url": "https://impactanalytics.ai",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-26T00:52:43.823Z",
+      "note": "board read, no job links found"
+    }
+  ]
+}
