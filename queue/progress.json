@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1658,
-    "needs_review": 232,
+    "done": 1682,
+    "needs_review": 233,
     "failed": 4
   },
-  "last_run_id": "51990511646",
-  "run_count": 72,
+  "last_run_id": "52033412109",
+  "run_count": 73,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -13264,8 +13264,183 @@
       "fetched_at": "2026-12-26T18:39:00.050Z",
       "jobs_found": 1,
       "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Newt Global": {
+      "status": "done",
+      "run_id": "52033412109",
+      "fetched_at": "2026-12-27T00:46:23.724Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "nference": {
+      "status": "done",
+      "run_id": "52033412109",
+      "fetched_at": "2026-12-27T00:46:36.886Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "NIIT": {
+      "status": "done",
+      "run_id": "52033412109",
+      "fetched_at": "2026-12-27T00:46:43.864Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "NNE": {
+      "status": "done",
+      "run_id": "52033412109",
+      "fetched_at": "2026-12-27T00:46:55.949Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Nomura": {
+      "status": "done",
+      "run_id": "52033412109",
+      "fetched_at": "2026-12-27T00:47:03.535Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "o9 Solutions": {
+      "status": "done",
+      "run_id": "52033412109",
+      "fetched_at": "2026-12-27T00:47:10.965Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Observe.ai": {
+      "status": "done",
+      "run_id": "52033412109",
+      "fetched_at": "2026-12-27T00:47:25.093Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Ocrolus": {
+      "status": "done",
+      "run_id": "52033412109",
+      "fetched_at": "2026-12-27T00:47:33.265Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Odoo": {
+      "status": "done",
+      "run_id": "52033412109",
+      "fetched_at": "2026-12-27T00:47:53.108Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Optym": {
+      "status": "done",
+      "run_id": "52033412109",
+      "fetched_at": "2026-12-27T00:48:01.902Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Orange": {
+      "status": "done",
+      "run_id": "52033412109",
+      "fetched_at": "2026-12-27T00:48:17.649Z",
+      "jobs_found": 44,
+      "note": "44 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Orion Innovation": {
+      "status": "done",
+      "run_id": "52033412109",
+      "fetched_at": "2026-12-27T00:48:28.782Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "OSI Digital": {
+      "status": "done",
+      "run_id": "52033412109",
+      "fetched_at": "2026-12-27T00:48:36.947Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Ottonomy": {
+      "status": "done",
+      "run_id": "52033412109",
+      "fetched_at": "2026-12-27T00:48:45.991Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "OutSystems": {
+      "status": "done",
+      "run_id": "52033412109",
+      "fetched_at": "2026-12-27T00:48:53.301Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Panasonic Avionics": {
+      "status": "done",
+      "run_id": "52033412109",
+      "fetched_at": "2026-12-27T00:49:01.496Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Payoneer": {
+      "status": "needs-review",
+      "run_id": "52033412109",
+      "fetched_at": "2026-12-27T00:49:09.113Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Pentair": {
+      "status": "done",
+      "run_id": "52033412109",
+      "fetched_at": "2026-12-27T00:49:14.288Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Phenom": {
+      "status": "done",
+      "run_id": "52033412109",
+      "fetched_at": "2026-12-27T00:49:21.736Z",
+      "jobs_found": 38,
+      "note": "38 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Pitney Bowes": {
+      "status": "done",
+      "run_id": "52033412109",
+      "fetched_at": "2026-12-27T00:49:34.783Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "PLACE": {
+      "status": "done",
+      "run_id": "52033412109",
+      "fetched_at": "2026-12-27T00:49:41.870Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Planful": {
+      "status": "done",
+      "run_id": "52033412109",
+      "fetched_at": "2026-12-27T00:49:50.765Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Plivo": {
+      "status": "done",
+      "run_id": "52033412109",
+      "fetched_at": "2026-12-27T00:50:17.488Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Polygon": {
+      "status": "done",
+      "run_id": "52033412109",
+      "fetched_at": "2026-12-27T00:50:25.187Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Postman": {
+      "status": "done",
+      "run_id": "52033412109",
+      "fetched_at": "2026-12-27T00:50:39.645Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
     }
   },
-  "updated_at": "2026-12-26T18:39:27.785Z",
+  "updated_at": "2026-12-27T00:50:47.423Z",
   "version": 1
 }

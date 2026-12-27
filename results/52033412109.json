@@ -1,0 +1,770 @@
+{
+  "summary": {
+    "run_id": "52033412109",
+    "run_at": "2026-12-27T00:50:47.423Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 24,
+    "needs_review": 1,
+    "failed": 0,
+    "raw_found": 94,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 756
+  },
+  "results": [
+    {
+      "company": "Newt Global",
+      "careers_url": "https://newtglobal.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T00:46:23.724Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "nference",
+      "careers_url": "https://nference.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Biology Methods and ProtocolsNovember 18, 2026",
+          "url": "https://nference.com/publications/aqq9lREAACcAkzxW/longitudinal-weight-childhood-body-mass-index-and-body-composition-in-polyendocrine-metabolic-ovarian-syndrome-from-electronic-health-records",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-27T00:46:36.886Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "NIIT",
+      "careers_url": "https://jobs.niit.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "NIIT",
+          "url": "https://jobs.niit.com/NIIT/?locale=en_GB",
+          "location": null
+        },
+        {
+          "title": "NIIT MTS",
+          "url": "https://jobs.niit.com/NIITMTS/?locale=en_GB",
+          "location": null
+        },
+        {
+          "title": "NIIT Career",
+          "url": "https://jobs.niit.com/NIIT/",
+          "location": null
+        },
+        {
+          "title": "NIIT MTS Career",
+          "url": "https://jobs.niit.com/NIITMTS",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-27T00:46:43.864Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "NNE",
+      "careers_url": "https://nne.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Careers Meet Trine Marie Lehd: From IT Engineer to Quality Engineer",
+          "url": "https://www.nne.com/careers/working-at-nne/From-IT-Engineer-to-Quality-Engineer/",
+          "location": null
+        },
+        {
+          "title": "Browse our job openings",
+          "url": "https://nne.csod.com/ux/ats/careersite/4/home?c=nne",
+          "location": null
+        },
+        {
+          "title": "Job openings",
+          "url": "https://www.nne.com/careers/job-openings/?c=nne&_sp=0aeeea7d-32c2-42f0-9f47-cdde90607b4d.1643621061155",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-27T00:46:55.949Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Nomura",
+      "careers_url": "https://nomura.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T00:47:03.535Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "o9 Solutions",
+      "careers_url": "https://o9solutions.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T00:47:10.965Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Observe.ai",
+      "careers_url": "https://observe.ai",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T00:47:25.093Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Ocrolus",
+      "careers_url": "https://ocrolus.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T00:47:33.265Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Odoo",
+      "careers_url": "https://odoo.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T00:47:53.108Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Optym",
+      "careers_url": "https://optym.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T00:48:01.902Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Orange",
+      "careers_url": "https://orange.jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 44,
+      "jobs": [
+        {
+          "title": "Search Jobs",
+          "url": "https://orange.jobs/gb/en/search-results",
+          "location": null
+        },
+        {
+          "title": "Explore: Our Locations",
+          "url": "https://orange.jobs/gb/en/our-locations",
+          "location": null
+        },
+        {
+          "title": "Europe",
+          "url": "https://orange.jobs/gb/en/our-locations/europe",
+          "location": null
+        },
+        {
+          "title": "Africa and Middle East",
+          "url": "https://orange.jobs/gb/en/our-locations/africa-middle-east",
+          "location": null
+        },
+        {
+          "title": "Other Countries",
+          "url": "https://orange.jobs/gb/en/our-locations/other-countries",
+          "location": null
+        },
+        {
+          "title": "Explore: Job Areas",
+          "url": "https://orange.jobs/gb/en/explore-job-areas",
+          "location": null
+        },
+        {
+          "title": "Software, Technology and Innovation",
+          "url": "https://orange.jobs/gb/en/explore-job-areas/software-technology-innovation",
+          "location": null
+        },
+        {
+          "title": "Infrastructures and Networks",
+          "url": "https://orange.jobs/gb/en/explore-job-areas/infrastructure-networks",
+          "location": null
+        },
+        {
+          "title": "Sales and Customer Facing-Roles",
+          "url": "https://orange.jobs/gb/en/explore-job-areas/sales-customer-facing-roles",
+          "location": null
+        },
+        {
+          "title": "Corporate Support Functions and Management",
+          "url": "https://orange.jobs/gb/en/explore-job-areas/corporate-support-functions-management",
+          "location": null
+        },
+        {
+          "title": "Employee Testimonials",
+          "url": "https://orange.jobs/gb/en/explore-job-areas/employee-testimonials",
+          "location": null
+        },
+        {
+          "title": "Explore: Grow my Career",
+          "url": "https://orange.jobs/gb/en/grow-my-career",
+          "location": null
+        },
+        {
+          "title": "Explore: Apply with Confidence",
+          "url": "https://orange.jobs/gb/en/grow-my-career/apply-with-confidence",
+          "location": null
+        },
+        {
+          "title": "Prepare my Application",
+          "url": "https://orange.jobs/gb/en/apply-with-confidence/prepare-my-application",
+          "location": null
+        },
+        {
+          "title": "Ace my Interview",
+          "url": "https://orange.jobs/gb/en/apply-with-confidence/ace-my-interview",
+          "location": null
+        },
+        {
+          "title": "Soft Skills That Matter",
+          "url": "https://orange.jobs/gb/en/apply-with-confidence/soft-skills-that-matter",
+          "location": null
+        },
+        {
+          "title": "I'm a Student",
+          "url": "https://orange.jobs/gb/en/grow-my-career/student",
+          "location": null
+        },
+        {
+          "title": "I'm an Early-Career Professional",
+          "url": "https://orange.jobs/gb/en/grow-my-career/early-career-professional",
+          "location": null
+        },
+        {
+          "title": "I'm a Mid-Career Professional",
+          "url": "https://orange.jobs/gb/en/grow-my-career/mid-career-professional",
+          "location": null
+        },
+        {
+          "title": "I'm an Expert or Leader",
+          "url": "https://orange.jobs/gb/en/grow-my-career/expert-leader",
+          "location": null
+        },
+        {
+          "title": "Explore: Work at Orange",
+          "url": "https://orange.jobs/gb/en/work-at-orange",
+          "location": null
+        },
+        {
+          "title": "Explore: About us",
+          "url": "https://orange.jobs/gb/en/work-at-orange/about-us",
+          "location": null
+        },
+        {
+          "title": "Our Culture",
+          "url": "https://orange.jobs/gb/en/about-us/our-culture",
+          "location": null
+        },
+        {
+          "title": "Our Activities",
+          "url": "https://orange.jobs/gb/en/about-us/our-activities",
+          "location": null
+        },
+        {
+          "title": "Diversity, Equity and Inclusion",
+          "url": "https://orange.jobs/gb/en/about-us/diversity-equity-inclusion",
+          "location": null
+        },
+        {
+          "title": "Benefits and Pay",
+          "url": "https://orange.jobs/gb/en/work-at-orange/benefits-pay",
+          "location": null
+        },
+        {
+          "title": "Learning and Development",
+          "url": "https://orange.jobs/gb/en/work-at-orange/learning-development",
+          "location": null
+        },
+        {
+          "title": "Explore: Make an Impact",
+          "url": "https://orange.jobs/gb/en/work-at-orange/make-an-impact",
+          "location": null
+        },
+        {
+          "title": "Corporate Environmental and Social Responsibility",
+          "url": "https://orange.jobs/gb/en/make-an-impact/csr-orange",
+          "location": null
+        },
+        {
+          "title": "Women in Tech",
+          "url": "https://orange.jobs/gb/en/make-an-impact/women-in-tech",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://orange.jobs/gb/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Transcript",
+          "url": "https://assets.phenompeople.com/CareerConnectResources/prod/PMCNUS/documents/W3C_INTRO_SFHI1-1688724067716.pdf",
+          "location": null
+        },
+        {
+          "title": "Join our talent community",
+          "url": "https://orange.jobs/gb/en/join-talent-community",
+          "location": null
+        },
+        {
+          "title": "Techlead Salesforce F/H",
+          "url": "https://orange.jobs/gb/en/job/IOS-2026-2187/Techlead-Salesforce-F-H",
+          "location": null
+        },
+        {
+          "title": "Data Engineer Microsoft Senior H/F",
+          "url": "https://orange.jobs/gb/en/job/IOS-2026-1968/Data-Engineer-Microsoft-Senior-H-F",
+          "location": null
+        },
+        {
+          "title": "Ingénieur Avant-vente TOIP F/H",
+          "url": "https://orange.jobs/gb/en/job/IOS-2026-2288/Ing%C3%A9nieur-Avant-vente-TOIP-F-H",
+          "location": null
+        },
+        {
+          "title": "Consultant Snowflake/ETL F/H",
+          "url": "https://orange.jobs/gb/en/job/IOS-2026-2270/Consultant-Snowflake-ETL-F-H",
+          "location": null
+        },
+        {
+          "title": "Ingénieur Développeur Senior Microsoft Dynamics CRM F/H",
+          "url": "https://orange.jobs/gb/en/job/IOS-2026-1715/Ing%C3%A9nieur-D%C3%A9veloppeur-Senior-Microsoft-Dynamics-CRM-F-H",
+          "location": null
+        },
+        {
+          "title": "Sitemap",
+          "url": "https://orange.jobs/gb/en/sitemap",
+          "location": null
+        },
+        {
+          "title": "Manage your personal data",
+          "url": "https://orange.jobs/gb/en/emailpersonalinfo",
+          "location": null
+        },
+        {
+          "title": "Legal matters",
+          "url": "https://orange.jobs/gb/en/legal-matters-and-terms-of-use",
+          "location": null
+        },
+        {
+          "title": "Cookie policy",
+          "url": "https://orange.jobs/gb/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Privacy policy",
+          "url": "https://orange.jobs/gb/en/privacy-policy",
+          "location": null
+        },
+        {
+          "title": "Accessibility – Non compliant",
+          "url": "https://orange.jobs/gb/en/accessibility-statement",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-27T00:48:17.649Z",
+      "note": "44 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Orion Innovation",
+      "careers_url": "https://orioninc.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Life at Orion",
+          "url": "https://www.orioninnovation.com/careers/life-at-orion/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-27T00:48:28.782Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "OSI Digital",
+      "careers_url": "https://osidigital.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T00:48:36.947Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Ottonomy",
+      "careers_url": "https://ottonomy.io",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T00:48:45.991Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "OutSystems",
+      "careers_url": "https://outsystems.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T00:48:53.301Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Panasonic Avionics",
+      "careers_url": "https://careers.na.panasonic.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T00:49:01.496Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Payoneer",
+      "careers_url": "https://payoneer.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T00:49:09.113Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Pentair",
+      "careers_url": "https://pentair.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Search Careers",
+          "url": "https://careers.pentair.com/us/en",
+          "location": null
+        },
+        {
+          "title": "Search for Jobs",
+          "url": "https://www.pentair.com/en-us/about-pentair/careers.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-27T00:49:14.288Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Phenom",
+      "careers_url": "https://careers.phenom.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 38,
+      "jobs": [
+        {
+          "title": "Cookie Settings",
+          "url": "https://careers.phenom.com/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "USA and Global Jobs",
+          "url": "https://careers.phenom.com/us/en/home",
+          "location": null
+        },
+        {
+          "title": "India",
+          "url": "https://careers.phenompeople.com/in/en",
+          "location": null
+        },
+        {
+          "title": "Blogs",
+          "url": "https://careers.phenom.com/us/en/blog",
+          "location": null
+        },
+        {
+          "title": "Events",
+          "url": "https://careers.phenom.com/us/en/events",
+          "location": null
+        },
+        {
+          "title": "Employee Home",
+          "url": "https://careers.phenom.com/i/us/en/home",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.phenom.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Product Development Engineer I (Fullstack)",
+          "url": "https://careers.phenom.com/us/en/job/P-104905/Product-Development-Engineer-I-Fullstack",
+          "location": null
+        },
+        {
+          "title": "Apply Now Product Development Engineer I (Fullstack)",
+          "url": "https://careers.phenom.com/us/en/hvhapply?jobSeqNo=PHENA0059P104905EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Product Development Engineer I (AI-Native)",
+          "url": "https://careers.phenom.com/us/en/job/P-104781/Product-Development-Engineer-I-AI-Native",
+          "location": null
+        },
+        {
+          "title": "Apply Now Product Development Engineer I (AI-Native)",
+          "url": "https://careers.phenom.com/us/en/hvhapply?jobSeqNo=PHENA0059P104781EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Customer Growth Specialist",
+          "url": "https://careers.phenom.com/us/en/job/P-104890/Customer-Growth-Specialist",
+          "location": null
+        },
+        {
+          "title": "Apply Now Customer Growth Specialist",
+          "url": "https://careers.phenom.com/us/en/hvhapply?jobSeqNo=PHENA0059P104890EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Marketing Campaign Manager",
+          "url": "https://careers.phenom.com/us/en/job/P-104866/Marketing-Campaign-Manager",
+          "location": null
+        },
+        {
+          "title": "Apply Now Marketing Campaign Manager",
+          "url": "https://careers.phenom.com/us/en/hvhapply?jobSeqNo=PHENA0059P104866EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Domain Manager - Director",
+          "url": "https://careers.phenom.com/us/en/job/P-104885/Domain-Manager-Director",
+          "location": null
+        },
+        {
+          "title": "Apply Now Domain Manager - Director",
+          "url": "https://careers.phenom.com/us/en/hvhapply?jobSeqNo=PHENA0059P104885EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Associate Product Manager - Forward Deployed (5 days onsite)",
+          "url": "https://careers.phenom.com/us/en/job/P-104487/Associate-Product-Manager-Forward-Deployed-5-days-onsite",
+          "location": null
+        },
+        {
+          "title": "Apply Now Associate Product Manager - Forward Deployed (5 days onsite)",
+          "url": "https://careers.phenom.com/us/en/hvhapply?jobSeqNo=PHENA0059P104487EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Transcript",
+          "url": "https://assets.phenompeople.com/CareerConnectResources/prod/PMCNUS/documents/W3C_INTRO_SFHI1-1688724067716.pdf",
+          "location": null
+        },
+        {
+          "title": "Browse all jobs",
+          "url": "https://careers.phenom.com/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "Customer Success",
+          "url": "https://careers.phenom.com/us/en/c/customer-success-jobs",
+          "location": null
+        },
+        {
+          "title": "Customer Support",
+          "url": "https://careers.phenom.com/us/en/c/customer-support-jobs",
+          "location": null
+        },
+        {
+          "title": "Engineering",
+          "url": "https://careers.phenom.com/us/en/c/engineering-jobs",
+          "location": null
+        },
+        {
+          "title": "Implementation",
+          "url": "https://careers.phenom.com/us/en/c/implementation-jobs",
+          "location": null
+        },
+        {
+          "title": "Marketing",
+          "url": "https://careers.phenom.com/us/en/c/marketing-jobs",
+          "location": null
+        },
+        {
+          "title": "Not Available",
+          "url": "https://careers.phenom.com/us/en/search-results?category=Not%20Available",
+          "location": null
+        },
+        {
+          "title": "Other",
+          "url": "https://careers.phenom.com/us/en/c/other-jobs",
+          "location": null
+        },
+        {
+          "title": "Platform Integration Engineering",
+          "url": "https://careers.phenom.com/us/en/c/platform-integration-engineering-jobs",
+          "location": null
+        },
+        {
+          "title": "Product",
+          "url": "https://careers.phenom.com/us/en/c/product-jobs",
+          "location": null
+        },
+        {
+          "title": "See open jobs",
+          "url": "https://careers.phenom.com/us/en/usa-jobs",
+          "location": null
+        },
+        {
+          "title": "See open jobs",
+          "url": "https://careers.phenom.com/us/en/india-jobs",
+          "location": null
+        },
+        {
+          "title": "See open jobs",
+          "url": "https://careers.phenompeople.com/global/en/search-results?keywords=netherlands",
+          "location": null
+        },
+        {
+          "title": "Stay Connected",
+          "url": "https://careers.phenom.com/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "From Lecture Hall to Leading the Room",
+          "url": "https://careers.phenom.com/us/en/blogarticle/from-lecture-hall-to-leading-the-room",
+          "location": null
+        },
+        {
+          "title": "One System, One Process: How UMMS Streamlined Healthcare Onboarding",
+          "url": "https://careers.phenom.com/us/en/blogarticle/one-system-one-process-how-umms-streamlined-healthcare-onboarding",
+          "location": null
+        },
+        {
+          "title": "HR AI 101: Essential Terms Explained",
+          "url": "https://careers.phenom.com/us/en/blogarticle/hr-ai-101-essential-terms-explained",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://careers.phenom.com/us/en/emailpersonalinfo",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-27T00:49:21.736Z",
+      "note": "38 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Pitney Bowes",
+      "careers_url": "https://pitneybowes.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Careers Ready to shape the future of mailing and shipping? Come join us.",
+          "url": "https://www.pitneybowes.com/us/careers.html?cm_sp=cards_image_homepage_default3_10052026",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-27T00:49:34.783Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "PLACE",
+      "careers_url": "https://place.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T00:49:41.870Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Planful",
+      "careers_url": "https://planful.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T00:49:50.765Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Plivo",
+      "careers_url": "https://plivo.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T00:50:17.488Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Polygon",
+      "careers_url": "https://polygon.technology",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T00:50:25.187Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Postman",
+      "careers_url": "https://postman.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T00:50:39.645Z",
+      "note": "board read, no job links found"
+    }
+  ]
+}
