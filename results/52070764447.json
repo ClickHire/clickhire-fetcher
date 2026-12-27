@@ -1,0 +1,592 @@
+{
+  "summary": {
+    "run_id": "52070764447",
+    "run_at": "2026-12-27T06:50:49.281Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 22,
+    "needs_review": 3,
+    "failed": 0,
+    "raw_found": 58,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 731
+  },
+  "results": [
+    {
+      "company": "Privado",
+      "careers_url": "https://privado.ai",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T06:46:56.282Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Prodapt",
+      "careers_url": "https://career-portal.prodapt.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 27,
+      "jobs": [
+        {
+          "title": "facebook",
+          "url": "https://www.facebook.com/sharer.php?u=http://careers.prodapt.com/jobs?categories=Business%20Development",
+          "location": null
+        },
+        {
+          "title": "linkedin",
+          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://careers.prodapt.com/jobs?categories=Business%20Development",
+          "location": null
+        },
+        {
+          "title": "twitter",
+          "url": "https://twitter.com/share?url=https://careers.prodapt.com/jobs?categories=Business%20Development",
+          "location": null
+        },
+        {
+          "title": "facebook",
+          "url": "https://www.facebook.com/sharer.php?u=http://careers.prodapt.com/jobs?categories=Finance",
+          "location": null
+        },
+        {
+          "title": "linkedin",
+          "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://careers.prodapt.com/jobs?categories=Finance",
+          "location": null
+        },
+        {
+          "title": "twitter",
+          "url": "https://twitter.com/share?url=https://careers.prodapt.com/jobs?categories=Finance",
+          "location": null
+        },
+        {
+          "title": "facebook",
+          "url": "https://www.facebook.com/sharer.php?u=http://careers.prodapt.com/jobs?categories=Human%20Resources",
+          "location": null
+        },
+        {
+          "title": "linkedin",
+          "url": "https://www.linkedin.com/sharing/share-offsite/?url=http://careers.prodapt.com/jobs?categories=Human%20Resources",
+          "location": null
+        },
+        {
+          "title": "twitter",
+          "url": "https://twitter.com/share?url=https://careers.prodapt.com/jobs?categories=Human%20Resources",
+          "location": null
+        },
+        {
+          "title": "facebook",
+          "url": "http://www.facebook.com/sharer.php?u=http://careers.prodapt.com/jobs?categories=Information%20Technology",
+          "location": null
+        },
+        {
+          "title": "linkedin",
+          "url": "https://www.linkedin.com/sharing/share-offsite/?url=http://careers.prodapt.com/jobs?categories=Information%20Technology",
+          "location": null
+        },
+        {
+          "title": "twitter",
+          "url": "https://twitter.com/share?url=http://careers.prodapt.com/jobs?categories=Information%20Technology",
+          "location": null
+        },
+        {
+          "title": "facebook",
+          "url": "http://www.facebook.com/sharer.php?u=http://careers.prodapt.com/jobs?categories=Management",
+          "location": null
+        },
+        {
+          "title": "linkedin",
+          "url": "https://www.linkedin.com/sharing/share-offsite/?url=http://careers.prodapt.com/jobs?categories=Management",
+          "location": null
+        },
+        {
+          "title": "twitter",
+          "url": "https://twitter.com/share?url=http://careers.prodapt.com/jobs?categories=Management",
+          "location": null
+        },
+        {
+          "title": "facebook",
+          "url": "https://www.facebook.com/sharer.php?u=http://careers.prodapt.com/jobs?categories=Marketing",
+          "location": null
+        },
+        {
+          "title": "linkedin",
+          "url": "https://www.linkedin.com/sharing/share-offsite/?url=http://careers.prodapt.com/jobs?categories=v",
+          "location": null
+        },
+        {
+          "title": "twitter",
+          "url": "https://twitter.com/share?url=https://careers.prodapt.com/jobs?categories=Marketing",
+          "location": null
+        },
+        {
+          "title": "facebook",
+          "url": "https://www.facebook.com/sharer.php?u=http://careers.prodapt.com/jobs?categories=Operations",
+          "location": null
+        },
+        {
+          "title": "linkedin",
+          "url": "https://www.linkedin.com/sharing/share-offsite/?url=http://careers.prodapt.com/jobs?categories=Operations",
+          "location": null
+        },
+        {
+          "title": "twitter",
+          "url": "https://twitter.com/share?url=http://careers.prodapt.com/jobs?categories=Operations",
+          "location": null
+        },
+        {
+          "title": "facebook",
+          "url": "https://www.facebook.com/sharer.php?u=http://careers.prodapt.com/jobs?categories=Purchasing",
+          "location": null
+        },
+        {
+          "title": "linkedin",
+          "url": "https://www.linkedin.com/sharing/share-offsite/?url=http://careers.prodapt.com/jobs?categories=Purchasing",
+          "location": null
+        },
+        {
+          "title": "twitter",
+          "url": "https://twitter.com/share?url=http://careers.prodapt.com/jobs?categories=Purchasing",
+          "location": null
+        },
+        {
+          "title": "facebook",
+          "url": "https://www.facebook.com/sharer.php?u=http://careers.prodapt.com/jobs?categories",
+          "location": null
+        },
+        {
+          "title": "linkedin",
+          "url": "https://www.linkedin.com/sharing/share-offsite/?url=http://careers.prodapt.com/jobs?categories",
+          "location": null
+        },
+        {
+          "title": "twitter",
+          "url": "https://twitter.com/share?url=http://careers.prodapt.com/jobs?categories",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-27T06:47:03.828Z",
+      "note": "27 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Propel",
+      "careers_url": "https://talent.propelinc.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Login",
+          "url": "https://talent.propelinc.com/candidateportal?source=career",
+          "location": null
+        },
+        {
+          "title": ".NET Developer",
+          "url": "https://talent.propelinc.com/jobs/Careers/26698000093858205/-NET-Developer?source=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Director, Business Development",
+          "url": "https://talent.propelinc.com/jobs/Careers/26698000057519615/Director-Business-Development?source=CareerSite",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-27T06:47:15.304Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Protegrity",
+      "careers_url": "https://protegrity.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T06:47:24.491Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "PubMatic",
+      "careers_url": "https://pubmatic.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Overview",
+          "url": "https://pubmatic.com/careers/home/",
+          "location": null
+        },
+        {
+          "title": "Jobs",
+          "url": "https://pubmatic.com/careers/job-search/",
+          "location": null
+        },
+        {
+          "title": "Engineering",
+          "url": "https://pubmatic.com/careers/engineering/",
+          "location": null
+        },
+        {
+          "title": "Our People",
+          "url": "https://pubmatic.com/careers/our-people/",
+          "location": null
+        },
+        {
+          "title": "Diversity & Inclusion",
+          "url": "https://pubmatic.com/careers/diversity/",
+          "location": null
+        },
+        {
+          "title": "Life @ PubMatic",
+          "url": "https://pubmatic.com/careers/life-at-pubmatic/",
+          "location": null
+        },
+        {
+          "title": "India",
+          "url": "https://pubmatic.com/careers/india/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-27T06:47:32.822Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Puma",
+      "careers_url": "https://puma.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T06:47:39.791Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "QBurst",
+      "careers_url": "https://qburst.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T06:47:54.896Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Qualitest Group",
+      "careers_url": "https://quality-ai.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Explore about students and graduates",
+          "url": "https://www.quality-ai.com/careers/students-and-graduates",
+          "location": null
+        },
+        {
+          "title": "Explore about experienced professionals",
+          "url": "https://www.quality-ai.com/careers/experience-professionals",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-27T06:48:03.958Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Quest Global",
+      "careers_url": "https://quest-global.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Committee Composition",
+          "url": "https://www.questglobal.com/investor-relations/board-management/#CommitteeComposition",
+          "location": null
+        },
+        {
+          "title": "Join our team - opens in a new tab",
+          "url": "https://careers.quest-global.com/global/en",
+          "location": null
+        },
+        {
+          "title": "Life at Quest Global - opens in a new tab",
+          "url": "https://careers.quest-global.com/global/en/life-at-quest-global",
+          "location": null
+        },
+        {
+          "title": "How we hire - opens in a new tab",
+          "url": "https://careers.quest-global.com/global/en/how-we-hire",
+          "location": null
+        },
+        {
+          "title": "Talent community - opens in a new tab",
+          "url": "https://careers.quest-global.com/global/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "Campus program - opens in a new tab",
+          "url": "https://careers.quest-global.com/global/en/campus",
+          "location": null
+        },
+        {
+          "title": "LCA postings",
+          "url": "https://www.questglobal.com/lca-postings/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-27T06:48:12.017Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Radiant",
+      "careers_url": "https://radiantnuclear.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T06:48:23.010Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Rakuten",
+      "careers_url": "https://rakuten.openings.co",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T06:48:38.178Z",
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://rakuten.openings.co/)"
+    },
+    {
+      "company": "Ramco Systems",
+      "careers_url": "https://ramco.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Privacy Notice",
+          "url": "https://www-ramco-com.sandbox.hs-sites.com/careers/privacy-notice?hs_preview=zrLsLSVW-42374562915&__hstc=128232851.beffd4e7e559e351e7ce173d5a10f96d.1798354121576.1798354121576.1798354121576.1&__hssc=128232851.1.1798354121577&__hsfp=6baf45bd6a62d348e9855cddd35e2b28",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-27T06:48:39.349Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Rapid Acceleration Partners",
+      "careers_url": "https://rapidautomation.ai",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T06:48:47.169Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Refold AI",
+      "careers_url": "https://refold.notion.site",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T06:48:54.133Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Regnology",
+      "careers_url": "https://regnology.net",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T06:49:00.993Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Relevance Lab",
+      "careers_url": "https://relevancelab.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T06:49:08.056Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "ReliaQuest",
+      "careers_url": "https://reliaquest.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T06:49:16.281Z",
+      "note": "bot-guard: block wording found on page"
+    },
+    {
+      "company": "Renesas Electronics",
+      "careers_url": "https://jobs.renesas.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "change language",
+          "url": "https://career.renesas.com/",
+          "location": null
+        },
+        {
+          "title": "Altium",
+          "url": "https://jobs.renesas.com/altium-careers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-27T06:49:21.922Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Renewed Vision",
+      "careers_url": "https://renewedvision.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Job opportunities",
+          "url": "https://renewedvision.com/about-renewed-vision#jobs",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-27T06:49:29.619Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Resilinc",
+      "careers_url": "https://careers.resilinc.ai",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T06:49:36.972Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Responsive",
+      "careers_url": "https://responsive.io",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T06:49:42.431Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Revvity",
+      "careers_url": "https://jobs.revvity.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Search Jobs",
+          "url": "https://jobs.revvity.com/search-jobs",
+          "location": null
+        },
+        {
+          "title": "Chinese",
+          "url": "https://jobs.revvity.cn/",
+          "location": null
+        },
+        {
+          "title": "Explore Tulip",
+          "url": "https://www.tulipgroup.com/careers.html",
+          "location": null
+        },
+        {
+          "title": "OpenJobs@revvity.com",
+          "url": "mailto:OpenJobs@revvity.com",
+          "location": null
+        },
+        {
+          "title": "Saved Jobs",
+          "url": "https://jobs.revvity.com/saved-jobs",
+          "location": null
+        },
+        {
+          "title": "Why Revvity",
+          "url": "https://jobs.revvity.com/why-revvity",
+          "location": null
+        },
+        {
+          "title": "Life@Revvity",
+          "url": "https://jobs.revvity.com/life-at-revvity",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-27T06:49:50.523Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Ridecell",
+      "careers_url": "https://ridecell.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T06:49:59.920Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Roboyo",
+      "careers_url": "https://roboyo.global",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T06:50:08.185Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Rockstar Games",
+      "careers_url": "https://rockstargames.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "See all the challenges that you've completed in your GTA Online Career.View Progress",
+          "url": "https://www.rockstargames.com/gta-online/career-progress",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-27T06:50:38.799Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}

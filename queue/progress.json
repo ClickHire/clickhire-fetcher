@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1682,
-    "needs_review": 233,
+    "done": 1704,
+    "needs_review": 236,
     "failed": 4
   },
-  "last_run_id": "52033412109",
-  "run_count": 73,
+  "last_run_id": "52070764447",
+  "run_count": 74,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -13439,8 +13439,183 @@
       "fetched_at": "2026-12-27T00:50:39.645Z",
       "jobs_found": 0,
       "note": "board read, no job links found"
+    },
+    "Privado": {
+      "status": "done",
+      "run_id": "52070764447",
+      "fetched_at": "2026-12-27T06:46:56.282Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Prodapt": {
+      "status": "done",
+      "run_id": "52070764447",
+      "fetched_at": "2026-12-27T06:47:03.828Z",
+      "jobs_found": 27,
+      "note": "27 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Propel": {
+      "status": "done",
+      "run_id": "52070764447",
+      "fetched_at": "2026-12-27T06:47:15.304Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Protegrity": {
+      "status": "done",
+      "run_id": "52070764447",
+      "fetched_at": "2026-12-27T06:47:24.491Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "PubMatic": {
+      "status": "done",
+      "run_id": "52070764447",
+      "fetched_at": "2026-12-27T06:47:32.822Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Puma": {
+      "status": "done",
+      "run_id": "52070764447",
+      "fetched_at": "2026-12-27T06:47:39.791Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "QBurst": {
+      "status": "done",
+      "run_id": "52070764447",
+      "fetched_at": "2026-12-27T06:47:54.896Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Qualitest Group": {
+      "status": "done",
+      "run_id": "52070764447",
+      "fetched_at": "2026-12-27T06:48:03.958Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Quest Global": {
+      "status": "done",
+      "run_id": "52070764447",
+      "fetched_at": "2026-12-27T06:48:12.017Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Radiant": {
+      "status": "done",
+      "run_id": "52070764447",
+      "fetched_at": "2026-12-27T06:48:23.010Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Rakuten": {
+      "status": "needs-review",
+      "run_id": "52070764447",
+      "fetched_at": "2026-12-27T06:48:38.178Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://rakuten.openings.co/)"
+    },
+    "Ramco Systems": {
+      "status": "done",
+      "run_id": "52070764447",
+      "fetched_at": "2026-12-27T06:48:39.349Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Rapid Acceleration Partners": {
+      "status": "done",
+      "run_id": "52070764447",
+      "fetched_at": "2026-12-27T06:48:47.169Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Refold AI": {
+      "status": "done",
+      "run_id": "52070764447",
+      "fetched_at": "2026-12-27T06:48:54.133Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Regnology": {
+      "status": "done",
+      "run_id": "52070764447",
+      "fetched_at": "2026-12-27T06:49:00.993Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Relevance Lab": {
+      "status": "done",
+      "run_id": "52070764447",
+      "fetched_at": "2026-12-27T06:49:08.056Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "ReliaQuest": {
+      "status": "needs-review",
+      "run_id": "52070764447",
+      "fetched_at": "2026-12-27T06:49:16.281Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block wording found on page"
+    },
+    "Renesas Electronics": {
+      "status": "done",
+      "run_id": "52070764447",
+      "fetched_at": "2026-12-27T06:49:21.922Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Renewed Vision": {
+      "status": "done",
+      "run_id": "52070764447",
+      "fetched_at": "2026-12-27T06:49:29.619Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Resilinc": {
+      "status": "needs-review",
+      "run_id": "52070764447",
+      "fetched_at": "2026-12-27T06:49:36.972Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Responsive": {
+      "status": "done",
+      "run_id": "52070764447",
+      "fetched_at": "2026-12-27T06:49:42.431Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Revvity": {
+      "status": "done",
+      "run_id": "52070764447",
+      "fetched_at": "2026-12-27T06:49:50.523Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Ridecell": {
+      "status": "done",
+      "run_id": "52070764447",
+      "fetched_at": "2026-12-27T06:49:59.920Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Roboyo": {
+      "status": "done",
+      "run_id": "52070764447",
+      "fetched_at": "2026-12-27T06:50:08.185Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Rockstar Games": {
+      "status": "done",
+      "run_id": "52070764447",
+      "fetched_at": "2026-12-27T06:50:38.799Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-27T00:50:47.423Z",
+  "updated_at": "2026-12-27T06:50:49.281Z",
   "version": 1
 }
