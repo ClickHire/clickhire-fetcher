@@ -1,0 +1,443 @@
+{
+  "summary": {
+    "run_id": "52153266459",
+    "run_at": "2026-12-27T18:40:10.946Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 22,
+    "needs_review": 3,
+    "failed": 0,
+    "raw_found": 29,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 681
+  },
+  "results": [
+    {
+      "company": "Speridian Technologies",
+      "careers_url": "https://speridian.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T18:35:41.654Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Sphera",
+      "careers_url": "https://sphera.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T18:35:59.739Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Squarepoint Capital",
+      "careers_url": "https://squarepoint-capital.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Early Career Opportunities",
+          "url": "https://squarepoint-capital.com/early-careers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-27T18:36:06.809Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Standard Chartered",
+      "careers_url": "https://jobs.standardchartered.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "English (United Kingdom)",
+          "url": "https://jobs.standardchartered.com/?locale=en_GB",
+          "location": null
+        },
+        {
+          "title": "한국어 (대한민국)",
+          "url": "https://jobs.standardchartered.com/?locale=ko_KR",
+          "location": null
+        },
+        {
+          "title": "Experienced Professionals",
+          "url": "https://jobs.standardchartered.com/go/Experienced-Professional-jobs/9783657/",
+          "location": null
+        },
+        {
+          "title": "Early Careers",
+          "url": "https://jobs.standardchartered.com/go/Early-careers-Jobs/9783557/",
+          "location": null
+        },
+        {
+          "title": "EC Talent Network",
+          "url": "https://talent.sc.com/flows/tn-early-careers-registration",
+          "location": null
+        },
+        {
+          "title": "Create Job Alerts based on your Search",
+          "url": "https://jobs.standardchartered.com/go/Create-Job-Alerts/9783857/",
+          "location": null
+        },
+        {
+          "title": "Job Alert",
+          "url": "https://jobs.standardchartered.com/search/?jobAlerts=true&rcmLoggedIn=true&micrositeid=",
+          "location": null
+        },
+        {
+          "title": "Visit our YouTube channel",
+          "url": "https://www.youtube.com/@SCLifeandCareers",
+          "location": null
+        },
+        {
+          "title": "Follow us on LinkedIn",
+          "url": "https://uk.linkedin.com/showcase/standard-chartered-life-and-careers/",
+          "location": null
+        },
+        {
+          "title": "Follow us on Instagram",
+          "url": "https://www.instagram.com/standardcharteredcareers/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-27T18:36:13.764Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Stibo Systems",
+      "careers_url": "https://stibosystems.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T18:36:21.809Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Sumo Logic",
+      "careers_url": "https://sumologic.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T18:36:29.649Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Swiss Re",
+      "careers_url": "https://careers.swissre.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 13,
+      "jobs": [
+        {
+          "title": "Policies and statements",
+          "url": "https://www.swissre.com/sustainability/position-statements.html",
+          "location": null
+        },
+        {
+          "title": "Discover",
+          "url": "https://www.swissre.com/careers.html",
+          "location": null
+        },
+        {
+          "title": "Search Swiss Re Careers",
+          "url": "https://www.swissre.com/careers/jobSearch.html",
+          "location": null
+        },
+        {
+          "title": "Europe, Middle East and Africa",
+          "url": "https://www.swissre.com/careers/emea-careers.html",
+          "location": null
+        },
+        {
+          "title": "Asia Pacific",
+          "url": "https://www.swissre.com/careers/apac-careers.html",
+          "location": null
+        },
+        {
+          "title": "Americas",
+          "url": "https://www.swissre.com/careers/americas-careers.html",
+          "location": null
+        },
+        {
+          "title": "Early Talent Opportunities",
+          "url": "https://www.swissre.com/careers/early-talent.html",
+          "location": null
+        },
+        {
+          "title": "Career Returnees at Swiss Re",
+          "url": "https://www.swissre.com/careers/career-returnees.html",
+          "location": null
+        },
+        {
+          "title": "Working at Swiss Re",
+          "url": "https://www.swissre.com/careers/working-at-swissre.html",
+          "location": null
+        },
+        {
+          "title": "Data and Technology",
+          "url": "https://www.swissre.com/careers/it-careers.html",
+          "location": null
+        },
+        {
+          "title": "Share this on X",
+          "url": "http://twitter.com/share?text=Build%20a%20career%20that%E2%80%99s%20yours&url=https%3A%2F%2Fwww.swissre.com%2Fcareers.html",
+          "location": null
+        },
+        {
+          "title": "Share this on LinkedIn",
+          "url": "https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fwww.swissre.com%2Fcareers.html&title=Build%20a%20career%20that%E2%80%99s%20yours",
+          "location": null
+        },
+        {
+          "title": "Share this via e-mail",
+          "url": "mailto:?subject=Build%20a%20career%20that%E2%80%99s%20yours&body=Join%20us%20and%20make%20a%20difference%20to%20society%2C%20helping%20us%20predict%2C%20prepare%20and%20protect%20against%20the%20world%E2%80%99s%20biggest%20risks.%20%0D%0A%0D%0Ahttps%3A%2F%2Fwww.swissre.com%2Fcareers.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-27T18:36:36.771Z",
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "SymphonyAI",
+      "careers_url": "https://symphonyai.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T18:37:04.899Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "symplr",
+      "careers_url": "https://symplr.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T18:37:12.855Z",
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://symplr.com/)"
+    },
+    {
+      "company": "Tata Communications",
+      "careers_url": "https://jobs.tatacommunications.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T18:37:14.064Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "TatvaSoft",
+      "careers_url": "https://tatvasoft.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Career",
+          "url": "https://www.tatvasoft.com/career",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-27T18:37:22.390Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Tekion",
+      "careers_url": "https://tekion.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T18:37:30.661Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Temenos",
+      "careers_url": "https://temenos.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T18:37:46.627Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Tencent",
+      "careers_url": "https://careers.tencent.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T18:38:02.128Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Terralogic",
+      "careers_url": "https://terralogic.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T18:38:15.414Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "TestMu AI (LambdaTest)",
+      "careers_url": "https://testmuai.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "QA job board",
+          "url": "https://www.testmuai.com/qa-job-board/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-27T18:38:44.417Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "ThoughtSpot",
+      "careers_url": "https://thoughtspot.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T18:38:52.254Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Tieto",
+      "careers_url": "https://tietoevry.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T18:39:01.310Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Tiger Analytics",
+      "careers_url": "https://tigeranalytics.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Current Openings",
+          "url": "https://www.tigeranalytics.com/about-us/current-openings/",
+          "location": null
+        },
+        {
+          "title": "Join The Tribe",
+          "url": "https://www.tigeranalytics.com/about-us/current-openings",
+          "location": null
+        },
+        {
+          "title": "Recruitment Fraud Alert",
+          "url": "https://www.tigeranalytics.com/about-us/current-openings/recruitment-fraud-alert/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-27T18:39:08.773Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "TO THE NEW",
+      "careers_url": "https://tothenew.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T18:39:27.063Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Tower Research Capital",
+      "careers_url": "https://tower-research.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T18:39:34.830Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "TraceLink",
+      "careers_url": "https://tracelink.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T18:39:41.748Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "TriNet",
+      "careers_url": "https://trinet.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T18:39:46.977Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Trivago",
+      "careers_url": "https://careers.trivago.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T18:39:54.862Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Turvo",
+      "careers_url": "https://turvo.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T18:40:00.202Z",
+      "note": "board read, no job links found"
+    }
+  ]
+}

@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1726,
-    "needs_review": 238,
+    "done": 1748,
+    "needs_review": 241,
     "failed": 5
   },
-  "last_run_id": "52110132919",
-  "run_count": 75,
+  "last_run_id": "52153266459",
+  "run_count": 76,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -13789,8 +13789,183 @@
       "fetched_at": "2026-12-27T12:46:45.620Z",
       "jobs_found": 8,
       "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Speridian Technologies": {
+      "status": "done",
+      "run_id": "52153266459",
+      "fetched_at": "2026-12-27T18:35:41.654Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Sphera": {
+      "status": "done",
+      "run_id": "52153266459",
+      "fetched_at": "2026-12-27T18:35:59.739Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Squarepoint Capital": {
+      "status": "done",
+      "run_id": "52153266459",
+      "fetched_at": "2026-12-27T18:36:06.809Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Standard Chartered": {
+      "status": "done",
+      "run_id": "52153266459",
+      "fetched_at": "2026-12-27T18:36:13.764Z",
+      "jobs_found": 10,
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Stibo Systems": {
+      "status": "done",
+      "run_id": "52153266459",
+      "fetched_at": "2026-12-27T18:36:21.809Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Sumo Logic": {
+      "status": "done",
+      "run_id": "52153266459",
+      "fetched_at": "2026-12-27T18:36:29.649Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Swiss Re": {
+      "status": "done",
+      "run_id": "52153266459",
+      "fetched_at": "2026-12-27T18:36:36.771Z",
+      "jobs_found": 13,
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "SymphonyAI": {
+      "status": "done",
+      "run_id": "52153266459",
+      "fetched_at": "2026-12-27T18:37:04.899Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "symplr": {
+      "status": "needs-review",
+      "run_id": "52153266459",
+      "fetched_at": "2026-12-27T18:37:12.855Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://symplr.com/)"
+    },
+    "Tata Communications": {
+      "status": "done",
+      "run_id": "52153266459",
+      "fetched_at": "2026-12-27T18:37:14.064Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "TatvaSoft": {
+      "status": "done",
+      "run_id": "52153266459",
+      "fetched_at": "2026-12-27T18:37:22.390Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Tekion": {
+      "status": "done",
+      "run_id": "52153266459",
+      "fetched_at": "2026-12-27T18:37:30.661Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Temenos": {
+      "status": "done",
+      "run_id": "52153266459",
+      "fetched_at": "2026-12-27T18:37:46.627Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Tencent": {
+      "status": "done",
+      "run_id": "52153266459",
+      "fetched_at": "2026-12-27T18:38:02.128Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Terralogic": {
+      "status": "done",
+      "run_id": "52153266459",
+      "fetched_at": "2026-12-27T18:38:15.414Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "TestMu AI (LambdaTest)": {
+      "status": "done",
+      "run_id": "52153266459",
+      "fetched_at": "2026-12-27T18:38:44.417Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "ThoughtSpot": {
+      "status": "done",
+      "run_id": "52153266459",
+      "fetched_at": "2026-12-27T18:38:52.254Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Tieto": {
+      "status": "done",
+      "run_id": "52153266459",
+      "fetched_at": "2026-12-27T18:39:01.310Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Tiger Analytics": {
+      "status": "done",
+      "run_id": "52153266459",
+      "fetched_at": "2026-12-27T18:39:08.773Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "TO THE NEW": {
+      "status": "done",
+      "run_id": "52153266459",
+      "fetched_at": "2026-12-27T18:39:27.063Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Tower Research Capital": {
+      "status": "done",
+      "run_id": "52153266459",
+      "fetched_at": "2026-12-27T18:39:34.830Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "TraceLink": {
+      "status": "needs-review",
+      "run_id": "52153266459",
+      "fetched_at": "2026-12-27T18:39:41.748Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "TriNet": {
+      "status": "done",
+      "run_id": "52153266459",
+      "fetched_at": "2026-12-27T18:39:46.977Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Trivago": {
+      "status": "needs-review",
+      "run_id": "52153266459",
+      "fetched_at": "2026-12-27T18:39:54.862Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Turvo": {
+      "status": "done",
+      "run_id": "52153266459",
+      "fetched_at": "2026-12-27T18:40:00.202Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
     }
   },
-  "updated_at": "2026-12-27T12:46:53.240Z",
+  "updated_at": "2026-12-27T18:40:10.946Z",
   "version": 1
 }
