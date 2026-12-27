@@ -1,0 +1,538 @@
+{
+  "summary": {
+    "run_id": "52110132919",
+    "run_at": "2026-12-27T12:46:53.240Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 22,
+    "needs_review": 2,
+    "failed": 1,
+    "raw_found": 48,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 706
+  },
+  "results": [
+    {
+      "company": "RSA",
+      "careers_url": "https://rsa.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T12:43:04.581Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Saama",
+      "careers_url": "https://saama.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T12:43:11.809Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Sage",
+      "careers_url": "https://sage.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T12:43:18.902Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Sagility",
+      "careers_url": "https://career.sagilityhealth.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "India icons",
+          "url": "https://career.sagilityhealth.com/in/en/india-career",
+          "location": null
+        },
+        {
+          "title": "Jamaica icons",
+          "url": "https://career.sagilityhealth.com/jm/en/jamaica-career",
+          "location": null
+        },
+        {
+          "title": "Philippines icons",
+          "url": "https://career.sagilityhealth.com/ph/en/philippines-career",
+          "location": null
+        },
+        {
+          "title": "USA icons",
+          "url": "https://career.sagilityhealth.com/us/en/usa-career",
+          "location": null
+        },
+        {
+          "title": "Colombia icons",
+          "url": "https://career.sagilityhealth.com/co/en/colombia-career",
+          "location": null
+        },
+        {
+          "title": "Current Openings icons",
+          "url": "https://career.sagilityhealth.com/us/en/current-openings",
+          "location": null
+        },
+        {
+          "title": "Work at Homeicons",
+          "url": "https://career.sagilityhealth.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-27T12:43:24.028Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Sakon",
+      "careers_url": "https://sakon.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T12:43:32.833Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "SanDisk",
+      "careers_url": "https://sandisk.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T12:43:40.786Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Sandvik Group",
+      "careers_url": "https://sandvik.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 17,
+      "jobs": [
+        {
+          "title": "Job openings",
+          "url": "https://www.home.sandvik/en/careers/job-search/",
+          "location": null
+        },
+        {
+          "title": "Recruitment process",
+          "url": "https://www.home.sandvik/en/careers/job-search/recruitment-process/",
+          "location": null
+        },
+        {
+          "title": "Job areas",
+          "url": "https://www.home.sandvik/en/careers/job-areas/",
+          "location": null
+        },
+        {
+          "title": "Students and graduates",
+          "url": "https://www.home.sandvik/en/careers/students-and-graduates/",
+          "location": null
+        },
+        {
+          "title": "Graduate program",
+          "url": "https://www.home.sandvik/en/careers/students-and-graduates/graduate-program/",
+          "location": null
+        },
+        {
+          "title": "Thesis projects",
+          "url": "https://www.home.sandvik/en/careers/students-and-graduates/thesis-projects/",
+          "location": null
+        },
+        {
+          "title": "Internship",
+          "url": "https://www.home.sandvik/en/careers/students-and-graduates/internship/",
+          "location": null
+        },
+        {
+          "title": "Our culture",
+          "url": "https://www.home.sandvik/en/careers/our-culture/",
+          "location": null
+        },
+        {
+          "title": "Purpose and core values",
+          "url": "https://www.home.sandvik/en/careers/our-culture/purpose-and-core-values/",
+          "location": null
+        },
+        {
+          "title": "Inclusion and fairness for all",
+          "url": "https://www.home.sandvik/en/careers/our-culture/diversity-equity-and-inclusion/",
+          "location": null
+        },
+        {
+          "title": "Develop with us",
+          "url": "https://www.home.sandvik/en/careers/our-culture/develop-with-us/",
+          "location": null
+        },
+        {
+          "title": "Compensation and benefits",
+          "url": "https://www.home.sandvik/en/careers/our-culture/compensation-and-benefits/",
+          "location": null
+        },
+        {
+          "title": "Remote work",
+          "url": "https://www.home.sandvik/en/careers/our-culture/remote-work/",
+          "location": null
+        },
+        {
+          "title": "Onboarding",
+          "url": "https://www.home.sandvik/en/careers/our-culture/onboarding/",
+          "location": null
+        },
+        {
+          "title": "Employee surveys",
+          "url": "https://www.home.sandvik/en/careers/our-culture/employee-surveys/",
+          "location": null
+        },
+        {
+          "title": "Where we are",
+          "url": "https://www.home.sandvik/en/careers/where-we-are/",
+          "location": null
+        },
+        {
+          "title": "Meet our people Find out what some of our employees have to say about their jobs and their way into Sandvik.",
+          "url": "https://www.home.sandvik/en/careers/meet-our-people/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-27T12:43:47.773Z",
+      "note": "17 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Sapiens",
+      "careers_url": "https://careers.sapiens.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T12:43:55.042Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Saviynt",
+      "careers_url": "https://saviynt.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T12:44:03.017Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Seaga",
+      "careers_url": "https://seaga.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T12:44:10.017Z",
+      "note": "page load timed out (page.goto: Timeout 20000ms exceeded.)"
+    },
+    {
+      "company": "Securonix",
+      "careers_url": "https://securonix.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T12:44:31.069Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Sense",
+      "careers_url": "https://sensehr.sensehq.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T12:44:39.751Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "SerpApi",
+      "careers_url": "https://serpapi.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Google Jobs API",
+          "url": "https://serpapi.com/google-jobs-api",
+          "location": null
+        },
+        {
+          "title": "Glassdoor Jobs API",
+          "url": "https://serpapi.com/glassdoor-jobs-api",
+          "location": null
+        },
+        {
+          "title": "Indeed Jobs API",
+          "url": "https://serpapi.com/indeed-jobs-api",
+          "location": null
+        },
+        {
+          "title": "LinkedIn Jobs API",
+          "url": "https://serpapi.com/linkedin-jobs-api",
+          "location": null
+        },
+        {
+          "title": "LinkedIn Jobs Listing API",
+          "url": "https://serpapi.com/linkedin-jobs-listing-api",
+          "location": null
+        },
+        {
+          "title": "Upwork Job Details API",
+          "url": "https://serpapi.com/upwork-job-details-api",
+          "location": null
+        },
+        {
+          "title": "Upwork Jobs API",
+          "url": "https://serpapi.com/upwork-jobs-api",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-27T12:44:47.544Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "SHL",
+      "careers_url": "https://shl.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "Our Culture",
+          "url": "https://www.shl.com/careers/our-culture/",
+          "location": null
+        },
+        {
+          "title": "Our Teams",
+          "url": "https://www.shl.com/careers/our-teams/",
+          "location": null
+        },
+        {
+          "title": "Our People",
+          "url": "https://www.shl.com/careers/our-people/",
+          "location": null
+        },
+        {
+          "title": "Join SHL",
+          "url": "https://www.shl.com/careers/join-shl/",
+          "location": null
+        },
+        {
+          "title": "Job-Focused Assessments (JFA)",
+          "url": "https://www.shl.com/products/assessments/job-focused-assessments/",
+          "location": null
+        },
+        {
+          "title": "Read Announcement",
+          "url": "https://www.shl.com/about/news-and-events/press-releases/josh-bersin-companys-galileo-leaps-ahead-with-next-gen-reasoning-model-and-industry-leading-skills-and-jobs-knowledge-base/",
+          "location": null
+        },
+        {
+          "title": "Read Article",
+          "url": "https://www.telegraph.co.uk/business/2026/11/30/the-ai-jobs-bloodbath-is-already-happening-by-stealth/",
+          "location": null
+        },
+        {
+          "title": "Read Article",
+          "url": "https://www.fastcompany.com/91648597/would-you-return-to-a-job-that-tried-to-replace-you-with-ai",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-27T12:44:54.547Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Siemens Energy",
+      "careers_url": "https://jobs.siemens-energy.com",
+      "ats_hint": "other",
+      "status": "failed",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T12:45:02.163Z",
+      "note": "hard error: page.evaluate: Execution context was destroyed, most likely because of a navigation"
+    },
+    {
+      "company": "SiFive",
+      "careers_url": "https://sifive.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T12:45:14.195Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Sigmoid",
+      "careers_url": "https://sigmoid.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "See open roles",
+          "url": "https://www.sigmoid.com/careers/current-openings/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-27T12:45:21.103Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Skillz",
+      "careers_url": "https://skillz.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T12:45:32.379Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Smart Data Solutions",
+      "careers_url": "https://sdata.us",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T12:45:47.404Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "SmartBear",
+      "careers_url": "https://smartbear.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T12:45:58.864Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Software AG",
+      "careers_url": "https://softwareag.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T12:46:16.784Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Solera",
+      "careers_url": "https://solera.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T12:46:24.153Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "SonicWall",
+      "careers_url": "https://sonicwall.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T12:46:31.411Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "SOTI",
+      "careers_url": "https://soti.net",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-27T12:46:38.400Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Spektra Systems",
+      "careers_url": "https://careers.spektrasystems.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "Login",
+          "url": "https://careers.spektrasystems.com/candidateportal?source=career",
+          "location": null
+        },
+        {
+          "title": "AI-Native Full-Stack Developer",
+          "url": "https://careers.spektrasystems.com/jobs/Careers/627374000027408094/AI-Native-Full-Stack-Developer?source=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Technical Program Manager – Cloud Platform",
+          "url": "https://careers.spektrasystems.com/jobs/Careers/627374000026986095/Technical-Program-Manager-%E2%80%93-Cloud-Platform?source=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Marketing Associate - Ops, Content & Outbound",
+          "url": "https://careers.spektrasystems.com/jobs/Careers/627374000026733100/Marketing-Associate---Ops-Content-Outbound?source=CareerSite",
+          "location": null
+        },
+        {
+          "title": "AI-Native Full-Stack Architect",
+          "url": "https://careers.spektrasystems.com/jobs/Careers/627374000027408015/AI-Native-Full-Stack-Architect?source=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Couldn't find a relevant position? Submit your profile Here",
+          "url": "https://careers.spektrasystems.com/jobs/Careers/627374000001223018/Couldn-t-find-a-relevant-position-Submit-your-profile-Here?source=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Sales Trainee – CloudLabs",
+          "url": "https://careers.spektrasystems.com/jobs/Careers/627374000027624853/Sales-Trainee-%E2%80%93-CloudLabs?source=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Inside Sales Specialist Trainee",
+          "url": "https://careers.spektrasystems.com/jobs/Careers/627374000027926079/Inside-Sales-Specialist-Trainee?source=CareerSite",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-27T12:46:45.620Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}

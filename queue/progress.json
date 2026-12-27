@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1704,
-    "needs_review": 236,
-    "failed": 4
+    "done": 1726,
+    "needs_review": 238,
+    "failed": 5
   },
-  "last_run_id": "52070764447",
-  "run_count": 74,
+  "last_run_id": "52110132919",
+  "run_count": 75,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -13614,8 +13614,183 @@
       "fetched_at": "2026-12-27T06:50:38.799Z",
       "jobs_found": 1,
       "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "RSA": {
+      "status": "done",
+      "run_id": "52110132919",
+      "fetched_at": "2026-12-27T12:43:04.581Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Saama": {
+      "status": "done",
+      "run_id": "52110132919",
+      "fetched_at": "2026-12-27T12:43:11.809Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Sage": {
+      "status": "needs-review",
+      "run_id": "52110132919",
+      "fetched_at": "2026-12-27T12:43:18.902Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Sagility": {
+      "status": "done",
+      "run_id": "52110132919",
+      "fetched_at": "2026-12-27T12:43:24.028Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Sakon": {
+      "status": "done",
+      "run_id": "52110132919",
+      "fetched_at": "2026-12-27T12:43:32.833Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "SanDisk": {
+      "status": "done",
+      "run_id": "52110132919",
+      "fetched_at": "2026-12-27T12:43:40.786Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Sandvik Group": {
+      "status": "done",
+      "run_id": "52110132919",
+      "fetched_at": "2026-12-27T12:43:47.773Z",
+      "jobs_found": 17,
+      "note": "17 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Sapiens": {
+      "status": "done",
+      "run_id": "52110132919",
+      "fetched_at": "2026-12-27T12:43:55.042Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Saviynt": {
+      "status": "done",
+      "run_id": "52110132919",
+      "fetched_at": "2026-12-27T12:44:03.017Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Seaga": {
+      "status": "needs-review",
+      "run_id": "52110132919",
+      "fetched_at": "2026-12-27T12:44:10.017Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: Timeout 20000ms exceeded.)"
+    },
+    "Securonix": {
+      "status": "done",
+      "run_id": "52110132919",
+      "fetched_at": "2026-12-27T12:44:31.069Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Sense": {
+      "status": "done",
+      "run_id": "52110132919",
+      "fetched_at": "2026-12-27T12:44:39.751Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "SerpApi": {
+      "status": "done",
+      "run_id": "52110132919",
+      "fetched_at": "2026-12-27T12:44:47.544Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "SHL": {
+      "status": "done",
+      "run_id": "52110132919",
+      "fetched_at": "2026-12-27T12:44:54.547Z",
+      "jobs_found": 8,
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Siemens Energy": {
+      "status": "failed",
+      "run_id": "52110132919",
+      "fetched_at": "2026-12-27T12:45:02.163Z",
+      "jobs_found": 0,
+      "note": "hard error: page.evaluate: Execution context was destroyed, most likely because of a navigation"
+    },
+    "SiFive": {
+      "status": "done",
+      "run_id": "52110132919",
+      "fetched_at": "2026-12-27T12:45:14.195Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Sigmoid": {
+      "status": "done",
+      "run_id": "52110132919",
+      "fetched_at": "2026-12-27T12:45:21.103Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Skillz": {
+      "status": "done",
+      "run_id": "52110132919",
+      "fetched_at": "2026-12-27T12:45:32.379Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Smart Data Solutions": {
+      "status": "done",
+      "run_id": "52110132919",
+      "fetched_at": "2026-12-27T12:45:47.404Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "SmartBear": {
+      "status": "done",
+      "run_id": "52110132919",
+      "fetched_at": "2026-12-27T12:45:58.864Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Software AG": {
+      "status": "done",
+      "run_id": "52110132919",
+      "fetched_at": "2026-12-27T12:46:16.784Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Solera": {
+      "status": "done",
+      "run_id": "52110132919",
+      "fetched_at": "2026-12-27T12:46:24.153Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "SonicWall": {
+      "status": "done",
+      "run_id": "52110132919",
+      "fetched_at": "2026-12-27T12:46:31.411Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "SOTI": {
+      "status": "done",
+      "run_id": "52110132919",
+      "fetched_at": "2026-12-27T12:46:38.400Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Spektra Systems": {
+      "status": "done",
+      "run_id": "52110132919",
+      "fetched_at": "2026-12-27T12:46:45.620Z",
+      "jobs_found": 8,
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-27T06:50:49.281Z",
+  "updated_at": "2026-12-27T12:46:53.240Z",
   "version": 1
 }
