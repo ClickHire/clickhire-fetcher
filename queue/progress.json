@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1773,
-    "needs_review": 241,
+    "done": 1796,
+    "needs_review": 243,
     "failed": 5
   },
-  "last_run_id": "52197722671",
-  "run_count": 77,
+  "last_run_id": "52245939671",
+  "run_count": 78,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -14139,8 +14139,183 @@
       "fetched_at": "2026-12-28T00:54:26.572Z",
       "jobs_found": 2,
       "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Xactly": {
+      "status": "needs-review",
+      "run_id": "52245939671",
+      "fetched_at": "2026-12-28T07:14:19.247Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: Timeout 20000ms exceeded.)"
+    },
+    "Xebia": {
+      "status": "done",
+      "run_id": "52245939671",
+      "fetched_at": "2026-12-28T07:14:40.348Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "XenonStack": {
+      "status": "done",
+      "run_id": "52245939671",
+      "fetched_at": "2026-12-28T07:14:47.246Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Xiaomi": {
+      "status": "done",
+      "run_id": "52245939671",
+      "fetched_at": "2026-12-28T07:14:54.452Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Xperi": {
+      "status": "done",
+      "run_id": "52245939671",
+      "fetched_at": "2026-12-28T07:15:05.117Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Yahoo": {
+      "status": "done",
+      "run_id": "52245939671",
+      "fetched_at": "2026-12-28T07:15:20.322Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Yellow.ai": {
+      "status": "done",
+      "run_id": "52245939671",
+      "fetched_at": "2026-12-28T07:15:34.779Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Yodlee": {
+      "status": "needs-review",
+      "run_id": "52245939671",
+      "fetched_at": "2026-12-28T07:15:53.798Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block wording found on page"
+    },
+    "Yugabyte": {
+      "status": "done",
+      "run_id": "52245939671",
+      "fetched_at": "2026-12-28T07:15:59.328Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Zelis Healthcare": {
+      "status": "done",
+      "run_id": "52245939671",
+      "fetched_at": "2026-12-28T07:16:07.251Z",
+      "jobs_found": 19,
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Zeta Global": {
+      "status": "done",
+      "run_id": "52245939671",
+      "fetched_at": "2026-12-28T07:16:18.092Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "ZF Group": {
+      "status": "done",
+      "run_id": "52245939671",
+      "fetched_at": "2026-12-28T07:16:25.121Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "ZS": {
+      "status": "done",
+      "run_id": "52245939671",
+      "fetched_at": "2026-12-28T07:16:33.314Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Zycus": {
+      "status": "done",
+      "run_id": "52245939671",
+      "fetched_at": "2026-12-28T07:16:40.260Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Korn Ferry": {
+      "status": "done",
+      "run_id": "52245939671",
+      "fetched_at": "2026-12-28T07:16:48.456Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Aerotek": {
+      "status": "done",
+      "run_id": "52245939671",
+      "fetched_at": "2026-12-28T07:17:00.589Z",
+      "jobs_found": 10,
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Randstad": {
+      "status": "done",
+      "run_id": "52245939671",
+      "fetched_at": "2026-12-28T07:17:08.819Z",
+      "jobs_found": 192,
+      "note": "192 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Parsons Corporation": {
+      "status": "done",
+      "run_id": "52245939671",
+      "fetched_at": "2026-12-28T07:17:15.796Z",
+      "jobs_found": 45,
+      "note": "45 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Robert Half (Technology)": {
+      "status": "done",
+      "run_id": "52245939671",
+      "fetched_at": "2026-12-28T07:17:22.786Z",
+      "jobs_found": 31,
+      "note": "31 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Kelly Services": {
+      "status": "done",
+      "run_id": "52245939671",
+      "fetched_at": "2026-12-28T07:17:29.892Z",
+      "jobs_found": 24,
+      "note": "24 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Boeing (Information Technology)": {
+      "status": "done",
+      "run_id": "52245939671",
+      "fetched_at": "2026-12-28T07:17:37.008Z",
+      "jobs_found": 22,
+      "note": "22 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "General Dynamics IT (GDIT)": {
+      "status": "done",
+      "run_id": "52245939671",
+      "fetched_at": "2026-12-28T07:17:44.335Z",
+      "jobs_found": 16,
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Randstad Digital": {
+      "status": "done",
+      "run_id": "52245939671",
+      "fetched_at": "2026-12-28T07:17:51.325Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Insight Global": {
+      "status": "done",
+      "run_id": "52245939671",
+      "fetched_at": "2026-12-28T07:17:58.842Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "The Select Group": {
+      "status": "done",
+      "run_id": "52245939671",
+      "fetched_at": "2026-12-28T07:18:05.712Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
     }
   },
-  "updated_at": "2026-12-28T00:54:37.334Z",
+  "updated_at": "2026-12-28T07:18:12.851Z",
   "version": 1
 }

@@ -1,0 +1,2167 @@
+{
+  "summary": {
+    "run_id": "52245939671",
+    "run_at": "2026-12-28T07:18:12.851Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 23,
+    "needs_review": 2,
+    "failed": 0,
+    "raw_found": 372,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 631
+  },
+  "results": [
+    {
+      "company": "Xactly",
+      "careers_url": "https://careers.xactlycorp.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-28T07:14:19.247Z",
+      "note": "page load timed out (page.goto: Timeout 20000ms exceeded.)"
+    },
+    {
+      "company": "Xebia",
+      "careers_url": "https://xebia.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Agentic AI: AI That Gets the Job Done",
+          "url": "https://xebia.com/articles/agentic-ai-ai-that-gets-the-job-done/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T07:14:40.348Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "XenonStack",
+      "careers_url": "https://xenonstack.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-28T07:14:47.246Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Xiaomi",
+      "careers_url": "https://xiaomi.app.param.ai",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-28T07:14:54.452Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Xperi",
+      "careers_url": "https://xperi.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Life @ Xperi",
+          "url": "https://xperi.com/careers/life-at-xperi/",
+          "location": null
+        },
+        {
+          "title": "Benefits & Perks",
+          "url": "https://xperi.com/careers/benefits-perks/",
+          "location": null
+        },
+        {
+          "title": "Open Positions",
+          "url": "https://xperi.com/careers/open-positions/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T07:15:05.117Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Yahoo",
+      "careers_url": "https://yahooinc.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-28T07:15:20.322Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Yellow.ai",
+      "careers_url": "https://yellow.ai",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Career",
+          "url": "https://yellow.ai/career/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T07:15:34.779Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Yodlee",
+      "careers_url": "https://yodlee.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-28T07:15:53.798Z",
+      "note": "bot-guard: block wording found on page"
+    },
+    {
+      "company": "Yugabyte",
+      "careers_url": "https://yugabyte.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-28T07:15:59.328Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Zelis Healthcare",
+      "careers_url": "https://careers.zelis.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 19,
+      "jobs": [
+        {
+          "title": "Cookie Settings",
+          "url": "https://careers.zelis.com/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Company Logo",
+          "url": "https://careers.zelis.com/us/en/home",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://careers.zelis.com/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "Join Talent Community",
+          "url": "https://careers.zelis.com/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "blog",
+          "url": "https://careers.zelis.com/us/en/blog",
+          "location": null
+        },
+        {
+          "title": "Benefits and Wellbeing",
+          "url": "https://careers.zelis.com/us/en/USbenefits",
+          "location": null
+        },
+        {
+          "title": "Where We Work",
+          "url": "https://careers.zelis.com/us/en/locations",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.zelis.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Transcript",
+          "url": "https://assets.phenompeople.com/CareerConnectResources/prod/PMCNUS/documents/W3C_INTRO_SFHI1-1688724067716.pdf",
+          "location": null
+        },
+        {
+          "title": "Payee Services Representative-4",
+          "url": "https://careers.zelis.com/us/en/job/JR111852/Payee-Services-Representative-4",
+          "location": null
+        },
+        {
+          "title": "Apply Now Payee Services Representative-4",
+          "url": "https://careers.zelis.com/us/en/apply?jobSeqNo=ZOBZDHUSJR111852EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Business Analyst",
+          "url": "https://careers.zelis.com/us/en/job/JR111742/Business-Analyst",
+          "location": null
+        },
+        {
+          "title": "Apply Now Business Analyst",
+          "url": "https://careers.zelis.com/us/en/apply?jobSeqNo=ZOBZDHUSJR111742EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Provider Enrollment Advisor",
+          "url": "https://careers.zelis.com/us/en/job/JR112059/Provider-Enrollment-Advisor",
+          "location": null
+        },
+        {
+          "title": "Apply Now Provider Enrollment Advisor",
+          "url": "https://careers.zelis.com/us/en/apply?jobSeqNo=ZOBZDHUSJR112059EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Itemized Bill and Clinical Chart Dispute Reviewer",
+          "url": "https://careers.zelis.com/us/en/job/JR112060/Itemized-Bill-and-Clinical-Chart-Dispute-Reviewer",
+          "location": null
+        },
+        {
+          "title": "Apply Now Itemized Bill and Clinical Chart Dispute Reviewer",
+          "url": "https://careers.zelis.com/us/en/apply?jobSeqNo=ZOBZDHUSJR112060EXTERNALENUS",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://careers.zelis.com/us/en/emailpersonalinfo",
+          "location": null
+        },
+        {
+          "title": "Privacy Policy",
+          "url": "https://careers.zelis.com/us/en/applicant-privacy-notice",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T07:16:07.251Z",
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Zeta Global",
+      "careers_url": "https://zetaglobal.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-28T07:16:18.092Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "ZF Group",
+      "careers_url": "https://zf.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Ireland, opens in a new tab",
+          "url": "https://www.zf.com/site/ireland_career/en/career.html",
+          "location": null
+        },
+        {
+          "title": "You are interested in working at ZF? Get More Information Now.",
+          "url": "https://www.zf.com/mobile/en/careers/careers.html",
+          "location": null
+        },
+        {
+          "title": "Applicants - Job Board",
+          "url": "https://jobs.zf.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T07:16:25.121Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "ZS",
+      "careers_url": "https://jobs.zs.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-28T07:16:33.314Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Zycus",
+      "careers_url": "https://zycus.sensehq.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-28T07:16:40.260Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Korn Ferry",
+      "careers_url": "https://interimjobs.kornferry.com/jobs/search",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Jobs With Our Clients",
+          "url": "https://www.kornferry.com/careers/candidates",
+          "location": null
+        },
+        {
+          "title": "Join Korn Ferry",
+          "url": "https://www.kornferry.com/careers/join-korn-ferry",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T07:16:48.456Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Aerotek",
+      "careers_url": "https://jobs.aerotek.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "0 Saved jobs",
+          "url": "https://jobs.aerotek.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Career Paths",
+          "url": "https://www.aerotek.com/en/career-opportunities",
+          "location": null
+        },
+        {
+          "title": "Specializations",
+          "url": "https://www.aerotek.com/en/career-opportunities/specializations",
+          "location": null
+        },
+        {
+          "title": "Click here to learn more about Covid 19",
+          "url": "https://jobs.aerotek.com/us/en/covid",
+          "location": null
+        },
+        {
+          "title": "Aviation & Airport Operations 153 Opportunities",
+          "url": "https://jobs.aerotek.com/us/en/c/aviation-airport-operations-jobs",
+          "location": null
+        },
+        {
+          "title": "Construction 616 Opportunities",
+          "url": "https://jobs.aerotek.com/us/en/c/construction-jobs",
+          "location": null
+        },
+        {
+          "title": "Distribution & Logistics 205 Opportunities",
+          "url": "https://jobs.aerotek.com/us/en/c/distribution-logistics-jobs",
+          "location": null
+        },
+        {
+          "title": "Facilities & Maintenance 340 Opportunities",
+          "url": "https://jobs.aerotek.com/us/en/c/facilities-maintenance-jobs",
+          "location": null
+        },
+        {
+          "title": "Manufacturing & Production 3915 Opportunities",
+          "url": "https://jobs.aerotek.com/us/en/c/manufacturing-production-jobs",
+          "location": null
+        },
+        {
+          "title": "CA Notice at Collection For Employees and Job Applicants",
+          "url": "https://www.aerotek.com/en/ca-notice-at-collection-for-employees-and-job-applicants",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T07:17:00.589Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Randstad",
+      "careers_url": "https://www.randstadusa.com/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 192,
+      "jobs": [
+        {
+          "title": "submit your resume",
+          "url": "https://www.randstadusa.com/job-seeker/submit-your-resume/",
+          "location": null
+        },
+        {
+          "title": "temporary jobs",
+          "url": "https://www.randstadusa.com/jobs/t-temporary/",
+          "location": null
+        },
+        {
+          "title": "permanent jobs",
+          "url": "https://www.randstadusa.com/jobs/t-permanent/",
+          "location": null
+        },
+        {
+          "title": "remote jobs",
+          "url": "https://www.randstadusa.com/jobs/remote/",
+          "location": null
+        },
+        {
+          "title": "career at randstad",
+          "url": "https://www.randstadusa.com/jobs/internal/",
+          "location": null
+        },
+        {
+          "title": "customer service",
+          "url": "https://www.randstadusa.com/jobs/s-randstad-office-and-administration/",
+          "location": null
+        },
+        {
+          "title": "hospitality & retail",
+          "url": "https://www.randstadusa.com/jobs/q-retail/s-randstadwork/",
+          "location": null
+        },
+        {
+          "title": "industrial management",
+          "url": "https://www.randstadusa.com/jobs/r-management-occupations/",
+          "location": null
+        },
+        {
+          "title": "manufacturing & logistics",
+          "url": "https://www.randstadusa.com/jobs/s-randstadwork/",
+          "location": null
+        },
+        {
+          "title": "skilled trades",
+          "url": "https://www.randstadusa.com/jobs/s-randstad-manufacturing-and-logistics/",
+          "location": null
+        },
+        {
+          "title": "engineering & design",
+          "url": "https://www.randstadusa.com/jobs/s-randstad-engineering/",
+          "location": null
+        },
+        {
+          "title": "finance & accounting",
+          "url": "https://www.randstadusa.com/jobs/r-business-and-financial-operations-occupations/",
+          "location": null
+        },
+        {
+          "title": "healthcare",
+          "url": "https://www.randstadusa.com/jobs/s-nursing-allied-health/",
+          "location": null
+        },
+        {
+          "title": "human resources",
+          "url": "https://www.randstadusa.com/jobs/q-human-resources/",
+          "location": null
+        },
+        {
+          "title": "legal",
+          "url": "https://www.randstadusa.com/jobs/r-legal-occupations/",
+          "location": null
+        },
+        {
+          "title": "life sciences",
+          "url": "https://www.randstadusa.com/jobs/s-randstad-life-sciences/",
+          "location": null
+        },
+        {
+          "title": "sales & marketing",
+          "url": "https://www.randstadusa.com/jobs/s-pareto/",
+          "location": null
+        },
+        {
+          "title": "executive",
+          "url": "https://www.randstadusa.com/jobs/s-tatum-executive-services/",
+          "location": null
+        },
+        {
+          "title": "digital",
+          "url": "https://www.randstadusa.com/jobs/r-computer-and-mathematical-occupations/",
+          "location": null
+        },
+        {
+          "title": "randstad app",
+          "url": "https://www.randstadusa.com/randstad-app/find-jobs/",
+          "location": null
+        },
+        {
+          "title": "our services",
+          "url": "https://www.randstadusa.com/job-seeker/services/",
+          "location": null
+        },
+        {
+          "title": "why work with us",
+          "url": "https://www.randstadusa.com/job-seeker/why-work-with-randstad/",
+          "location": null
+        },
+        {
+          "title": "faq",
+          "url": "https://www.randstadusa.com/job-seeker/talent-faq/",
+          "location": null
+        },
+        {
+          "title": "operational",
+          "url": "https://www.randstadusa.com/job-seeker/operational/",
+          "location": null
+        },
+        {
+          "title": "customer service",
+          "url": "https://www.randstadusa.com/job-seeker/explore-sectors/customer-service/",
+          "location": null
+        },
+        {
+          "title": "hospitality & retail",
+          "url": "https://www.randstadusa.com/job-seeker/explore-sectors/hospitality-retail/",
+          "location": null
+        },
+        {
+          "title": "industrial management",
+          "url": "https://www.randstadusa.com/job-seeker/explore-sectors/industrial-management/",
+          "location": null
+        },
+        {
+          "title": "manufacturing & logistics",
+          "url": "https://www.randstadusa.com/job-seeker/explore-sectors/manufacturing-logistics/",
+          "location": null
+        },
+        {
+          "title": "skilled trades",
+          "url": "https://www.randstadusa.com/job-seeker/explore-sectors/skilled-trades/",
+          "location": null
+        },
+        {
+          "title": "professional",
+          "url": "https://www.randstadusa.com/job-seeker/professional/",
+          "location": null
+        },
+        {
+          "title": "business administration",
+          "url": "https://www.randstadusa.com/job-seeker/explore-sectors/business-administration/",
+          "location": null
+        },
+        {
+          "title": "engineering & design",
+          "url": "https://www.randstadusa.com/job-seeker/explore-sectors/engineering-design/",
+          "location": null
+        },
+        {
+          "title": "finance & accounting",
+          "url": "https://www.randstadusa.com/job-seeker/explore-sectors/finance-accounting/",
+          "location": null
+        },
+        {
+          "title": "healthcare",
+          "url": "https://www.randstadusa.com/job-seeker/explore-sectors/healthcare/",
+          "location": null
+        },
+        {
+          "title": "HR & legal",
+          "url": "https://www.randstadusa.com/job-seeker/explore-sectors/legal-human-resources/",
+          "location": null
+        },
+        {
+          "title": "life sciences",
+          "url": "https://www.randstadusa.com/job-seeker/explore-sectors/life-sciences/",
+          "location": null
+        },
+        {
+          "title": "sales & marketing",
+          "url": "https://www.randstadusa.com/job-seeker/explore-sectors/sales-marketing/",
+          "location": null
+        },
+        {
+          "title": "digital",
+          "url": "https://www.randstadusa.com/job-seeker/digital/",
+          "location": null
+        },
+        {
+          "title": "career advice",
+          "url": "https://www.randstadusa.com/job-seeker/career-advice/",
+          "location": null
+        },
+        {
+          "title": "salary comparison tool",
+          "url": "https://www.randstadusa.com/job-seeker/salary-comparison-tool",
+          "location": null
+        },
+        {
+          "title": "best jobs in 2026",
+          "url": "https://www.randstadusa.com/job-seeker/best-jobs/",
+          "location": null
+        },
+        {
+          "title": "job profiles",
+          "url": "https://www.randstadusa.com/job-seeker/career-advice/job-profiles/",
+          "location": null
+        },
+        {
+          "title": "resume tips",
+          "url": "https://www.randstadusa.com/job-seeker/career-advice/resumes/",
+          "location": null
+        },
+        {
+          "title": "job interview",
+          "url": "https://www.randstadusa.com/job-seeker/career-advice/job-interviews/",
+          "location": null
+        },
+        {
+          "title": "resume builder",
+          "url": "https://www.randstadusa.com/job-seeker/resume-builder/",
+          "location": null
+        },
+        {
+          "title": "salary negotiation",
+          "url": "https://www.randstadusa.com/job-seeker/career-advice/salary/",
+          "location": null
+        },
+        {
+          "title": "faq",
+          "url": "https://www.randstadusa.com/randstad-app/find-jobs/#faq",
+          "location": null
+        },
+        {
+          "title": "production occupations",
+          "url": "https://www.randstadusa.com/jobs/r-production-occupations/",
+          "location": null
+        },
+        {
+          "title": "office and administrative support occupations",
+          "url": "https://www.randstadusa.com/jobs/r-office-and-administrative-support-occupations/",
+          "location": null
+        },
+        {
+          "title": "transportation and material moving occupations",
+          "url": "https://www.randstadusa.com/jobs/r-transportation-and-material-moving-occupations/",
+          "location": null
+        },
+        {
+          "title": "installation, maintenance, and repair occupations",
+          "url": "https://www.randstadusa.com/jobs/r-installation-maintenance-and-repair-occupations/",
+          "location": null
+        },
+        {
+          "title": "architecture and engineering occupations",
+          "url": "https://www.randstadusa.com/jobs/r-architecture-and-engineering-occupations/",
+          "location": null
+        },
+        {
+          "title": "sales and related occupations",
+          "url": "https://www.randstadusa.com/jobs/r-sales-and-related-occupations/",
+          "location": null
+        },
+        {
+          "title": "biotechnology & pharmaceutical",
+          "url": "https://www.randstadusa.com/jobs/r-biotechnology-pharmaceutical/",
+          "location": null
+        },
+        {
+          "title": "life, physical, and social science occupations",
+          "url": "https://www.randstadusa.com/jobs/r-life-physical-and-social-science-occupations/",
+          "location": null
+        },
+        {
+          "title": "healthcare practitioners and technical occupations",
+          "url": "https://www.randstadusa.com/jobs/r-healthcare-practitioners-and-technical-occupations/",
+          "location": null
+        },
+        {
+          "title": "healthcare support occupations",
+          "url": "https://www.randstadusa.com/jobs/r-healthcare-support-occupations/",
+          "location": null
+        },
+        {
+          "title": "construction and extraction occupations",
+          "url": "https://www.randstadusa.com/jobs/r-construction-and-extraction-occupations/",
+          "location": null
+        },
+        {
+          "title": "building and grounds cleaning and maintenance occupations",
+          "url": "https://www.randstadusa.com/jobs/r-building-and-grounds-cleaning-and-maintenance-occupations/",
+          "location": null
+        },
+        {
+          "title": "food preparation and serving related occupations",
+          "url": "https://www.randstadusa.com/jobs/r-food-preparation-and-serving-related-occupations/",
+          "location": null
+        },
+        {
+          "title": "arts, design, entertainment, sports, and media occupations",
+          "url": "https://www.randstadusa.com/jobs/r-arts-design-entertainment-sports-and-media-occupations/",
+          "location": null
+        },
+        {
+          "title": "community and social service occupations",
+          "url": "https://www.randstadusa.com/jobs/r-community-and-social-service-occupations/",
+          "location": null
+        },
+        {
+          "title": "protective service occupations",
+          "url": "https://www.randstadusa.com/jobs/r-protective-service-occupations/",
+          "location": null
+        },
+        {
+          "title": "farming, fishing, and forestry occupations",
+          "url": "https://www.randstadusa.com/jobs/r-farming-fishing-and-forestry-occupations/",
+          "location": null
+        },
+        {
+          "title": "education, training, and library occupations",
+          "url": "https://www.randstadusa.com/jobs/r-education-training-and-library-occupations/",
+          "location": null
+        },
+        {
+          "title": "military specific occupations",
+          "url": "https://www.randstadusa.com/jobs/r-military-specific-occupations/",
+          "location": null
+        },
+        {
+          "title": "personal care and service occupations",
+          "url": "https://www.randstadusa.com/jobs/r-personal-care-and-service-occupations/",
+          "location": null
+        },
+        {
+          "title": "Temp to Perm",
+          "url": "https://www.randstadusa.com/jobs/t-temp-to-perm/",
+          "location": null
+        },
+        {
+          "title": "Contract",
+          "url": "https://www.randstadusa.com/jobs/t-contract/",
+          "location": null
+        },
+        {
+          "title": "shipping clerk - now hiring",
+          "url": "https://www.randstadusa.com/jobs/310/1149110-8/shipping-clerk-now-hiring_atlanta/",
+          "location": null
+        },
+        {
+          "title": "janitor - now hiring",
+          "url": "https://www.randstadusa.com/jobs/310/1151110-51/janitor-now-hiring_las-vegas/",
+          "location": null
+        },
+        {
+          "title": "shipping and receiving clerk - now hiring",
+          "url": "https://www.randstadusa.com/jobs/310/1180507-78/shipping-and-receiving-clerk-now-hiring_arlington/",
+          "location": null
+        },
+        {
+          "title": "stocker - now hiring",
+          "url": "https://www.randstadusa.com/jobs/310/1162570-47/stocker-now-hiring_hiram/",
+          "location": null
+        },
+        {
+          "title": "quality assurance associate - now hiring",
+          "url": "https://www.randstadusa.com/jobs/310/1190721-18/quality-assurance-associate-now-hiring_bakersfield/",
+          "location": null
+        },
+        {
+          "title": "general warehouse associate - now hiring",
+          "url": "https://www.randstadusa.com/jobs/310/1183382-34/general-warehouse-associate-now-hiring_rancho-cucamonga/",
+          "location": null
+        },
+        {
+          "title": "general warehouse associate - now hiring",
+          "url": "https://www.randstadusa.com/jobs/310/1125111-18/general-warehouse-associate-now-hiring_wilmer/",
+          "location": null
+        },
+        {
+          "title": "forklift and reach truck - now hiring",
+          "url": "https://www.randstadusa.com/jobs/310/1185613-22/forklift-and-reach-truck-now-hiring_orlando/",
+          "location": null
+        },
+        {
+          "title": "general warehouse associate - now hiring",
+          "url": "https://www.randstadusa.com/jobs/310/1167451-64/general-warehouse-associate-now-hiring_lancaster/",
+          "location": null
+        },
+        {
+          "title": "general warehouse associate - now hiring",
+          "url": "https://www.randstadusa.com/jobs/310/1178290-170/general-warehouse-associate-now-hiring_redlands/",
+          "location": null
+        },
+        {
+          "title": "warehouse picker packer - now hiring",
+          "url": "https://www.randstadusa.com/jobs/310/1172761-40/warehouse-picker-packer-now-hiring_shakopee/",
+          "location": null
+        },
+        {
+          "title": "forklift operator - sit down - now hiring",
+          "url": "https://www.randstadusa.com/jobs/310/1178974-27/forklift-operator-sit-down-now-hiring_gardena/",
+          "location": null
+        },
+        {
+          "title": "forklift operator - sit down - now hiring",
+          "url": "https://www.randstadusa.com/jobs/310/1173420-82/forklift-operator-sit-down-now-hiring_lancaster/",
+          "location": null
+        },
+        {
+          "title": "general warehouse associate - now hiring",
+          "url": "https://www.randstadusa.com/jobs/310/1060242-68/general-warehouse-associate-now-hiring_fremont/",
+          "location": null
+        },
+        {
+          "title": "general warehouse associate - now hiring",
+          "url": "https://www.randstadusa.com/jobs/310/1185102-17/general-warehouse-associate-now-hiring_newark/",
+          "location": null
+        },
+        {
+          "title": "warehouse cherry picker - now hiring",
+          "url": "https://www.randstadusa.com/jobs/310/1188342-93/warehouse-cherry-picker-now-hiring_memphis/",
+          "location": null
+        },
+        {
+          "title": "janitor - now hiring",
+          "url": "https://www.randstadusa.com/jobs/310/1181944-14/janitor-now-hiring_rural-hall/",
+          "location": null
+        },
+        {
+          "title": "warehouse picker packer - now hiring",
+          "url": "https://www.randstadusa.com/jobs/310/1171865-46/warehouse-picker-packer-now-hiring_atlanta/",
+          "location": null
+        },
+        {
+          "title": "general warehouse associate - now hiring",
+          "url": "https://www.randstadusa.com/jobs/310/1056637-229/general-warehouse-associate-now-hiring_tracy/",
+          "location": null
+        },
+        {
+          "title": "general warehouse associate - now hiring",
+          "url": "https://www.randstadusa.com/jobs/310/1188977-8/general-warehouse-associate-now-hiring_saint-paul/",
+          "location": null
+        },
+        {
+          "title": "general warehouse associate - now hiring",
+          "url": "https://www.randstadusa.com/jobs/310/1184601-14/general-warehouse-associate-now-hiring_riverside/",
+          "location": null
+        },
+        {
+          "title": "assembler - now hiring",
+          "url": "https://www.randstadusa.com/jobs/310/1175759-21/assembler-now-hiring_saint-paul/",
+          "location": null
+        },
+        {
+          "title": "machine operator helper - now hiring",
+          "url": "https://www.randstadusa.com/jobs/310/1189978-9/machine-operator-helper-now-hiring_bakersfield/",
+          "location": null
+        },
+        {
+          "title": "general warehouse associate - now hiring",
+          "url": "https://www.randstadusa.com/jobs/310/1181955-26/general-warehouse-associate-now-hiring_rural-hall/",
+          "location": null
+        },
+        {
+          "title": "warehouse picker packer - now hiring",
+          "url": "https://www.randstadusa.com/jobs/310/1107715-23/warehouse-picker-packer-now-hiring_st-peters/",
+          "location": null
+        },
+        {
+          "title": "forklift and reach truck - now hiring",
+          "url": "https://www.randstadusa.com/jobs/310/1172557-67/forklift-and-reach-truck-now-hiring_san-bernardino/",
+          "location": null
+        },
+        {
+          "title": "production associate - now hiring",
+          "url": "https://www.randstadusa.com/jobs/310/1181768-46/production-associate-now-hiring_wilson/",
+          "location": null
+        },
+        {
+          "title": "forklift operator - sit down - now hiring",
+          "url": "https://www.randstadusa.com/jobs/310/1189910-1/forklift-operator-sit-down-now-hiring_chattanooga/",
+          "location": null
+        },
+        {
+          "title": "forklift operator - sit down - now hiring",
+          "url": "https://www.randstadusa.com/jobs/310/1189915-2/forklift-operator-sit-down-now-hiring_chattanooga/",
+          "location": null
+        },
+        {
+          "title": "machine operator helper - now hiring",
+          "url": "https://www.randstadusa.com/jobs/310/1185749-8/machine-operator-helper-now-hiring_hialeah/",
+          "location": null
+        },
+        {
+          "title": "accounting clerk",
+          "url": "https://www.randstadusa.com/jobs/q-accounting-clerk/",
+          "location": null
+        },
+        {
+          "title": "accounting manager",
+          "url": "https://www.randstadusa.com/jobs/q-accounting-manager",
+          "location": null
+        },
+        {
+          "title": "accounts payable specialist",
+          "url": "https://www.randstadusa.com/jobs/q-accounts-payable-specialist/",
+          "location": null
+        },
+        {
+          "title": "accounts receivable clerk",
+          "url": "https://www.randstadusa.com/jobs/q-accounts-receivable-clerk/",
+          "location": null
+        },
+        {
+          "title": "assistant controller",
+          "url": "https://www.randstadusa.com/jobs/q-assistant-controller/",
+          "location": null
+        },
+        {
+          "title": "auditor",
+          "url": "https://www.randstadusa.com/jobs/q-auditor/",
+          "location": null
+        },
+        {
+          "title": "billing clerk",
+          "url": "https://www.randstadusa.com/jobs/q-billing-clerk/",
+          "location": null
+        },
+        {
+          "title": "bookkeeper",
+          "url": "https://www.randstadusa.com/jobs/q-bookkeeper/",
+          "location": null
+        },
+        {
+          "title": "chief financial officer",
+          "url": "https://www.randstadusa.com/jobs/q-chief-financial-officer/",
+          "location": null
+        },
+        {
+          "title": "controller",
+          "url": "https://www.randstadusa.com/jobs/q-controller/",
+          "location": null
+        },
+        {
+          "title": "finance manager",
+          "url": "https://www.randstadusa.com/jobs/q-finance-manager/",
+          "location": null
+        },
+        {
+          "title": "payroll specialist",
+          "url": "https://www.randstadusa.com/jobs/q-payroll-specialist/",
+          "location": null
+        },
+        {
+          "title": "administrative assistant",
+          "url": "https://www.randstadusa.com/jobs/q-administrative-assistant",
+          "location": null
+        },
+        {
+          "title": "data entry clerk",
+          "url": "https://www.randstadusa.com/jobs/q-data-entry-clerk",
+          "location": null
+        },
+        {
+          "title": "executive administrative assistant",
+          "url": "https://www.randstadusa.com/jobs/q-executive-administrative-assistant",
+          "location": null
+        },
+        {
+          "title": "executive assistant",
+          "url": "https://www.randstadusa.com/jobs/q-executive-assistant",
+          "location": null
+        },
+        {
+          "title": "office administrator",
+          "url": "https://www.randstadusa.com/jobs/q-office-administrator",
+          "location": null
+        },
+        {
+          "title": "office assistant",
+          "url": "https://www.randstadusa.com/jobs/q-office-assistant",
+          "location": null
+        },
+        {
+          "title": "office manager",
+          "url": "https://www.randstadusa.com/jobs/q-office-manager",
+          "location": null
+        },
+        {
+          "title": "receptionist",
+          "url": "https://www.randstadusa.com/jobs/q-receptionist",
+          "location": null
+        },
+        {
+          "title": "operations coordinator",
+          "url": "https://www.randstadusa.com/jobs/q-operations-coordinator",
+          "location": null
+        },
+        {
+          "title": "operations manager",
+          "url": "https://www.randstadusa.com/jobs/q-operations-manager",
+          "location": null
+        },
+        {
+          "title": "project coordinator",
+          "url": "https://www.randstadusa.com/jobs/q-project-coordinator",
+          "location": null
+        },
+        {
+          "title": "project manager",
+          "url": "https://www.randstadusa.com/jobs/q-project-manager",
+          "location": null
+        },
+        {
+          "title": "assembler",
+          "url": "https://www.randstadusa.com/jobs/q-assembler",
+          "location": null
+        },
+        {
+          "title": "cnc operator",
+          "url": "https://www.randstadusa.com/jobs/q-cnc-operator",
+          "location": null
+        },
+        {
+          "title": "dispatcher",
+          "url": "https://www.randstadusa.com/jobs/q-dispatcher",
+          "location": null
+        },
+        {
+          "title": "forklift operator",
+          "url": "https://www.randstadusa.com/jobs/q-forklift-operator",
+          "location": null
+        },
+        {
+          "title": "machine operator",
+          "url": "https://www.randstadusa.com/jobs/q-machine-operator",
+          "location": null
+        },
+        {
+          "title": "machinist",
+          "url": "https://www.randstadusa.com/jobs/q-machinist",
+          "location": null
+        },
+        {
+          "title": "material handler",
+          "url": "https://www.randstadusa.com/jobs/q-material-handler",
+          "location": null
+        },
+        {
+          "title": "project engineer",
+          "url": "https://www.randstadusa.com/jobs/q-project-engineer",
+          "location": null
+        },
+        {
+          "title": "quality assurance specialist",
+          "url": "https://www.randstadusa.com/jobs/q-quality-assurance-specialist",
+          "location": null
+        },
+        {
+          "title": "structural engineer",
+          "url": "https://www.randstadusa.com/jobs/q-structural-engineer",
+          "location": null
+        },
+        {
+          "title": "superintendent",
+          "url": "https://www.randstadusa.com/jobs/q-superintendent",
+          "location": null
+        },
+        {
+          "title": "product manager",
+          "url": "https://www.randstadusa.com/jobs/q-product-manager",
+          "location": null
+        },
+        {
+          "title": "marketing manager",
+          "url": "https://www.randstadusa.com/jobs/q-marketing-manager",
+          "location": null
+        },
+        {
+          "title": "account executive",
+          "url": "https://www.randstadusa.com/jobs/q-account-executive",
+          "location": null
+        },
+        {
+          "title": "sales engineer",
+          "url": "https://www.randstadusa.com/jobs/q-sales-engineer",
+          "location": null
+        },
+        {
+          "title": "marketing coordinator",
+          "url": "https://www.randstadusa.com/jobs/q-marketing-coordinator",
+          "location": null
+        },
+        {
+          "title": "sales development representative",
+          "url": "https://www.randstadusa.com/jobs/q-sales-development-representative",
+          "location": null
+        },
+        {
+          "title": "marketing specialist",
+          "url": "https://www.randstadusa.com/jobs/q-marketing-specialist",
+          "location": null
+        },
+        {
+          "title": "inside sales representative",
+          "url": "https://www.randstadusa.com/jobs/q-inside-sales-representative",
+          "location": null
+        },
+        {
+          "title": "marketing assistant",
+          "url": "https://www.randstadusa.com/jobs/q-marketing-assistant",
+          "location": null
+        },
+        {
+          "title": "sales associate",
+          "url": "https://www.randstadusa.com/jobs/q-sales-associate",
+          "location": null
+        },
+        {
+          "title": "sales representative",
+          "url": "https://www.randstadusa.com/jobs/q-sales-representative",
+          "location": null
+        },
+        {
+          "title": "customer service representative",
+          "url": "https://www.randstadusa.com/jobs/q-customer-service-representative",
+          "location": null
+        },
+        {
+          "title": "chemical engineer",
+          "url": "https://www.randstadusa.com/jobs/q-chemical-engineer",
+          "location": null
+        },
+        {
+          "title": "civil engineer",
+          "url": "https://www.randstadusa.com/jobs/q-civil-engineer",
+          "location": null
+        },
+        {
+          "title": "design engineer",
+          "url": "https://www.randstadusa.com/jobs/q-design-engineer",
+          "location": null
+        },
+        {
+          "title": "electrical engineer",
+          "url": "https://www.randstadusa.com/jobs/q-electrical-engineer",
+          "location": null
+        },
+        {
+          "title": "manufacturing engineer",
+          "url": "https://www.randstadusa.com/jobs/q-manufacturing-engineer",
+          "location": null
+        },
+        {
+          "title": "mechanical engineer",
+          "url": "https://www.randstadusa.com/jobs/q-mechanical-engineer",
+          "location": null
+        },
+        {
+          "title": "process engineer",
+          "url": "https://www.randstadusa.com/jobs/q-process-engineer",
+          "location": null
+        },
+        {
+          "title": "quality engineer",
+          "url": "https://www.randstadusa.com/jobs/q-quality-engineer",
+          "location": null
+        },
+        {
+          "title": "software engineer",
+          "url": "https://www.randstadusa.com/jobs/q-software-engineer",
+          "location": null
+        },
+        {
+          "title": "systems engineer",
+          "url": "https://www.randstadusa.com/jobs/q-systems-engineer",
+          "location": null
+        },
+        {
+          "title": "construction manager",
+          "url": "https://www.randstadusa.com/jobs/q-construction-manager",
+          "location": null
+        },
+        {
+          "title": "electrician",
+          "url": "https://www.randstadusa.com/jobs/q-electrician",
+          "location": null
+        },
+        {
+          "title": "maintenance manager",
+          "url": "https://www.randstadusa.com/jobs/q-maintenance-manager",
+          "location": null
+        },
+        {
+          "title": "mig welder",
+          "url": "https://www.randstadusa.com/jobs/q-mig-welder",
+          "location": null
+        },
+        {
+          "title": "millwright",
+          "url": "https://www.randstadusa.com/jobs/q-millwright",
+          "location": null
+        },
+        {
+          "title": "pipefitter",
+          "url": "https://www.randstadusa.com/jobs/q-pipefitter",
+          "location": null
+        },
+        {
+          "title": "maintenance technician",
+          "url": "https://www.randstadusa.com/jobs/q-maintenance-technician",
+          "location": null
+        },
+        {
+          "title": "welder",
+          "url": "https://www.randstadusa.com/jobs/q-welder",
+          "location": null
+        },
+        {
+          "title": "cnc machinist",
+          "url": "https://www.randstadusa.com/jobs/q-cnc-machinist",
+          "location": null
+        },
+        {
+          "title": "logistics manager",
+          "url": "https://www.randstadusa.com/jobs/q-logistics-manager",
+          "location": null
+        },
+        {
+          "title": "maintenance mechanic",
+          "url": "https://www.randstadusa.com/jobs/q-maintenance-mechanic",
+          "location": null
+        },
+        {
+          "title": "benefits specialist",
+          "url": "https://www.randstadusa.com/jobs/q-benefits-specialist",
+          "location": null
+        },
+        {
+          "title": "paralegal",
+          "url": "https://www.randstadusa.com/jobs/q-paralegal",
+          "location": null
+        },
+        {
+          "title": "hr business partner",
+          "url": "https://www.randstadusa.com/jobs/q-hr-business-partner",
+          "location": null
+        },
+        {
+          "title": "hr coordinator",
+          "url": "https://www.randstadusa.com/jobs/q-hr-coordinator",
+          "location": null
+        },
+        {
+          "title": "hr director",
+          "url": "https://www.randstadusa.com/jobs/q-hr-director",
+          "location": null
+        },
+        {
+          "title": "hr generalist",
+          "url": "https://www.randstadusa.com/jobs/q-hr-generalist",
+          "location": null
+        },
+        {
+          "title": "hr manager",
+          "url": "https://www.randstadusa.com/jobs/q-hr-manager",
+          "location": null
+        },
+        {
+          "title": "recruiter",
+          "url": "https://www.randstadusa.com/jobs/q-recruiter",
+          "location": null
+        },
+        {
+          "title": "associate attorney",
+          "url": "https://www.randstadusa.com/jobs/q-associate-attorney",
+          "location": null
+        },
+        {
+          "title": "corporate counsel",
+          "url": "https://www.randstadusa.com/jobs/q-corporate-counsel",
+          "location": null
+        },
+        {
+          "title": "general counsel",
+          "url": "https://www.randstadusa.com/jobs/q-general-counsel",
+          "location": null
+        },
+        {
+          "title": "legal admin",
+          "url": "https://www.randstadusa.com/jobs/q-legal-admin",
+          "location": null
+        },
+        {
+          "title": "claims representative",
+          "url": "https://www.randstadusa.com/jobs/q-claims-representative",
+          "location": null
+        },
+        {
+          "title": "inbound call center agent",
+          "url": "https://www.randstadusa.com/jobs/q-inbound-call-center-agent",
+          "location": null
+        },
+        {
+          "title": "inbound collection agent",
+          "url": "https://www.randstadusa.com/jobs/q-inbound-collection-agent",
+          "location": null
+        },
+        {
+          "title": "insurance advisor",
+          "url": "https://www.randstadusa.com/jobs/q-insurance-advisor",
+          "location": null
+        },
+        {
+          "title": "outbound call center",
+          "url": "https://www.randstadusa.com/jobs/q-outbound-call-center",
+          "location": null
+        },
+        {
+          "title": "outbound collection agent",
+          "url": "https://www.randstadusa.com/jobs/q-outbound-collection-agent",
+          "location": null
+        },
+        {
+          "title": "industrial management jobs",
+          "url": "https://www.randstadusa.com/jobs/r-management-occupations/s-randstad-manufacturing-and-logistics/",
+          "location": null
+        },
+        {
+          "title": "salary comparison tool",
+          "url": "https://www.randstadusa.com/job-seeker/salary-comparison-tool/",
+          "location": null
+        },
+        {
+          "title": "jobs in atlanta",
+          "url": "https://www.randstadusa.com/jobs/georgia/atlanta/mi-25/",
+          "location": null
+        },
+        {
+          "title": "jobs in new york",
+          "url": "https://www.randstadusa.com/jobs/new-york/new-york/mi-25/",
+          "location": null
+        },
+        {
+          "title": "jobs in dallas",
+          "url": "https://www.randstadusa.com/jobs/texas/dallas/mi-25/",
+          "location": null
+        },
+        {
+          "title": "careers at randstad",
+          "url": "https://www.randstadusa.com/job-seeker/careers-at-randstad/",
+          "location": null
+        },
+        {
+          "title": "avoid job scams",
+          "url": "https://www.randstadusa.com/job-seeker/job-scams",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T07:17:08.819Z",
+      "note": "192 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Parsons Corporation",
+      "careers_url": "https://jobs.parsons.com/career-search",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 45,
+      "jobs": [
+        {
+          "title": "Sign up for job alerts",
+          "url": "https://jobs.parsons.com/join-talent-community",
+          "location": null
+        },
+        {
+          "title": "Infrastructure North AmericaExcel your career with ParsonsSearch Infrastructure",
+          "url": "https://jobs.parsons.com/projects/infrastructurecareers",
+          "location": null
+        },
+        {
+          "title": "InternshipsGet a jump on your careerSearch Intern Roles",
+          "url": "https://jobs.parsons.com/career-search?search=intern",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/senior-planning-engineer-riyadh-r-187109-jobs--project-controls--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/senior-wet-utilities-design-engineer-al-muntazah-signal-c-ring-road-doha-r-189899-jobs--engineering--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/mechanical-engineer-mep-saudi-national-riyadh-r-189488-jobs--engineering--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/co-op-trainee-mechanical-engineering-saudi-national-riyadh-r-189120-jobs--internship-program--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/roads-design-engineer-riyadh-r-180367-jobs--engineering--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/gis-engineer-al-muntazah-signal-c-ring-road-doha-r-189584-jobs--construction-management-supervision--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/design-engineer-wet-utilities-al-khobar-r-189832-jobs--engineering--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/senior-bim-engineer-al-khobar-r-189861-jobs--engineering--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/material-inspector-civil-riyadh-r-187110-jobs--sca-union-craft-skilled-trade--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/tse-mechanical-engineer-al-muntazah-signal-c-ring-road-doha-r-189585-jobs--construction-management-supervision--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/bim-manager-al-muntazah-signal-c-ring-road-doha-r-189590-jobs",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/materials-inspector-al-muntazah-signal-c-ring-road-doha-r-189592-jobs--construction-management-supervision--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/quantity-surveyor-roads-bridges-riyadh-r-189796-jobs--project-controls--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/drainage-engineer-al-muntazah-signal-c-ring-road-doha-r-189586-jobs--construction-management-supervision--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/project-controls-manager-riyadh-r-187692-jobs--project-controls--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/qa-qc-inspector-al-muntazah-signal-c-ring-road-doha-r-189593-jobs--construction-management-supervision--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/environmental-engineer-al-muntazah-signal-c-ring-road-doha-r-189591-jobs--construction-management-supervision--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/software-engineer-picatinny-r-189957-jobs--engineering--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/transportation-engineer-al-muntazah-signal-c-ring-road-doha-r-189834-jobs--construction-management-supervision--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/design-manager-mep-buildings-r-189901-jobs--construction-management-supervision--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/ica-engineer-al-muntazah-signal-c-ring-road-doha-r-189835-jobs--construction-management-supervision--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/geotechnical-engineer-al-muntazah-signal-c-ring-road-doha-r-189833-jobs--construction-management-supervision--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/infrastructure-bim-manager-r-185297-jobs",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/senior-architect-buildings-r-189900-jobs--architecture--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/bim-cad-technician-mep-r-189862-jobs",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/co-op-trainee-electrical-engineering-saudi-national-abha-r-189942-jobs--internship-program--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/project-coordination-engineer-uae-national-r-186600-jobs--construction-management-supervision--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/senior-planning-engineer-r-189826-jobs--project-controls--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/planning-engineer-r-189918-jobs--project-controls--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/construction-manager-facade-makkah-r-188684-jobs--construction-management-supervision--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/junior-gis-analyst-uae-national-r-189923-jobs",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/senior-construction-scheduler-new-york-r-189308-jobs--construction-management-supervision--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/project-director-underpass-tunnels-roads-riyadh-r-189863-jobs--project-program-management--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/electrical-construction-sme-los-alamos-r-189871-jobs--construction-management-supervision--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/cdao-action-officer-etms-2-ts-sci-arlington-r-189926-jobs--project-program-management--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/safety-officer-r-177149-jobs--safety--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/project-coordinator-saudi-national-al-sinaiyah-r-186000-jobs--administration--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/highway-design-engineer-r-189624-jobs--engineering--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/hse-manager-r-184607-jobs--safety--",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.parsons.com/jobs/bim-modeler-wet-utilities-r-189904-jobs",
+          "location": null
+        },
+        {
+          "title": "Favorite Jobs",
+          "url": "https://jobs.parsons.com/saved-jobs",
+          "location": null
+        },
+        {
+          "title": "Jobs With Our Subsidiaries",
+          "url": "https://www.parsons.com/careers-with-our-subsidiaries/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T07:17:15.796Z",
+      "note": "45 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Robert Half (Technology)",
+      "careers_url": "https://www.roberthalf.com/us/en/jobs/technology",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 31,
+      "jobs": [
+        {
+          "title": "Find Jobs",
+          "url": "https://www.roberthalf.com/us/en/find-jobs",
+          "location": null
+        },
+        {
+          "title": "Create a job alert",
+          "url": "https://www.roberthalf.com/us/en/find-jobs/job-alerts",
+          "location": null
+        },
+        {
+          "title": "Explore how we help job seekers",
+          "url": "https://www.roberthalf.com/us/en/find-jobs/partner",
+          "location": null
+        },
+        {
+          "title": "Job Market Outlook",
+          "url": "https://www.roberthalf.com/us/en/insights/job-market-outlook",
+          "location": null
+        },
+        {
+          "title": "Help Desk/Desktop Support Analyst",
+          "url": "https://www.roberthalf.com/us/en/job/dudley-ma/help-deskdesktop-support-analyst/02130-0013562349-usen",
+          "location": null
+        },
+        {
+          "title": "Application Support Engineer",
+          "url": "https://www.roberthalf.com/us/en/job/minneapolis-mn/application-support-engineer/02310-0013562252-usen",
+          "location": null
+        },
+        {
+          "title": "Application Support Engineer",
+          "url": "https://www.roberthalf.com/us/en/job/minneapolis-mn/application-support-engineer/02310-0013562201-usen",
+          "location": null
+        },
+        {
+          "title": "ERP Business Analyst/Consultant",
+          "url": "https://www.roberthalf.com/us/en/job/minneapolis-mn/erp-business-analystconsultant/02310-0013562192-usen",
+          "location": null
+        },
+        {
+          "title": "ERP Business Analyst/Consultant",
+          "url": "https://www.roberthalf.com/us/en/job/minneapolis-mn/erp-business-analystconsultant/02310-0013562184-usen",
+          "location": null
+        },
+        {
+          "title": "VP of Technology",
+          "url": "https://www.roberthalf.com/us/en/job/albuquerque-nm/vp-of-technology/02800-0013562061-usen",
+          "location": null
+        },
+        {
+          "title": "Oracle Cloud EPM Techno-Functional Consultant",
+          "url": "https://www.roberthalf.com/us/en/job/seattle-wa/oracle-cloud-epm-techno-functional-consultant/04410-0013562033-usen",
+          "location": null
+        },
+        {
+          "title": "Dynamics Marketing Specialist",
+          "url": "https://www.roberthalf.com/us/en/job/mequon-wi/dynamics-marketing-specialist/04600-0013562003-usen",
+          "location": null
+        },
+        {
+          "title": "Systems Support Specialist",
+          "url": "https://www.roberthalf.com/us/en/job/phoenix-az/systems-support-specialist/00210-0013561999-usen",
+          "location": null
+        },
+        {
+          "title": "EDI Systems Lead Oracle Fusion ERP",
+          "url": "https://www.roberthalf.com/us/en/job/desoto-ks/edi-systems-lead-oracle-fusion-erp/01500-0013561992-usen",
+          "location": null
+        },
+        {
+          "title": "Director of Data Services",
+          "url": "https://www.roberthalf.com/us/en/job/minneapolis-mn/director-of-data-services/02310-0013561940-usen",
+          "location": null
+        },
+        {
+          "title": "PC Technician",
+          "url": "https://www.roberthalf.com/us/en/job/burnsville-mn/pc-technician/02300-0013561892-usen",
+          "location": null
+        },
+        {
+          "title": "Network Engineer",
+          "url": "https://www.roberthalf.com/us/en/job/houston-tx/network-engineer/04130-9504443670-usen",
+          "location": null
+        },
+        {
+          "title": "Help Desk/Desktop Support Analyst",
+          "url": "https://www.roberthalf.com/us/en/job/providence-ri/help-deskdesktop-support-analyst/02100-0013561815-usen",
+          "location": null
+        },
+        {
+          "title": "IT Sourcing and Procurement",
+          "url": "https://www.roberthalf.com/us/en/job/boston-ma/it-sourcing-and-procurement/02100-0013561822-usen",
+          "location": null
+        },
+        {
+          "title": "Business Systems Analyst",
+          "url": "https://www.roberthalf.com/us/en/job/san-antonio-tx/business-systems-analyst/04080-0013561769-usen",
+          "location": null
+        },
+        {
+          "title": "Data Analyst",
+          "url": "https://www.roberthalf.com/us/en/job/cambridge-ma/data-analyst/02100-0013561696-usen",
+          "location": null
+        },
+        {
+          "title": "Desktop Support Analyst",
+          "url": "https://www.roberthalf.com/us/en/job/philadelphia-pa/desktop-support-analyst/03720-0013561600-usen",
+          "location": null
+        },
+        {
+          "title": "Desktop Support Analyst",
+          "url": "https://www.roberthalf.com/us/en/job/philadelphia-pa/desktop-support-analyst/03720-0013561599-usen",
+          "location": null
+        },
+        {
+          "title": "Desktop Support Analyst",
+          "url": "https://www.roberthalf.com/us/en/job/philadelphia-pa/desktop-support-analyst/03720-0013561597-usen",
+          "location": null
+        },
+        {
+          "title": "Business Intelligence (BI) Consultant",
+          "url": "https://www.roberthalf.com/us/en/job/south-portland-me/business-intelligence-bi-consultant/02600-0013561573-usen",
+          "location": null
+        },
+        {
+          "title": "Graphic Designer, Architecture & Engineering",
+          "url": "https://www.roberthalf.com/us/en/job/phoenix-az/graphic-designer-architecture-engineering/00210-9504443315-usen",
+          "location": null
+        },
+        {
+          "title": "Product Marketing Manager",
+          "url": "https://www.roberthalf.com/us/en/job/phoenix-az/product-marketing-manager/00210-9504443308-usen",
+          "location": null
+        },
+        {
+          "title": "Platform Manager and Data Warehouse Administrator",
+          "url": "https://www.roberthalf.com/us/en/job/baltimore-md/platform-manager-and-data-warehouse-administrator/02000-0013561400-usen",
+          "location": null
+        },
+        {
+          "title": "UI/UX Designer, Digital Marketing",
+          "url": "https://www.roberthalf.com/us/en/job/glendale-az/uiux-designer-digital-marketing/00210-9504443301-usen",
+          "location": null
+        },
+        {
+          "title": "Job Directory",
+          "url": "https://www.roberthalf.com/us/en/job-details-all",
+          "location": null
+        },
+        {
+          "title": "Careers With Us",
+          "url": "https://careers.roberthalf.com/global/en/home",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T07:17:22.786Z",
+      "note": "31 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Kelly Services",
+      "careers_url": "https://www.kellyservices.com/find-a-job/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 24,
+      "jobs": [
+        {
+          "title": "jobs.softworldinc.com - opens in a new window",
+          "url": "https://jobs.softworldinc.com/",
+          "location": null
+        },
+        {
+          "title": "jobs.vitaglobalsciences.com - opens in a new window",
+          "url": "https://jobs.vitaglobalsciences.com/",
+          "location": null
+        },
+        {
+          "title": "jobs.kellytelecom.com - opens in a new window",
+          "url": "https://jobs.kellytelecom.com/",
+          "location": null
+        },
+        {
+          "title": "jobs.tgfederal.com - opens in a new window",
+          "url": "https://jobs.tgfederal.com/",
+          "location": null
+        },
+        {
+          "title": "Careers at Kelly",
+          "url": "https://kellyservices.wd503.myworkdayjobs.com/corporatecareers-kellyservices-com",
+          "location": null
+        },
+        {
+          "title": "myKelly career advice",
+          "url": "https://www.mykelly.com/career-advice?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Contact us",
+          "url": "https://www.kellyservices.com/cs/c/?cta_guid=f949c46c-2961-4277-91e9-487e4ebda87f&signature=AAH58kEw-J_HoHygIjf3PzyeygwpH3rQIA&portal_id=20647192&pageId=148511849332&placement_guid=10f445c3-8e9d-4944-a32d-de9f45088c67&click=a488c01f-bbe5-48b9-a103-ab711caf4e51&redirect_url=APefjpF-v1WLrNX7Iks6NLFoB3iaqmsq6ncC73OE3S3pmX6rfa1tmngS5e4WaLUqEMAFwYsalHwJJlLBEUDmjRjYz4AAFj2a5Sg_083KoEehRL8kKECsHZFqdHZXxzAFFX-Ryy2-WVDg&hsutk=&canon=https%3A%2F%2Fwww.kellyservices.com%2Ffind-a-job%2F&ts=1798442251874",
+          "location": null
+        },
+        {
+          "title": "Accounting &amp; finance jobs",
+          "url": "https://www.mykelly.com/find-jobs/accounting-finance-jobs/?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Administrative &amp; office jobs",
+          "url": "https://www.mykelly.com/find-jobs/administrative-office-jobs/?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Contact Center jobs",
+          "url": "https://www.mykelly.com/find-jobs/contact-center-jobs/?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Education jobs",
+          "url": "https://www.mykelly.com/find-jobs/education-jobs/?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Engineering jobs",
+          "url": "https://www.mykelly.com/find-jobs/engineering-jobs/?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Government jobs",
+          "url": "https://www.mykelly.com/find-jobs/government-jobs/?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Manufacturing &amp; warehouse jobs",
+          "url": "https://www.mykelly.com/find-jobs/manufacturing-warehouse-jobs/?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Pediatric therapy &amp; related service jobs",
+          "url": "https://www.mykelly.com/find-jobs/pediatric-therapy-jobs/?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Science &amp; clinical jobs",
+          "url": "https://www.mykelly.com/find-jobs/science-clinical-jobs/?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Technology jobs",
+          "url": "https://www.mykelly.com/find-jobs/technology-jobs/?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Explore careers at Kelly",
+          "url": "https://www.kellyservices.com/cs/c/?cta_guid=5427fe66-0d83-4238-a1a4-6b3accaf37ce&signature=AAH58kFj-EVZ1-oDJpLKr5geo3az5QRRkg&portal_id=20647192&pageId=148511849332&placement_guid=25f56b06-cf63-4590-8ff5-349431206fc3&click=69179525-6dfd-48c1-abbe-6b4eef1eaa0b&redirect_url=APefjpFa3sFZJXxNOUCM29sHVpPjAvcoFTKMKWgjgZgMUUhrgyk3_BDEM21zi_2_iKEOhorai15QVH_XIB2EaKV0bHtgRTsvtT3r-7Pq9QB1Kg5-YMOg4sic0xguA6ob6gnUhKFI5OfalHSMPFkG6hRQLyTwNggq0WHo0s7JVNNPnTOCixpI2lUKqid-eM39eLaJyogYdfrZ&hsutk=&canon=https%3A%2F%2Fwww.kellyservices.com%2Ffind-a-job%2F&ts=1798442251871",
+          "location": null
+        },
+        {
+          "title": "United States",
+          "url": "https://www.mykelly.com/find-jobs/?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Puerto Rico",
+          "url": "https://www.mykelly.com/job-search/?_city_or_postal_code=18.220833%2C-66.590149%2C250%2CPuerto%2520Rico&hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Canada",
+          "url": "https://www.mykelly.com/job-search/?_country=canada&hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Read more about What are the requirements for substitute teaching?",
+          "url": "https://www.mykelly.com/career-advice/job-search/substitute-teaching-job-requirements?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Read more about SLP Clinical Fellowship: A guide to start your career.",
+          "url": "https://www.mykelly.com/career-advice/job-search/slp-clinical-fellowship-a-guide-to-start-your-career?hsLang=en",
+          "location": null
+        },
+        {
+          "title": "Read more about How to become a substitute teacher in Mississippi.",
+          "url": "https://www.mykelly.com/career-advice/job-search/how-to-become-a-substitute-teacher-in-mississippi?hsLang=en",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T07:17:29.892Z",
+      "note": "24 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Boeing (Information Technology)",
+      "careers_url": "https://jobs.boeing.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 22,
+      "jobs": [
+        {
+          "title": "Engineering",
+          "url": "https://jobs.boeing.com/engineering-careers",
+          "location": null
+        },
+        {
+          "title": "All Jobs",
+          "url": "https://jobs.boeing.com/manufacturing-careers",
+          "location": null
+        },
+        {
+          "title": "South Carolina Jobs",
+          "url": "https://jobs.boeing.com/manufacturing-jobs-north-charleston",
+          "location": null
+        },
+        {
+          "title": "Business",
+          "url": "https://jobs.boeing.com/business-careers",
+          "location": null
+        },
+        {
+          "title": "Cybersecurity",
+          "url": "https://jobs.boeing.com/cybersecurity-careers",
+          "location": null
+        },
+        {
+          "title": "Data Science and Analytics",
+          "url": "https://jobs.boeing.com/data-science-and-analytics-careers",
+          "location": null
+        },
+        {
+          "title": "Information Technology",
+          "url": "https://jobs.boeing.com/information-technology-careers",
+          "location": null
+        },
+        {
+          "title": "Fraud alert",
+          "url": "https://jobs.boeing.com/fraud-alert",
+          "location": null
+        },
+        {
+          "title": "0 Saved Jobs",
+          "url": "https://jobs.boeing.com/saved-jobs",
+          "location": null
+        },
+        {
+          "title": "See Engineering Jobs",
+          "url": "https://jobs.boeing.com/category/engineering-jobs/185/11125/1",
+          "location": null
+        },
+        {
+          "title": "See Manufacturing Jobs",
+          "url": "https://jobs.boeing.com/category/manufacturing-jobs/185/2635/1",
+          "location": null
+        },
+        {
+          "title": "See Business Jobs",
+          "url": "https://jobs.boeing.com/category/business-jobs/185-18469/11126/1",
+          "location": null
+        },
+        {
+          "title": "See Cybersecurity Jobs",
+          "url": "https://jobs.boeing.com/category/cybersecurity-jobs/185-18469/4744/1",
+          "location": null
+        },
+        {
+          "title": "See Data Science and Analytics Jobs",
+          "url": "https://jobs.boeing.com/category/data-science-and-analytics-jobs/185-18469/18389/1",
+          "location": null
+        },
+        {
+          "title": "See Information Technology Jobs",
+          "url": "https://jobs.boeing.com/category/information-technology-jobs/185/2630/1",
+          "location": null
+        },
+        {
+          "title": "Satellite Electrical Power and Harness Systems Engineer (Associate)",
+          "url": "https://jobs.boeing.com/job/el-segundo/satellite-electrical-power-and-harness-systems-engineer-associate/185/105150145888",
+          "location": null
+        },
+        {
+          "title": "Mechanical and Propulsion Engineer, Second Shift - Millennium Space Systems",
+          "url": "https://jobs.boeing.com/job/el-segundo/mechanical-and-propulsion-engineer-second-shift-millennium-space-systems/185/103798677984",
+          "location": null
+        },
+        {
+          "title": "Senior Supplier Program Manager",
+          "url": "https://jobs.boeing.com/job/hazelwood/senior-supplier-program-manager/185/105025755152",
+          "location": null
+        },
+        {
+          "title": "View all of our available opportunities",
+          "url": "https://jobs.boeing.com/search-jobs",
+          "location": null
+        },
+        {
+          "title": "Sign up for Job Alerts",
+          "url": "https://jobs.boeing.com/talent-network#tab-panel-job-alerts",
+          "location": null
+        },
+        {
+          "title": "Applicant Privacy",
+          "url": "https://www.boeing.com/careers/privacy-statement.page",
+          "location": null
+        },
+        {
+          "title": "Facebook",
+          "url": "https://www.facebook.com/BoeingCareers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T07:17:37.008Z",
+      "note": "22 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "General Dynamics IT (GDIT)",
+      "careers_url": "https://www.gdit.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 16,
+      "jobs": [
+        {
+          "title": "Areas of Expertise",
+          "url": "https://www.gdit.com/careers/areas-of-expertise/",
+          "location": null
+        },
+        {
+          "title": "Featured Projects",
+          "url": "https://www.gdit.com/careers/featured-projects/",
+          "location": null
+        },
+        {
+          "title": "Frequently Asked Questions",
+          "url": "https://www.gdit.com/careers/employment-application-faqs/",
+          "location": null
+        },
+        {
+          "title": "Attend Hiring Events",
+          "url": "https://www.gdit.com/careers/events/",
+          "location": null
+        },
+        {
+          "title": "Early Talent and Internships",
+          "url": "https://www.gdit.com/careers/featured-career-stages/early-talent-and-internships/",
+          "location": null
+        },
+        {
+          "title": "Cleared Professionals",
+          "url": "https://www.gdit.com/careers/featured-career-stages/cleared-professionals/",
+          "location": null
+        },
+        {
+          "title": "Military and Veterans",
+          "url": "https://www.gdit.com/careers/featured-career-stages/military-veterans/",
+          "location": null
+        },
+        {
+          "title": "Alumni",
+          "url": "https://www.gdit.com/careers/featured-career-stages/alumni/",
+          "location": null
+        },
+        {
+          "title": "Our Culture",
+          "url": "https://www.gdit.com/careers/culture/",
+          "location": null
+        },
+        {
+          "title": "Grow Your Career",
+          "url": "https://www.gdit.com/careers/grow-your-career/",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.gdit.com/careers/benefits/",
+          "location": null
+        },
+        {
+          "title": "Join Talent Community",
+          "url": "https://www.gdit.com/careers/talent-community/",
+          "location": null
+        },
+        {
+          "title": "Accessibility, Accommodations and E-Verify",
+          "url": "https://www.gdit.com/careers/accessibility-and-accommodations/",
+          "location": null
+        },
+        {
+          "title": "Explore Opportunities",
+          "url": "https://www.gdit.com/careers/featured-projects/delivering-intelligence-to-ensure-critical-national-security-mission/",
+          "location": null
+        },
+        {
+          "title": "Explore Opportunities",
+          "url": "https://www.gdit.com/careers/featured-projects/propel-your-career-and-our-nation-forward/",
+          "location": null
+        },
+        {
+          "title": "Explore Opportunities",
+          "url": "https://www.gdit.com/careers/featured-project/come-back-to-gdit-your-next-chapter-starts-here/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T07:17:44.335Z",
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Randstad Digital",
+      "careers_url": "https://www.randstaddigital.com/us/en/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "working at randstad digital",
+          "url": "https://www.randstaddigital.com/careers/working-randstad-digital/",
+          "location": null
+        },
+        {
+          "title": "current opportunities",
+          "url": "https://www.randstaddigital.com/careers/current-opportunities/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T07:17:51.325Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Insight Global",
+      "careers_url": "https://jobs.insightglobal.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Job Search",
+          "url": "https://insightglobal.com/jobs/search/all/all",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T07:17:58.842Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "The Select Group",
+      "careers_url": "https://www.selectgroup.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-28T07:18:05.712Z",
+      "note": "board read, no job links found"
+    }
+  ]
+}
