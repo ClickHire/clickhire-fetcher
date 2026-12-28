@@ -1,0 +1,1411 @@
+{
+  "summary": {
+    "run_id": "52298720480",
+    "run_at": "2026-12-28T12:56:28.208Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 21,
+    "needs_review": 4,
+    "failed": 0,
+    "raw_found": 220,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 606
+  },
+  "results": [
+    {
+      "company": "Protingent Inc.",
+      "careers_url": "https://www.protingent.com/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "Candidates",
+          "url": "https://www.protingent.com/engineer-jobs/",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://jobs.protingent.com/",
+          "location": null
+        },
+        {
+          "title": "Hiring Process",
+          "url": "https://www.protingent.com/engineer-jobs/hiring-process/",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.protingent.com/engineer-jobs/benefits/",
+          "location": null
+        },
+        {
+          "title": "FAQs",
+          "url": "https://www.protingent.com/engineer-jobs/faqs/",
+          "location": null
+        },
+        {
+          "title": "Testimonials",
+          "url": "https://www.protingent.com/engineer-jobs/testimonials/",
+          "location": null
+        },
+        {
+          "title": "Refer A Friend",
+          "url": "https://www.protingent.com/engineer-jobs/refer-a-friend/",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "http://jobs.protingent.com/index.smpl?arg=jb_apply",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T12:52:07.294Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "TriCom Technical Services",
+      "careers_url": "https://www.tricomts.com/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "IT Jobs",
+          "url": "https://careers.tricomts.com/",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://tricomts.com/jobs/apply",
+          "location": null
+        },
+        {
+          "title": "DevOps",
+          "url": "https://tricomts.com/jobs/featured/devops",
+          "location": null
+        },
+        {
+          "title": "Cloud Architecture",
+          "url": "https://tricomts.com/jobs/featured/cloud-architecture",
+          "location": null
+        },
+        {
+          "title": "AI/ML Engineer",
+          "url": "https://tricomts.com/jobs/featured/ai-ml-engineer",
+          "location": null
+        },
+        {
+          "title": "Cybersecurity Specialist",
+          "url": "https://tricomts.com/jobs/featured/cybersecurity-specialist",
+          "location": null
+        },
+        {
+          "title": "Data Analysts/Data Scientists",
+          "url": "https://tricomts.com/jobs/featured/data-analyst-specialist",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T12:52:15.221Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Artech Information Systems",
+      "careers_url": "https://www.artech.com/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Search Jobs",
+          "url": "https://www.artech.com/careers/consultant-jobs",
+          "location": null
+        },
+        {
+          "title": "Careers at Artech",
+          "url": "https://www.artech.com/careers/careers-at-artech",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T12:52:23.425Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Beacon Hill Staffing Group (Tech)",
+      "careers_url": "https://jobs.beaconhillstaffing.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 26,
+      "jobs": [
+        {
+          "title": "Job Search",
+          "url": "https://bhsg.com/jobs/job-search/",
+          "location": null
+        },
+        {
+          "title": "Accounting & Finance",
+          "url": "https://jobs.beaconhillstaffing.com/jobs/job-search/?_categories=accounting-finance",
+          "location": null
+        },
+        {
+          "title": "Legal",
+          "url": "https://jobs.beaconhillstaffing.com/jobs/job-search/?_categories=legal",
+          "location": null
+        },
+        {
+          "title": "Digital & Creative",
+          "url": "https://jobs.beaconhillstaffing.com/jobs/job-search/?_categories=digital-creative",
+          "location": null
+        },
+        {
+          "title": "Life Sciences",
+          "url": "https://jobs.beaconhillstaffing.com/jobs/job-search/?_categories=life-sciences",
+          "location": null
+        },
+        {
+          "title": "Government Services",
+          "url": "https://jobs.beaconhillstaffing.com/jobs/job-search/?_categories=government",
+          "location": null
+        },
+        {
+          "title": "National Security",
+          "url": "https://jobs.beaconhillstaffing.com/jobs/job-search/?_categories=national-security",
+          "location": null
+        },
+        {
+          "title": "Healthcare",
+          "url": "https://jobs.beaconhillstaffing.com/jobs/job-search/?_categories=healthcare",
+          "location": null
+        },
+        {
+          "title": "Technology",
+          "url": "https://jobs.beaconhillstaffing.com/jobs/job-search/?_categories=technology",
+          "location": null
+        },
+        {
+          "title": "Human Resources",
+          "url": "https://jobs.beaconhillstaffing.com/jobs/job-search/?_categories=human-resources",
+          "location": null
+        },
+        {
+          "title": "Administrative & Professional",
+          "url": "https://jobs.beaconhillstaffing.com/jobs/job-search/?_categories=administrative-professional",
+          "location": null
+        },
+        {
+          "title": "Litigation Legal Assistant",
+          "url": "https://bhsg.com/jobs/job/1485604_1798071201-litigation-legal-assistant-atlanta-georgia/",
+          "location": null
+        },
+        {
+          "title": "Sr Active Directory Engineer",
+          "url": "https://bhsg.com/jobs/job/1484050_1798061546-sr-active-directory-engineer-chicago-illinois/",
+          "location": null
+        },
+        {
+          "title": "Executive Assistant",
+          "url": "https://bhsg.com/jobs/job/a1485524cc_1798061524-executive-assistant-boston-massachusetts/",
+          "location": null
+        },
+        {
+          "title": "Associate Merchandiser",
+          "url": "https://bhsg.com/jobs/job/a1485494ec_1798054424-associate-merchandiser-marlborough-massachusetts/",
+          "location": null
+        },
+        {
+          "title": "Employment Associate Attorney",
+          "url": "https://bhsg.com/jobs/job/1478629-egn-atty_1798052336-employment-associate-attorney-richmond-virginia/",
+          "location": null
+        },
+        {
+          "title": "Employment and WC Associate Attorney",
+          "url": "https://bhsg.com/jobs/job/1478625-egn-atty_1798052335-employment-and-wc-associate-attorney-abingdon-virginia/",
+          "location": null
+        },
+        {
+          "title": "Litigation Staff Attorney (Non-Partnership Track)",
+          "url": "https://bhsg.com/jobs/job/1484213-egn-atty_1798052276-litigation-staff-attorney-non-partnership-track-atlanta-georgia/",
+          "location": null
+        },
+        {
+          "title": "Executive Assistant",
+          "url": "https://bhsg.com/jobs/job/1473750_1798045747-executive-assistant-austin-texas/",
+          "location": null
+        },
+        {
+          "title": "Junior Contracts Attorney",
+          "url": "https://bhsg.com/jobs/job/l1485253_1798045299-junior-contracts-attorney-boston-massachusetts/",
+          "location": null
+        },
+        {
+          "title": "Executive Assistant",
+          "url": "https://bhsg.com/jobs/job/a1485519cp_1798039943-executive-assistant-cambridge-massachusetts/",
+          "location": null
+        },
+        {
+          "title": "Administrative & Professional",
+          "url": "https://jobs.beaconhillstaffing.com/jobs/job-search/?_prime_category=074806469077ee74700d06f0d8de5cab",
+          "location": null
+        },
+        {
+          "title": "Human Resources",
+          "url": "https://jobs.beaconhillstaffing.com/jobs/job-search/?_prime_category=human-resources",
+          "location": null
+        },
+        {
+          "title": "Technology",
+          "url": "https://jobs.beaconhillstaffing.com/jobs/job-search/?_prime_category=technology",
+          "location": null
+        },
+        {
+          "title": "View All Jobs",
+          "url": "https://jobs.beaconhillstaffing.com/jobs/job-search/",
+          "location": null
+        },
+        {
+          "title": "Submit a resume",
+          "url": "https://bhsg.com/jobs/submit-resume/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T12:52:37.585Z",
+      "note": "26 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Collabera",
+      "careers_url": "https://www.collabera.com/find-a-job/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Find Your Dream Job",
+          "url": "https://collabera.com/job-search/",
+          "location": null
+        },
+        {
+          "title": "Find Job",
+          "url": "https://www.collabera.com/job-search/",
+          "location": null
+        },
+        {
+          "title": "LCA Posting",
+          "url": "https://www.collabera.com/lca-posting/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T12:52:52.362Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "DIVERSANT (LanceSoft)",
+      "careers_url": "https://www.lancesoft.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-28T12:53:07.056Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Modis / Adecco Tech",
+      "careers_url": "https://www.adecco.com/en-us/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-28T12:53:13.946Z",
+      "note": "bot-guard: block wording found on page"
+    },
+    {
+      "company": "Pyramid Consulting",
+      "careers_url": "https://jobs.pyramidci.com",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-28T12:53:22.026Z",
+      "note": "page load timed out (page.goto: net::ERR_NAME_NOT_RESOLVED at https://jobs.pyramidci.com/)"
+    },
+    {
+      "company": "Rose International",
+      "careers_url": "https://www.roseint.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-28T12:53:23.263Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Synechron Inc.",
+      "careers_url": "https://www.synechron.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 37,
+      "jobs": [
+        {
+          "title": "BAProduct Owner Pune - Kharadi (EON-II), IndiaJR1047329 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Pune---Kharadi-EON-II/Product-Owner_JR1047329-1",
+          "location": null
+        },
+        {
+          "title": "MicrosoftSr. Dot Net Developer Pune - Kharadi (EON-II), IndiaJR1047288 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Pune---Kharadi-EON-II/Sr-Dot-Net-Developer_JR1047288-1",
+          "location": null
+        },
+        {
+          "title": "CloudJr. Data Engineer Pune - Kharadi (EON-II), IndiaJR1046894 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Pune---Kharadi-EON-II/Jr-Data-Engineer_JR1046894-1",
+          "location": null
+        },
+        {
+          "title": "Data & AnalyticsData Integration Engineer Mississauga, ON, CanadaJR1047260 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Mississauga-ON/Data-Integration-Engineer_JR1047260",
+          "location": null
+        },
+        {
+          "title": "JavaSr. Java Full Stack Developer Pune - Kharadi (EON-II), IndiaJR1046595 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Pune---Kharadi-EON-II/Sr-Java-Full-Stack-Developer_JR1046595-1",
+          "location": null
+        },
+        {
+          "title": "Other TechnologiesMainframe Developer Pune - Kharadi (EON-II), IndiaJR1047328 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Pune---Kharadi-EON-II/Mainframe-Developer_JR1047328-1",
+          "location": null
+        },
+        {
+          "title": "CloudSenior Cloud Infrastructure Engineer Toronto, ON, CanadaJR1047167 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Toronto-ON/Senior-Cloud-Infrastructure-Engineer_JR1047167",
+          "location": null
+        },
+        {
+          "title": "JavaJr. Java Full Stack Developer Pune - Kharadi (EON-II), IndiaJR1046598 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Pune---Kharadi-EON-II/Jr-Java-Full-Stack-Developer_JR1046598-1",
+          "location": null
+        },
+        {
+          "title": "Other TechnologiesVisionPLUS Developer (TRAMS) Bengaluru - EC-2 Gateway campus, IndiaJR1046851 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Bengaluru---EC-2-Gateway-campus/VisionPLUS-Developer--TRAMS-_JR1046851-1",
+          "location": null
+        },
+        {
+          "title": "BABusiness Analyst SAFE - Assurance Vie (Evergreen) Luxembourg, LuxembourgJR1047237 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Luxembourg/Business-Analyst-SAFE---Assurance-Vie_JR1047237-1",
+          "location": null
+        },
+        {
+          "title": "Other TechnologiesData Engineer Pune - Kharadi (EON-II), IndiaJR1046593 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Pune---Kharadi-EON-II/Data-Engineer_JR1046593-1",
+          "location": null
+        },
+        {
+          "title": "Other TechnologiesData Engineer Pune - Kharadi (EON-II), IndiaJR1046588 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Pune---Kharadi-EON-II/Data-Engineer_JR1046588-1",
+          "location": null
+        },
+        {
+          "title": "BASenior Functional Analyst & Test Automation Engineer (Evergreen) Luxembourg, LuxembourgJR1047239 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Luxembourg/Senior-Functional-Analyst---Test-Automation-Engineer_JR1047239",
+          "location": null
+        },
+        {
+          "title": "Other TechnologiesPython + Gen AI Developer Bengaluru - Bellandur (GTP), IndiaJR1046997 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Bengaluru---Bellandur-GTP/Python---Gen-AI-Developer_JR1046997-1",
+          "location": null
+        },
+        {
+          "title": "Other Technologies.net + React Hyderabad Eco Park, IndiaJR1046926 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Hyderabad--Eco-Park/XMLNAME-net---React_JR1046926-2",
+          "location": null
+        },
+        {
+          "title": "Other TechnologiesDot Net Developer Bengaluru - Bellandur (GTP), IndiaJR1047014 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Bengaluru---Bellandur-GTP/Dot-Net-Developer_JR1047014-1",
+          "location": null
+        },
+        {
+          "title": "JavaJava Full stack Bengaluru - Bellandur (GTP), IndiaJR1046895 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Bengaluru---Bellandur-GTP/Java-Full-stack_JR1046895-1",
+          "location": null
+        },
+        {
+          "title": "Other TechnologiesSenior PKI / PQC Engineer Hyderabad Eco Park, IndiaJR1046530 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Hyderabad--Eco-Park/Senior-PKI---PQC-Engineer_JR1046530",
+          "location": null
+        },
+        {
+          "title": "FinanceFinance Innovation Lead New York, NY, United States of AmericaJR1047132 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/New-York-NY/Finance-Innovation-Lead_JR1047132",
+          "location": null
+        },
+        {
+          "title": "Other TechnologiesSite Reliability Engineer (SRE) Gurugram, IndiaJR1043171 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Gurugram/Site-Reliability-Engineer--SRE-_JR1043171",
+          "location": null
+        },
+        {
+          "title": "AI/ML/Data ScienceAI Delivery Lead Charlotte, NC, United States of AmericaJR1047006 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Charlotte-NC/AI-Delivery-Lead_JR1047006-1",
+          "location": null
+        },
+        {
+          "title": "Other TechnologiesMigration Specialist MDC – Montreal, CanadaJR1046749 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/MDC--Montreal/Migration-Specialist_JR1046749-1",
+          "location": null
+        },
+        {
+          "title": "AI/ML/Data ScienceGenAI Architect Charlotte, NC, United States of AmericaJR1046998 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Charlotte-NC/GenAI-Architect_JR1046998",
+          "location": null
+        },
+        {
+          "title": "JavaJava Architect Charlotte, NC, United States of AmericaJR1046999 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Charlotte-NC/Java-Architect_JR1046999",
+          "location": null
+        },
+        {
+          "title": "Other TechnologiesWorkforce Strategy MDC – Montreal, CanadaJR1047001 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/MDC--Montreal/Workforce-Strategy_JR1047001",
+          "location": null
+        },
+        {
+          "title": "Data & AnalyticsSr. Data Modeler Mississauga, ON, CanadaJR1046950 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Mississauga-ON/Sr-Data-Modeler_JR1046950",
+          "location": null
+        },
+        {
+          "title": "Data & AnalyticsSr. Data Analyst Mississauga, ON, CanadaJR1046949 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Mississauga-ON/Sr-Data-Analyst_JR1046949",
+          "location": null
+        },
+        {
+          "title": "Other TechnologiesSalesforce Data Cloud Developer Alpharetta, GA, United States of AmericaJR1046721 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Alpharetta-GA/Salesforce-Data-Cloud-Developer_JR1046721",
+          "location": null
+        },
+        {
+          "title": "BABusiness Analyst Réglementaire - Luxembourg (M/F/X) Luxembourg, LuxembourgJR1046804 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Luxembourg/Business-Analyst-Rglementaire---Luxembourg--M-F-X-_JR1046804-1",
+          "location": null
+        },
+        {
+          "title": "Other TechnologiesSalesforce Data Cloud Developer New York, NY, United States of AmericaJR1046722 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/New-York-NY/Salesforce-Data-Cloud-Developer_JR1046722",
+          "location": null
+        },
+        {
+          "title": "Business ConsultingSr. Software Developer New York, NY, United States of AmericaJR1046835 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/New-York-NY/Sr-Software-Developer_JR1046835",
+          "location": null
+        },
+        {
+          "title": "QC - ManualSr. Software Developer New York, NY, United States of AmericaJR1046836 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/New-York-NY/Sr-Software-Developer_JR1046836",
+          "location": null
+        },
+        {
+          "title": "Business ConsultingSr. Software Developer New York, NY, United States of AmericaJR1046833 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/New-York-NY/Sr-Software-Developer_JR1046833",
+          "location": null
+        },
+        {
+          "title": "Data & AnalyticsData Governance Lead Mississauga, ON, CanadaJR1046888 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Mississauga-ON/Data-Governance-Lead_JR1046888",
+          "location": null
+        },
+        {
+          "title": "Other TechnologiesSenior Application Engineer (Full Stack, AI-Enabled) Toronto, ON, CanadaJR1046818 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Toronto-ON/Senior-Application-Engineer--Full-Stack--AI-Enabled-_JR1046818",
+          "location": null
+        },
+        {
+          "title": "BAIngénieur Réseau & Gestion des Flux (M/F/X) (Evergreen) Paris, FranceJR1046811 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Paris/Ingnieur-Rseau---Gestion-des-Flux--M-F-X-_JR1046811",
+          "location": null
+        },
+        {
+          "title": "BAFunctional Analyst Funds & Asset Management - Luxembourg (M/F/X) Luxembourg, LuxembourgJR1046788 · Apply now",
+          "url": "https://synechron.wd1.myworkdayjobs.com/SynechronCareers/job/Luxembourg/Functional-Analyst-Funds---Asset-Management---Luxembourg--M-F-X-_JR1046788",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T12:53:29.989Z",
+      "note": "37 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Vaco",
+      "careers_url": "https://www.vaco.com/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "News FORBES: Job satisfaction is key to workplace productivity, but how do you get it? Read More",
+          "url": "https://www.forbes.com/sites/barnabylashbrooke/2023/07/13/job-satisfaction-is-key-to-workplace-productivity-but-how-do-you-get-it/?sh=c2e9c05587bb",
+          "location": null
+        },
+        {
+          "title": "Work with our Clients",
+          "url": "https://jobs.vaco.com/home",
+          "location": null
+        },
+        {
+          "title": "Career Resources",
+          "url": "https://www.vaco.com/resources/?_resource_type=career-resources",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T12:53:55.629Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "S3 (Strategic Staffing Solutions)",
+      "careers_url": "https://www.strategicstaff.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 11,
+      "jobs": [
+        {
+          "title": "North America148",
+          "url": "https://strategicstaff.com/careers/jobs/north-america/",
+          "location": null
+        },
+        {
+          "title": "Latin America19",
+          "url": "https://strategicstaff.com/careers/jobs/latin-america/",
+          "location": null
+        },
+        {
+          "title": "Europe13",
+          "url": "https://strategicstaff.com/careers/jobs/europe/",
+          "location": null
+        },
+        {
+          "title": "Asia9",
+          "url": "https://strategicstaff.com/careers/jobs/asia/",
+          "location": null
+        },
+        {
+          "title": "Senior Cybersecurity GRC Analyst",
+          "url": "https://strategicstaff.com/careers/job/senior-cybersecurity-grc-analyst-249061/",
+          "location": null
+        },
+        {
+          "title": "IAM Application Analyst",
+          "url": "https://strategicstaff.com/careers/job/iam-application-analyst-249058/",
+          "location": null
+        },
+        {
+          "title": "Senior Workday Financials Engineer",
+          "url": "https://strategicstaff.com/careers/job/senior-workday-financials-engineer-249043/",
+          "location": null
+        },
+        {
+          "title": "Dispute Specialist",
+          "url": "https://strategicstaff.com/careers/job/dispute-specialist-249057/",
+          "location": null
+        },
+        {
+          "title": "Administrative Assistant",
+          "url": "https://strategicstaff.com/careers/job/administrative-assistant-249052/",
+          "location": null
+        },
+        {
+          "title": "Network Engineer – Cisco Infrastructure & Network Security",
+          "url": "https://strategicstaff.com/careers/job/network-engineer-cisco-infrastructure-network-security-248997/",
+          "location": null
+        },
+        {
+          "title": "H1B-LCA Posting",
+          "url": "https://strategicstaff.com/h1b-lca-posting/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T12:54:02.749Z",
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Softworld (A Kelly Company)",
+      "careers_url": "https://www.softworldinc.com/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "jobs.softworldinc.com - opens in a new window",
+          "url": "https://jobs.softworldinc.com/",
+          "location": null
+        },
+        {
+          "title": "jobs.vitaglobalsciences.com - opens in a new window",
+          "url": "https://jobs.vitaglobalsciences.com/?__hstc=38340220.d9c2ec6e7f42c05967f61fd7b7d68f26.1798462450982.1798462450982.1798462450982.1&__hssc=38340220.1.1798462450982&__hsfp=6baf45bd6a62d348e9855cddd35e2b28",
+          "location": null
+        },
+        {
+          "title": "jobs.kellytelecom.com - opens in a new window",
+          "url": "https://jobs.kellytelecom.com/?__hstc=38340220.d9c2ec6e7f42c05967f61fd7b7d68f26.1798462450982.1798462450982.1798462450982.1&__hssc=38340220.1.1798462450982&__hsfp=6baf45bd6a62d348e9855cddd35e2b28",
+          "location": null
+        },
+        {
+          "title": "jobs.tgfederal.com - opens in a new window",
+          "url": "https://jobs.tgfederal.com/?__hstc=38340220.d9c2ec6e7f42c05967f61fd7b7d68f26.1798462450982.1798462450982.1798462450982.1&__hssc=38340220.1.1798462450982&__hsfp=6baf45bd6a62d348e9855cddd35e2b28",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T12:54:09.713Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Akkodis (Modis)",
+      "careers_url": "https://www.akkodis.com/en-us/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-28T12:54:16.995Z",
+      "note": "page load timed out (page.goto: Timeout 20000ms exceeded.)"
+    },
+    {
+      "company": "bcforward",
+      "careers_url": "https://www.bcforward.com/find-a-job/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Find a JobFind a Job",
+          "url": "https://www.bcforward.com/find-a-job",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T12:54:38.056Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Diverse Lynx",
+      "careers_url": "https://diverse-lynx-llc.careerplug.com/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 31,
+      "jobs": [
+        {
+          "title": "Dental Assistant I in New York, NY",
+          "url": "https://diverse-lynx-llc.careerplug.com/jobs/2096001",
+          "location": null
+        },
+        {
+          "title": "Dental Assistant I in New York, NY",
+          "url": "https://diverse-lynx-llc.careerplug.com/jobs/2098294",
+          "location": null
+        },
+        {
+          "title": "Dental Hygienist in New York, NY",
+          "url": "https://diverse-lynx-llc.careerplug.com/jobs/2766564",
+          "location": null
+        },
+        {
+          "title": "Director in Enid, OK",
+          "url": "https://diverse-lynx-llc.careerplug.com/jobs/2572219",
+          "location": null
+        },
+        {
+          "title": "HR Assistant in Brooklyn, NY",
+          "url": "https://diverse-lynx-llc.careerplug.com/jobs/3065907",
+          "location": null
+        },
+        {
+          "title": "HR Coordinator in Allentown, PA",
+          "url": "https://diverse-lynx-llc.careerplug.com/jobs/2467556",
+          "location": null
+        },
+        {
+          "title": "HR Director in Palmdale, CA",
+          "url": "https://diverse-lynx-llc.careerplug.com/jobs/2745051",
+          "location": null
+        },
+        {
+          "title": "Human Resources Assistant in Brooklyn, NY",
+          "url": "https://diverse-lynx-llc.careerplug.com/jobs/2260847",
+          "location": null
+        },
+        {
+          "title": "Infection Preventionist in New York, NY",
+          "url": "https://diverse-lynx-llc.careerplug.com/jobs/2114084",
+          "location": null
+        },
+        {
+          "title": "Interventional Radiology RN in Atlantic City, NJ",
+          "url": "https://diverse-lynx-llc.careerplug.com/jobs/2428495",
+          "location": null
+        },
+        {
+          "title": "IR RAD TECH in New York, NY",
+          "url": "https://diverse-lynx-llc.careerplug.com/jobs/2079652",
+          "location": null
+        },
+        {
+          "title": "Job Opportunity for Medical Assistant in Pasadena, CA in Pasadena , CA",
+          "url": "https://diverse-lynx-llc.careerplug.com/jobs/2749037",
+          "location": null
+        },
+        {
+          "title": "Licensed Clinical Social Worker LCSW in Oklahoma, OK",
+          "url": "https://diverse-lynx-llc.careerplug.com/jobs/2097058",
+          "location": null
+        },
+        {
+          "title": "Licensed Master Social Worker in New York, NY",
+          "url": "https://diverse-lynx-llc.careerplug.com/jobs/2099728",
+          "location": null
+        },
+        {
+          "title": "Licensed Master Social Worker in New York, NY",
+          "url": "https://diverse-lynx-llc.careerplug.com/jobs/2123727",
+          "location": null
+        },
+        {
+          "title": "Licensed Master Social Worker in Bronx, NY",
+          "url": "https://diverse-lynx-llc.careerplug.com/jobs/2452538",
+          "location": null
+        },
+        {
+          "title": "Licensed Master Social Worker in Bronx, NY",
+          "url": "https://diverse-lynx-llc.careerplug.com/jobs/2684032",
+          "location": null
+        },
+        {
+          "title": "Licensed Master Social Worker LMSW in New York, NY",
+          "url": "https://diverse-lynx-llc.careerplug.com/jobs/2087132",
+          "location": null
+        },
+        {
+          "title": "Licensed Professional Counselor LPC in Oklahoma, OK",
+          "url": "https://diverse-lynx-llc.careerplug.com/jobs/2097091",
+          "location": null
+        },
+        {
+          "title": "LICENSE VOCATIONAL NURSE in Beverly Hills, CA",
+          "url": "https://diverse-lynx-llc.careerplug.com/jobs/2737201",
+          "location": null
+        },
+        {
+          "title": "LVN in Los Angeles, CA",
+          "url": "https://diverse-lynx-llc.careerplug.com/jobs/3073435",
+          "location": null
+        },
+        {
+          "title": "LVN Case Manager in Pasadena , CA",
+          "url": "https://diverse-lynx-llc.careerplug.com/jobs/2480020",
+          "location": null
+        },
+        {
+          "title": "Mammography Tech in Salinas, CA",
+          "url": "https://diverse-lynx-llc.careerplug.com/jobs/2087065",
+          "location": null
+        },
+        {
+          "title": "Mammography Tech in Salinas, CA",
+          "url": "https://diverse-lynx-llc.careerplug.com/jobs/2087129",
+          "location": null
+        },
+        {
+          "title": "Mammography Technologist in Salinas, CA",
+          "url": "https://diverse-lynx-llc.careerplug.com/jobs/2087151",
+          "location": null
+        },
+        {
+          "title": "Medical Assistant in Torrance, CA",
+          "url": "https://diverse-lynx-llc.careerplug.com/jobs/2478511",
+          "location": null
+        },
+        {
+          "title": "Medical Assistant in Tarzana , CA",
+          "url": "https://diverse-lynx-llc.careerplug.com/jobs/2478674",
+          "location": null
+        },
+        {
+          "title": "Medical Assistant in Salinas, CA",
+          "url": "https://diverse-lynx-llc.careerplug.com/jobs/2584272",
+          "location": null
+        },
+        {
+          "title": "Medical Assistant in Oakland, CA",
+          "url": "https://diverse-lynx-llc.careerplug.com/jobs/2693880",
+          "location": null
+        },
+        {
+          "title": "Medical Assistant in Pasadena , CA",
+          "url": "https://diverse-lynx-llc.careerplug.com/jobs/2748246",
+          "location": null
+        },
+        {
+          "title": "Powered by",
+          "url": "https://www.careerplug.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T12:54:45.691Z",
+      "note": "31 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "TekPartners (INSPYR Solutions)",
+      "careers_url": "https://www.inspyrsolutions.com/job-search/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 13,
+      "jobs": [
+        {
+          "title": "Global Job Search",
+          "url": "https://www.inspyrsolutions.com/igsjob-search/",
+          "location": null
+        },
+        {
+          "title": "Job Alerts",
+          "url": "https://www.inspyrsolutions.com/job-alert/",
+          "location": null
+        },
+        {
+          "title": "Financial Crimes & Regulatory Audit Consultant",
+          "url": "https://www.inspyrsolutions.com/job/26-161158-financial-crimes-regulatory-audit-consultant-remote-ia/",
+          "location": null
+        },
+        {
+          "title": "Software Engineer III",
+          "url": "https://www.inspyrsolutions.com/job/26-161190-software-engineer-iii-sunnyvale-ca/",
+          "location": null
+        },
+        {
+          "title": "Program Manager III",
+          "url": "https://www.inspyrsolutions.com/job/26-161189-program-manager-iii-menlo-park-ca/",
+          "location": null
+        },
+        {
+          "title": "Mechanical Engineer V",
+          "url": "https://www.inspyrsolutions.com/job/26-159724-mechanical-engineer-v-redmond-wa/",
+          "location": null
+        },
+        {
+          "title": "Mechanical Engineer III",
+          "url": "https://www.inspyrsolutions.com/job/26-159795-mechanical-engineer-iii-seattle-wa/",
+          "location": null
+        },
+        {
+          "title": "Mechanical Engineer II",
+          "url": "https://www.inspyrsolutions.com/job/26-160036-mechanical-engineer-ii-westborough-ma/",
+          "location": null
+        },
+        {
+          "title": "Technical Support Technician",
+          "url": "https://www.inspyrsolutions.com/job/26-160918-technical-support-technician-manassas-va/",
+          "location": null
+        },
+        {
+          "title": "Technical Support Tech I",
+          "url": "https://www.inspyrsolutions.com/job/26-160911-technical-support-tech-i-redmond-wa/",
+          "location": null
+        },
+        {
+          "title": "Designer",
+          "url": "https://www.inspyrsolutions.com/job/26-160912-designer-san-francisco-ca/",
+          "location": null
+        },
+        {
+          "title": "Account Support Specialist",
+          "url": "https://www.inspyrsolutions.com/job/26-161192-account-support-specialist-doraville-ga/",
+          "location": null
+        },
+        {
+          "title": "LCA LISTINGS",
+          "url": "https://www.inspyrsolutions.com/lca-postings",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T12:55:00.772Z",
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Volt",
+      "careers_url": "https://jobs.volt.com/browse-jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 11,
+      "jobs": [
+        {
+          "title": "Search Jobs",
+          "url": "https://jobs.volt.com/browse-jobs",
+          "location": null
+        },
+        {
+          "title": "Industrial Electrician - 2nd shift",
+          "url": "https://jobs.volt.com/job/industrial-electrician-2nd-shift-in-san-diego-ca-7262003",
+          "location": null
+        },
+        {
+          "title": "Quality Test Technician - Turbine Engines",
+          "url": "https://jobs.volt.com/job/quality-test-technician-turbine-engines-in-san-diego-ca-6881245",
+          "location": null
+        },
+        {
+          "title": "Facility Coordinator",
+          "url": "https://jobs.volt.com/job/facility-coordinator-in-san-diego-ca-7319436",
+          "location": null
+        },
+        {
+          "title": "Mechanical Designer",
+          "url": "https://jobs.volt.com/job/mechanical-designer-in-stratford-wi-7279226",
+          "location": null
+        },
+        {
+          "title": "Senior CNC Machinist",
+          "url": "https://jobs.volt.com/job/senior-cnc-machinist-in-hawthorne-ca-7297465",
+          "location": null
+        },
+        {
+          "title": "Accountant",
+          "url": "https://jobs.volt.com/job/accountant-in-pittsburgh-pa-7239346",
+          "location": null
+        },
+        {
+          "title": "Refrigeration Tech",
+          "url": "https://jobs.volt.com/job/refrigeration-tech-in-santa-maria-ca-7296056",
+          "location": null
+        },
+        {
+          "title": "Senior Quality Assurance Associate",
+          "url": "https://jobs.volt.com/job/senior-quality-assurance-associate-in-windsor-ns-7298887",
+          "location": null
+        },
+        {
+          "title": "Talent Acquisition Specialist (Recruiter)",
+          "url": "https://jobs.volt.com/job/talent-acquisition-specialist-recruiter-in-san-diego-ca-7274451",
+          "location": null
+        },
+        {
+          "title": "Process Engineer",
+          "url": "https://jobs.volt.com/job/process-engineer-in-fremont-ca-7250130",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T12:55:08.148Z",
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Cprime",
+      "careers_url": "https://www.cprime.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-28T12:55:22.606Z",
+      "note": "bot-guard: block wording found on page"
+    },
+    {
+      "company": "United Software Group",
+      "careers_url": "https://www.usgrpinc.com/career.php",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "View HOT JOBS",
+          "url": "https://www.usgrpinc.com/open-jobs.php",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T12:55:28.016Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Trigyn Technologies",
+      "careers_url": "https://careers.smartrecruiters.com/TrigynTechnologies1",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 33,
+      "jobs": [
+        {
+          "title": "Get in touch!",
+          "url": "https://jobs.smartrecruiters.com/oneclick-ui/company/TrigynTechnologies1/job/1113168154?lang=en&sid=&dcr_ci=TrigynTechnologies1",
+          "location": null
+        },
+        {
+          "title": "SR. Business Analyst (BPMN) - REF17S",
+          "url": "https://jobs.smartrecruiters.com/TrigynTechnologies1/94724464-sr-business-analyst-bpmn-",
+          "location": null
+        },
+        {
+          "title": "Help Desk Analyst Level 1 - REF15X",
+          "url": "https://jobs.smartrecruiters.com/TrigynTechnologies1/93678158-help-desk-analyst-level-1",
+          "location": null
+        },
+        {
+          "title": "Web Developer (HTML / Javascript /NodeJS /java - REF13Z",
+          "url": "https://jobs.smartrecruiters.com/TrigynTechnologies1/92563602-web-developer-html-javascript-nodejs-java",
+          "location": null
+        },
+        {
+          "title": "Software Developer (OO, Java) - REF7X",
+          "url": "https://jobs.smartrecruiters.com/TrigynTechnologies1/90873344-software-developer-oo-java-",
+          "location": null
+        },
+        {
+          "title": "Netezza Developer - REF8D",
+          "url": "https://jobs.smartrecruiters.com/TrigynTechnologies1/91909557-netezza-developer",
+          "location": null
+        },
+        {
+          "title": "Sr. Test Engineer - REF25O",
+          "url": "https://jobs.smartrecruiters.com/TrigynTechnologies1/98604658-sr-test-engineer",
+          "location": null
+        },
+        {
+          "title": "UI Developer - REF18B",
+          "url": "https://jobs.smartrecruiters.com/TrigynTechnologies1/95047611-ui-developer",
+          "location": null
+        },
+        {
+          "title": "Automotive Electronics Installer - REF33I",
+          "url": "https://jobs.smartrecruiters.com/TrigynTechnologies1/105670609-automotive-electronics-installer",
+          "location": null
+        },
+        {
+          "title": "Help Desk Technician - REF24H",
+          "url": "https://jobs.smartrecruiters.com/TrigynTechnologies1/98534609-help-desk-technician",
+          "location": null
+        },
+        {
+          "title": "Business Analyst (K-12) Educational - REF36S",
+          "url": "https://jobs.smartrecruiters.com/TrigynTechnologies1/106274972-business-analyst-k-12-educational",
+          "location": null
+        },
+        {
+          "title": "Sr PeopleSoft Techno-Functional Analyst (Absence MGMT/Time & Labor) - REF22E",
+          "url": "https://jobs.smartrecruiters.com/TrigynTechnologies1/96106805-sr-peoplesoft-techno-functional-analyst-absence-mgmt-time-labor-",
+          "location": null
+        },
+        {
+          "title": "Sr. Cisco Network Engineer - REF14E",
+          "url": "https://jobs.smartrecruiters.com/TrigynTechnologies1/92652299-sr-cisco-network-engineer",
+          "location": null
+        },
+        {
+          "title": "Project Manager (building data centers, banking) - REF38X",
+          "url": "https://jobs.smartrecruiters.com/TrigynTechnologies1/107214138-project-manager-building-data-centers-banking-",
+          "location": null
+        },
+        {
+          "title": "Java 7/8 Developer - REF37E",
+          "url": "https://jobs.smartrecruiters.com/TrigynTechnologies1/106721366-java-7-8-developer",
+          "location": null
+        },
+        {
+          "title": "Project Manager (Banking, Infrastructure, Windows Migration) - REF35V",
+          "url": "https://jobs.smartrecruiters.com/TrigynTechnologies1/106120021-project-manager-banking-infrastructure-windows-migration-",
+          "location": null
+        },
+        {
+          "title": "Front End Java Script /Splunk/AngularJS Developer - REF34Y",
+          "url": "https://jobs.smartrecruiters.com/TrigynTechnologies1/106036460-front-end-java-script-splunk-angularjs-developer",
+          "location": null
+        },
+        {
+          "title": "Social Media & Desktop Support Specialist - REF32O",
+          "url": "https://jobs.smartrecruiters.com/TrigynTechnologies1/104266562-social-media-desktop-support-specialist",
+          "location": null
+        },
+        {
+          "title": "Python - Cloud Infrastructure Developer - REF31F",
+          "url": "https://jobs.smartrecruiters.com/TrigynTechnologies1/103624636-python-cloud-infrastructure-developer",
+          "location": null
+        },
+        {
+          "title": "Project Manager, Banking, Security - REF29Z",
+          "url": "https://jobs.smartrecruiters.com/TrigynTechnologies1/100802727-project-manager-banking-security",
+          "location": null
+        },
+        {
+          "title": "EEO Paralegal Consultant - REF30R",
+          "url": "https://jobs.smartrecruiters.com/TrigynTechnologies1/103024105-eeo-paralegal-consultant",
+          "location": null
+        },
+        {
+          "title": "Full Stack Developer, Java, AngularJS - REF27Y",
+          "url": "https://jobs.smartrecruiters.com/TrigynTechnologies1/98719573-full-stack-developer-java-angularjs",
+          "location": null
+        },
+        {
+          "title": "EEO Paralegal Consultant - REF23S",
+          "url": "https://jobs.smartrecruiters.com/TrigynTechnologies1/98337082-eeo-paralegal-consultant",
+          "location": null
+        },
+        {
+          "title": "Attorney (FOIL, Litigation & Subpoena experience) - REF20L",
+          "url": "https://jobs.smartrecruiters.com/TrigynTechnologies1/95215481-attorney-foil-litigation-subpoena-experience-",
+          "location": null
+        },
+        {
+          "title": "Sr. Sitecore 8.x Architect/Developer - REF9K",
+          "url": "https://jobs.smartrecruiters.com/TrigynTechnologies1/93178702-sr-sitecore-8-x-architect-developer",
+          "location": null
+        },
+        {
+          "title": "AWS Architect, DevOPS & Python Scripting - REF12X",
+          "url": "https://jobs.smartrecruiters.com/TrigynTechnologies1/92553468-aws-architect-devops-python-scripting",
+          "location": null
+        },
+        {
+          "title": "FLMA Consultant - REF11T",
+          "url": "https://jobs.smartrecruiters.com/TrigynTechnologies1/92023004-flma-consultant",
+          "location": null
+        },
+        {
+          "title": "DevOps Engineer - REF26W",
+          "url": "https://jobs.smartrecruiters.com/TrigynTechnologies1/98712508-devops-engineer",
+          "location": null
+        },
+        {
+          "title": "WEBSPHERE WTX/WPS Developer - REF28R",
+          "url": "https://jobs.smartrecruiters.com/TrigynTechnologies1/98896216-websphere-wtx-wps-developer",
+          "location": null
+        },
+        {
+          "title": "Sr. Project Manager (Educational) - REF21J",
+          "url": "https://jobs.smartrecruiters.com/TrigynTechnologies1/95642156-sr-project-manager-educational-",
+          "location": null
+        },
+        {
+          "title": "BI Systems Analyst (Cognos TM1) - REF19E",
+          "url": "https://jobs.smartrecruiters.com/TrigynTechnologies1/95186301-bi-systems-analyst-cognos-tm1-",
+          "location": null
+        },
+        {
+          "title": "IT Senior Project Manager - REF16H",
+          "url": "https://jobs.smartrecruiters.com/TrigynTechnologies1/94506935-it-senior-project-manager",
+          "location": null
+        },
+        {
+          "title": "Sr. Quality Analyst - REF10H",
+          "url": "https://jobs.smartrecruiters.com/TrigynTechnologies1/92022191-sr-quality-analyst",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T12:55:35.832Z",
+      "note": "33 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Compugain",
+      "careers_url": "https://careers.smartrecruiters.com/Compugain1",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "Get in touch!",
+          "url": "https://jobs.smartrecruiters.com/oneclick-ui/company/Compugain1/job/1673204250?lang=en&sid=&dcr_ci=Compugain1",
+          "location": null
+        },
+        {
+          "title": "Python3 Developer - REF3Q",
+          "url": "https://jobs.smartrecruiters.com/Compugain1/743999722150492-python3-developer",
+          "location": null
+        },
+        {
+          "title": "Sr. Data Analyst (Brokerage/Finance) - SQL/Python - REF10R",
+          "url": "https://jobs.smartrecruiters.com/Compugain1/743999723884801-sr-data-analyst-brokerage-finance-sql-python",
+          "location": null
+        },
+        {
+          "title": "JIRA Developer - REF9R",
+          "url": "https://jobs.smartrecruiters.com/Compugain1/743999723884413-jira-developer",
+          "location": null
+        },
+        {
+          "title": "Sr. Data Engineer - REF7Q",
+          "url": "https://jobs.smartrecruiters.com/Compugain1/743999722586402-sr-data-engineer",
+          "location": null
+        },
+        {
+          "title": "Sr SDET - REF6U",
+          "url": "https://jobs.smartrecruiters.com/Compugain1/743999722153362-sr-sdet",
+          "location": null
+        },
+        {
+          "title": "Java Developer 2 - REF5L",
+          "url": "https://jobs.smartrecruiters.com/Compugain1/743999722152217-java-developer-2",
+          "location": null
+        },
+        {
+          "title": "Mid-Sr Java Developer - REF2A",
+          "url": "https://jobs.smartrecruiters.com/Compugain1/743999722043811-mid-sr-java-developer",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T12:55:44.567Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Centizen",
+      "careers_url": "https://careers.centizenapps.com/remotejobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Apply for Jobs",
+          "url": "https://www.centizen.com/remote-it-jobs/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T12:55:52.464Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "CCS Global Tech",
+      "careers_url": "https://ccsglobaltech.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Career Resources for Veterans",
+          "url": "https://ccsglobaltech.com/training-solutions/#career-resources-for-veterans",
+          "location": null
+        },
+        {
+          "title": "Current Openings",
+          "url": "https://ccsglobaltech.com/open-positions/",
+          "location": null
+        },
+        {
+          "title": "Search Open Jobs",
+          "url": "https://ccsglobaltech.com/current-openings",
+          "location": null
+        },
+        {
+          "title": "View CCS (US) Positions",
+          "url": "https://ccsglobaltech.com/careers-us/",
+          "location": null
+        },
+        {
+          "title": "View CCS (CR) Positions",
+          "url": "https://ccsglobaltech.com/careers-cr/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T12:56:02.080Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "EClaro",
+      "careers_url": "https://www.careers-eclaro.com/job-search",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 15,
+      "jobs": [
+        {
+          "title": "Job Match",
+          "url": "https://www.careers-eclaro.com/job-match",
+          "location": null
+        },
+        {
+          "title": "Job Search",
+          "url": "https://www.careers-eclaro.com/job-search",
+          "location": null
+        },
+        {
+          "title": "Philippines",
+          "url": "https://www.careers-eclaro.com/ph-job-search",
+          "location": null
+        },
+        {
+          "title": "Assoc. Scientist",
+          "url": "https://www.careers-eclaro.com/job/6667/assoc_scientist",
+          "location": null
+        },
+        {
+          "title": "Assoc Scientist",
+          "url": "https://www.careers-eclaro.com/job/6666/assoc_scientist",
+          "location": null
+        },
+        {
+          "title": "Senior FinOps Consultant – Cloud &amp; AI Financial Operations",
+          "url": "https://www.careers-eclaro.com/job/6664/senior_finops_consultant_cloud_amp_ai_financial_operations",
+          "location": null
+        },
+        {
+          "title": "Senior Systems Engineer",
+          "url": "https://www.careers-eclaro.com/job/6630/senior_systems_engineer",
+          "location": null
+        },
+        {
+          "title": "Clinical Laboratory Technician",
+          "url": "https://www.careers-eclaro.com/job/6613/clinical_laboratory_technician",
+          "location": null
+        },
+        {
+          "title": "HR4U HR Service Center Advisor",
+          "url": "https://www.careers-eclaro.com/job/6615/hr4u_hr_service_center_advisor",
+          "location": null
+        },
+        {
+          "title": "HR4U HR Service Center Advisor",
+          "url": "https://www.careers-eclaro.com/job/6616/hr4u_hr_service_center_advisor",
+          "location": null
+        },
+        {
+          "title": "Accounting Manager - General IV",
+          "url": "https://www.careers-eclaro.com/job/6611/accounting_manager_general_iv",
+          "location": null
+        },
+        {
+          "title": "Senior Network Engineer",
+          "url": "https://www.careers-eclaro.com/job/6608/senior_network_engineer",
+          "location": null
+        },
+        {
+          "title": "ITSM Asset Management Engineer",
+          "url": "https://www.careers-eclaro.com/job/6106/itsm_asset_management_engineer",
+          "location": null
+        },
+        {
+          "title": "Previous",
+          "url": "https://www.careers-eclaro.com/api/requisitions/search?page=2",
+          "location": null
+        },
+        {
+          "title": "Next",
+          "url": "https://www.careers-eclaro.com/api/requisitions/search?page=4",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T12:56:13.962Z",
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}
