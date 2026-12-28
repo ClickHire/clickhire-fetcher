@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1817,
-    "needs_review": 247,
+    "done": 1840,
+    "needs_review": 249,
     "failed": 5
   },
-  "last_run_id": "52298720480",
-  "run_count": 79,
+  "last_run_id": "52360756288",
+  "run_count": 80,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -14489,8 +14489,183 @@
       "fetched_at": "2026-12-28T12:56:13.962Z",
       "jobs_found": 15,
       "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Piper Companies": {
+      "status": "done",
+      "run_id": "52360756288",
+      "fetched_at": "2026-12-28T18:43:34.906Z",
+      "jobs_found": 14,
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Proliance Consulting": {
+      "status": "done",
+      "run_id": "52360756288",
+      "fetched_at": "2026-12-28T18:43:49.365Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Red Oak Technologies": {
+      "status": "done",
+      "run_id": "52360756288",
+      "fetched_at": "2026-12-28T18:43:56.313Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "SGA Inc (Software Guidance & Assistance)": {
+      "status": "done",
+      "run_id": "52360756288",
+      "fetched_at": "2026-12-28T18:44:22.574Z",
+      "jobs_found": 10,
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Systems Personnel": {
+      "status": "needs-review",
+      "run_id": "52360756288",
+      "fetched_at": "2026-12-28T18:44:29.591Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://systemspersonnel.com/search-jobs/)"
+    },
+    "ExecuSearch (Tandym Group)": {
+      "status": "done",
+      "run_id": "52360756288",
+      "fetched_at": "2026-12-28T18:44:30.693Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "IntraEdge": {
+      "status": "done",
+      "run_id": "52360756288",
+      "fetched_at": "2026-12-28T18:44:40.364Z",
+      "jobs_found": 200,
+      "note": "200 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "ACRO Service Corp": {
+      "status": "done",
+      "run_id": "52360756288",
+      "fetched_at": "2026-12-28T18:44:47.850Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Advantage Resourcing": {
+      "status": "done",
+      "run_id": "52360756288",
+      "fetched_at": "2026-12-28T18:44:54.707Z",
+      "jobs_found": 30,
+      "note": "30 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Tier4Group": {
+      "status": "done",
+      "run_id": "52360756288",
+      "fetched_at": "2026-12-28T18:45:04.179Z",
+      "jobs_found": 17,
+      "note": "17 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Aquent": {
+      "status": "done",
+      "run_id": "52360756288",
+      "fetched_at": "2026-12-28T18:45:12.954Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "ConsultNet": {
+      "status": "done",
+      "run_id": "52360756288",
+      "fetched_at": "2026-12-28T18:45:20.135Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "GDH Consulting": {
+      "status": "done",
+      "run_id": "52360756288",
+      "fetched_at": "2026-12-28T18:45:27.012Z",
+      "jobs_found": 8,
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Synergis": {
+      "status": "done",
+      "run_id": "52360756288",
+      "fetched_at": "2026-12-28T18:45:34.071Z",
+      "jobs_found": 18,
+      "note": "18 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Rangam Consultants": {
+      "status": "done",
+      "run_id": "52360756288",
+      "fetched_at": "2026-12-28T18:45:41.846Z",
+      "jobs_found": 9,
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "TPA Technologies": {
+      "status": "done",
+      "run_id": "52360756288",
+      "fetched_at": "2026-12-28T18:45:50.327Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "ProFocus Technology": {
+      "status": "done",
+      "run_id": "52360756288",
+      "fetched_at": "2026-12-28T18:45:57.252Z",
+      "jobs_found": 22,
+      "note": "22 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Technology Partners": {
+      "status": "done",
+      "run_id": "52360756288",
+      "fetched_at": "2026-12-28T18:46:07.832Z",
+      "jobs_found": 15,
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Digital Prospectors": {
+      "status": "done",
+      "run_id": "52360756288",
+      "fetched_at": "2026-12-28T18:46:16.468Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "LRS Consulting Services": {
+      "status": "needs-review",
+      "run_id": "52360756288",
+      "fetched_at": "2026-12-28T18:46:31.548Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: Timeout 20000ms exceeded.)"
+    },
+    "Kineticom": {
+      "status": "done",
+      "run_id": "52360756288",
+      "fetched_at": "2026-12-28T18:46:52.607Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "TPI Global": {
+      "status": "done",
+      "run_id": "52360756288",
+      "fetched_at": "2026-12-28T18:46:59.420Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "TriStarr": {
+      "status": "done",
+      "run_id": "52360756288",
+      "fetched_at": "2026-12-28T18:47:15.053Z",
+      "jobs_found": 34,
+      "note": "34 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Verigent": {
+      "status": "done",
+      "run_id": "52360756288",
+      "fetched_at": "2026-12-28T18:47:22.406Z",
+      "jobs_found": 16,
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Abhyanthsolutions": {
+      "status": "done",
+      "run_id": "52360756288",
+      "fetched_at": "2026-12-28T18:47:29.987Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
     }
   },
-  "updated_at": "2026-12-28T12:56:28.208Z",
+  "updated_at": "2026-12-28T18:47:38.248Z",
   "version": 1
 }

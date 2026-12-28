@@ -1,0 +1,2411 @@
+{
+  "summary": {
+    "run_id": "52360756288",
+    "run_at": "2026-12-28T18:47:38.248Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 23,
+    "needs_review": 2,
+    "failed": 0,
+    "raw_found": 420,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 581
+  },
+  "results": [
+    {
+      "company": "Piper Companies",
+      "careers_url": "https://careers.pipercompanies.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 14,
+      "jobs": [
+        {
+          "title": "Network Controller",
+          "url": "https://careers.pipercompanies.com/details/6800/network_controller",
+          "location": null
+        },
+        {
+          "title": "QA Automation Engineer Senior",
+          "url": "https://careers.pipercompanies.com/details/6801/qa_automation_engineer_senior",
+          "location": null
+        },
+        {
+          "title": "Program Acquisition Specialist - Active TS/SCI Required",
+          "url": "https://careers.pipercompanies.com/details/6772/program_acquisition_specialist_active_tssci_required",
+          "location": null
+        },
+        {
+          "title": "Senior QA Automation Engineer",
+          "url": "https://careers.pipercompanies.com/details/6773/senior_qa_automation_engineer",
+          "location": null
+        },
+        {
+          "title": "Senior Technical Writer",
+          "url": "https://careers.pipercompanies.com/details/6774/senior_technical_writer",
+          "location": null
+        },
+        {
+          "title": "DevSecOps Engineer",
+          "url": "https://careers.pipercompanies.com/details/6775/devsecops_engineer",
+          "location": null
+        },
+        {
+          "title": "Senior Technical Writer",
+          "url": "https://careers.pipercompanies.com/details/6776/senior_technical_writer",
+          "location": null
+        },
+        {
+          "title": "Tier 3 Network Engineer",
+          "url": "https://careers.pipercompanies.com/details/6777/tier_3_network_engineer",
+          "location": null
+        },
+        {
+          "title": "Network Systems Engineer",
+          "url": "https://careers.pipercompanies.com/details/6778/network_systems_engineer",
+          "location": null
+        },
+        {
+          "title": "Network Systems Engineer",
+          "url": "https://careers.pipercompanies.com/details/6779/network_systems_engineer",
+          "location": null
+        },
+        {
+          "title": "Previous",
+          "url": "https://careers.pipercompanies.com/api/requisitions/search?page=2",
+          "location": null
+        },
+        {
+          "title": "104",
+          "url": "https://careers.pipercompanies.com/api/requisitions/search?page=104",
+          "location": null
+        },
+        {
+          "title": "Next",
+          "url": "https://careers.pipercompanies.com/api/requisitions/search?page=4",
+          "location": null
+        },
+        {
+          "title": "Join Our Talent Community",
+          "url": "https://careers.pipercompanies.com/tc",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T18:43:34.906Z",
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Proliance Consulting",
+      "careers_url": "https://prolianceconsult.com/see-job-openings/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Careers with Proliance",
+          "url": "https://prolianceconsult.com/careers-with-proliance-consulting/",
+          "location": null
+        },
+        {
+          "title": "Subscribe",
+          "url": "https://prolianceconsult.com/wpjobboard/xml/rss/?query=&location=&is_featured=",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T18:43:49.365Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Red Oak Technologies",
+      "careers_url": "https://redoaktech.com/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Submit Resume",
+          "url": "mailto:careers@redoaktech.com?subject=Resume%20Submission",
+          "location": null
+        },
+        {
+          "title": "careers@redoaktech.com",
+          "url": "mailto: careers@redoaktech.com",
+          "location": null
+        },
+        {
+          "title": "Submit Your Resume",
+          "url": "mailto:careers@redoaktech.com?subject=Resume%20submission%20for%20Content%20Engineer",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T18:43:56.313Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "SGA Inc (Software Guidance & Assistance)",
+      "careers_url": "https://www.sgainc.com/job-search/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "View details for 5 months contract opportunity for Security Engineer - hybrid W2 contract in San Jose, CA or Lehi, UT",
+          "url": "https://www.sgainc.com/job-search/26-03176",
+          "location": null
+        },
+        {
+          "title": "View details for Procurement Systems Consultant for a 6 months contract to hire role in Cary, NC",
+          "url": "https://www.sgainc.com/job-search/26-02806",
+          "location": null
+        },
+        {
+          "title": "View details for GenAI / Python / Snowflake Engineers",
+          "url": "https://www.sgainc.com/job-search/26-02908",
+          "location": null
+        },
+        {
+          "title": "View details for Sr. UI Engineer",
+          "url": "https://www.sgainc.com/job-search/26-03161",
+          "location": null
+        },
+        {
+          "title": "View details for Data Architect",
+          "url": "https://www.sgainc.com/job-search/26-03166",
+          "location": null
+        },
+        {
+          "title": "View details for Business Systems Analyst - Talent Experience",
+          "url": "https://www.sgainc.com/job-search/26-03184",
+          "location": null
+        },
+        {
+          "title": "View details for Sr. Python Automation Engineer",
+          "url": "https://www.sgainc.com/job-search/26-03142",
+          "location": null
+        },
+        {
+          "title": "View details for AI Product Manager",
+          "url": "https://www.sgainc.com/job-search/26-02846",
+          "location": null
+        },
+        {
+          "title": "View details for Business Analyst/Data Scientist",
+          "url": "https://www.sgainc.com/job-search/26-03039",
+          "location": null
+        },
+        {
+          "title": "View details for Financial Analyst",
+          "url": "https://www.sgainc.com/job-search/26-03162",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T18:44:22.574Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Systems Personnel",
+      "careers_url": "https://systemspersonnel.com/search-jobs/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-28T18:44:29.591Z",
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://systemspersonnel.com/search-jobs/)"
+    },
+    {
+      "company": "ExecuSearch (Tandym Group)",
+      "careers_url": "https://careers-wwwdev.tandymgroup.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-28T18:44:30.693Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "IntraEdge",
+      "careers_url": "https://jobs.intraedge.com/process_jobsearch.asp?apply=yes",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 200,
+      "jobs": [
+        {
+          "title": "Search Jobs",
+          "url": "https://jobs.intraedge.com/process_jobsearch.asp",
+          "location": null
+        },
+        {
+          "title": "Advanced Search",
+          "url": "https://jobs.intraedge.com/adhocjobsearch.asp",
+          "location": null
+        },
+        {
+          "title": "(Analyst/Consultant III Entry Level)",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20333&apply=yes&",
+          "location": null
+        },
+        {
+          "title": ".Net Developer",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19838&apply=yes&",
+          "location": null
+        },
+        {
+          "title": ".Net Developer",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=21823&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Adobe Enterprise Manager (AEM) Developer",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=16991&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Agentic Software Engineer",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=21476&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Agile Champion",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=22082&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Agile Champion/ Scrum Master",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19767&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Agile Champion/ Scrum Master",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=17364&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Agile Champion/ Scrum Master",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=18921&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Agile Champion/ Scrum Master",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=18960&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Agile Champion/ Scrum Master",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=18961&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Agile Champion/ Scrum Master",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19935&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Agile Champion/ Scrum Master/ TPM",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=17375&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Agile Champion/ Scrum Master/ TPM",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19610&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "AI Data Engineer",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20729&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "AI Data Engineer",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20730&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "AI Senior Engineer - Java",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20673&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "AI software Engineer",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=21471&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "AI-Augmented Full Stack Engineer",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=21475&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "AI/ML Engineer",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19886&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "AIML Engineer",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=22347&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "AIML Engineer",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=22336&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Analyst/ Consultant II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19898&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Analyst/ Consultant II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=18516&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Anaplan Developer",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=17418&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Anaplan Developer",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=18825&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Android Developer",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20599&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Android Developer",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20839&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Application Developer",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=17041&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Architect",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=18654&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Architect I",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=18978&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Architect I Premium",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=18908&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Architect I Premium",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19699&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Architect I Premium",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19827&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Architect II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=18707&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Architect II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20684&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "AWS .net Platform Engineer",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=22281&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Backend Engineer + DevOps – GCP",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20695&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Backend Engineer(Spring Boot, J2EE, Microservices, Cloud )",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20504&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Bank Argo Teller Technical Analyst",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=21479&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Big Data Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=17438&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Business Architect",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19368&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Business Intelligence (BI) Analyst",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=22344&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Business Product Analyst",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19703&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Business Product Analyst",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=22382&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "CI/CD Support Engineer",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19990&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Cisco CCDE Exam Program Manager",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19450&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Cloud Automation Engineer",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20436&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Cloud Automation Lead/Engineer - API",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20490&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Cloud Automation Lead/Engineer - API",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20491&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Cloud Platform Engineer",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20503&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Cloud Platform Engineer",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=22295&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Cloud Security Consultant/ Engineer II Premium",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=22020&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Consultant / Product Manager",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19991&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Cybersecurity Automation Engineer",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20251&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Cybersecurity Automation Engineer",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20249&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Cybersecurity Engineer",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20250&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Cybersecurity Engineer - Lead",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20703&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Cybersecurity Leader",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=17347&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Data Analyst",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=22364&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Data Engineer",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20169&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Data Engineer - AWS, Snowflake, Python",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20728&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Data Engineer /Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20243&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Data Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20596&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Data Quality Analyst",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=22363&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Data Steward",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=22030&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Data Steward / Data Governance Specialist",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=22197&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Data Steward / Data Governance Specialist",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20166&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Dev Ops Engineer",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20655&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Devops Engineer",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=21818&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Digital Product Coach",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=17372&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Digital Product Manager",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19497&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Digital Product Manager",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=18461&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "E2E Project Manager II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=21133&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "E2E Test Manager",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=21592&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "E2E Test Manager",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=21039&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=18509&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20252&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19154&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer - Python & SQL",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20701&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer I",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20767&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19016&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19031&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19082&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19084&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19086&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19371&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19459&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19351&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19475&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19476&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19244&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19257&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19259&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19505&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19508&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19509&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19588&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=18711&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=18712&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19407&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19417&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19419&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=18675&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=18558&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=18594&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19621&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19631&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19636&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=21858&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=21376&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=21446&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=21739&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=22321&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=22022&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=22250&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=22367&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=21234&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=21253&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=21274&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19743&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19760&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19762&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19781&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19792&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19813&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=18682&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=18685&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19429&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=18650&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19716&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20262&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20316&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20317&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20185&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20202&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20218&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20600&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20637&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20666&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20352&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20396&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20419&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20447&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "ENgineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20479&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20240&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "ENgineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19987&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20074&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20000&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20037&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20051&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19973&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19979&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19899&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=18719&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=18728&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=18751&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=18841&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=18845&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=18847&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=17442&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=17421&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "ENgineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=17437&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=18911&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=18914&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=18859&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=18953&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=18954&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=18989&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=21026&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=17013&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "ENgineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=17145&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=17189&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "ENgineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=17306&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=16976&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "ENgineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=17208&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20741&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20770&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20772&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20774&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20871&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II Premium",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20313&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II ( Microstrategy)",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19332&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II / Devops Engineer",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20277&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II / Devops Engineer",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20246&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II Premium",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20183&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II Premium",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20304&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II Premium",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20606&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II Premium",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20565&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II Premium",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=20361&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II Premium",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19928&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II Premium",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19874&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II Premium",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19943&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II Premium",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=21003&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II Premium",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19340&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II Premium",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19099&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II Premium",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19138&apply=yes&",
+          "location": null
+        },
+        {
+          "title": "Engineer II Premium",
+          "url": "https://jobs.intraedge.com/jobdetails.asp?jo_num=19148&apply=yes&",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T18:44:40.364Z",
+      "note": "200 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "ACRO Service Corp",
+      "careers_url": "https://acrocorp.com/find-a-job/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Get Started!",
+          "url": "https://www.acrobluestaffing.com/open-positions/",
+          "location": null
+        },
+        {
+          "title": "Get Started!",
+          "url": "https://jobs.atpsg.com/",
+          "location": null
+        },
+        {
+          "title": "Get Started!",
+          "url": "https://acrocorp.com/corporate-careers-job-openings/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T18:44:47.850Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Advantage Resourcing",
+      "careers_url": "https://careers.smartrecruiters.com/AdvantageResourcing1",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 30,
+      "jobs": [
+        {
+          "title": "Get in touch!",
+          "url": "https://jobs.smartrecruiters.com/oneclick-ui/company/AdvantageResourcing1/job/996666138?lang=en&sid=&dcr_ci=AdvantageResourcing1",
+          "location": null
+        },
+        {
+          "title": "CAD Designer - REF21A",
+          "url": "https://jobs.smartrecruiters.com/AdvantageResourcing1/84502520-cad-designer",
+          "location": null
+        },
+        {
+          "title": "Office Assistant - REF23Q",
+          "url": "https://jobs.smartrecruiters.com/AdvantageResourcing1/84579318-office-assistant",
+          "location": null
+        },
+        {
+          "title": "Production Operators - REF12S",
+          "url": "https://jobs.smartrecruiters.com/AdvantageResourcing1/84153998-production-operators",
+          "location": null
+        },
+        {
+          "title": "Maintenance Electricians Needed - REF13F",
+          "url": "https://jobs.smartrecruiters.com/AdvantageResourcing1/84154811-maintenance-electricians-needed",
+          "location": null
+        },
+        {
+          "title": "Office Clerk - REF18X",
+          "url": "https://jobs.smartrecruiters.com/AdvantageResourcing1/84481800-office-clerk",
+          "location": null
+        },
+        {
+          "title": "NPI Sweeper - REF9B",
+          "url": "https://jobs.smartrecruiters.com/AdvantageResourcing1/81385489-npi-sweeper",
+          "location": null
+        },
+        {
+          "title": "Data Entry - Warehouse - REF5F",
+          "url": "https://jobs.smartrecruiters.com/AdvantageResourcing1/81218115-data-entry",
+          "location": null
+        },
+        {
+          "title": "Forklift Drivers Needed - REF7K",
+          "url": "https://jobs.smartrecruiters.com/AdvantageResourcing1/81136143-forklift-drivers-needed",
+          "location": null
+        },
+        {
+          "title": "Data Entry/Encoder - REF6L",
+          "url": "https://jobs.smartrecruiters.com/AdvantageResourcing1/81135576-data-entry-encoder",
+          "location": null
+        },
+        {
+          "title": "Data Entry/ Mail Sorter/ 2nd & 3rd Shift Available - REF4C",
+          "url": "https://jobs.smartrecruiters.com/AdvantageResourcing1/80740526-data-entry-sorter",
+          "location": null
+        },
+        {
+          "title": "Picker/Packers - REF22J",
+          "url": "https://jobs.smartrecruiters.com/AdvantageResourcing1/84506387-picker-packers",
+          "location": null
+        },
+        {
+          "title": "Picker/ packers - REF11E",
+          "url": "https://jobs.smartrecruiters.com/AdvantageResourcing1/84010654-picker-packers",
+          "location": null
+        },
+        {
+          "title": "Senior Application Support Analyst - REF16A",
+          "url": "https://jobs.smartrecruiters.com/AdvantageResourcing1/84194589-senior-application-support-analyst",
+          "location": null
+        },
+        {
+          "title": "PC Repair Technician - REF6U",
+          "url": "https://jobs.smartrecruiters.com/AdvantageResourcing1/80450782-pc-repair-technician",
+          "location": null
+        },
+        {
+          "title": "Data Analyst - REF5V",
+          "url": "https://jobs.smartrecruiters.com/AdvantageResourcing1/80450669-data-analyst-",
+          "location": null
+        },
+        {
+          "title": "Adminstrative Assistant - REF10E",
+          "url": "https://jobs.smartrecruiters.com/AdvantageResourcing1/83971217-adminstrative-assistant",
+          "location": null
+        },
+        {
+          "title": "Branch Manager - REF41F",
+          "url": "https://jobs.smartrecruiters.com/AdvantageResourcing1/99837553-branch-manager",
+          "location": null
+        },
+        {
+          "title": "Direct Hire Recruiter - REF40O",
+          "url": "https://jobs.smartrecruiters.com/AdvantageResourcing1/99450556-direct-hire-recruiter",
+          "location": null
+        },
+        {
+          "title": "Business Analyst - REF28A",
+          "url": "https://jobs.smartrecruiters.com/AdvantageResourcing1/90437942-business-analyst",
+          "location": null
+        },
+        {
+          "title": "Inside Sales Representative - REF27C",
+          "url": "https://jobs.smartrecruiters.com/AdvantageResourcing1/90262067-inside-sales-representative",
+          "location": null
+        },
+        {
+          "title": "Account Executive (Staffing) - REF37T",
+          "url": "https://jobs.smartrecruiters.com/AdvantageResourcing1/95651022-account-executive-staffing-",
+          "location": null
+        },
+        {
+          "title": "KYC Analyst - REF42P",
+          "url": "https://jobs.smartrecruiters.com/AdvantageResourcing1/102965707-kyc-analyst",
+          "location": null
+        },
+        {
+          "title": "Trust Accounting Administrator - REF32M",
+          "url": "https://jobs.smartrecruiters.com/AdvantageResourcing1/91954012-trust-accounting-administrator",
+          "location": null
+        },
+        {
+          "title": "Office Clerk - REF20K",
+          "url": "https://jobs.smartrecruiters.com/AdvantageResourcing1/84481751-office-clerk",
+          "location": null
+        },
+        {
+          "title": "Customer Service - REF19W",
+          "url": "https://jobs.smartrecruiters.com/AdvantageResourcing1/84368023-customer-service",
+          "location": null
+        },
+        {
+          "title": "Customer Service - REF15D",
+          "url": "https://jobs.smartrecruiters.com/AdvantageResourcing1/84232441-customer-service",
+          "location": null
+        },
+        {
+          "title": "Maintenance Mechanic - REF17P",
+          "url": "https://jobs.smartrecruiters.com/AdvantageResourcing1/84260699-maintenance-mechanic",
+          "location": null
+        },
+        {
+          "title": "Dimensional Inspector Level II - REF14F",
+          "url": "https://jobs.smartrecruiters.com/AdvantageResourcing1/84157208-dimensional-inspector-level-ii",
+          "location": null
+        },
+        {
+          "title": "Account Executive - REF39X",
+          "url": "https://jobs.smartrecruiters.com/AdvantageResourcing1/99244006-account-executive",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T18:44:54.707Z",
+      "note": "30 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Tier4Group",
+      "careers_url": "https://jobs.tier4group.com/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 17,
+      "jobs": [
+        {
+          "title": "Job Seekers",
+          "url": "https://tier4group.com/job-seekers/",
+          "location": null
+        },
+        {
+          "title": "SRE Infrastructure Engineer – Data Loss Prevention (DLP) & Security Controls",
+          "url": "https://jobs.tier4group.com/jobs/sre-infrastructure-engineer-data-loss-prevention-dlp-security-controls-5664/",
+          "location": null
+        },
+        {
+          "title": "Compliance/Supervision Consultant.",
+          "url": "https://jobs.tier4group.com/jobs/compliance-supervision-consultant-7603/",
+          "location": null
+        },
+        {
+          "title": "Systems Engineer",
+          "url": "https://jobs.tier4group.com/jobs/systems-engineer-7598/",
+          "location": null
+        },
+        {
+          "title": "Technical Support Analyst",
+          "url": "https://jobs.tier4group.com/jobs/technical-support-analyst-7597/",
+          "location": null
+        },
+        {
+          "title": "IT Release Manager",
+          "url": "https://jobs.tier4group.com/jobs/it-release-manager-7584/",
+          "location": null
+        },
+        {
+          "title": "Healthcare Integration Developer",
+          "url": "https://jobs.tier4group.com/jobs/healthcare-integration-developer-7590/",
+          "location": null
+        },
+        {
+          "title": "Data Analyst/Engineer",
+          "url": "https://jobs.tier4group.com/jobs/data-analyst-engineer-7578/",
+          "location": null
+        },
+        {
+          "title": "Sr. Communications Program Manager, CDO Office",
+          "url": "https://jobs.tier4group.com/jobs/sr-communications-program-manager-cdo-office-7589/",
+          "location": null
+        },
+        {
+          "title": "Data Quality and Data Trust Lead",
+          "url": "https://jobs.tier4group.com/jobs/data-quality-and-data-trust-lead-7596/",
+          "location": null
+        },
+        {
+          "title": "Sr.Application Developer (Treasury, Asset Liability & Loan Pricing)",
+          "url": "https://jobs.tier4group.com/jobs/sr-application-developer-treasury-asset-liability-loan-pricing-7560/",
+          "location": null
+        },
+        {
+          "title": "Manager, Application Development – Financial Services",
+          "url": "https://jobs.tier4group.com/jobs/manager-application-development-financial-services-7548/",
+          "location": null
+        },
+        {
+          "title": "Sr. Financial Analyst",
+          "url": "https://jobs.tier4group.com/jobs/sr-financial-analyst-7599/",
+          "location": null
+        },
+        {
+          "title": "Scrum Master",
+          "url": "https://jobs.tier4group.com/jobs/scrum-master-7600/",
+          "location": null
+        },
+        {
+          "title": "Data Analyst",
+          "url": "https://jobs.tier4group.com/jobs/data-analyst-7585/",
+          "location": null
+        },
+        {
+          "title": "Vice President, Enterprise Portfolio Management & Strategy",
+          "url": "https://jobs.tier4group.com/jobs/vice-president-enterprise-portfolio-management-strategy-7581/",
+          "location": null
+        },
+        {
+          "title": "Next Page",
+          "url": "https://jobs.tier4group.com/jobs/page/2/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T18:45:04.179Z",
+      "note": "17 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Aquent",
+      "careers_url": "https://aquent.com/find-work/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Careers at Aquent",
+          "url": "https://aquent.com/careers-at-aquent",
+          "location": null
+        },
+        {
+          "title": "Protect Yourself from Job Scams",
+          "url": "https://aquent.com/privacy-policy/job-scams",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T18:45:12.954Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "ConsultNet",
+      "careers_url": "https://consultnet.com/about/tech-jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "SEARCH JOBS",
+          "url": "https://consultnet.com/tech-jobs/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T18:45:20.135Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "GDH Consulting",
+      "careers_url": "https://careers.smartrecruiters.com/GDHConsulting1",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "Get in touch!",
+          "url": "https://jobs.smartrecruiters.com/oneclick-ui/company/GDHConsulting1/job/987087130?lang=en&sid=&dcr_ci=GDHConsulting1",
+          "location": null
+        },
+        {
+          "title": "Security Project Manager - REF7Y",
+          "url": "https://jobs.smartrecruiters.com/GDHConsulting1/743999656043953-security-project-manager",
+          "location": null
+        },
+        {
+          "title": "Technical Support Analyst - REF11X",
+          "url": "https://jobs.smartrecruiters.com/GDHConsulting1/743999657946170-technical-support-analyst",
+          "location": null
+        },
+        {
+          "title": "Lead ITAM Process Analyst - REF10S",
+          "url": "https://jobs.smartrecruiters.com/GDHConsulting1/743999657836302-lead-itam-process-analyst",
+          "location": null
+        },
+        {
+          "title": "UC NCE - REF5L",
+          "url": "https://jobs.smartrecruiters.com/GDHConsulting1/80636208-uc-nce",
+          "location": null
+        },
+        {
+          "title": "System Test Engineer - REF4W",
+          "url": "https://jobs.smartrecruiters.com/GDHConsulting1/80635675-system-test-engineer",
+          "location": null
+        },
+        {
+          "title": "Azure Developer - REF9D",
+          "url": "https://jobs.smartrecruiters.com/GDHConsulting1/743999656046776-azure-developer",
+          "location": null
+        },
+        {
+          "title": "Software Container Expert - REF8M",
+          "url": "https://jobs.smartrecruiters.com/GDHConsulting1/743999656045070-software-container-expert",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T18:45:27.012Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Synergis",
+      "careers_url": "https://www.synergishr.com/search-jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 18,
+      "jobs": [
+        {
+          "title": "Candidates",
+          "url": "https://www.synergishr.com/search-jobs",
+          "location": null
+        },
+        {
+          "title": "Work at Synergis",
+          "url": "https://www.synergishr.com/about/#internal-careers",
+          "location": null
+        },
+        {
+          "title": "Candidates",
+          "url": "https://www.synergishr.com/job-search",
+          "location": null
+        },
+        {
+          "title": "Synergy Marketing Specialist",
+          "url": "https://www.synergishr.com/jobs/synergy-marketing-specialist-38302/",
+          "location": null
+        },
+        {
+          "title": "Vendor Risk Analyst",
+          "url": "https://www.synergishr.com/jobs/vendor-risk-analyst-38294/",
+          "location": null
+        },
+        {
+          "title": "Business Analyst",
+          "url": "https://www.synergishr.com/jobs/business-analyst-38287/",
+          "location": null
+        },
+        {
+          "title": "Business Analyst II",
+          "url": "https://www.synergishr.com/jobs/business-analyst-ii-38288/",
+          "location": null
+        },
+        {
+          "title": "IT Support",
+          "url": "https://www.synergishr.com/jobs/it-support-38286/",
+          "location": null
+        },
+        {
+          "title": "Account Processor",
+          "url": "https://www.synergishr.com/jobs/account-processor-38261/",
+          "location": null
+        },
+        {
+          "title": "DevOps Engineer IV",
+          "url": "https://www.synergishr.com/jobs/devops-engineer-iv-38256/",
+          "location": null
+        },
+        {
+          "title": "Marketing Manager III",
+          "url": "https://www.synergishr.com/jobs/marketing-manager-iii-38260/",
+          "location": null
+        },
+        {
+          "title": "Regional Safety Manager",
+          "url": "https://www.synergishr.com/jobs/regional-safety-manager-38254/",
+          "location": null
+        },
+        {
+          "title": "Software Developer IV",
+          "url": "https://www.synergishr.com/jobs/software-developer-iv-38235/",
+          "location": null
+        },
+        {
+          "title": "Current Page, Page 1",
+          "url": "https://www.synergishr.com/search-jobs/?_job_paging=1",
+          "location": null
+        },
+        {
+          "title": "Go to Page 2",
+          "url": "https://www.synergishr.com/search-jobs/?_job_paging=2",
+          "location": null
+        },
+        {
+          "title": "Go to Page 3",
+          "url": "https://www.synergishr.com/search-jobs/?_job_paging=3",
+          "location": null
+        },
+        {
+          "title": "Go to Page 8",
+          "url": "https://www.synergishr.com/search-jobs/?_job_paging=8",
+          "location": null
+        },
+        {
+          "title": "Go to Page 9",
+          "url": "https://www.synergishr.com/search-jobs/?_job_paging=9",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T18:45:34.071Z",
+      "note": "18 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Rangam Consultants",
+      "careers_url": "https://careers.smartrecruiters.com/RangamConsultantsInc2",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 9,
+      "jobs": [
+        {
+          "title": "Get in touch!",
+          "url": "https://jobs.smartrecruiters.com/oneclick-ui/company/RangamConsultantsInc2/job/986255898?lang=en&sid=&dcr_ci=RangamConsultantsInc2",
+          "location": null
+        },
+        {
+          "title": "Laboratory Technician - REF3512M",
+          "url": "https://jobs.smartrecruiters.com/RangamConsultantsInc2/743999677021503-laboratory-technician",
+          "location": null
+        },
+        {
+          "title": "Technical Consultant (Active Directory/O365) - REF3516P",
+          "url": "https://jobs.smartrecruiters.com/RangamConsultantsInc2/743999677096627-technical-consultant-active-directory-o365-",
+          "location": null
+        },
+        {
+          "title": "Lead - Security Operations Center - REF3515A",
+          "url": "https://jobs.smartrecruiters.com/RangamConsultantsInc2/743999677096072-lead-security-operations-center",
+          "location": null
+        },
+        {
+          "title": "Digital Marketing Manager - REF3524Y",
+          "url": "https://jobs.smartrecruiters.com/RangamConsultantsInc2/743999685075272-digital-marketing-manager",
+          "location": null
+        },
+        {
+          "title": "Technical Writer - REF3523O",
+          "url": "https://jobs.smartrecruiters.com/RangamConsultantsInc2/743999685075105-technical-writer",
+          "location": null
+        },
+        {
+          "title": "Customer Connections Representative - REF3520A",
+          "url": "https://jobs.smartrecruiters.com/RangamConsultantsInc2/743999678474614-customer-connections-representative",
+          "location": null
+        },
+        {
+          "title": "Administrative Assistant - REF3501C",
+          "url": "https://jobs.smartrecruiters.com/RangamConsultantsInc2/743999673825189-administrative-assistant",
+          "location": null
+        },
+        {
+          "title": "Quality Control Associate - REF3488J",
+          "url": "https://jobs.smartrecruiters.com/RangamConsultantsInc2/743999670798093-quality-control-associate",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T18:45:41.846Z",
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "TPA Technologies",
+      "careers_url": "https://tpatechnologies.com/search-jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-28T18:45:50.327Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "ProFocus Technology",
+      "careers_url": "https://www.profocustechnology.com/category/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 22,
+      "jobs": [
+        {
+          "title": "Job Seekers",
+          "url": "https://www.profocustechnology.com/job-seekers/",
+          "location": null
+        },
+        {
+          "title": "Open Positions",
+          "url": "https://www.profocustechnology.com/career-portal/",
+          "location": null
+        },
+        {
+          "title": "Staffing Careers",
+          "url": "https://www.profocustechnology.com/staffing-careers/",
+          "location": null
+        },
+        {
+          "title": "Internal Staff Benefits",
+          "url": "https://www.profocustechnology.com/staffing-careers/benefits/",
+          "location": null
+        },
+        {
+          "title": "Culture",
+          "url": "https://www.profocustechnology.com/staffing-careers/culture/",
+          "location": null
+        },
+        {
+          "title": "iOS Developer | Portland, Oregon",
+          "url": "https://www.profocustechnology.com/jobs/ios-developer-portland-oregon/",
+          "location": null
+        },
+        {
+          "title": "Laravel PHP Full-Stack Developer | Portland, Oregon",
+          "url": "https://www.profocustechnology.com/jobs/laravel-php-full-stack-developer-portland-oregon/",
+          "location": null
+        },
+        {
+          "title": "Senior Android Engineer | Remote",
+          "url": "https://www.profocustechnology.com/jobs/senior-android-engineer-remote/",
+          "location": null
+        },
+        {
+          "title": "Fullstack Software Engineer | Remote",
+          "url": "https://www.profocustechnology.com/jobs/fullstack-software-engineer-remote/",
+          "location": null
+        },
+        {
+          "title": "Azure SysOps Engineer | Remote",
+          "url": "https://www.profocustechnology.com/jobs/azure-sysops-engineer-remote/",
+          "location": null
+        },
+        {
+          "title": "Business Analyst – Digital Solutions | Salem, OR",
+          "url": "https://www.profocustechnology.com/jobs/business-analyst-digital-solutions-salem-or/",
+          "location": null
+        },
+        {
+          "title": "Business Analyst – Data Migration | Salem, OR",
+          "url": "https://www.profocustechnology.com/jobs/business-analyst-data-migration-salem-or/",
+          "location": null
+        },
+        {
+          "title": "Software Engineer – C# and .NET | Salem, OR",
+          "url": "https://www.profocustechnology.com/jobs/software-engineer-c-and-net-salem-or/",
+          "location": null
+        },
+        {
+          "title": "Sr. Database Developer | Portland, OR",
+          "url": "https://www.profocustechnology.com/jobs/sr-database-developer-portland-or/",
+          "location": null
+        },
+        {
+          "title": "Senior Android Framework Engineer | Vancouver, WA",
+          "url": "https://www.profocustechnology.com/jobs/senior-android-framework-engineer-vancouver-wa/",
+          "location": null
+        },
+        {
+          "title": "QA Engineer – 75680 | Beaverton, OR",
+          "url": "https://www.profocustechnology.com/jobs/qa-engineer-75680-beaverton-or/",
+          "location": null
+        },
+        {
+          "title": "Quality Assurance Engineer – Software Systems and Network | Portland, Oregon",
+          "url": "https://www.profocustechnology.com/jobs/quality-assurance-engineer-software-systems-and-network-portland-oregon/",
+          "location": null
+        },
+        {
+          "title": "« Older Entries",
+          "url": "https://www.profocustechnology.com/category/jobs/page/2/",
+          "location": null
+        },
+        {
+          "title": "Job Hunting",
+          "url": "https://www.profocustechnology.com/category/job-hunting/",
+          "location": null
+        },
+        {
+          "title": "Staffing Jobs",
+          "url": "https://www.profocustechnology.com/category/jobs/staffing-jobs/",
+          "location": null
+        },
+        {
+          "title": "Open Positions",
+          "url": "https://www.profocustechnology.com/tech-jobs/?pid=36804#!/",
+          "location": null
+        },
+        {
+          "title": "Continue to Openings",
+          "url": "https://www.profocustechnology.com/career-portal",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T18:45:57.252Z",
+      "note": "22 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Technology Partners",
+      "careers_url": "https://jobs.technologypartners.net/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 15,
+      "jobs": [
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.technologypartners.net/careers/skip-the-search/",
+          "location": null
+        },
+        {
+          "title": "Resources",
+          "url": "https://technologypartners.net/careers/career-resources",
+          "location": null
+        },
+        {
+          "title": "Lead Network Architect",
+          "url": "https://jobs.technologypartners.net/jobs/lead-network-architect-47234/",
+          "location": null
+        },
+        {
+          "title": "IT Project Manager III",
+          "url": "https://jobs.technologypartners.net/jobs/it-project-manager-iii-47233/",
+          "location": null
+        },
+        {
+          "title": "Sr. Strategic Sourcing Spec.",
+          "url": "https://jobs.technologypartners.net/jobs/sr-strategic-sourcing-spec-47229/",
+          "location": null
+        },
+        {
+          "title": "Solutions Architect – Database, BI and Cloud",
+          "url": "https://jobs.technologypartners.net/jobs/solutions-architect-database-bi-and-cloud-47228/",
+          "location": null
+        },
+        {
+          "title": "HR Systems Specialist",
+          "url": "https://jobs.technologypartners.net/jobs/hr-systems-specialist-47225/",
+          "location": null
+        },
+        {
+          "title": "Data Scientist",
+          "url": "https://jobs.technologypartners.net/jobs/data-scientist-47224/",
+          "location": null
+        },
+        {
+          "title": "Campaign Manager",
+          "url": "https://jobs.technologypartners.net/jobs/campaign-manager-47223/",
+          "location": null
+        },
+        {
+          "title": "Deployment Specialist",
+          "url": "https://jobs.technologypartners.net/jobs/deployment-specialist-47222/",
+          "location": null
+        },
+        {
+          "title": "Software Engineer 2",
+          "url": "https://jobs.technologypartners.net/jobs/software-engineer-2-47221/",
+          "location": null
+        },
+        {
+          "title": "Senior IT Business Analyst",
+          "url": "https://jobs.technologypartners.net/jobs/senior-it-business-analyst-47220/",
+          "location": null
+        },
+        {
+          "title": "Senior Service Management Analyst",
+          "url": "https://jobs.technologypartners.net/jobs/senior-service-management-analyst-47218/",
+          "location": null
+        },
+        {
+          "title": "Buyer Analyst",
+          "url": "https://jobs.technologypartners.net/jobs/buyer-analyst-47217/",
+          "location": null
+        },
+        {
+          "title": "Next »",
+          "url": "https://jobs.technologypartners.net/page/2/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T18:46:07.832Z",
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Digital Prospectors",
+      "careers_url": "https://digitalprospectors.com/find-work/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 11,
+      "jobs": [
+        {
+          "title": "Search Jobs",
+          "url": "https://digitalprospectors.com/find-work/#jobs",
+          "location": null
+        },
+        {
+          "title": "Owner's Safety Representative Posted November 18, 2026 Portsmouth, NH Life Sciences Contract",
+          "url": "https://digitalprospectors.com/find-work/?tmc_job=19224",
+          "location": null
+        },
+        {
+          "title": "Power Systems Engineer Posted November 18, 2026 San Jose, CA Engineering Contract to Hire",
+          "url": "https://digitalprospectors.com/find-work/?tmc_job=19216",
+          "location": null
+        },
+        {
+          "title": "Engineering Applications Software Engineer II Posted November 16, 2026 Pasadena, CA Engineering Contract",
+          "url": "https://digitalprospectors.com/find-work/?tmc_job=19212",
+          "location": null
+        },
+        {
+          "title": "Scheduler Posted November 16, 2026 Bend, OR Life Sciences Contract",
+          "url": "https://digitalprospectors.com/find-work/?tmc_job=19209",
+          "location": null
+        },
+        {
+          "title": "Product Sourcing/Category Manager Posted November 2, 2026 Cambridge, MA Engineering Contract",
+          "url": "https://digitalprospectors.com/find-work/?tmc_job=19149",
+          "location": null
+        },
+        {
+          "title": "Python Software Engineer Posted November 2, 2026 Cambridge, Massachusetts Engineering Contract",
+          "url": "https://digitalprospectors.com/find-work/?tmc_job=19148",
+          "location": null
+        },
+        {
+          "title": "Mechanical Engineer V Posted October 29, 2026 Pasadena, CA Engineering Contract",
+          "url": "https://digitalprospectors.com/find-work/?tmc_job=19142",
+          "location": null
+        },
+        {
+          "title": "Electrical Engineer III Posted October 27, 2026 Pasadena, CA Engineering Contract",
+          "url": "https://digitalprospectors.com/find-work/?tmc_job=19131",
+          "location": null
+        },
+        {
+          "title": "Engineering Applications Software Engineer Posted October 27, 2026 Pasadena, CA Engineering Contract",
+          "url": "https://digitalprospectors.com/find-work/?tmc_job=19129",
+          "location": null
+        },
+        {
+          "title": "GNC - REMOTE - Secret Posted October 26, 2026 Cambridge, MA Engineering Contract",
+          "url": "https://digitalprospectors.com/find-work/?tmc_job=19123",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T18:46:16.468Z",
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "LRS Consulting Services",
+      "careers_url": "https://jobs.lrs.com/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-28T18:46:31.548Z",
+      "note": "page load timed out (page.goto: Timeout 20000ms exceeded.)"
+    },
+    {
+      "company": "Kineticom",
+      "careers_url": "http://jobs.kineticom.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-28T18:46:52.607Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "TPI Global",
+      "careers_url": "https://techproviders.com/jobs/job-board-template/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Search Jobs",
+          "url": "https://careers.tpiglobalsolutions.com/",
+          "location": null
+        },
+        {
+          "title": "Who We Place",
+          "url": "https://www.tpiglobalsolutions.com/jobs/job-placement-agency/",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.tpiglobalsolutions.com/jobs/benefits/",
+          "location": null
+        },
+        {
+          "title": "Refer A Friend",
+          "url": "https://www.tpiglobalsolutions.com/jobs/refer-a-friend/",
+          "location": null
+        },
+        {
+          "title": "Assignment Feedback",
+          "url": "https://www.tpiglobalsolutions.com/jobs/assignment-feedback/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T18:46:59.420Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "TriStarr",
+      "careers_url": "https://www.tristarrjobs.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 34,
+      "jobs": [
+        {
+          "title": "Job Seekers Overview",
+          "url": "https://www.tristarrjobs.com/job-seekers/",
+          "location": null
+        },
+        {
+          "title": "Search Jobs",
+          "url": "https://www.tristarrjobs.com/job-search/",
+          "location": null
+        },
+        {
+          "title": "Submit Resume",
+          "url": "https://www.tristarrjobs.com/submit-your-resume/",
+          "location": null
+        },
+        {
+          "title": "Job Alerts",
+          "url": "https://www.tristarrjobs.com/job-alerts/",
+          "location": null
+        },
+        {
+          "title": "Job Seeker FAQs",
+          "url": "https://www.tristarrjobs.com/job-seeker-faqs/",
+          "location": null
+        },
+        {
+          "title": "Current Employees",
+          "url": "https://www.tristarrjobs.com/current-employees/",
+          "location": null
+        },
+        {
+          "title": "Employee FAQs",
+          "url": "https://www.tristarrjobs.com/current-employees/#faqs",
+          "location": null
+        },
+        {
+          "title": "Login Portal",
+          "url": "https://www.tristarrjobs.com/current-employees/#resources",
+          "location": null
+        },
+        {
+          "title": "Employers Overview",
+          "url": "https://www.tristarrjobs.com/employers/",
+          "location": null
+        },
+        {
+          "title": "Request Talent",
+          "url": "https://www.tristarrjobs.com/request-talent/",
+          "location": null
+        },
+        {
+          "title": "Case Studies",
+          "url": "https://www.tristarrjobs.com/case-studies/",
+          "location": null
+        },
+        {
+          "title": "Employer FAQs",
+          "url": "https://www.tristarrjobs.com/employer-faqs/",
+          "location": null
+        },
+        {
+          "title": "Featured Candidates",
+          "url": "https://www.tristarrjobs.com/featured-candidates/",
+          "location": null
+        },
+        {
+          "title": "Administrative Staffing",
+          "url": "https://www.tristarrjobs.com/specialties-administrative-staffing/",
+          "location": null
+        },
+        {
+          "title": "Human Resources Consulting",
+          "url": "https://www.tristarrjobs.com/services-human-resources-consulting/",
+          "location": null
+        },
+        {
+          "title": "Professional Staffing",
+          "url": "https://www.tristarrjobs.com/specialties-professional-staffing/",
+          "location": null
+        },
+        {
+          "title": "Recruiting",
+          "url": "https://www.tristarrjobs.com/services-recruiting/",
+          "location": null
+        },
+        {
+          "title": "Staffing",
+          "url": "https://www.tristarrjobs.com/services-staffing/",
+          "location": null
+        },
+        {
+          "title": "Our Story",
+          "url": "https://www.tristarrjobs.com/our-story/",
+          "location": null
+        },
+        {
+          "title": "Our Blog",
+          "url": "https://www.tristarrjobs.com/blog/",
+          "location": null
+        },
+        {
+          "title": "Contact Us",
+          "url": "https://www.tristarrjobs.com/contact-us/",
+          "location": null
+        },
+        {
+          "title": "(opens in new tab)",
+          "url": "https://www.instagram.com/tristarrjobs/",
+          "location": null
+        },
+        {
+          "title": "Strategic Growth & Engagement Associate (Part-time)",
+          "url": "https://www.tristarrjobs.com/job/7820-strategic-growth-engagement-associate-part-time-lancaster-pennsylvania/",
+          "location": null
+        },
+        {
+          "title": "Financial Analyst II",
+          "url": "https://www.tristarrjobs.com/job/7859-financial-analyst-ii-lancaster-pennsylvania/",
+          "location": null
+        },
+        {
+          "title": "Front Office Administrative Assistant (Temporary)",
+          "url": "https://www.tristarrjobs.com/job/7876-front-office-administrative-assistant-temporary-lititz-pa/",
+          "location": null
+        },
+        {
+          "title": "HR Generalist",
+          "url": "https://www.tristarrjobs.com/job/7889-hr-generalist-allentown-pennsylvania/",
+          "location": null
+        },
+        {
+          "title": "HR Compensation and HR Systems Manager",
+          "url": "https://www.tristarrjobs.com/job/7861-hr-compensation-and-hr-systems-manager-lancaster-pennsylvania/",
+          "location": null
+        },
+        {
+          "title": "Eligibility Specialist",
+          "url": "https://www.tristarrjobs.com/job/7883-eligibility-specialist-lebanon-pennsylvania/",
+          "location": null
+        },
+        {
+          "title": "Did You Know January Hiring Success Often Starts in December?",
+          "url": "https://www.tristarrjobs.com/did-you-know-january-hiring-success-often-starts-in-december/",
+          "location": null
+        },
+        {
+          "title": "Did You Know It Can be Harder to Evaluate Employee Referrals?",
+          "url": "https://www.tristarrjobs.com/did-you-know-it-can-be-harder-to-evaluate-employee-referrals/",
+          "location": null
+        },
+        {
+          "title": "A Fast Hire Doesn’t Have to Translate Into Low Quality",
+          "url": "https://www.tristarrjobs.com/a-fast-hire-doesnt-have-to-translate-into-low-quality/",
+          "location": null
+        },
+        {
+          "title": "Staff to the Valleys, and Subcontract for the Peaks",
+          "url": "https://www.tristarrjobs.com/staff-to-the-valleys-and-subcontract-for-the-peaks/",
+          "location": null
+        },
+        {
+          "title": "(opens in new tab)",
+          "url": "https://www.linkedin.com/company/tristarr-staffing/?original_referer=https%3A%2F%2Fwww.tristarrjobs.com%2F",
+          "location": null
+        },
+        {
+          "title": "Privacy Policy",
+          "url": "https://www.tristarrjobs.com/privacy/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T18:47:15.053Z",
+      "note": "34 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Verigent",
+      "careers_url": "https://verigent.my.salesforce-sites.com/careers/ts2__JobSearch",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 16,
+      "jobs": [
+        {
+          "title": "Contract Employee Job Opportunities",
+          "url": "http://js-staffing-14d213bd3c5.force.com/careers/ts2__JobSearch",
+          "location": null
+        },
+        {
+          "title": "Return To Job Search",
+          "url": "https://verigent.my.salesforce-sites.com/careers/ts2__JobSearch?mobileOff=1",
+          "location": null
+        },
+        {
+          "title": "Cable Technicians Jan '27 (Boot Camp)",
+          "url": "https://verigent.my.salesforce-sites.com/careers/ts2__JobDetails?jobId=a0KVv00000dSqObMAK&tSource=",
+          "location": null
+        },
+        {
+          "title": "Travel Hyperscale GPU Wiring Techs",
+          "url": "https://verigent.my.salesforce-sites.com/careers/ts2__JobDetails?jobId=a0KVv00000dHs8nMAC&tSource=",
+          "location": null
+        },
+        {
+          "title": "Cable Technician",
+          "url": "https://verigent.my.salesforce-sites.com/careers/ts2__JobDetails?jobId=a0KVv00000cswAnMAI&tSource=",
+          "location": null
+        },
+        {
+          "title": "Field Engineer I-III",
+          "url": "https://verigent.my.salesforce-sites.com/careers/ts2__JobDetails?jobId=a0KVv00000ZXC4fMAH&tSource=",
+          "location": null
+        },
+        {
+          "title": "Cable Technicians (Boot Camp)",
+          "url": "https://verigent.my.salesforce-sites.com/careers/ts2__JobDetails?jobId=a0KVv00000bHFQLMA4&tSource=",
+          "location": null
+        },
+        {
+          "title": "Cable Technician",
+          "url": "https://verigent.my.salesforce-sites.com/careers/ts2__JobDetails?jobId=a0KVv00000aaVWnMAM&tSource=",
+          "location": null
+        },
+        {
+          "title": "Lead Data Center/Fiber Splicers",
+          "url": "https://verigent.my.salesforce-sites.com/careers/ts2__JobDetails?jobId=a0KVv00000Z3f7JMAR&tSource=",
+          "location": null
+        },
+        {
+          "title": "Estimator (Telecom) - Sr",
+          "url": "https://verigent.my.salesforce-sites.com/careers/ts2__JobDetails?jobId=a0KVv00000XmdbyMAB&tSource=",
+          "location": null
+        },
+        {
+          "title": "Event Operations Coordinator",
+          "url": "https://verigent.my.salesforce-sites.com/careers/ts2__JobDetails?jobId=a0KVv00000U9lhZMAR&tSource=",
+          "location": null
+        },
+        {
+          "title": "Field Superintendents (MEP)",
+          "url": "https://verigent.my.salesforce-sites.com/careers/ts2__JobDetails?jobId=a0KVv00000W4mDJMAZ&tSource=",
+          "location": null
+        },
+        {
+          "title": "MEP Construction Managers",
+          "url": "https://verigent.my.salesforce-sites.com/careers/ts2__JobDetails?jobId=a0KVv00000W4qSDMAZ&tSource=",
+          "location": null
+        },
+        {
+          "title": "FSR Analyst (All openings)",
+          "url": "https://verigent.my.salesforce-sites.com/careers/ts2__JobDetails?jobId=a0KVv0000089KKfMAM&tSource=",
+          "location": null
+        },
+        {
+          "title": "Cable technician",
+          "url": "https://verigent.my.salesforce-sites.com/careers/ts2__JobDetails?jobId=a0KVv00000PlCIfMAN&tSource=",
+          "location": null
+        },
+        {
+          "title": "Cable Pullers or Techs",
+          "url": "https://verigent.my.salesforce-sites.com/careers/ts2__JobDetails?jobId=a0KVv000009l85PMAQ&tSource=",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T18:47:22.406Z",
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Abhyanthsolutions",
+      "careers_url": "https://abhyanthsolutions.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-28T18:47:29.987Z",
+      "note": "board read, no job links found"
+    }
+  ]
+}
