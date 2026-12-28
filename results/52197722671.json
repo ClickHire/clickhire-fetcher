@@ -1,0 +1,1307 @@
+{
+  "summary": {
+    "run_id": "52197722671",
+    "run_at": "2026-12-28T00:54:37.334Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 25,
+    "needs_review": 0,
+    "failed": 0,
+    "raw_found": 200,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 656
+  },
+  "results": [
+    {
+      "company": "Tyfone",
+      "careers_url": "https://tyfone.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Tyfone-Texas-Security-Bank-Case-Study_thumb",
+          "url": "https://tyfone.com/premium-content/how-texas-security-bank-went-paperless-and-cut-account-opening-time/",
+          "location": null
+        },
+        {
+          "title": "Digital Account Opening",
+          "url": "https://tyfone.com/digital-account-opening/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T00:50:42.790Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "TÜV SÜD Group",
+      "careers_url": "https://jobs.tuvsud.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 22,
+      "jobs": [
+        {
+          "title": "Privacy Policy",
+          "url": "https://www.tuvsud.com/en/careers/data-subject-information",
+          "location": null
+        },
+        {
+          "title": "TÜV SÜD Group Career Home",
+          "url": "https://www.tuvsud.com/en/careers/local-career-overview",
+          "location": null
+        },
+        {
+          "title": "Bahasa Indonesia ‎(Indonesian)‎",
+          "url": "https://jobs.tuvsud.com/?locale=bs_ID",
+          "location": null
+        },
+        {
+          "title": "Čeština ‎(Czech)‎",
+          "url": "https://jobs.tuvsud.com/?locale=cs_CZ",
+          "location": null
+        },
+        {
+          "title": "Deutsch ‎(German)‎",
+          "url": "https://jobs.tuvsud.com/?locale=de_DE",
+          "location": null
+        },
+        {
+          "title": "English (United States)",
+          "url": "https://jobs.tuvsud.com/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Español ‎(Spanish)‎",
+          "url": "https://jobs.tuvsud.com/?locale=es_ES",
+          "location": null
+        },
+        {
+          "title": "Français ‎(French)‎",
+          "url": "https://jobs.tuvsud.com/?locale=fr_FR",
+          "location": null
+        },
+        {
+          "title": "Magyar ‎(Hungarian)‎",
+          "url": "https://jobs.tuvsud.com/?locale=hu_HU",
+          "location": null
+        },
+        {
+          "title": "Italiano ‎(Italian)‎",
+          "url": "https://jobs.tuvsud.com/?locale=it_IT",
+          "location": null
+        },
+        {
+          "title": "日本語 ‎(Japanese)‎",
+          "url": "https://jobs.tuvsud.com/?locale=ja_JP",
+          "location": null
+        },
+        {
+          "title": "한국어 ‎(Korean)‎",
+          "url": "https://jobs.tuvsud.com/?locale=ko_KR",
+          "location": null
+        },
+        {
+          "title": "Polski ‎(Polish)‎",
+          "url": "https://jobs.tuvsud.com/?locale=pl_PL",
+          "location": null
+        },
+        {
+          "title": "Português ‎(Portuguese)‎",
+          "url": "https://jobs.tuvsud.com/?locale=pt_PT",
+          "location": null
+        },
+        {
+          "title": "Română ‎(Romanian)‎",
+          "url": "https://jobs.tuvsud.com/?locale=ro_RO",
+          "location": null
+        },
+        {
+          "title": "Slovenčina ‎(Slovak)‎",
+          "url": "https://jobs.tuvsud.com/?locale=sk_SK",
+          "location": null
+        },
+        {
+          "title": "ภาษาไทย ‎(Thai)‎",
+          "url": "https://jobs.tuvsud.com/?locale=th_TH",
+          "location": null
+        },
+        {
+          "title": "Türkçe ‎(Turkish)‎",
+          "url": "https://jobs.tuvsud.com/?locale=tr_TR",
+          "location": null
+        },
+        {
+          "title": "Tiếng Việt ‎(Vietnamese)‎",
+          "url": "https://jobs.tuvsud.com/?locale=vi_VN",
+          "location": null
+        },
+        {
+          "title": "简体中文 ‎(Simplified Chinese)‎",
+          "url": "https://jobs.tuvsud.com/?locale=zh_CN",
+          "location": null
+        },
+        {
+          "title": "TÜV SÜD Jobs",
+          "url": "https://jobs.tuvsud.com/search?searchResultView=LIST&markerViewed=&carouselIndex=&facetFilters=%7B%22cust_brand%22%3A%5B%22T%C3%9CV+S%C3%9CD%22%5D%7D&pageNumber=0",
+          "location": null
+        },
+        {
+          "title": "TÜV Hessen Jobs",
+          "url": "https://jobs.tuvsud.com/search?searchResultView=LIST&markerViewed=&carouselIndex=&facetFilters=%7B%22cust_brand%22%3A%5B%22T%C3%9CV+Hessen%22%5D%7D&pageNumber=0",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T00:50:54.581Z",
+      "note": "22 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Ubisoft",
+      "careers_url": "https://ubisoft.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Our Studio",
+          "url": "https://www.ubisoft.com/en-us/company/careers/locations",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T00:51:03.606Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Umbrel",
+      "careers_url": "https://umbrel.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-28T00:51:12.213Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Uplight",
+      "careers_url": "https://uplight.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-28T00:51:26.528Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "ValueLabs",
+      "careers_url": "https://valuelabs.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-28T00:51:33.567Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "ValueMomentum",
+      "careers_url": "https://valuemomentum.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Why Join",
+          "url": "https://valuemomentum.com/careers/why-join/",
+          "location": null
+        },
+        {
+          "title": "Our People",
+          "url": "https://valuemomentum.com/careers/our-people/",
+          "location": null
+        },
+        {
+          "title": "Graduates",
+          "url": "https://valuemomentum.com/careers/graduates/",
+          "location": null
+        },
+        {
+          "title": "Culture",
+          "url": "https://valuemomentum.com/careers/culture/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T00:51:42.005Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Vector Informatik",
+      "careers_url": "https://jobs.vector.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Our Jobs",
+          "url": "https://jobs.vector.com/us/our-jobs",
+          "location": null
+        },
+        {
+          "title": "Link to Facebook",
+          "url": "https://facebook.com/sharer/sharer.php?u=https://jobs.vector.com/us/",
+          "location": null
+        },
+        {
+          "title": "Link to Linkedin",
+          "url": "http://www.linkedin.com/shareArticle?mini=true&url=https://jobs.vector.com/us/&title=United%20States&source=jobs.vector.com",
+          "location": null
+        },
+        {
+          "title": "Link to Open the E-Mail Client",
+          "url": "mailto:?subject=&body=https://jobs.vector.com/us/",
+          "location": null
+        },
+        {
+          "title": "More information in the privacy policy, opens in a new tab",
+          "url": "https://jobs.vector.com/global/privacy",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T00:51:54.355Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Verisk",
+      "careers_url": "https://verisk.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Talent Opportunities",
+          "url": "https://www.verisk.com/company/careers/learning-and-development/talent-opportunities/",
+          "location": null
+        },
+        {
+          "title": "Culture",
+          "url": "https://www.verisk.com/company/careers/culture/",
+          "location": null
+        },
+        {
+          "title": "People",
+          "url": "https://www.verisk.com/company/careers/people/",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.verisk.com/company/careers/benefits/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T00:52:02.455Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Vestas",
+      "careers_url": "https://careers.vestas.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "Dansk (Danmark)",
+          "url": "https://careers.vestas.com/?locale=da_DK",
+          "location": null
+        },
+        {
+          "title": "Deutsch (Deutschland)",
+          "url": "https://careers.vestas.com/?locale=de_DE",
+          "location": null
+        },
+        {
+          "title": "English (United Kingdom)",
+          "url": "https://careers.vestas.com/?locale=en_GB",
+          "location": null
+        },
+        {
+          "title": "English (United States)",
+          "url": "https://careers.vestas.com/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Español (España)",
+          "url": "https://careers.vestas.com/?locale=es_ES",
+          "location": null
+        },
+        {
+          "title": "Français (France)",
+          "url": "https://careers.vestas.com/?locale=fr_FR",
+          "location": null
+        },
+        {
+          "title": "Italiano (Italia)",
+          "url": "https://careers.vestas.com/?locale=it_IT",
+          "location": null
+        },
+        {
+          "title": "日本語 (日本)",
+          "url": "https://careers.vestas.com/?locale=ja_JP",
+          "location": null
+        },
+        {
+          "title": "Português (Portugal)",
+          "url": "https://careers.vestas.com/?locale=pt_PT",
+          "location": null
+        },
+        {
+          "title": "简体中文 (中国大陆)",
+          "url": "https://careers.vestas.com/?locale=zh_CN",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T00:52:09.759Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Visteon",
+      "careers_url": "https://visteon.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Join Us",
+          "url": "https://www.visteon.com/careers/join-us/default.aspx",
+          "location": null
+        },
+        {
+          "title": "Life at Visteon",
+          "url": "https://www.visteon.com/careers/life-at-visteon/default.aspx",
+          "location": null
+        },
+        {
+          "title": "Early Careers",
+          "url": "https://www.visteon.com/careers/early-careers/default.aspx",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T00:52:20.052Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Vistex",
+      "careers_url": "https://vistex.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-28T00:52:27.932Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Vodafone",
+      "careers_url": "https://jobs.vodafone.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 27,
+      "jobs": [
+        {
+          "title": "Dashboard",
+          "url": "https://jobs.vodafone.com/careers/dashboard",
+          "location": null
+        },
+        {
+          "title": "Profile",
+          "url": "https://jobs.vodafone.com/careers/profile",
+          "location": null
+        },
+        {
+          "title": "Join Talent Network",
+          "url": "https://jobs.vodafone.com/careers/join",
+          "location": null
+        },
+        {
+          "title": "Test Environment LeadBucuresti, Bucuresti, RomaniaUAT Release Management & InfastructureHybridPosted 3 hours ago",
+          "url": "https://jobs.vodafone.com/careers/job/563018698564628",
+          "location": null
+        },
+        {
+          "title": "Data Capabilities Associate ManagerGiza, EgyptInsightsPosted 9 hours ago",
+          "url": "https://jobs.vodafone.com/careers/job/563018698550125",
+          "location": null
+        },
+        {
+          "title": "Cloud Operations Expertİstanbul, Istanbul, TürkiyeVBTS Cloud Operations ManagementPosted 3 days ago",
+          "url": "https://jobs.vodafone.com/careers/job/563018698613557",
+          "location": null
+        },
+        {
+          "title": "IP Core 2nd Line Ops Expertİstanbul, Istanbul, TürkiyeIP Core&Security 2nd Line Ops. Mngmnt.Posted 3 days ago",
+          "url": "https://jobs.vodafone.com/careers/job/563018698697932",
+          "location": null
+        },
+        {
+          "title": "Internal Communications Internİstanbul, Istanbul, TürkiyeInternal Communication ManagementPosted 3 days ago",
+          "url": "https://jobs.vodafone.com/careers/job/563018698697987",
+          "location": null
+        },
+        {
+          "title": "German Speaking Call Center Agent - Hybrid 1 1TürkiyeVOIS Care Management Team 6Posted 3 days ago",
+          "url": "https://jobs.vodafone.com/careers/job/563018698697955",
+          "location": null
+        },
+        {
+          "title": "AI Native Solution Senior ManagerBudapest, HungaryGTM & CommercialHybridPosted 3 days ago",
+          "url": "https://jobs.vodafone.com/careers/job/563018698526506",
+          "location": null
+        },
+        {
+          "title": "AI Native E2E Solution LeadBudapest, HungaryEnterprise Solution ArchitectureHybridPosted 3 days ago",
+          "url": "https://jobs.vodafone.com/careers/job/563018698523663",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.vodafone.com/careers/apply?pid=563018698564628",
+          "location": null
+        },
+        {
+          "title": "https://careers.vodafone.com/application-adjustments/",
+          "url": "https://careers.vodafone.com/application-adjustments/",
+          "location": null
+        },
+        {
+          "title": "Oracle BSS Stack LeadNewbury, United KingdomTech_VOIS - IT OperationsPosted 3 months ago",
+          "url": "https://jobs.vodafone.com/careers/job/563018697987798",
+          "location": null
+        },
+        {
+          "title": "Oracle OSS Stack LeadNewbury, United KingdomAO-2Posted 3 months ago",
+          "url": "https://jobs.vodafone.com/careers/job/563018697987804",
+          "location": null
+        },
+        {
+          "title": "IT Delivery LeadAthens, Attiki, GreeceIT SOFTWARE DEVELOPMENTPosted 2 months ago",
+          "url": "https://jobs.vodafone.com/careers/job/563018697847409",
+          "location": null
+        },
+        {
+          "title": "Service Delivery Lead (VOIS)Cairo, EgyptCPT CollaborationHybridPosted a month ago",
+          "url": "https://jobs.vodafone.com/careers/job/563018698465570",
+          "location": null
+        },
+        {
+          "title": "GM - Practice Lead Technical, ADBA & PegaPune, Maharashtra, IndiaTech_VOIS - IT OperationsPosted 11 days ago",
+          "url": "https://jobs.vodafone.com/careers/job/563018698442398",
+          "location": null
+        },
+        {
+          "title": "System Engineering SpecialistBucuresti, Bucuresti, RomaniaFintech & Product enablementPosted a month ago",
+          "url": "https://jobs.vodafone.com/careers/job/563018698314844",
+          "location": null
+        },
+        {
+          "title": "Senior AI Delivery LeadLondon, United KingdomAI Product Engineering & ServicesPosted 12 days ago",
+          "url": "https://jobs.vodafone.com/careers/job/563018698283142",
+          "location": null
+        },
+        {
+          "title": "Our Teams",
+          "url": "https://careers.vodafone.com/our-teams/",
+          "location": null
+        },
+        {
+          "title": "Students and Graduates",
+          "url": "https://careers.vodafone.com/students-graduates/",
+          "location": null
+        },
+        {
+          "title": "Our Offer",
+          "url": "https://careers.vodafone.com/our-offer/",
+          "location": null
+        },
+        {
+          "title": "Life at Vodafone",
+          "url": "https://careers.vodafone.com/life-at-vodafone/",
+          "location": null
+        },
+        {
+          "title": "Talent Community",
+          "url": "https://careers.vodafone.com/talent-community/",
+          "location": null
+        },
+        {
+          "title": "Privacy Policy",
+          "url": "https://careers.vodafone.com/privacy-policy/",
+          "location": null
+        },
+        {
+          "title": "Cookie Policy",
+          "url": "https://careers.vodafone.com/cookie-policy/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T00:52:35.334Z",
+      "note": "27 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Volvo Cars",
+      "careers_url": "https://jobs.volvocars.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 16,
+      "jobs": [
+        {
+          "title": "All Jobs",
+          "url": "https://jobs.volvocars.com/go/All-Jobs/3823101/",
+          "location": null
+        },
+        {
+          "title": "Belgium",
+          "url": "https://jobs.volvocars.com/search/?q=&locationsearch=Belgium",
+          "location": null
+        },
+        {
+          "title": "Sweden",
+          "url": "https://jobs.volvocars.com/search/?q=&locationsearch=Sweden",
+          "location": null
+        },
+        {
+          "title": "China",
+          "url": "https://jobs.volvocars.com/search/?q=&locationsearch=China",
+          "location": null
+        },
+        {
+          "title": "Slovakia",
+          "url": "https://jobs.volvocars.com/search/?q=&locationsearch=Slovakia",
+          "location": null
+        },
+        {
+          "title": "Poland",
+          "url": "https://jobs.volvocars.com/search/?q=&locationsearch=Poland",
+          "location": null
+        },
+        {
+          "title": "India",
+          "url": "https://jobs.volvocars.com/search/?q=&locationsearch=India",
+          "location": null
+        },
+        {
+          "title": "Deutsch",
+          "url": "https://jobs.volvocars.com/?locale=de_DE",
+          "location": null
+        },
+        {
+          "title": "English",
+          "url": "https://jobs.volvocars.com/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Español",
+          "url": "https://jobs.volvocars.com/?locale=es_ES",
+          "location": null
+        },
+        {
+          "title": "Français",
+          "url": "https://jobs.volvocars.com/?locale=fr_FR",
+          "location": null
+        },
+        {
+          "title": "Nederlands",
+          "url": "https://jobs.volvocars.com/?locale=nl_BE",
+          "location": null
+        },
+        {
+          "title": "Svenska",
+          "url": "https://jobs.volvocars.com/?locale=sv_SE",
+          "location": null
+        },
+        {
+          "title": "简体中文",
+          "url": "https://jobs.volvocars.com/?locale=zh_CN",
+          "location": null
+        },
+        {
+          "title": "Employee Login",
+          "url": "https://jobs.volvocars.com/?isInternalUser=true&locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Information Notice",
+          "url": "https://jobs.volvocars.com/content/Cookies-and-Privacy/?locale=en_US",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T00:52:43.318Z",
+      "note": "16 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Vontier",
+      "careers_url": "https://careers.vontier.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 20,
+      "jobs": [
+        {
+          "title": "Home",
+          "url": "https://careers.vontier.com/us/en/home",
+          "location": null
+        },
+        {
+          "title": "Browse Openings",
+          "url": "https://careers.vontier.com/us/en/search-results",
+          "location": null
+        },
+        {
+          "title": "Careers at DRB",
+          "url": "https://careers.vontier.com/us/en/drb-systems",
+          "location": null
+        },
+        {
+          "title": "Careers at GVR",
+          "url": "https://careers.vontier.com/us/en/gilbarco-veeder-root",
+          "location": null
+        },
+        {
+          "title": "Invenco by GVR",
+          "url": "https://careers.vontier.com/us/en/invenco-by-gvr?device=desktop&isCmsEnv=true",
+          "location": null
+        },
+        {
+          "title": "Careers at Matco",
+          "url": "https://careers.vontier.com/us/en/matco-tools",
+          "location": null
+        },
+        {
+          "title": "Careers at Teletrac Navman",
+          "url": "https://careers.vontier.com/us/en/teletrac-navman",
+          "location": null
+        },
+        {
+          "title": "ANGI Energy",
+          "url": "https://careers.vontier.com/us/en/angienergy",
+          "location": null
+        },
+        {
+          "title": "India",
+          "url": "https://careers.vontier.com/us/en/india",
+          "location": null
+        },
+        {
+          "title": "Asia Pacific",
+          "url": "https://careers.vontier.com/us/en/asia-pacific",
+          "location": null
+        },
+        {
+          "title": "Latin America",
+          "url": "https://careers.vontier.com/us/en/latam",
+          "location": null
+        },
+        {
+          "title": "North America (Coming Soon)",
+          "url": "https://careers.vontier.com/us/en/new-regions-coming-soon-",
+          "location": null
+        },
+        {
+          "title": "Applying - FAQs",
+          "url": "https://careers.vontier.com/us/en/how-we-hire---applying",
+          "location": null
+        },
+        {
+          "title": "Interview - FAQs",
+          "url": "https://careers.vontier.com/us/en/how-we-hire---interview",
+          "location": null
+        },
+        {
+          "title": "Decision - FAQs",
+          "url": "https://careers.vontier.com/us/en/how-we-hire-Decision",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.vontier.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Click here to change your Cookie Settings",
+          "url": "https://careers.vontier.com/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://careers.vontier.com/us/en/emailpersonalinfo",
+          "location": null
+        },
+        {
+          "title": "Our Benefits",
+          "url": "https://careers.vontier.com/us/en/our-benefits",
+          "location": null
+        },
+        {
+          "title": "Terms of Use",
+          "url": "https://careers.vontier.com/us/en/terms-of-use",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T00:52:55.838Z",
+      "note": "20 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Wayground (Quizizz)",
+      "careers_url": "https://wayground.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-28T00:53:04.292Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Webgility",
+      "careers_url": "https://webgility.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-28T00:53:11.971Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "West Pharmaceutical Services",
+      "careers_url": "https://westpharmaceuticalservices.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-28T00:53:19.185Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Western Union",
+      "careers_url": "https://careers.westernunion.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 73,
+      "jobs": [
+        {
+          "title": "Find Jobs",
+          "url": "https://careers.westernunion.com/job-search-results/",
+          "location": null
+        },
+        {
+          "title": "Our Purpose",
+          "url": "https://careers.westernunion.com/our-purpose/",
+          "location": null
+        },
+        {
+          "title": "Our Values",
+          "url": "https://careers.westernunion.com/our-values/",
+          "location": null
+        },
+        {
+          "title": "Our People",
+          "url": "https://careers.westernunion.com/our-people/",
+          "location": null
+        },
+        {
+          "title": "Global Benefits",
+          "url": "https://careers.westernunion.com/global-benefits/",
+          "location": null
+        },
+        {
+          "title": "Internships",
+          "url": "https://careers.westernunion.com/global-internships/",
+          "location": null
+        },
+        {
+          "title": "pavithramurugan",
+          "url": "https://careers.westernunion.com/author/pavithramurugan-2/",
+          "location": null
+        },
+        {
+          "title": "Facebook opens in new window",
+          "url": "https://www.facebook.com/WesternUnionCareers",
+          "location": null
+        },
+        {
+          "title": "See all",
+          "url": "https://careers.westernunion.com/job-search-results",
+          "location": null
+        },
+        {
+          "title": "Administration",
+          "url": "https://careers.westernunion.com/job-search-results/?category[]=Administration",
+          "location": null
+        },
+        {
+          "title": "Banking",
+          "url": "https://careers.westernunion.com/job-search-results/?category[]=Banking",
+          "location": null
+        },
+        {
+          "title": "Communications",
+          "url": "https://careers.westernunion.com/job-search-results/?category[]=Communications",
+          "location": null
+        },
+        {
+          "title": "Compliance",
+          "url": "https://careers.westernunion.com/job-search-results/?category[]=Compliance",
+          "location": null
+        },
+        {
+          "title": "Corporate Social Responsibility",
+          "url": "https://careers.westernunion.com/job-search-results/?category[]=Corporate%20Social%20Responsibility",
+          "location": null
+        },
+        {
+          "title": "Digital Product Management",
+          "url": "https://careers.westernunion.com/job-search-results/?category[]=Digital%20Product%20Management",
+          "location": null
+        },
+        {
+          "title": "Digital Site Health",
+          "url": "https://careers.westernunion.com/job-search-results/?category[]=Digital%20Site%20Health",
+          "location": null
+        },
+        {
+          "title": "Enterprise Risk",
+          "url": "https://careers.westernunion.com/job-search-results/?category[]=Enterprise%20Risk",
+          "location": null
+        },
+        {
+          "title": "Facilities, Enviroment, Safety & Health and Real Estate",
+          "url": "https://careers.westernunion.com/job-search-results/?category[]=Facilities%2C%20Enviroment%2C%20Safety%20%26%20Health%20and%20Real%20Estate",
+          "location": null
+        },
+        {
+          "title": "Finance",
+          "url": "https://careers.westernunion.com/job-search-results/?category[]=Finance",
+          "location": null
+        },
+        {
+          "title": "Fraud and Payments",
+          "url": "https://careers.westernunion.com/job-search-results/?category[]=Fraud%20and%20Payments",
+          "location": null
+        },
+        {
+          "title": "General Management",
+          "url": "https://careers.westernunion.com/job-search-results/?category[]=General%20Management",
+          "location": null
+        },
+        {
+          "title": "Human Resources",
+          "url": "https://careers.westernunion.com/job-search-results/?category[]=Human%20Resources",
+          "location": null
+        },
+        {
+          "title": "IT, Management Information Systems",
+          "url": "https://careers.westernunion.com/job-search-results/?category[]=IT%2C%20Management%20Information%20Systems",
+          "location": null
+        },
+        {
+          "title": "Legal",
+          "url": "https://careers.westernunion.com/job-search-results/?category[]=Legal",
+          "location": null
+        },
+        {
+          "title": "Marketing",
+          "url": "https://careers.westernunion.com/job-search-results/?category[]=Marketing",
+          "location": null
+        },
+        {
+          "title": "Marketing and Business Development",
+          "url": "https://careers.westernunion.com/job-search-results/?category[]=Marketing%20and%20Business%20Development",
+          "location": null
+        },
+        {
+          "title": "Operations",
+          "url": "https://careers.westernunion.com/job-search-results/?category[]=Operations",
+          "location": null
+        },
+        {
+          "title": "Planning",
+          "url": "https://careers.westernunion.com/job-search-results/?category[]=Planning",
+          "location": null
+        },
+        {
+          "title": "Product Engineering",
+          "url": "https://careers.westernunion.com/job-search-results/?category[]=Product%20Engineering",
+          "location": null
+        },
+        {
+          "title": "Project Management",
+          "url": "https://careers.westernunion.com/job-search-results/?category[]=Project%20Management",
+          "location": null
+        },
+        {
+          "title": "Sales",
+          "url": "https://careers.westernunion.com/job-search-results/?category[]=Sales",
+          "location": null
+        },
+        {
+          "title": "Security",
+          "url": "https://careers.westernunion.com/job-search-results/?category[]=Security",
+          "location": null
+        },
+        {
+          "title": "Strategic Initiatives and Channel Management",
+          "url": "https://careers.westernunion.com/job-search-results/?category[]=Strategic%20Initiatives",
+          "location": null
+        },
+        {
+          "title": "Strategic Partnerships",
+          "url": "https://careers.westernunion.com/job-search-results/?category[]=Strategic%20Partnerships",
+          "location": null
+        },
+        {
+          "title": "Strategy and Distribution",
+          "url": "https://careers.westernunion.com/job-search-results/?category[]=Strategy%20and%20Distribution",
+          "location": null
+        },
+        {
+          "title": "Other",
+          "url": "https://careers.westernunion.com/job-search-results/?category[]=Other",
+          "location": null
+        },
+        {
+          "title": "View similar jobs",
+          "url": "https://careers.westernunion.com/job-search-results/?keyword=Cajero%2Fa",
+          "location": null
+        },
+        {
+          "title": "Buenos Aires, Argentina opens in new window",
+          "url": "https://careers.westernunion.com/job-search-results/?location=Argentina&country=AR&radius=25",
+          "location": null
+        },
+        {
+          "title": "View similar jobs",
+          "url": "https://careers.westernunion.com/job-search-results/?category%5B%5D=Compliance",
+          "location": null
+        },
+        {
+          "title": "Lima, Peru opens in new window",
+          "url": "https://careers.westernunion.com/job-search-results/?location=Lima%2C%20Peru&latitude=-12.0463731&longitude=-77.042754&radius=25",
+          "location": null
+        },
+        {
+          "title": "View similar jobs",
+          "url": "https://careers.westernunion.com/job-search-results/?category%5B%5D=Marketing",
+          "location": null
+        },
+        {
+          "title": "Santa Ana, Costa Rica opens in new window",
+          "url": "https://careers.westernunion.com/job-search-results/?location=Costa%20Rica&country=CR&radius=25",
+          "location": null
+        },
+        {
+          "title": "View similar jobs",
+          "url": "https://careers.westernunion.com/job-search-results/?keyword=Accounting&location=Lithuania&country=LT&radius=25",
+          "location": null
+        },
+        {
+          "title": "Vilnius, Lithuania opens in new window",
+          "url": "https://careers.westernunion.com/job-search-results/?location=Lithuania&country=LT&radius=25",
+          "location": null
+        },
+        {
+          "title": "View similar jobs",
+          "url": "https://careers.westernunion.com/job-search-results/?category%5B%5D=Operations",
+          "location": null
+        },
+        {
+          "title": "Quezon City, Philippines opens in new window",
+          "url": "https://careers.westernunion.com/job-search-results/?location=Philippines&country=PH&radius=25",
+          "location": null
+        },
+        {
+          "title": "Search for jobs",
+          "url": "https://careers.westernunion.com/job-search-results/?location=Denver%2C%20CO%2C%20USA&latitude=39.7392358&longitude=-104.990251&radius=25",
+          "location": null
+        },
+        {
+          "title": "Search for jobs",
+          "url": "https://careers.westernunion.com/job-search-results/?location=France&country=FR&radius=25",
+          "location": null
+        },
+        {
+          "title": "Search for jobs",
+          "url": "https://careers.westernunion.com/job-search-results/?location=Belgium&country=BE&radius=25",
+          "location": null
+        },
+        {
+          "title": "Search for jobs",
+          "url": "https://careers.westernunion.com/job-search-results/?location=Germany&country=DE&radius=25",
+          "location": null
+        },
+        {
+          "title": "Search for jobs",
+          "url": "https://careers.westernunion.com/job-search-results/?location=Ireland&country=IE&radius=25",
+          "location": null
+        },
+        {
+          "title": "Search for jobs",
+          "url": "https://careers.westernunion.com/job-search-results/?location=United%20Kingdom&country=GB&radius=25",
+          "location": null
+        },
+        {
+          "title": "Search for jobs",
+          "url": "https://careers.westernunion.com/job-search-results/?location=Spain&country=ES&radius=25",
+          "location": null
+        },
+        {
+          "title": "Lithuania",
+          "url": "https://careers.westernunion.com/lithuania/",
+          "location": null
+        },
+        {
+          "title": "Search for jobs",
+          "url": "https://careers.westernunion.com/job-search-results/?location=Morocco&country=MA&radius=25",
+          "location": null
+        },
+        {
+          "title": "India",
+          "url": "https://careers.westernunion.com/india/",
+          "location": null
+        },
+        {
+          "title": "Search for jobs",
+          "url": "https://careers.westernunion.com/job-search-results/?location=India&country=IN&radius=25",
+          "location": null
+        },
+        {
+          "title": "Search for jobs",
+          "url": "https://careers.westernunion.com/job-search-results/?location=Brazil&country=BR&radius=25",
+          "location": null
+        },
+        {
+          "title": "Search for jobs",
+          "url": "https://careers.westernunion.com/job-search-results/?location=Peru&country=PE&radius=25",
+          "location": null
+        },
+        {
+          "title": "Search for jobs",
+          "url": "https://careers.westernunion.com/job-search-results/?location=Canada&country=CA&radius=25",
+          "location": null
+        },
+        {
+          "title": "Search for jobs",
+          "url": "https://careers.westernunion.com/job-search-results/?location=Australia&country=AU&radius=25",
+          "location": null
+        },
+        {
+          "title": "Search for jobs",
+          "url": "https://careers.westernunion.com/job-search-results/?location=Mexico&country=MX&radius=25",
+          "location": null
+        },
+        {
+          "title": "Search for jobs",
+          "url": "https://careers.westernunion.com/job-search-results/?location=Singapore&country=SG&radius=25",
+          "location": null
+        },
+        {
+          "title": "Search for jobs",
+          "url": "https://careers.westernunion.com/job-search-results/?location=Italy&country=IT&radius=25",
+          "location": null
+        },
+        {
+          "title": "Search for jobs",
+          "url": "https://careers.westernunion.com/job-search-results/?location=Panama&country=PA&radius=25",
+          "location": null
+        },
+        {
+          "title": "Search for jobs",
+          "url": "https://careers.westernunion.com/job-search-results/?location=Austria&country=AT&radius=25",
+          "location": null
+        },
+        {
+          "title": "Search for jobs",
+          "url": "https://careers.westernunion.com/job-search-results/?location=United%20Arab%20Emirates&country=AE&radius=25",
+          "location": null
+        },
+        {
+          "title": "Search for jobs",
+          "url": "https://careers.westernunion.com/job-search-results/?location=Hong%20Kong&country=HK&radius=25",
+          "location": null
+        },
+        {
+          "title": "Search for jobs",
+          "url": "https://careers.westernunion.com/job-search-results/?location=South%20Africa&country=ZA&radius=25",
+          "location": null
+        },
+        {
+          "title": "Search for jobs",
+          "url": "https://careers.westernunion.com/job-search-results/?location=China&country=CN&radius=25",
+          "location": null
+        },
+        {
+          "title": "Search for jobs",
+          "url": "https://careers.westernunion.com/job-search-results/?location=Japan&country=JP&radius=25",
+          "location": null
+        },
+        {
+          "title": "Subscribe opens in new window",
+          "url": "https://westernunion.wd5.myworkdayjobs.com/WesternUnionJobs",
+          "location": null
+        },
+        {
+          "title": "careers@westernunion.com opens in new window",
+          "url": "mailto:careers@westernunion.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T00:53:28.248Z",
+      "note": "73 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Whatfix",
+      "careers_url": "https://whatfix.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-28T00:53:43.422Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Wing Assistant",
+      "careers_url": "https://wingassistant.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-28T00:53:51.363Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "WiseTech Global",
+      "careers_url": "https://wisetechglobal.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Join us",
+          "url": "https://wisetechglobal.com/careers/join-us/",
+          "location": null
+        },
+        {
+          "title": "Students and graduates",
+          "url": "https://wisetechglobal.com/careers/students-and-graduates/",
+          "location": null
+        },
+        {
+          "title": "Earn & Learn program",
+          "url": "https://www.wisetechglobal.com/careers/students-and-graduates/earn-and-learn-program/",
+          "location": null
+        },
+        {
+          "title": "Our rotation program",
+          "url": "https://wisetechglobal.com/careers/our-rotation-program/",
+          "location": null
+        },
+        {
+          "title": "Current openings",
+          "url": "https://wisetechglobal.com/careers/current-openings/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T00:53:58.622Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Workato",
+      "careers_url": "https://workato.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-28T00:54:06.772Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Worldline",
+      "careers_url": "https://jobs.worldline.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Tech careers",
+          "url": "https://jobs.worldline.com/content/Tech-Careers/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Early careers",
+          "url": "https://jobs.worldline.com/content/Early-Careers/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Deutsch (Deutschland)",
+          "url": "https://jobs.worldline.com/?locale=de_DE",
+          "location": null
+        },
+        {
+          "title": "English (United States)",
+          "url": "https://jobs.worldline.com/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Français (France)",
+          "url": "https://jobs.worldline.com/?locale=fr_FR",
+          "location": null
+        },
+        {
+          "title": "Explore our open positions",
+          "url": "https://jobs.worldline.com/search/?q=&locationsearch=&searchResultView=LIST",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T00:54:17.805Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "WorldQuant",
+      "careers_url": "https://worldquant.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Instagram",
+          "url": "https://www.instagram.com/worldquantcareers/?hl=en",
+          "location": null
+        },
+        {
+          "title": "facebook",
+          "url": "https://www.facebook.com/WorldQuantCareers/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-28T00:54:26.572Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}
