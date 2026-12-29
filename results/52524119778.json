@@ -1,0 +1,1600 @@
+{
+  "summary": {
+    "run_id": "52524119778",
+    "run_at": "2026-12-29T12:54:22.815Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 24,
+    "needs_review": 0,
+    "failed": 1,
+    "raw_found": 259,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 506
+  },
+  "results": [
+    {
+      "company": "Khayainfotech",
+      "careers_url": "https://khayainfotech.com/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "GROW WITH US",
+          "url": "mailto:info@khayainfotech.com?subject=Job%20Application",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T12:50:22.935Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Lorsiv",
+      "careers_url": "https://lorsiv.com/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Software Developers – Downers Grove, IL",
+          "url": "https://www.lorsiv.com/jobs/software-developers-downers-grove-il/",
+          "location": null
+        },
+        {
+          "title": "Software Developers – Downers Grove, IL",
+          "url": "https://www.lorsiv.com/jobs/software-developers-downers-grove-il-2/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T12:50:30.123Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Mahaugha",
+      "careers_url": "https://mahaugha.com/career.php",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Openings",
+          "url": "https://mahaugha.com/openings.php",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T12:50:40.377Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Mavensoft",
+      "careers_url": "https://www.mavensoft.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 25,
+      "jobs": [
+        {
+          "title": "Sr. Salesforce Architect",
+          "url": "https://mavensoft.catsone.com/careers/4988-General/jobs/16885015-Sr-Salesforce-Architect/",
+          "location": null
+        },
+        {
+          "title": "Sr.Salesforce Developer",
+          "url": "https://mavensoft.catsone.com/careers/4988-General/jobs/16884996-SrSalesforce-Developer/",
+          "location": null
+        },
+        {
+          "title": "Sr. Program Planning & Scheduling Analyst – IMS/EVMS",
+          "url": "https://mavensoft.catsone.com/careers/4988-General/jobs/16884906-Sr-Program-Planning--Scheduling-Analyst--IMSEVMS/",
+          "location": null
+        },
+        {
+          "title": "Sr. Flight Software Architect - Embedded C/C++, RTOS",
+          "url": "https://mavensoft.catsone.com/careers/4988-General/jobs/16884905-Sr-Flight-Software-Architect--Embedded-CC-RTOS/",
+          "location": null
+        },
+        {
+          "title": "Sr. Corporate Accountant",
+          "url": "https://mavensoft.catsone.com/careers/4988-General/jobs/16884901-Sr-Corporate-Accountant/",
+          "location": null
+        },
+        {
+          "title": "Sr. Project Manager",
+          "url": "https://mavensoft.catsone.com/careers/4988-General/jobs/16884501-Sr-Project-Manager/",
+          "location": null
+        },
+        {
+          "title": "Sr. IT Project Manager - Application Migration",
+          "url": "https://mavensoft.catsone.com/careers/4988-General/jobs/16884497-Sr-IT-Project-Manager--Application-Migration/",
+          "location": null
+        },
+        {
+          "title": "Sr. IT Project Manager – EHR Migration",
+          "url": "https://mavensoft.catsone.com/careers/4988-General/jobs/16883389-Sr-IT-Project-Manager--EHR-Migration/",
+          "location": null
+        },
+        {
+          "title": "Sr. Technical Project Manager - Trimble ALM",
+          "url": "https://mavensoft.catsone.com/careers/4988-General/jobs/16882868-Sr-Technical-Project-Manager--Trimble-ALM/",
+          "location": null
+        },
+        {
+          "title": "Sr. IT Project Manager - Public Sector",
+          "url": "https://mavensoft.catsone.com/careers/4988-General/jobs/16882551-Sr-IT-Project-Manager--Public-Sector/",
+          "location": null
+        },
+        {
+          "title": "Epidemiologist",
+          "url": "https://mavensoft.catsone.com/careers/4988-General/jobs/16882190-Epidemiologist/",
+          "location": null
+        },
+        {
+          "title": "Sr. Workday Technical Architect",
+          "url": "https://mavensoft.catsone.com/careers/4988-General/jobs/16881975-Sr-Workday-Technical-Architect/",
+          "location": null
+        },
+        {
+          "title": "Sr. Structural Engineer III - Aerospace",
+          "url": "https://mavensoft.catsone.com/careers/4988-General/jobs/16881953-Sr-Structural-Engineer-III--Aerospace/",
+          "location": null
+        },
+        {
+          "title": "Nutritionist",
+          "url": "https://mavensoft.catsone.com/careers/4988-General/jobs/16881411-Nutritionist/",
+          "location": null
+        },
+        {
+          "title": "Sr. Aerodynamics Engineer",
+          "url": "https://mavensoft.catsone.com/careers/4988-General/jobs/16880697-Sr-Aerodynamics-Engineer/",
+          "location": null
+        },
+        {
+          "title": "Athletic Administrative Specialist",
+          "url": "https://mavensoft.catsone.com/careers/4988-General/jobs/16880683-Athletic-Administrative-Specialist/",
+          "location": null
+        },
+        {
+          "title": "Sr. GNC Algorithm Engineer",
+          "url": "https://mavensoft.catsone.com/careers/4988-General/jobs/16880361-Sr-GNC-Algorithm-Engineer/",
+          "location": null
+        },
+        {
+          "title": "Dental Office Assistant",
+          "url": "https://mavensoft.catsone.com/careers/4988-General/jobs/16878732-Dental-Office-Assistant/",
+          "location": null
+        },
+        {
+          "title": "Sr. GNC Engineer / Tracking & Estimation",
+          "url": "https://mavensoft.catsone.com/careers/4988-General/jobs/16871244-Sr-GNC-Engineer--Tracking--Estimation/",
+          "location": null
+        },
+        {
+          "title": "Sr. Structural Engineer - Aerospace",
+          "url": "https://mavensoft.catsone.com/careers/4988-General/jobs/16869061-Sr-Structural-Engineer--Aerospace/",
+          "location": null
+        },
+        {
+          "title": "Sr. Embedded Software Engineer – C++, Cryptography",
+          "url": "https://mavensoft.catsone.com/careers/4988-General/jobs/16866373-Sr-Embedded-Software-Engineer--C-Cryptography/",
+          "location": null
+        },
+        {
+          "title": "Sr. Java Developer",
+          "url": "https://mavensoft.catsone.com/careers/4988-General/jobs/16856848-Sr-Java-Developer/",
+          "location": null
+        },
+        {
+          "title": "Sr. Data Analyst – ETL, SQL, AWS Glue",
+          "url": "https://mavensoft.catsone.com/careers/4988-General/jobs/16855363-Sr-Data-Analyst--ETL-SQL-AWS-Glue/",
+          "location": null
+        },
+        {
+          "title": "Adolescent Health Program Coordinator",
+          "url": "https://mavensoft.catsone.com/careers/4988-General/jobs/16853385-Adolescent-Health-Program-Coordinator/",
+          "location": null
+        },
+        {
+          "title": "Sr. Web Accessibility Consultant – WCAG 2.1",
+          "url": "https://mavensoft.catsone.com/careers/4988-General/jobs/16847160-Sr-Web-Accessibility-Consultant--WCAG-21/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T12:50:47.550Z",
+      "note": "25 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Mbitassociates",
+      "careers_url": "https://mbitassociates.com/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T12:51:02.502Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Metaitcorp",
+      "careers_url": "https://metaitcorp.com/contract-job-opportunities/",
+      "ats_hint": "other",
+      "status": "failed",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T12:51:09.956Z",
+      "note": "hard error: page.evaluate: TypeError: Cannot read properties of null (reading 'scrollHeight')"
+    },
+    {
+      "company": "Namotechusa",
+      "careers_url": "https://www.namotechusa.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T12:51:17.203Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Navasal",
+      "careers_url": "https://navasal.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T12:51:25.652Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Nectarinfotek",
+      "careers_url": "https://nectarinfotek.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T12:51:34.126Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Neonitsolutions",
+      "careers_url": "https://neonitsolutions.com/candidates/live-job-board.php",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Job Alerts",
+          "url": "https://neonitsolutions.com/candidates/job-alerts.php",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://neonitsolutions.com/candidates/apply.php?id=job_sd_001",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T12:51:48.457Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Nextgentechinc",
+      "careers_url": "https://nextgentechinc.com/job-postings/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Cyber Security AnalystMore Details",
+          "url": "https://nextgentechinc.com/jobs/cyber-security-analyst/",
+          "location": null
+        },
+        {
+          "title": "REGULATORY ENGINEERMore Details",
+          "url": "https://nextgentechinc.com/jobs/regulatory-engineer/",
+          "location": null
+        },
+        {
+          "title": "Design Verification EngineerCaliforniaMore Details",
+          "url": "https://nextgentechinc.com/jobs/design-verification-engineer/",
+          "location": null
+        },
+        {
+          "title": "Software EngineerCaliforniaMore Details",
+          "url": "https://nextgentechinc.com/jobs/software-engineer/",
+          "location": null
+        },
+        {
+          "title": "BI AnalystCaliforniaMore Details",
+          "url": "https://nextgentechinc.com/jobs/bi-analyst/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T12:51:55.551Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Nhstek",
+      "careers_url": "https://nhstek.com/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T12:52:02.302Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Octagonits",
+      "careers_url": "http://octagonits.com/view/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "jobs@octagonits.com",
+          "url": "maito:jobs@octagonits.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T12:52:09.672Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Originhubs",
+      "careers_url": "https://originhubs.com/job-opening/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T12:52:17.036Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Originteksolutions",
+      "careers_url": "https://originteksolutions.com/career",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T12:52:27.856Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Prorsum Tech",
+      "careers_url": "https://prorsum-tech.com/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T12:52:35.928Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Racktreeinc",
+      "careers_url": "https://racktreeinc.com/job-posts/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "Career",
+          "url": "https://racktreeinc.com/career/",
+          "location": null
+        },
+        {
+          "title": "Adobe",
+          "url": "https://racktreeinc.com/jobs/adobe/",
+          "location": null
+        },
+        {
+          "title": "Amazon",
+          "url": "https://racktreeinc.com/jobs/amazon/",
+          "location": null
+        },
+        {
+          "title": "BrightSpark Inc.",
+          "url": "https://racktreeinc.com/jobs/brightspark-inc/",
+          "location": null
+        },
+        {
+          "title": "Vivid Studio",
+          "url": "https://racktreeinc.com/jobs/vivid-studio/",
+          "location": null
+        },
+        {
+          "title": "Horizon Technologies",
+          "url": "https://racktreeinc.com/jobs/horizon-technologies/",
+          "location": null
+        },
+        {
+          "title": "GreenTech Ventures",
+          "url": "https://racktreeinc.com/jobs/greentech-ventures/",
+          "location": null
+        },
+        {
+          "title": "Pixel Innovations",
+          "url": "https://racktreeinc.com/jobs/pixel-innovations/",
+          "location": null
+        },
+        {
+          "title": "Creative Hive",
+          "url": "https://racktreeinc.com/jobs/creative-hive/",
+          "location": null
+        },
+        {
+          "title": "CodeCraft Solutions",
+          "url": "https://racktreeinc.com/jobs/codecraft-solutions/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T12:52:44.022Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Roboticstechno",
+      "careers_url": "https://roboticstechno.com/jobs-portal",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 200,
+      "jobs": [
+        {
+          "title": "VMware NSX Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41377",
+          "location": null
+        },
+        {
+          "title": "QA Automation Tester",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41376",
+          "location": null
+        },
+        {
+          "title": "Sr. AI Security Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41375",
+          "location": null
+        },
+        {
+          "title": "AI / ML Architect - Azure",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41374",
+          "location": null
+        },
+        {
+          "title": "AI Application Architect",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41373",
+          "location": null
+        },
+        {
+          "title": "Senior Azure AI Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41372",
+          "location": null
+        },
+        {
+          "title": "Senior Azure Cloud Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41371",
+          "location": null
+        },
+        {
+          "title": "Product Owner",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41370",
+          "location": null
+        },
+        {
+          "title": "Java Architect",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41369",
+          "location": null
+        },
+        {
+          "title": "Network Architect",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41368",
+          "location": null
+        },
+        {
+          "title": "Mainframe QA Tester",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41367",
+          "location": null
+        },
+        {
+          "title": "QA Tester",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41366",
+          "location": null
+        },
+        {
+          "title": "Azure Full Stack Tech Lead (.NET + Cloud)",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41365",
+          "location": null
+        },
+        {
+          "title": "Salesforce Developer w/ Service cloud and API",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41364",
+          "location": null
+        },
+        {
+          "title": "Salesforce Data Cloud (Data 360) Architect",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41363",
+          "location": null
+        },
+        {
+          "title": "Data Engineer with Microsoft Fabric",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41362",
+          "location": null
+        },
+        {
+          "title": "Mainframe Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41361",
+          "location": null
+        },
+        {
+          "title": "Sr. Palantir Admin",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41360",
+          "location": null
+        },
+        {
+          "title": "DATA ENGINEER",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41359",
+          "location": null
+        },
+        {
+          "title": "Senior SAP Cost Management",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41358",
+          "location": null
+        },
+        {
+          "title": "Quality Systems",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41357",
+          "location": null
+        },
+        {
+          "title": "Lead Azure Cloud Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41356",
+          "location": null
+        },
+        {
+          "title": "SAP BTP",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41355",
+          "location": null
+        },
+        {
+          "title": "Solution Architect",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41354",
+          "location": null
+        },
+        {
+          "title": "React Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41353",
+          "location": null
+        },
+        {
+          "title": "Python Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41352",
+          "location": null
+        },
+        {
+          "title": "Java Backend Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41351",
+          "location": null
+        },
+        {
+          "title": "Microsoft Dynamics 365 Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41350",
+          "location": null
+        },
+        {
+          "title": "Python Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41349",
+          "location": null
+        },
+        {
+          "title": "SAP Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41348",
+          "location": null
+        },
+        {
+          "title": "AEM Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41347",
+          "location": null
+        },
+        {
+          "title": "Software Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41346",
+          "location": null
+        },
+        {
+          "title": "QA Automation Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41345",
+          "location": null
+        },
+        {
+          "title": "Product Owner",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41344",
+          "location": null
+        },
+        {
+          "title": "Cybersecurity engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41343",
+          "location": null
+        },
+        {
+          "title": "Business Analyst with Banking",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41342",
+          "location": null
+        },
+        {
+          "title": "Senior AWS Data Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41341",
+          "location": null
+        },
+        {
+          "title": "ServiceNow Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41340",
+          "location": null
+        },
+        {
+          "title": "AI Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41339",
+          "location": null
+        },
+        {
+          "title": "Python Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41338",
+          "location": null
+        },
+        {
+          "title": "DevOps Engineer – Kubernetes & AWS",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41337",
+          "location": null
+        },
+        {
+          "title": "Senior AI Observability & Evaluation Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41336",
+          "location": null
+        },
+        {
+          "title": "Senior Microsoft Fabric Data Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41335",
+          "location": null
+        },
+        {
+          "title": "Senior SailPoint IAM Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41334",
+          "location": null
+        },
+        {
+          "title": "Senior .NET Azure Technical Lead",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41333",
+          "location": null
+        },
+        {
+          "title": "Senior Oracle Database Administrator",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41332",
+          "location": null
+        },
+        {
+          "title": "Senior Cloud Security Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41331",
+          "location": null
+        },
+        {
+          "title": "Senior Data Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41330",
+          "location": null
+        },
+        {
+          "title": "Senior Generative AI Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41329",
+          "location": null
+        },
+        {
+          "title": "Senior AWS DevOps Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41328",
+          "location": null
+        },
+        {
+          "title": "Senior Java Full Stack Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41327",
+          "location": null
+        },
+        {
+          "title": "IT Security Analyst",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41326",
+          "location": null
+        },
+        {
+          "title": "Salesforce Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41325",
+          "location": null
+        },
+        {
+          "title": "Systems Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41324",
+          "location": null
+        },
+        {
+          "title": "Microsoft 365",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41323",
+          "location": null
+        },
+        {
+          "title": "SAP CPI Integration Consultant",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41322",
+          "location": null
+        },
+        {
+          "title": "AEM + React Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41321",
+          "location": null
+        },
+        {
+          "title": "Salesforce (SFMC) Integrations Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41320",
+          "location": null
+        },
+        {
+          "title": "Data Scientist",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41319",
+          "location": null
+        },
+        {
+          "title": "ETL Developer with Tableau",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41318",
+          "location": null
+        },
+        {
+          "title": "Mulesoft Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41317",
+          "location": null
+        },
+        {
+          "title": "Software Development Engineer in Test",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41316",
+          "location": null
+        },
+        {
+          "title": "Site Reliability Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41315",
+          "location": null
+        },
+        {
+          "title": "Python Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41314",
+          "location": null
+        },
+        {
+          "title": "Product Owner",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41313",
+          "location": null
+        },
+        {
+          "title": "Cyber Security Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41312",
+          "location": null
+        },
+        {
+          "title": "Python Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41311",
+          "location": null
+        },
+        {
+          "title": "Python AI Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41310",
+          "location": null
+        },
+        {
+          "title": "Sr JAVA Software Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41309",
+          "location": null
+        },
+        {
+          "title": "Cloud Security Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41308",
+          "location": null
+        },
+        {
+          "title": "Business Analyst",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41307",
+          "location": null
+        },
+        {
+          "title": "Solution Architect",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41306",
+          "location": null
+        },
+        {
+          "title": "RPA development and Automation",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41305",
+          "location": null
+        },
+        {
+          "title": "Salesforce Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41304",
+          "location": null
+        },
+        {
+          "title": "AI Assurance & LLM Engineering",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41303",
+          "location": null
+        },
+        {
+          "title": "Senior Java Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41302",
+          "location": null
+        },
+        {
+          "title": "Servicenow Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41301",
+          "location": null
+        },
+        {
+          "title": "Oracle EBS-Order Management",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41300",
+          "location": null
+        },
+        {
+          "title": "Azure Public Cloud Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41299",
+          "location": null
+        },
+        {
+          "title": "AI/ML Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41298",
+          "location": null
+        },
+        {
+          "title": "SAP MDG Materials Domain Technical Lead",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41297",
+          "location": null
+        },
+        {
+          "title": "Cybersecurity engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41296",
+          "location": null
+        },
+        {
+          "title": "SAP Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41295",
+          "location": null
+        },
+        {
+          "title": "Program Manager",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41294",
+          "location": null
+        },
+        {
+          "title": "Product Owner",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41293",
+          "location": null
+        },
+        {
+          "title": "React Full Stack Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41292",
+          "location": null
+        },
+        {
+          "title": "Full stack Java",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41291",
+          "location": null
+        },
+        {
+          "title": "Devops Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41290",
+          "location": null
+        },
+        {
+          "title": "SR Gen AI Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41289",
+          "location": null
+        },
+        {
+          "title": "UI/UX Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41288",
+          "location": null
+        },
+        {
+          "title": "Network Security Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41287",
+          "location": null
+        },
+        {
+          "title": "SQL Server Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41286",
+          "location": null
+        },
+        {
+          "title": "Linux Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41285",
+          "location": null
+        },
+        {
+          "title": "Senior Data Platform Engineer – Terraform & AWS",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41284",
+          "location": null
+        },
+        {
+          "title": "React Full Stack Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41283",
+          "location": null
+        },
+        {
+          "title": "AI Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41282",
+          "location": null
+        },
+        {
+          "title": "UI/UX Designer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41281",
+          "location": null
+        },
+        {
+          "title": "Cybersecurity Analyst",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41280",
+          "location": null
+        },
+        {
+          "title": "Business Analyst",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41279",
+          "location": null
+        },
+        {
+          "title": "Data Architect",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41278",
+          "location": null
+        },
+        {
+          "title": "QA Automation Engineer – Selenium",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41277",
+          "location": null
+        },
+        {
+          "title": "DevOps Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41276",
+          "location": null
+        },
+        {
+          "title": "Salesforce Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41275",
+          "location": null
+        },
+        {
+          "title": "Data Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41274",
+          "location": null
+        },
+        {
+          "title": "Senior React.js Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41273",
+          "location": null
+        },
+        {
+          "title": "Python Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41272",
+          "location": null
+        },
+        {
+          "title": "Senior Java Full Stack Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41271",
+          "location": null
+        },
+        {
+          "title": "Java Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41270",
+          "location": null
+        },
+        {
+          "title": "Adobe AEM Lead",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41269",
+          "location": null
+        },
+        {
+          "title": "Mainframe Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41268",
+          "location": null
+        },
+        {
+          "title": "Senior/Lead Agentic AI Solutions Architect",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41267",
+          "location": null
+        },
+        {
+          "title": "Business Analyst",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41266",
+          "location": null
+        },
+        {
+          "title": "Site Reliability Engineer (SRE)",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41265",
+          "location": null
+        },
+        {
+          "title": "Azure DevOps Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41264",
+          "location": null
+        },
+        {
+          "title": "Senior Data scientist",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41263",
+          "location": null
+        },
+        {
+          "title": "Technical Project Manager",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41262",
+          "location": null
+        },
+        {
+          "title": "IBM Maximo Functional Consultant",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41261",
+          "location": null
+        },
+        {
+          "title": "DATA ARCHITECT",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41260",
+          "location": null
+        },
+        {
+          "title": "Senior Network Fortinet Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41259",
+          "location": null
+        },
+        {
+          "title": "AI/ML Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41258",
+          "location": null
+        },
+        {
+          "title": "Salesforce QA tester",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41257",
+          "location": null
+        },
+        {
+          "title": "Azure Databricks Platform Administrator",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41256",
+          "location": null
+        },
+        {
+          "title": "AI Data Analyst",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41255",
+          "location": null
+        },
+        {
+          "title": "Boomi B2B/EDI Architect",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41254",
+          "location": null
+        },
+        {
+          "title": "Business Analyst",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41253",
+          "location": null
+        },
+        {
+          "title": "PLM Business Analyst",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41252",
+          "location": null
+        },
+        {
+          "title": "Senior Oracle Apps DBA",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41251",
+          "location": null
+        },
+        {
+          "title": "Java Full Stack Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41250",
+          "location": null
+        },
+        {
+          "title": "AI/ML Architect",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41249",
+          "location": null
+        },
+        {
+          "title": "GCP DevOps & Data Engineer / Data Scientist",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41248",
+          "location": null
+        },
+        {
+          "title": "Mainframe QA Analyst",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41247",
+          "location": null
+        },
+        {
+          "title": "AMI Architect",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41246",
+          "location": null
+        },
+        {
+          "title": "Product Owner",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41245",
+          "location": null
+        },
+        {
+          "title": "UI Lead (React)",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41244",
+          "location": null
+        },
+        {
+          "title": "Sr. Lead AI Engineer With Healthcare",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41243",
+          "location": null
+        },
+        {
+          "title": "Python Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41242",
+          "location": null
+        },
+        {
+          "title": "AI/ML Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41241",
+          "location": null
+        },
+        {
+          "title": "Senior Data Scientist",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41240",
+          "location": null
+        },
+        {
+          "title": "Data Analyst",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41239",
+          "location": null
+        },
+        {
+          "title": "Java Fullstack Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41238",
+          "location": null
+        },
+        {
+          "title": "AI Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41237",
+          "location": null
+        },
+        {
+          "title": "UX Designer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41236",
+          "location": null
+        },
+        {
+          "title": "QA Automation",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41235",
+          "location": null
+        },
+        {
+          "title": "Senior Full Stack Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41234",
+          "location": null
+        },
+        {
+          "title": "Oracle PPM",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41233",
+          "location": null
+        },
+        {
+          "title": "Project Manager",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41232",
+          "location": null
+        },
+        {
+          "title": "Cloud Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41231",
+          "location": null
+        },
+        {
+          "title": "Senior AWS Generative AI Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41230",
+          "location": null
+        },
+        {
+          "title": "ServiceNow Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41229",
+          "location": null
+        },
+        {
+          "title": "SAP PaPM + BW with ABAP Consultant",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41228",
+          "location": null
+        },
+        {
+          "title": "Senior Machine Learning Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41227",
+          "location": null
+        },
+        {
+          "title": "Senior Salesforce Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41226",
+          "location": null
+        },
+        {
+          "title": "Azure Cloud Infrastructure Architect",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41225",
+          "location": null
+        },
+        {
+          "title": "Senior DevOps Engineer – Kubernetes",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41224",
+          "location": null
+        },
+        {
+          "title": "Senior Azure Cloud Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41223",
+          "location": null
+        },
+        {
+          "title": "Oracle EBS SCM Functional Consultant",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41222",
+          "location": null
+        },
+        {
+          "title": "Senior Java Backend Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41221",
+          "location": null
+        },
+        {
+          "title": "Senior Cybersecurity / Cloud Security Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41220",
+          "location": null
+        },
+        {
+          "title": "Senior Snowflake Data Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41219",
+          "location": null
+        },
+        {
+          "title": "Principal Cybersecurity Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41218",
+          "location": null
+        },
+        {
+          "title": "Senior Generative AI Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41217",
+          "location": null
+        },
+        {
+          "title": "Senior AWS Data Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41216",
+          "location": null
+        },
+        {
+          "title": "Business Analyst with Banking",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41215",
+          "location": null
+        },
+        {
+          "title": "Sr Java Software Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41214",
+          "location": null
+        },
+        {
+          "title": "ETL Datastage Developer with PL/SQL & Unix",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41213",
+          "location": null
+        },
+        {
+          "title": "Backend Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41212",
+          "location": null
+        },
+        {
+          "title": "Java Full Stack Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41211",
+          "location": null
+        },
+        {
+          "title": "Backend/APl Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41210",
+          "location": null
+        },
+        {
+          "title": "SENIOR CLOUD INFRASTRUCTURE ARCHITECT",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41209",
+          "location": null
+        },
+        {
+          "title": "AI Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41208",
+          "location": null
+        },
+        {
+          "title": "SAP S/4HANA Treasury and Risk Management",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41207",
+          "location": null
+        },
+        {
+          "title": "Senior Network Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41206",
+          "location": null
+        },
+        {
+          "title": "Adobe AEM Lead",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41205",
+          "location": null
+        },
+        {
+          "title": "Technical Program Manager",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41204",
+          "location": null
+        },
+        {
+          "title": "Product Manager",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41203",
+          "location": null
+        },
+        {
+          "title": "Network and Automation engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41202",
+          "location": null
+        },
+        {
+          "title": "ServiceNow Technical Product Manager",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41201",
+          "location": null
+        },
+        {
+          "title": "Data Engineer – Databricks",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41200",
+          "location": null
+        },
+        {
+          "title": "Mainframe Automation (z/OS System Automation)",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41199",
+          "location": null
+        },
+        {
+          "title": "Azure Cloud Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41198",
+          "location": null
+        },
+        {
+          "title": "AWS PostgreSQL DBA",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41197",
+          "location": null
+        },
+        {
+          "title": "Functional Tester (Lending Domain)",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41196",
+          "location": null
+        },
+        {
+          "title": "MuleSoft Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41195",
+          "location": null
+        },
+        {
+          "title": "Java Full Stack Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41194",
+          "location": null
+        },
+        {
+          "title": "Senior Oracle Apps DBA",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41193",
+          "location": null
+        },
+        {
+          "title": "Facets Full Stack Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41192",
+          "location": null
+        },
+        {
+          "title": "AWS Tech Lead - Support & Service Delivery",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41191",
+          "location": null
+        },
+        {
+          "title": "Business Analyst",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41190",
+          "location": null
+        },
+        {
+          "title": "Cloud DevOps Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41189",
+          "location": null
+        },
+        {
+          "title": "UX Researcher",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41188",
+          "location": null
+        },
+        {
+          "title": "SQL Server DBA",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41187",
+          "location": null
+        },
+        {
+          "title": "Senior Business Analyst",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41186",
+          "location": null
+        },
+        {
+          "title": "Data Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41185",
+          "location": null
+        },
+        {
+          "title": ".NET MAUI Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41184",
+          "location": null
+        },
+        {
+          "title": "Oracle Cloud EPM Consultant",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41183",
+          "location": null
+        },
+        {
+          "title": "Lead Software Engineer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41182",
+          "location": null
+        },
+        {
+          "title": "SAP INTEGRATION ARCHITECT",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41181",
+          "location": null
+        },
+        {
+          "title": "Python Developer",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41180",
+          "location": null
+        },
+        {
+          "title": "IT Project Manager / Salesforce Administrator",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41179",
+          "location": null
+        },
+        {
+          "title": "Project Manager",
+          "url": "https://roboticstechno.com/view_job?mode=apply&id=41178",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T12:52:52.197Z",
+      "note": "200 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Sabioinfotech",
+      "careers_url": "https://sabioinfotech.com/career.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Apply Now",
+          "url": "mailto:careers@sabioinfotech.com?subject=Application%20for%20Software%20Developer%20Position",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T12:53:10.050Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Satconus",
+      "careers_url": "https://satconus.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 9,
+      "jobs": [
+        {
+          "title": "Data Engineer",
+          "url": "https://www.satconus.com/?post_type=awsm_job_openings&p=154",
+          "location": null
+        },
+        {
+          "title": "Data Engineer",
+          "url": "https://www.satconus.com/?post_type=awsm_job_openings&p=153",
+          "location": null
+        },
+        {
+          "title": "Software Developer",
+          "url": "https://www.satconus.com/?post_type=awsm_job_openings&p=151",
+          "location": null
+        },
+        {
+          "title": "Systems Engineer",
+          "url": "https://www.satconus.com/?post_type=awsm_job_openings&p=124",
+          "location": null
+        },
+        {
+          "title": "SAP Consultant",
+          "url": "https://www.satconus.com/?post_type=awsm_job_openings&p=123",
+          "location": null
+        },
+        {
+          "title": "Software Developer",
+          "url": "https://www.satconus.com/?post_type=awsm_job_openings&p=122",
+          "location": null
+        },
+        {
+          "title": "Software Engineer",
+          "url": "https://www.satconus.com/?post_type=awsm_job_openings&p=121",
+          "location": null
+        },
+        {
+          "title": "IT Security Analyst/Engineer",
+          "url": "https://www.satconus.com/?post_type=awsm_job_openings&p=120",
+          "location": null
+        },
+        {
+          "title": "SAP Consultant",
+          "url": "https://www.satconus.com/?post_type=awsm_job_openings&p=119",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T12:53:17.182Z",
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Satekit",
+      "careers_url": "https://satekit.com/career.php",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Software Engineer",
+          "url": "https://www.satekit.com/career-details.php",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T12:53:25.958Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Sierraconsult",
+      "careers_url": "https://sierraconsult.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T12:53:41.111Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Siliconstech",
+      "careers_url": "https://siliconstech.com/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "View openings ↗",
+          "url": "https://siliconstech.com/openings.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T12:53:49.008Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Smatechllc",
+      "careers_url": "https://smatechllc.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T12:53:57.894Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Smdtechnosol",
+      "careers_url": "https://smdtechnosol.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T12:54:06.541Z",
+      "note": "board read, no job links found"
+    }
+  ]
+}
