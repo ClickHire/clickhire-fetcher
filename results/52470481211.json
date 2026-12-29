@@ -1,0 +1,469 @@
+{
+  "summary": {
+    "run_id": "52470481211",
+    "run_at": "2026-12-29T07:15:05.209Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 25,
+    "needs_review": 0,
+    "failed": 0,
+    "raw_found": 33,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 531
+  },
+  "results": [
+    {
+      "company": "Cognitivemindsinc",
+      "careers_url": "https://cognitivemindsinc.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Senior Data Engineer",
+          "url": "https://cognitivemindsinc.com/career/senior-data-engineer/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T07:11:31.980Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Databrew Llc",
+      "careers_url": "https://databrew-llc.com/careers/career-opportunities/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T07:11:40.503Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Datamindsit",
+      "careers_url": "https://datamindsit.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "APPLY FOR THIS JOB",
+          "url": "https://www.datamindsit.com/career-details/14",
+          "location": null
+        },
+        {
+          "title": "APPLY FOR THIS JOB",
+          "url": "https://www.datamindsit.com/career-details/21",
+          "location": null
+        },
+        {
+          "title": "APPLY FOR THIS JOB",
+          "url": "https://www.datamindsit.com/career-details/15",
+          "location": null
+        },
+        {
+          "title": "APPLY FOR THIS JOB",
+          "url": "https://www.datamindsit.com/career-details/16",
+          "location": null
+        },
+        {
+          "title": "APPLY FOR THIS JOB",
+          "url": "https://www.datamindsit.com/career-details/17",
+          "location": null
+        },
+        {
+          "title": "APPLY FOR THIS JOB",
+          "url": "https://www.datamindsit.com/career-details/18",
+          "location": null
+        },
+        {
+          "title": "APPLY FOR THIS JOB",
+          "url": "https://www.datamindsit.com/career-details/20",
+          "location": null
+        },
+        {
+          "title": "APPLY FOR THIS JOB",
+          "url": "https://www.datamindsit.com/career-details/19",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T07:11:47.928Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Dataquestcorp",
+      "careers_url": "https://dataquestcorp.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T07:11:55.412Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Datasyncinc",
+      "careers_url": "https://datasyncinc.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T07:12:03.385Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Denkensolutions",
+      "careers_url": "https://denkensolutions.com/for-job-seekers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Corporate (USA)",
+          "url": "https://denkensolutions.com/careers/corporate-usa/",
+          "location": null
+        },
+        {
+          "title": "International",
+          "url": "https://denkensolutions.com/careers/international/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T07:12:10.760Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Ebsminds",
+      "careers_url": "https://ebsminds.com/careers.htm",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T07:12:19.453Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Excellentitsoft",
+      "careers_url": "https://excellentitsoft.com/career",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Associate Software Engineer",
+          "url": "https://excellentitsoft.com/job_details/index/associate-software-engineer",
+          "location": null
+        },
+        {
+          "title": "Sr. Software Engineer",
+          "url": "https://excellentitsoft.com/job_details/index/sr-software-engineer",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer",
+          "url": "https://excellentitsoft.com/job_details/index/senior-software-engineer",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T07:12:26.949Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Excelonsolutions",
+      "careers_url": "https://www.excelonsolutions.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T07:12:34.660Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Fluxteksol",
+      "careers_url": "https://fluxteksol.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "IT jobs",
+          "url": "https://fluxteksol.com/category/it-jobs/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T07:12:46.381Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Grpsol",
+      "careers_url": "https://grpsol.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T07:12:55.411Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Gsksolutions",
+      "careers_url": "https://gskhcs.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T07:13:02.782Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Hrksolutions",
+      "careers_url": "https://hrksolutions.com/Careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T07:13:13.784Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "I Giants",
+      "careers_url": "https://i-giants.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T07:13:21.842Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "I2Intech",
+      "careers_url": "https://i2intech.com/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 9,
+      "jobs": [
+        {
+          "title": "Design Verification Engineer",
+          "url": "https://i2intech.com/careers/job-details.html?role=design-verification-engineer",
+          "location": null
+        },
+        {
+          "title": "ASIC Design Engineer",
+          "url": "https://i2intech.com/careers/job-details.html?role=asic-design-engineer",
+          "location": null
+        },
+        {
+          "title": "Lead ASIC Physical Design Engineer",
+          "url": "https://i2intech.com/careers/job-details.html?role=lead-asic-physical-design-engineer",
+          "location": null
+        },
+        {
+          "title": "RTL / Digital Design Engineer",
+          "url": "https://i2intech.com/careers/job-details.html?role=rtl-digital-design-engineer",
+          "location": null
+        },
+        {
+          "title": "Physical Design Engineer (PD)",
+          "url": "https://i2intech.com/careers/job-details.html?role=physical-design-engineer",
+          "location": null
+        },
+        {
+          "title": "DFT Engineer",
+          "url": "https://i2intech.com/careers/job-details.html?role=dft-engineer",
+          "location": null
+        },
+        {
+          "title": "Synthesis & STA Engineer",
+          "url": "https://i2intech.com/careers/job-details.html?role=synthesis-sta-engineer",
+          "location": null
+        },
+        {
+          "title": "Post-Silicon Validation Engineer",
+          "url": "https://i2intech.com/careers/job-details.html?role=post-silicon-validation-engineer",
+          "location": null
+        },
+        {
+          "title": "Embedded Systems Engineer",
+          "url": "https://i2intech.com/careers/job-details.html?role=embedded-systems-engineer",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T07:13:30.665Z",
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Iflexpro",
+      "careers_url": "https://iflexpro.com/career",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T07:13:37.763Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Infosoftnow",
+      "careers_url": "https://infosoftnow.com/career",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Career",
+          "url": "https://infosoftnow.com/career",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T07:13:45.422Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Intellisoftsystems",
+      "careers_url": "https://intellisoftsystems.us/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T07:13:53.019Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "It Resinc",
+      "careers_url": "https://it-resinc.com/html/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T07:14:01.149Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Itechamericainc",
+      "careers_url": "https://itechamericainc.com/current-jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Full Stack Developer",
+          "url": "https://itechamericainc.com/jobs/full-stacks-engineer/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T07:14:08.374Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Itinduct",
+      "careers_url": "https://itinduct.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Career",
+          "url": "https://itinduct.com/index.php#ctcareer",
+          "location": null
+        },
+        {
+          "title": "Job Openings",
+          "url": "https://itinduct.com/jobs.php",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T07:14:16.990Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Ivorsource",
+      "careers_url": "https://ivorsource.com/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "careers@Ivorsource.com",
+          "url": "mailto:careers@Ivorsource.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T07:14:34.372Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Kansheinfotech",
+      "careers_url": "https://kansheinfotech.com/current-job-openings.php",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T07:14:41.899Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Karwelltech",
+      "careers_url": "https://karwelltech.us/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "See Details/Apply Job",
+          "url": "https://karwelltech.us/job-details1.html",
+          "location": null
+        },
+        {
+          "title": "See Details/Apply Job",
+          "url": "https://karwelltech.us/job-details2.html",
+          "location": null
+        },
+        {
+          "title": "See Details/Apply Job",
+          "url": "https://karwelltech.us/job-details3.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T07:14:49.580Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Kgatetech",
+      "careers_url": "https://kgatetech.com/career",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "careers@kgatetech.com",
+          "url": "mailto:careers@kgatetech.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T07:14:56.656Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}
