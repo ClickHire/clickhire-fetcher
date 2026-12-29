@@ -1,0 +1,544 @@
+{
+  "summary": {
+    "run_id": "52423921999",
+    "run_at": "2026-12-29T01:22:06.375Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 24,
+    "needs_review": 1,
+    "failed": 0,
+    "raw_found": 48,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 556
+  },
+  "results": [
+    {
+      "company": "Addeptoit",
+      "careers_url": "https://addeptoit.com/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Careers Overview",
+          "url": "https://addeptoit.com/careers-overview.html",
+          "location": null
+        },
+        {
+          "title": "Current Openings",
+          "url": "https://addeptoit.com/current-openings.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T01:18:27.836Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Adroitinnovative",
+      "careers_url": "https://adroitinnovative.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T01:18:35.057Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Adven It",
+      "careers_url": "https://adven-it.com/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Current Jobs",
+          "url": "https://adven-it.com/job.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T01:18:44.707Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Advithri",
+      "careers_url": "https://advithri.com/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Current Openings",
+          "url": "https://advithri.com/current-opening.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T01:18:51.839Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Alphasoftwaretech",
+      "careers_url": "https://alphasoftwaretech.com/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 29,
+      "jobs": [
+        {
+          "title": "Healthcare Data Analyst",
+          "url": "https://alphasoftwaretech.com/jobs/healthcare-data-analyst/",
+          "location": null
+        },
+        {
+          "title": "Portfolio Manager",
+          "url": "https://alphasoftwaretech.com/jobs/portfolio-manager/",
+          "location": null
+        },
+        {
+          "title": "Delivery Manager",
+          "url": "https://alphasoftwaretech.com/jobs/delivery-manager/",
+          "location": null
+        },
+        {
+          "title": "Program Manager",
+          "url": "https://alphasoftwaretech.com/jobs/program-manager/",
+          "location": null
+        },
+        {
+          "title": "Cloud Engineer",
+          "url": "https://alphasoftwaretech.com/jobs/cloud-engineer/",
+          "location": null
+        },
+        {
+          "title": "Backend Engineer",
+          "url": "https://alphasoftwaretech.com/jobs/backend-engineer/",
+          "location": null
+        },
+        {
+          "title": "Frontend Engineer",
+          "url": "https://alphasoftwaretech.com/jobs/frontend-engineer/",
+          "location": null
+        },
+        {
+          "title": "Marketing and Content Strategy Intern",
+          "url": "https://alphasoftwaretech.com/jobs/marketing-and-content-strategy-intern/",
+          "location": null
+        },
+        {
+          "title": "QA Testing Intern",
+          "url": "https://alphasoftwaretech.com/jobs/qa-testing-intern/",
+          "location": null
+        },
+        {
+          "title": "AI/ML Intern",
+          "url": "https://alphasoftwaretech.com/jobs/ai-ml-intern/",
+          "location": null
+        },
+        {
+          "title": "Agile Scrum Master",
+          "url": "https://alphasoftwaretech.com/jobs/agile-scrum-master/",
+          "location": null
+        },
+        {
+          "title": "Technical Project Manager",
+          "url": "https://alphasoftwaretech.com/jobs/technical-project-manager/",
+          "location": null
+        },
+        {
+          "title": "Machine Learning Engineer",
+          "url": "https://alphasoftwaretech.com/jobs/machine-learning-engineer/",
+          "location": null
+        },
+        {
+          "title": "Devops Engineer",
+          "url": "https://alphasoftwaretech.com/jobs/devops-engineer/",
+          "location": null
+        },
+        {
+          "title": "Software Engineer",
+          "url": "https://alphasoftwaretech.com/jobs/software-engineer/",
+          "location": null
+        },
+        {
+          "title": "Product Management Intern",
+          "url": "https://alphasoftwaretech.com/jobs/product-management-intern/",
+          "location": null
+        },
+        {
+          "title": "Software Development Intern",
+          "url": "https://alphasoftwaretech.com/jobs/software-development-intern-2/",
+          "location": null
+        },
+        {
+          "title": "Business Analyst Intern",
+          "url": "https://alphasoftwaretech.com/jobs/business-analyst-intern/",
+          "location": null
+        },
+        {
+          "title": "Salesforce Developer Intern",
+          "url": "https://alphasoftwaretech.com/jobs/salesforce-developer-intern/",
+          "location": null
+        },
+        {
+          "title": "Software Development Intern",
+          "url": "https://alphasoftwaretech.com/jobs/software-development-intern/",
+          "location": null
+        },
+        {
+          "title": "Microsoft Dynamics 365",
+          "url": "https://alphasoftwaretech.com/jobs/microsoft-dynamics-365/",
+          "location": null
+        },
+        {
+          "title": "Data Analyst",
+          "url": "https://alphasoftwaretech.com/jobs/data-analyst/",
+          "location": null
+        },
+        {
+          "title": "Business Analyst",
+          "url": "https://alphasoftwaretech.com/jobs/business-analyst/",
+          "location": null
+        },
+        {
+          "title": "Sr Devops Engineer",
+          "url": "https://alphasoftwaretech.com/jobs/sr-devops-engineer/",
+          "location": null
+        },
+        {
+          "title": "Engineering Intern",
+          "url": "https://alphasoftwaretech.com/jobs/engineering-intern/",
+          "location": null
+        },
+        {
+          "title": "Devops Engineer Intern",
+          "url": "https://alphasoftwaretech.com/jobs/devops-engineer-intern/",
+          "location": null
+        },
+        {
+          "title": "Software Development",
+          "url": "https://alphasoftwaretech.com/jobs/software-development/",
+          "location": null
+        },
+        {
+          "title": "Web Development",
+          "url": "https://alphasoftwaretech.com/jobs/web-development/",
+          "location": null
+        },
+        {
+          "title": "Cloud Computing",
+          "url": "https://alphasoftwaretech.com/jobs/cloud-computing/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T01:18:59.108Z",
+      "note": "29 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Alphosoft",
+      "careers_url": "https://alphosoft.com/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "RSS",
+          "url": "https://alphosoft.com/?feed=job_feed&job_types=full-time&search_location&job_categories&search_keywords&author",
+          "location": null
+        },
+        {
+          "title": "SOFTWARE DEVELOPERS New Jersey or Anywhere in the US Full Time Posted on February 23, 2026",
+          "url": "https://alphosoft.com/?post_type=job_listing&p=1713",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T01:19:13.834Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Arcsolutions",
+      "careers_url": "https://arcsolutions.us/career/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T01:19:21.506Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Ardoritsolutions",
+      "careers_url": "https://ardoritsolutions.com/jobs/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T01:19:32.037Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Ardoritsystems",
+      "careers_url": "https://www.ardoritsystems.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T01:19:37.272Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Aritsoftwaresolutions",
+      "careers_url": "https://aritsoftwaresolutions.com/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T01:19:45.366Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Arohatechnologies",
+      "careers_url": "https://www.arohatechnologies.com/page/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Open Positions",
+          "url": "https://www.arohatechnologies.com/career?id=45",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T01:19:53.608Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Avj Solutions",
+      "careers_url": "https://avj-solutions.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T01:20:00.754Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "B1Itsolutions",
+      "careers_url": "https://b1itsolutions.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "USA",
+          "url": "https://b1itsolutions.com/usa-jobs/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T01:20:14.236Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Bcgnj",
+      "careers_url": "https://bcgnj.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T01:20:24.073Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Beaconbold",
+      "careers_url": "https://beaconbold.com/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T01:20:33.237Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Binaryaigen",
+      "careers_url": "https://binaryaigen.com/careers.php",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Vacancies",
+          "url": "https://binaryaigen.com/vacancies.php",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T01:20:40.582Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Bluspiretech",
+      "careers_url": "https://bluspiretech.com/career",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T01:20:47.757Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Bnassociates",
+      "careers_url": "https://bnassociates.com/career/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Python Developer Intern",
+          "url": "https://bnassociates.com/job/python-developer-intern/",
+          "location": null
+        },
+        {
+          "title": "App Developer Intern",
+          "url": "https://bnassociates.com/job/app-developer-intern/",
+          "location": null
+        },
+        {
+          "title": "E-commerce Platform Developer",
+          "url": "https://bnassociates.com/job/e-commerce-platform-developer/",
+          "location": null
+        },
+        {
+          "title": "Finance IT Solutions Analyst",
+          "url": "https://bnassociates.com/job/finance-it-solutions-analyst/",
+          "location": null
+        },
+        {
+          "title": "Healthcare IT Specialist",
+          "url": "https://bnassociates.com/job/healthcare-it-specialist/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T01:20:55.787Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Bnsinc",
+      "careers_url": "https://bnsinc.us/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Introduce yourself",
+          "url": "https://bnsinc.us/contact?intent=careers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T01:21:03.412Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Brillfy",
+      "careers_url": "https://brillfy.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "travel_explore Explore Jobs Submit resume, attract employers.",
+          "url": "https://brillfy.com/find-a-job",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T01:21:10.190Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Broadpeaksys",
+      "careers_url": "https://broadpeaksys.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T01:21:17.560Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Centstone",
+      "careers_url": "https://centstone.com/job-seekers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T01:21:25.075Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Cliecon",
+      "careers_url": "https://cliecon.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T01:21:36.040Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Cloud360Inc",
+      "careers_url": "https://cloud360inc.com/career",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Career",
+          "url": "https://cloud360inc.com/career",
+          "location": null
+        },
+        {
+          "title": "Job Post",
+          "url": "https://cloud360inc.com/job-post/",
+          "location": null
+        },
+        {
+          "title": "Search Job",
+          "url": "https://cloud360inc.com/search-page/?job-title=",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T01:21:43.639Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Codeacuity",
+      "careers_url": "https://codeacuity.com/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T01:21:58.469Z",
+      "note": "board read, no job links found"
+    }
+  ]
+}
