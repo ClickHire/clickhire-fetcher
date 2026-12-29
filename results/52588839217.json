@@ -1,0 +1,775 @@
+{
+  "summary": {
+    "run_id": "52588839217",
+    "run_at": "2026-12-29T18:49:06.672Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 24,
+    "needs_review": 1,
+    "failed": 0,
+    "raw_found": 94,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 481
+  },
+  "results": [
+    {
+      "company": "Softnice",
+      "careers_url": "https://softnice.com/careers/life-at-softnice/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Current Openings",
+          "url": "https://www.softnice.com/careers/current-openings/",
+          "location": null
+        },
+        {
+          "title": "Recruitment Fraud Alert",
+          "url": "https://www.softnice.com/careers/recruitment-fraud-alert/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T18:45:29.572Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Solvotechsolutions",
+      "careers_url": "https://solvotechsolutions.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T18:45:37.792Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Spacewalksystems",
+      "careers_url": "https://spacewalksystems.com/jobseeker.php?key=employee-benefits&id=5",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Resume Marketing",
+          "url": "https://spacewalksystems.com/jobseeker.php?key=resume-marketing&id=8",
+          "location": null
+        },
+        {
+          "title": "US Citizens/Green Cards",
+          "url": "https://spacewalksystems.com/jobseeker.php?key=us-citizensgreen-cards&id=7",
+          "location": null
+        },
+        {
+          "title": "Visa Sponsorship",
+          "url": "https://spacewalksystems.com/jobseeker.php?key=visa-sponsorship&id=6",
+          "location": null
+        },
+        {
+          "title": "Internship",
+          "url": "https://spacewalksystems.com/jobseeker.php?key=internship&id=9",
+          "location": null
+        },
+        {
+          "title": "Forms Checklists",
+          "url": "https://spacewalksystems.com/jobseeker.php?key=forms-checklists&id=10",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T18:45:44.738Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Sparkitt",
+      "careers_url": "https://sparkitt.com/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T18:45:52.583Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Spinoinc",
+      "careers_url": "https://spinoinc.com/job-archive/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 18,
+      "jobs": [
+        {
+          "title": "Flights & Drones",
+          "url": "https://spinoinc.com/drone-jobs/",
+          "location": null
+        },
+        {
+          "title": "IT Project Manager – Monmouth Junction, NJ;",
+          "url": "https://spinoinc.com/jobs/it-project-manager-monmouth-junction-nj/",
+          "location": null
+        },
+        {
+          "title": "Sr. Software Engineer- Monmouth Junction, NJ",
+          "url": "https://spinoinc.com/jobs/sr-software-engineer-monmouth-junction-nj/",
+          "location": null
+        },
+        {
+          "title": "Sr. Software Engineer",
+          "url": "https://spinoinc.com/jobs/sr-software-engineer/",
+          "location": null
+        },
+        {
+          "title": "Sr. Software Engineer",
+          "url": "https://spinoinc.com/jobs/sr-software-engineer-3/",
+          "location": null
+        },
+        {
+          "title": "Sr. Release/Environmental Engineer",
+          "url": "https://spinoinc.com/jobs/sr-release-environmental-engineer/",
+          "location": null
+        },
+        {
+          "title": "Sr. Software Engineer",
+          "url": "https://spinoinc.com/jobs/sr-software-engineer-2/",
+          "location": null
+        },
+        {
+          "title": "Senior System Analyst",
+          "url": "https://spinoinc.com/jobs/senior-system-analyst/",
+          "location": null
+        },
+        {
+          "title": "Sr. Software Engineer",
+          "url": "https://spinoinc.com/jobs/sr-software-engineer-4/",
+          "location": null
+        },
+        {
+          "title": "Programmer Analyst",
+          "url": "https://spinoinc.com/jobs/programmer-analyst/",
+          "location": null
+        },
+        {
+          "title": "Sr. Business Analyst",
+          "url": "https://spinoinc.com/jobs/sr-business-analyst-2/",
+          "location": null
+        },
+        {
+          "title": "Sr. System Analyst",
+          "url": "https://spinoinc.com/jobs/sr-system-analyst/",
+          "location": null
+        },
+        {
+          "title": "Sr. Software Engineer",
+          "url": "https://spinoinc.com/jobs/sr-software-engineer-5/",
+          "location": null
+        },
+        {
+          "title": "Software Engineer",
+          "url": "https://spinoinc.com/jobs/software-engineer-2/",
+          "location": null
+        },
+        {
+          "title": "Sr. Business Analyst",
+          "url": "https://spinoinc.com/jobs/sr-business-analyst/",
+          "location": null
+        },
+        {
+          "title": "Software Engineer",
+          "url": "https://spinoinc.com/jobs/software-engineer/",
+          "location": null
+        },
+        {
+          "title": "Sr. Software Engineer",
+          "url": "https://spinoinc.com/jobs/sr-software-engineer-6/",
+          "location": null
+        },
+        {
+          "title": "Career",
+          "url": "https://spinoinc.com/careers-in-spino/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T18:46:00.063Z",
+      "note": "18 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Sradhatech",
+      "careers_url": "https://sradhatech.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T18:46:07.699Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Srsoftinc",
+      "careers_url": "https://srsoftinc.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T18:46:14.566Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Strategysnapinc",
+      "careers_url": "https://strategysnapinc.com/career/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T18:46:22.863Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Sumascorp",
+      "careers_url": "http://www.sumascorp.com/Careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 17,
+      "jobs": [
+        {
+          "title": "Software Developer",
+          "url": "http://www.sumascorp.com/Careers/job/1",
+          "location": null
+        },
+        {
+          "title": "Software Developer",
+          "url": "http://www.sumascorp.com/Careers/job/2",
+          "location": null
+        },
+        {
+          "title": "Systems Engineer",
+          "url": "http://www.sumascorp.com/Careers/job/3",
+          "location": null
+        },
+        {
+          "title": "Programmer Analyst",
+          "url": "http://www.sumascorp.com/Careers/job/4",
+          "location": null
+        },
+        {
+          "title": "Programmer Analyst",
+          "url": "http://www.sumascorp.com/Careers/job/5",
+          "location": null
+        },
+        {
+          "title": "Programmer Analyst",
+          "url": "http://www.sumascorp.com/Careers/job/6",
+          "location": null
+        },
+        {
+          "title": "Computer Systems Analyst",
+          "url": "http://www.sumascorp.com/Careers/job/7",
+          "location": null
+        },
+        {
+          "title": "Computer Systems Analyst",
+          "url": "http://www.sumascorp.com/Careers/job/8",
+          "location": null
+        },
+        {
+          "title": "Infrastructre Engineer",
+          "url": "http://www.sumascorp.com/Careers/job/9",
+          "location": null
+        },
+        {
+          "title": "Software Engineer",
+          "url": "http://www.sumascorp.com/Careers/job/10",
+          "location": null
+        },
+        {
+          "title": "Computer Systems Analyst",
+          "url": "http://www.sumascorp.com/Careers/job/11",
+          "location": null
+        },
+        {
+          "title": "Computer Systems Analyst",
+          "url": "http://www.sumascorp.com/Careers/job/12",
+          "location": null
+        },
+        {
+          "title": "Computer Systems Analyst",
+          "url": "http://www.sumascorp.com/Careers/job/13",
+          "location": null
+        },
+        {
+          "title": "Infrastructre Engineer",
+          "url": "http://www.sumascorp.com/Careers/job/14",
+          "location": null
+        },
+        {
+          "title": "Computer Systems Analyst",
+          "url": "http://www.sumascorp.com/Careers/job/15",
+          "location": null
+        },
+        {
+          "title": "Computer Systems Analyst",
+          "url": "http://www.sumascorp.com/Careers/job/16",
+          "location": null
+        },
+        {
+          "title": "Software Developer",
+          "url": "http://www.sumascorp.com/Careers/job/17",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T18:46:30.111Z",
+      "note": "17 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Svasthainfotech",
+      "careers_url": "https://svasthainfotech.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T18:46:37.530Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Svsts",
+      "careers_url": "https://svsts.com/careers.php",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Software Developer, Memphis, TN",
+          "url": "https://svsts.com/job-fullview/software-developer-memphis-tn-2",
+          "location": null
+        },
+        {
+          "title": "IT Project Manager",
+          "url": "https://svsts.com/job-fullview/it-project-manager-3",
+          "location": null
+        },
+        {
+          "title": "Software Quality Assurance Analyst",
+          "url": "https://svsts.com/job-fullview/software-quality-assurance-analyst-6",
+          "location": null
+        },
+        {
+          "title": "DOT NET Developer",
+          "url": "https://svsts.com/job-fullview/dot-net-developer-5",
+          "location": null
+        },
+        {
+          "title": "Software Developer",
+          "url": "https://svsts.com/job-fullview/software-developer-10",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T18:46:48.990Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Systechus",
+      "careers_url": "https://systechus.com/full-time-positions/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 17,
+      "jobs": [
+        {
+          "title": "Contract Positions",
+          "url": "https://systechus.com/contract-positions/",
+          "location": null
+        },
+        {
+          "title": "PROGRAMMER ANALYSTS",
+          "url": "https://systechus.com/jobs/programmer-analysts/",
+          "location": null
+        },
+        {
+          "title": "IT ANALYSTS",
+          "url": "https://systechus.com/jobs/it-analysts/",
+          "location": null
+        },
+        {
+          "title": "SmartCOMM Developer",
+          "url": "https://systechus.com/jobs/smartcomm-developer/",
+          "location": null
+        },
+        {
+          "title": "Lead Data Modeler",
+          "url": "https://systechus.com/jobs/lead-data-modeler/",
+          "location": null
+        },
+        {
+          "title": "Data Engineer",
+          "url": "https://systechus.com/jobs/data-engineer/",
+          "location": null
+        },
+        {
+          "title": "Cloud Engineer",
+          "url": "https://systechus.com/jobs/4604/",
+          "location": null
+        },
+        {
+          "title": "Senior BI – Semantic Modeler Consultant",
+          "url": "https://systechus.com/jobs/senior-bi-semantic-modeler-consultant/",
+          "location": null
+        },
+        {
+          "title": "AIOps Engineer",
+          "url": "https://systechus.com/jobs/aiops-engineer/",
+          "location": null
+        },
+        {
+          "title": "Full Stack Developer",
+          "url": "https://systechus.com/jobs/full-stack-developer/",
+          "location": null
+        },
+        {
+          "title": "Senior Salesforce Developer",
+          "url": "https://systechus.com/jobs/senior-salesforce-developer/",
+          "location": null
+        },
+        {
+          "title": "Senior FinancialForce / Certinia Developer",
+          "url": "https://systechus.com/jobs/senior-financialforce-certinia-developer/",
+          "location": null
+        },
+        {
+          "title": "Salesforce DevOps Operations Engineer",
+          "url": "https://systechus.com/?post_type=awsm_job_openings&p=4252",
+          "location": null
+        },
+        {
+          "title": "Oracle APEX with ERP Fusion BI Developer",
+          "url": "https://systechus.com/jobs/oracle-apex-with-erp-fusion-bi-developer/",
+          "location": null
+        },
+        {
+          "title": "Banner Developer (PL/SQL)",
+          "url": "https://systechus.com/jobs/banner-developer-pl-sql/",
+          "location": null
+        },
+        {
+          "title": "Validation Analysts",
+          "url": "https://systechus.com/jobs/validation-analysts/",
+          "location": null
+        },
+        {
+          "title": "Ellucian Banner Developer",
+          "url": "https://systechus.com/?post_type=awsm_job_openings&p=3772",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T18:46:56.821Z",
+      "note": "17 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Talentclustr",
+      "careers_url": "https://www.talentclustr.com/full-time-jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "Data Scientists/Business Intelligence Analyst More Details",
+          "url": "https://www.talentclustr.com/jobs/data-scientists-business-intelligence-analyst/",
+          "location": null
+        },
+        {
+          "title": "Computer Systems Analysts/Systems Architect More Details",
+          "url": "https://www.talentclustr.com/jobs/computer-systems-analysts-systems-architect/",
+          "location": null
+        },
+        {
+          "title": "Software Developers More Details",
+          "url": "https://www.talentclustr.com/jobs/software-developers-2/",
+          "location": null
+        },
+        {
+          "title": "Software Developers More Details",
+          "url": "https://www.talentclustr.com/jobs/software-developers/",
+          "location": null
+        },
+        {
+          "title": "Kafka Hyderabad More Details",
+          "url": "https://www.talentclustr.com/jobs/kafka/",
+          "location": null
+        },
+        {
+          "title": "Big Data Hadoop Delhi More Details",
+          "url": "https://www.talentclustr.com/jobs/big-data-hadoop/",
+          "location": null
+        },
+        {
+          "title": "ELK Engineer Hyderabad More Details",
+          "url": "https://www.talentclustr.com/jobs/elk-engineer/",
+          "location": null
+        },
+        {
+          "title": "Kafka Admin Delhi More Details",
+          "url": "https://www.talentclustr.com/jobs/kafka-admin/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T18:47:19.284Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Tec Experts",
+      "careers_url": "https://tec-experts.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T18:47:27.081Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Techno Lance",
+      "careers_url": "https://techno-lance.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Apply now",
+          "url": "https://www.techno-lance.com/job/devops-engineer-multiple-openings",
+          "location": null
+        },
+        {
+          "title": "Apply now",
+          "url": "https://www.techno-lance.com/job/software-developer-multiple-openings",
+          "location": null
+        },
+        {
+          "title": "Apply now",
+          "url": "https://www.techno-lance.com/job/software-developer-2",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T18:47:35.117Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Technofixitsolutions",
+      "careers_url": "https://technofixitsolutions.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T18:47:42.126Z",
+      "note": "bot-guard: block wording found on page"
+    },
+    {
+      "company": "Techpathsystems",
+      "careers_url": "https://techpathsystems.com/career/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T18:47:47.782Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Techvistallc",
+      "careers_url": "https://techvistallc.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T18:47:55.445Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Tekconnectedges",
+      "careers_url": "https://tekconnectedges.com/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T18:48:04.108Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Tekdallas",
+      "careers_url": "https://tekdallas.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-29T18:48:11.228Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Tekdeft",
+      "careers_url": "https://tekdeft.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Career enquiries",
+          "url": "https://www.tekdeft.com/contact?topic=careers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T18:48:20.941Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Tekfiniteinc",
+      "careers_url": "https://tekfiniteinc.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Software Developer",
+          "url": "https://tekfiniteinc.com/jobs/software-developer/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T18:48:28.054Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Tekninjas",
+      "careers_url": "https://tekninjas.com/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 13,
+      "jobs": [
+        {
+          "title": "View Job Description & Apply",
+          "url": "https://tekninjas.com/jobs/testing-technician-2/",
+          "location": null
+        },
+        {
+          "title": "View Job Description & Apply",
+          "url": "https://tekninjas.com/jobs/call-center-representative/",
+          "location": null
+        },
+        {
+          "title": "View Job Description & Apply",
+          "url": "https://tekninjas.com/jobs/project-delivery-leader/",
+          "location": null
+        },
+        {
+          "title": "View Job Description & Apply",
+          "url": "https://tekninjas.com/jobs/data-architect-2/",
+          "location": null
+        },
+        {
+          "title": "View Job Description & Apply",
+          "url": "https://tekninjas.com/jobs/inventory-coordinator-2/",
+          "location": null
+        },
+        {
+          "title": "View Job Description & Apply",
+          "url": "https://tekninjas.com/jobs/equipment-logistics-technician-2/",
+          "location": null
+        },
+        {
+          "title": "View Job Description & Apply",
+          "url": "https://tekninjas.com/jobs/field-service-technician-3/",
+          "location": null
+        },
+        {
+          "title": "View Job Description & Apply",
+          "url": "https://tekninjas.com/jobs/patient-service-representative/",
+          "location": null
+        },
+        {
+          "title": "View Job Description & Apply",
+          "url": "https://tekninjas.com/jobs/mft-platform-engineer/",
+          "location": null
+        },
+        {
+          "title": "View Job Description & Apply",
+          "url": "https://tekninjas.com/jobs/channel-marketing-associate/",
+          "location": null
+        },
+        {
+          "title": "Previous",
+          "url": "https://tekninjas.com/jobs/page/2/",
+          "location": null
+        },
+        {
+          "title": "Page4",
+          "url": "https://tekninjas.com/jobs/page/4/",
+          "location": null
+        },
+        {
+          "title": "Page5",
+          "url": "https://tekninjas.com/jobs/page/5/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T18:48:36.164Z",
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Teknosystems",
+      "careers_url": "https://teknosystems.net/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Job Dashboard",
+          "url": "https://teknosystems.net/job-dashboard/",
+          "location": null
+        },
+        {
+          "title": "Post a Job",
+          "url": "https://teknosystems.net/post-a-job/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T18:48:50.610Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Teksolveit",
+      "careers_url": "https://teksolveit.com/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Careers Overview",
+          "url": "https://teksolveit.com/careers-overview.html",
+          "location": null
+        },
+        {
+          "title": "Current Openings",
+          "url": "https://teksolveit.com/current-openings.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-29T18:48:58.971Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}

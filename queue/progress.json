@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1913,
-    "needs_review": 250,
+    "done": 1937,
+    "needs_review": 251,
     "failed": 6
   },
-  "last_run_id": "52524119778",
-  "run_count": 83,
+  "last_run_id": "52588839217",
+  "run_count": 84,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -15189,8 +15189,183 @@
       "fetched_at": "2026-12-29T12:54:06.541Z",
       "jobs_found": 0,
       "note": "board read, no job links found"
+    },
+    "Softnice": {
+      "status": "done",
+      "run_id": "52588839217",
+      "fetched_at": "2026-12-29T18:45:29.572Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Solvotechsolutions": {
+      "status": "done",
+      "run_id": "52588839217",
+      "fetched_at": "2026-12-29T18:45:37.792Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Spacewalksystems": {
+      "status": "done",
+      "run_id": "52588839217",
+      "fetched_at": "2026-12-29T18:45:44.738Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Sparkitt": {
+      "status": "done",
+      "run_id": "52588839217",
+      "fetched_at": "2026-12-29T18:45:52.583Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Spinoinc": {
+      "status": "done",
+      "run_id": "52588839217",
+      "fetched_at": "2026-12-29T18:46:00.063Z",
+      "jobs_found": 18,
+      "note": "18 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Sradhatech": {
+      "status": "done",
+      "run_id": "52588839217",
+      "fetched_at": "2026-12-29T18:46:07.699Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Srsoftinc": {
+      "status": "done",
+      "run_id": "52588839217",
+      "fetched_at": "2026-12-29T18:46:14.566Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Strategysnapinc": {
+      "status": "done",
+      "run_id": "52588839217",
+      "fetched_at": "2026-12-29T18:46:22.863Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Sumascorp": {
+      "status": "done",
+      "run_id": "52588839217",
+      "fetched_at": "2026-12-29T18:46:30.111Z",
+      "jobs_found": 17,
+      "note": "17 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Svasthainfotech": {
+      "status": "done",
+      "run_id": "52588839217",
+      "fetched_at": "2026-12-29T18:46:37.530Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Svsts": {
+      "status": "done",
+      "run_id": "52588839217",
+      "fetched_at": "2026-12-29T18:46:48.990Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Systechus": {
+      "status": "done",
+      "run_id": "52588839217",
+      "fetched_at": "2026-12-29T18:46:56.821Z",
+      "jobs_found": 17,
+      "note": "17 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Talentclustr": {
+      "status": "done",
+      "run_id": "52588839217",
+      "fetched_at": "2026-12-29T18:47:19.284Z",
+      "jobs_found": 8,
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Tec Experts": {
+      "status": "done",
+      "run_id": "52588839217",
+      "fetched_at": "2026-12-29T18:47:27.081Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Techno Lance": {
+      "status": "done",
+      "run_id": "52588839217",
+      "fetched_at": "2026-12-29T18:47:35.117Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Technofixitsolutions": {
+      "status": "needs-review",
+      "run_id": "52588839217",
+      "fetched_at": "2026-12-29T18:47:42.126Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block wording found on page"
+    },
+    "Techpathsystems": {
+      "status": "done",
+      "run_id": "52588839217",
+      "fetched_at": "2026-12-29T18:47:47.782Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Techvistallc": {
+      "status": "done",
+      "run_id": "52588839217",
+      "fetched_at": "2026-12-29T18:47:55.445Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Tekconnectedges": {
+      "status": "done",
+      "run_id": "52588839217",
+      "fetched_at": "2026-12-29T18:48:04.108Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Tekdallas": {
+      "status": "done",
+      "run_id": "52588839217",
+      "fetched_at": "2026-12-29T18:48:11.228Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Tekdeft": {
+      "status": "done",
+      "run_id": "52588839217",
+      "fetched_at": "2026-12-29T18:48:20.941Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Tekfiniteinc": {
+      "status": "done",
+      "run_id": "52588839217",
+      "fetched_at": "2026-12-29T18:48:28.054Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Tekninjas": {
+      "status": "done",
+      "run_id": "52588839217",
+      "fetched_at": "2026-12-29T18:48:36.164Z",
+      "jobs_found": 13,
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Teknosystems": {
+      "status": "done",
+      "run_id": "52588839217",
+      "fetched_at": "2026-12-29T18:48:50.610Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Teksolveit": {
+      "status": "done",
+      "run_id": "52588839217",
+      "fetched_at": "2026-12-29T18:48:58.971Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-29T12:54:22.815Z",
+  "updated_at": "2026-12-29T18:49:06.672Z",
   "version": 1
 }
