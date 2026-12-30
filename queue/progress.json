@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1937,
-    "needs_review": 251,
-    "failed": 6
+    "done": 1959,
+    "needs_review": 253,
+    "failed": 7
   },
-  "last_run_id": "52588839217",
-  "run_count": 84,
+  "last_run_id": "52648777954",
+  "run_count": 85,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -15364,8 +15364,183 @@
       "fetched_at": "2026-12-29T18:48:58.971Z",
       "jobs_found": 2,
       "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Thoughtwavesoft": {
+      "status": "done",
+      "run_id": "52648777954",
+      "fetched_at": "2026-12-30T00:47:52.929Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Triotekit": {
+      "status": "done",
+      "run_id": "52648777954",
+      "fetched_at": "2026-12-30T00:48:00.044Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Usksystems": {
+      "status": "done",
+      "run_id": "52648777954",
+      "fetched_at": "2026-12-30T00:48:07.529Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Ustechsystem": {
+      "status": "failed",
+      "run_id": "52648777954",
+      "fetched_at": "2026-12-30T00:48:14.724Z",
+      "jobs_found": 0,
+      "note": "hard error: page.evaluate: Execution context was destroyed, most likely because of a navigation"
+    },
+    "Visionsquareinc": {
+      "status": "done",
+      "run_id": "52648777954",
+      "fetched_at": "2026-12-30T00:48:29.020Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Vmcsofttech": {
+      "status": "done",
+      "run_id": "52648777954",
+      "fetched_at": "2026-12-30T00:48:35.991Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "CorpToCorp": {
+      "status": "done",
+      "run_id": "52648777954",
+      "fetched_at": "2026-12-30T00:48:43.773Z",
+      "jobs_found": 30,
+      "note": "30 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "WorkOS": {
+      "status": "done",
+      "run_id": "52648777954",
+      "fetched_at": "2026-12-30T00:48:58.051Z",
+      "jobs_found": 28,
+      "note": "28 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Deepgram": {
+      "status": "done",
+      "run_id": "52648777954",
+      "fetched_at": "2026-12-30T00:49:04.938Z",
+      "jobs_found": 8,
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Owner.com": {
+      "status": "done",
+      "run_id": "52648777954",
+      "fetched_at": "2026-12-30T00:49:12.896Z",
+      "jobs_found": 53,
+      "note": "53 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Fieldguide": {
+      "status": "done",
+      "run_id": "52648777954",
+      "fetched_at": "2026-12-30T00:49:20.590Z",
+      "jobs_found": 32,
+      "note": "32 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Jiga": {
+      "status": "done",
+      "run_id": "52648777954",
+      "fetched_at": "2026-12-30T00:50:46.796Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Sparxity": {
+      "status": "done",
+      "run_id": "52648777954",
+      "fetched_at": "2026-12-30T00:50:58.982Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Daytona": {
+      "status": "done",
+      "run_id": "52648777954",
+      "fetched_at": "2026-12-30T00:51:07.780Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Optics11": {
+      "status": "done",
+      "run_id": "52648777954",
+      "fetched_at": "2026-12-30T00:51:16.470Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Blackwall": {
+      "status": "done",
+      "run_id": "52648777954",
+      "fetched_at": "2026-12-30T00:51:23.411Z",
+      "jobs_found": 15,
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "AheadComputing": {
+      "status": "done",
+      "run_id": "52648777954",
+      "fetched_at": "2026-12-30T00:51:30.596Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Spiko": {
+      "status": "done",
+      "run_id": "52648777954",
+      "fetched_at": "2026-12-30T00:51:37.764Z",
+      "jobs_found": 19,
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "North": {
+      "status": "needs-review",
+      "run_id": "52648777954",
+      "fetched_at": "2026-12-30T00:51:45.184Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Cloud Big Data Technologies": {
+      "status": "done",
+      "run_id": "52648777954",
+      "fetched_at": "2026-12-30T00:51:50.335Z",
+      "jobs_found": 200,
+      "note": "200 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Encore AI": {
+      "status": "done",
+      "run_id": "52648777954",
+      "fetched_at": "2026-12-30T00:52:07.441Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Kita": {
+      "status": "done",
+      "run_id": "52648777954",
+      "fetched_at": "2026-12-30T00:52:14.892Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "M": {
+      "status": "done",
+      "run_id": "52648777954",
+      "fetched_at": "2026-12-30T00:52:21.816Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Throxy": {
+      "status": "done",
+      "run_id": "52648777954",
+      "fetched_at": "2026-12-30T00:52:28.995Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Neo": {
+      "status": "needs-review",
+      "run_id": "52648777954",
+      "fetched_at": "2026-12-30T00:52:35.950Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block wording found on page"
     }
   },
-  "updated_at": "2026-12-29T18:49:06.672Z",
+  "updated_at": "2026-12-30T00:52:41.252Z",
   "version": 1
 }

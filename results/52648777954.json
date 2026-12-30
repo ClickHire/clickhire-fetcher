@@ -1,0 +1,2341 @@
+{
+  "summary": {
+    "run_id": "52648777954",
+    "run_at": "2026-12-30T00:52:41.252Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 22,
+    "needs_review": 2,
+    "failed": 1,
+    "raw_found": 407,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 456
+  },
+  "results": [
+    {
+      "company": "Thoughtwavesoft",
+      "careers_url": "https://thoughtwavesoft.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Search all roles",
+          "url": "https://atsapp.swarmhr.com/CareersWeb/#/twss",
+          "location": null
+        },
+        {
+          "title": "Email careers@thoughtwavesoft.com",
+          "url": "mailto:careers@thoughtwavesoft.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T00:47:52.929Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Triotekit",
+      "careers_url": "https://triotekit.com/jobseekers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Browse Jobs",
+          "url": "https://triotekit.com/careers.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T00:48:00.044Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Usksystems",
+      "careers_url": "https://usksystems.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T00:48:07.529Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Ustechsystem",
+      "careers_url": "https://www.ustechsystem.com/job-openings/",
+      "ats_hint": "other",
+      "status": "failed",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T00:48:14.724Z",
+      "note": "hard error: page.evaluate: Execution context was destroyed, most likely because of a navigation"
+    },
+    {
+      "company": "Visionsquareinc",
+      "careers_url": "https://visionsquareinc.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T00:48:29.020Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Vmcsofttech",
+      "careers_url": "https://vmcsofttech.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T00:48:35.991Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "CorpToCorp",
+      "careers_url": "https://corptocorp.org/c2c-jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 30,
+      "jobs": [
+        {
+          "title": "C2C JOBS",
+          "url": "https://corptocorp.org/c2c-jobs/",
+          "location": null
+        },
+        {
+          "title": "More C2C Jobs",
+          "url": "https://corptocorp.org/usa-jobs-com/",
+          "location": null
+        },
+        {
+          "title": "USA JOBS telegram group / Channel",
+          "url": "https://telegram.me/corptocorpjobs",
+          "location": null
+        },
+        {
+          "title": "Visa Sponsorship jobs",
+          "url": "https://corptocorp.org/category/sponsorship-jobs/",
+          "location": null
+        },
+        {
+          "title": "Recruitment ATS",
+          "url": "https://remblu.com/us-jobs/",
+          "location": null
+        },
+        {
+          "title": "Post US Jobs",
+          "url": "https://corptocorp.org/post-us-jobs/",
+          "location": null
+        },
+        {
+          "title": "🚀 More C2C Jobs",
+          "url": "https://usstaffinginc.org/us-jobs-opening/",
+          "location": null
+        },
+        {
+          "title": "Need Candidates | AWS Application Developer / Techn...",
+          "url": "https://corptocorp.org/need-candidates-aws-application-developer-technical-lead-contract/",
+          "location": null
+        },
+        {
+          "title": "Solution Architect Oracle CPQ + OM Functional",
+          "url": "https://corptocorp.org/solution-architect-oracle-cpq-om-functional/",
+          "location": null
+        },
+        {
+          "title": "Lead Appian Developer New York City Metropolitan Area",
+          "url": "https://corptocorp.org/lead-appian-developer-new-york-city-metropolitan-area/",
+          "location": null
+        },
+        {
+          "title": "Urgent need Java Full Stack Developer – NYC, ...",
+          "url": "https://corptocorp.org/urgent-need-java-full-stack-developer-nyc-ny-f2f-only-locals-nj0/",
+          "location": null
+        },
+        {
+          "title": "WAF Administrator (Firewall Administrator) contract...",
+          "url": "https://corptocorp.org/waf-administrator-firewall-administrator-contract-jobs/",
+          "location": null
+        },
+        {
+          "title": "Azure Lead Data Engineer – Insurance Domain-1...",
+          "url": "https://corptocorp.org/azure-lead-data-engineer-insurance-domain-10yrs-remote/",
+          "location": null
+        },
+        {
+          "title": "Urgent C2C Hiring || Frontend Engineer || Irving, T...",
+          "url": "https://corptocorp.org/urgent-c2c-hiring-frontend-engineer-irving-tx-or-chicago-il/",
+          "location": null
+        },
+        {
+          "title": "QA Lead/ SDET in Clinton, NJ (Need local)",
+          "url": "https://corptocorp.org/qa-lead-sdet-in-clinton-nj-need-local/",
+          "location": null
+        },
+        {
+          "title": "Procurement Consultant Requirement (SCM) C2C jobs P...",
+          "url": "https://corptocorp.org/procurement-consultant-requirement-scm-c2c-jobs-phoenix-az-onsite/",
+          "location": null
+        },
+        {
+          "title": "Business Analytics Production Support Lead contract...",
+          "url": "https://corptocorp.org/business-analytics-production-support-lead-contract-jobs/",
+          "location": null
+        },
+        {
+          "title": "Senior Solutions Systems Engineer : Erie, PA || Ced...",
+          "url": "https://corptocorp.org/senior-solutions-systems-engineer-erie-pa-cedar-rapids-iowa-melbourne-fl-fort-worth-tx/",
+          "location": null
+        },
+        {
+          "title": "MDM Profisee/Profisee Metadata Management contract ...",
+          "url": "https://corptocorp.org/mdm-profisee-profisee-metadata-management-contract-on-site-role/",
+          "location": null
+        },
+        {
+          "title": "Power BI developer in Location : Warren, NJ (Hybrid...",
+          "url": "https://corptocorp.org/power-bi-developer-in-location-warren-nj-hybrid-3-days-a-week/",
+          "location": null
+        },
+        {
+          "title": "Clinical Informatics Consultant contract jobs",
+          "url": "https://corptocorp.org/clinical-informatics-consultant-contract-jobs/",
+          "location": null
+        },
+        {
+          "title": "Urgent C2C Requirement : Ignition Developer (MES/Sc...",
+          "url": "https://corptocorp.org/urgent-c2c-requirement-ignition-developer-mes-scada-pulaski-tn-hybrid/",
+          "location": null
+        },
+        {
+          "title": "Selenium, JMeter & Appium | Government Agency E...",
+          "url": "https://corptocorp.org/selenium-jmeter-appium-government-agency-experience-3-yrs-albany-ny-100-remote/",
+          "location": null
+        },
+        {
+          "title": "Senior WebSphere Administrator – Contract &#8...",
+          "url": "https://corptocorp.org/senior-websphere-administrator-contract-albany-ny-day-1-onsite/",
+          "location": null
+        },
+        {
+          "title": "Software Engineer C2C jobs- South San Francisco, CA...",
+          "url": "https://corptocorp.org/software-engineer-c2c-jobs-south-san-francisco-ca-onsite/",
+          "location": null
+        },
+        {
+          "title": "Need Cassandra Admin at Raleigh, NC",
+          "url": "https://corptocorp.org/need-cassandra-admin-at-raleigh-nc/",
+          "location": null
+        },
+        {
+          "title": "Java Developer -Banking experience required",
+          "url": "https://corptocorp.org/java-developer-banking-experience-required/",
+          "location": null
+        },
+        {
+          "title": "jobs.corptocorp.org@gmail.com",
+          "url": "mailto:jobs.corptocorp.org@gmail.com",
+          "location": null
+        },
+        {
+          "title": "Senior Business Analyst C2C jobs- Location: Raleigh, NC (Hybrid)",
+          "url": "https://corptocorp.org/senior-business-analyst-c2c-jobs-location-raleigh-nc-hybrid/",
+          "location": null
+        },
+        {
+          "title": "Local Job Opportunity :: Sr. Data Analyst with GCP exp :: Austin/Dallas(Hybrid)",
+          "url": "https://corptocorp.org/local-job-opportunity-sr-data-analyst-with-gcp-exp-austin-dallashybrid/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T00:48:43.773Z",
+      "note": "30 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "WorkOS",
+      "careers_url": "https://workos.com/careers",
+      "ats_hint": "ashby",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 28,
+      "jobs": [
+        {
+          "title": "Product Designer - Agent AuthUSA time zonesApply",
+          "url": "https://jobs.ashbyhq.com/workos/c15cd120-986e-4d9d-a66c-99ed7b389bf7",
+          "location": null
+        },
+        {
+          "title": "Design Engineer, WebUSA time zonesApply",
+          "url": "https://jobs.ashbyhq.com/workos/7514f6d4-4408-484b-90f7-450b2deeccee",
+          "location": null
+        },
+        {
+          "title": "Applied AI EngineerUSA time zonesApply",
+          "url": "https://jobs.ashbyhq.com/workos/5e650527-d8dd-413a-9cfb-d7d68143274b",
+          "location": null
+        },
+        {
+          "title": "Developer & Agent Experience EngineerUSA time zonesApply",
+          "url": "https://jobs.ashbyhq.com/workos/b6c03b24-b4ee-4ee3-ac62-5e5718c502d4",
+          "location": null
+        },
+        {
+          "title": "Engineering ManagerSan Francisco, New YorkApply",
+          "url": "https://jobs.ashbyhq.com/workos/96a03aa5-c2da-4f10-a0d1-951160188f9b",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager - DashboardSan Francisco, New YorkApply",
+          "url": "https://jobs.ashbyhq.com/workos/e3e9f8a1-cf9f-4a14-b8ad-10a8d448a663",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager - Developer ProductivitySan Francisco, New YorkApply",
+          "url": "https://jobs.ashbyhq.com/workos/e44f49e1-3f33-4c0f-9e32-6b1685264c9e",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager - PlatformSan Francisco, New YorkApply",
+          "url": "https://jobs.ashbyhq.com/workos/c2cfbf42-0f2f-4a19-a45f-59182a45cb43",
+          "location": null
+        },
+        {
+          "title": "Infrastructure Engineer - SREUSA time zonesApply",
+          "url": "https://jobs.ashbyhq.com/workos/cff5a16f-fd1c-4b64-9b66-8a8321122375",
+          "location": null
+        },
+        {
+          "title": "Product Engineer - AuthKitUSA time zonesApply",
+          "url": "https://jobs.ashbyhq.com/workos/8317f6f4-3d85-4a9f-bec3-753e4b646fc2",
+          "location": null
+        },
+        {
+          "title": "Product Engineer - EnterpriseUSA time zones Apply",
+          "url": "https://jobs.ashbyhq.com/workos/d76843a8-2a45-444a-b187-3336b45a7934",
+          "location": null
+        },
+        {
+          "title": "Product Engineer - Feature FlagsUSA time zonesApply",
+          "url": "https://jobs.ashbyhq.com/workos/639bcb50-f1dd-4756-aa45-ce176494b4b1",
+          "location": null
+        },
+        {
+          "title": "Product Engineer - PassportUSA time zonesApply",
+          "url": "https://jobs.ashbyhq.com/workos/efb9c3ce-a405-423f-8dc0-efa8064c0fea",
+          "location": null
+        },
+        {
+          "title": "Product Engineer - PipesUSA time zonesApply",
+          "url": "https://jobs.ashbyhq.com/workos/1269a212-2b49-4e99-a379-fc47f1d76e46",
+          "location": null
+        },
+        {
+          "title": "Product Engineer - RadarUSA time zonesApply",
+          "url": "https://jobs.ashbyhq.com/workos/10d184bd-7b94-4205-8dc5-d3e3ede9bdc2",
+          "location": null
+        },
+        {
+          "title": "Product Security EngineerUSA time zonesApply",
+          "url": "https://jobs.ashbyhq.com/workos/31b8c9a3-149c-491f-8bec-cbb5f18d575b",
+          "location": null
+        },
+        {
+          "title": "Software Engineer - Infrastructure SecurityUSA time zonesApply",
+          "url": "https://jobs.ashbyhq.com/workos/ffba59a1-cead-4231-bd2d-a24649c6a3b9",
+          "location": null
+        },
+        {
+          "title": "Software Engineer - Platform & ProductivityUSA time zonesApply",
+          "url": "https://jobs.ashbyhq.com/workos/07a7d732-ac5d-4aab-b4bf-ee89951660c2",
+          "location": null
+        },
+        {
+          "title": "Product Manager - AtlasUSA time zonesApply",
+          "url": "https://jobs.ashbyhq.com/workos/5550ddd5-c3eb-459a-aa4d-8b1216346d88",
+          "location": null
+        },
+        {
+          "title": "Product Manager - DashboardUSA time zonesApply",
+          "url": "https://jobs.ashbyhq.com/workos/257e30d0-eaa3-4ce1-a47d-2b2c4f65cf1a",
+          "location": null
+        },
+        {
+          "title": "Account ManagerUSA time zonesApply",
+          "url": "https://jobs.ashbyhq.com/workos/821bcec6-7149-47fb-93a4-49cee4aaae74",
+          "location": null
+        },
+        {
+          "title": "Business Development RepresentativeSan Francisco, New YorkApply",
+          "url": "https://jobs.ashbyhq.com/workos/0b8ebc20-37a2-484a-9220-ce1679764b08",
+          "location": null
+        },
+        {
+          "title": "Developer RelationsSan Francisco Bay AreaApply",
+          "url": "https://jobs.ashbyhq.com/workos/bb4e927b-5bbd-4704-954d-5b716c3ff1f3",
+          "location": null
+        },
+        {
+          "title": "GTM EngineerUSA time zones Apply",
+          "url": "https://jobs.ashbyhq.com/workos/990c41b1-e3c3-4a75-83c2-ca916899c110",
+          "location": null
+        },
+        {
+          "title": "Sales - Account ExecutiveSan Francisco, New YorkApply",
+          "url": "https://jobs.ashbyhq.com/workos/70cedfd9-1ed8-4e4e-bc6a-9f0bbcc4756d",
+          "location": null
+        },
+        {
+          "title": "Solutions EngineerSan Francisco, New YorkApply",
+          "url": "https://jobs.ashbyhq.com/workos/dc23fd7b-ee4c-4e6a-959a-209b2eab8b17",
+          "location": null
+        },
+        {
+          "title": "Employee ProgramsSan Francisco Bay AreaApply",
+          "url": "https://jobs.ashbyhq.com/workos/40b1102c-4bc2-4aa0-a558-d64bab7e0b6d",
+          "location": null
+        },
+        {
+          "title": "RecruiterUSA time zonesApply",
+          "url": "https://jobs.ashbyhq.com/workos/6b10b885-395d-458f-9739-ff04f7a0d15e",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T00:48:58.051Z",
+      "note": "28 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Deepgram",
+      "careers_url": "https://deepgram.com/careers",
+      "ats_hint": "ashby",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "view open roles",
+          "url": "https://jobs.ashbyhq.com/Deepgram",
+          "location": null
+        },
+        {
+          "title": "Join our Talent Community",
+          "url": "https://jobs.ashbyhq.com/Deepgram/form/join-our-talent-community",
+          "location": null
+        },
+        {
+          "title": "Events CoordinatorFinanceSan Francisco, CA (opens in a new tab)",
+          "url": "https://jobs.ashbyhq.com/Deepgram/d6290753-7ce3-4862-8a3f-a95528f3f099",
+          "location": null
+        },
+        {
+          "title": "Cafe Experience ManagerFinanceSan Francisco, CA (opens in a new tab)",
+          "url": "https://jobs.ashbyhq.com/Deepgram/d9969b4c-6203-4910-9c2c-d1d8bc428d22",
+          "location": null
+        },
+        {
+          "title": "Research Staff, Voice AI FoundationsResearchUSA - Remote (opens in a new tab)",
+          "url": "https://jobs.ashbyhq.com/Deepgram/c39c4b08-4291-4124-81d0-60ff252adde0",
+          "location": null
+        },
+        {
+          "title": "Strategic Partner DirectorBusiness DevelopmentUSA - Remote (opens in a new tab)",
+          "url": "https://jobs.ashbyhq.com/Deepgram/f61b747a-6a4e-4d8e-91b8-6e7eb451ed39",
+          "location": null
+        },
+        {
+          "title": "Staff Product Manager, Billing, Identity & MarketplaceProductUSA - Remote (opens in a new tab)",
+          "url": "https://jobs.ashbyhq.com/Deepgram/ea7228e9-02ec-4d6f-876c-17ad8ffec8bc",
+          "location": null
+        },
+        {
+          "title": "Report recruitment fraud",
+          "url": "mailto:careers@deepgram.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T00:49:04.938Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Owner.com",
+      "careers_url": "https://www.owner.com/careers",
+      "ats_hint": "ashby",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 53,
+      "jobs": [
+        {
+          "title": "Director of Product Design, GrowthHybrid- San FranciscoApply",
+          "url": "https://www.owner.com/careers/role?=238c1424-fc14-47e7-aa55-a053ed2374ab",
+          "location": null
+        },
+        {
+          "title": "Engineering Manager, Voice AIRemote - United States, Remote - CanadaApply",
+          "url": "https://www.owner.com/careers/role?=5111e550-3249-4505-b545-a6ce47b38133",
+          "location": null
+        },
+        {
+          "title": "Principal Product Manager, LighthouseRemote - United States or Canada, Remote - United States or CanadaApply",
+          "url": "https://www.owner.com/careers/role?=e2e99b83-8820-4946-b169-51c429b1059c",
+          "location": null
+        },
+        {
+          "title": "Senior Product DesignerRemote - United States or CanadaApply",
+          "url": "https://www.owner.com/careers/role?=0ab7a1e4-0164-499e-9b2f-b10d8b2fae41",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, BackendRemoteApply",
+          "url": "https://www.owner.com/careers/role?=0b373b8f-ca11-4a4a-ad68-76ffd79a35d6",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, Full-StackRemoteApply",
+          "url": "https://www.owner.com/careers/role?=e4940721-89fd-4859-9f50-f245f04086f8",
+          "location": null
+        },
+        {
+          "title": "Senior/Staff Software Engineer, Guest Lifecycle & LoyaltyRemote - United StatesApply",
+          "url": "https://www.owner.com/careers/role?=7d5db775-5063-4098-8474-f185ad9d8a1e",
+          "location": null
+        },
+        {
+          "title": "Staff Growth DesignerRemote - United States or CanadaApply",
+          "url": "https://www.owner.com/careers/role?=54d8a3cf-d69f-46bb-8757-a8b24cc02b37",
+          "location": null
+        },
+        {
+          "title": "Staff Product DesignerRemote - United States or CanadaApply",
+          "url": "https://www.owner.com/careers/role?=14876095-0e3c-485b-871a-bc8d0e316e9a",
+          "location": null
+        },
+        {
+          "title": "Staff Product Designer, Product CreativeRemote - United States or CanadaApply",
+          "url": "https://www.owner.com/careers/role?=eec10ca1-6f3a-414c-a6af-40a6bbf675af",
+          "location": null
+        },
+        {
+          "title": "Staff Product Manager, In Store OfferingsRemote - United States or Canada, Remote - United States or CanadaApply",
+          "url": "https://www.owner.com/careers/role?=d60e4146-81e8-43ba-8893-254e4c8804e4",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer - Guest App PlatformRemote - United States, Remote - CanadaApply",
+          "url": "https://www.owner.com/careers/role?=18297583-f554-45c5-a68f-ae3e58523311",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Full-StackRemote - United States or CanadaApply",
+          "url": "https://www.owner.com/careers/role?=bae9c3e1-7f5f-4ea1-8ee3-0856a73165d3",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Identity and Access ManagementRemote - United States, Remote - CanadaApply",
+          "url": "https://www.owner.com/careers/role?=2fa4d97f-2bc3-4963-88cb-6b95a8412b23",
+          "location": null
+        },
+        {
+          "title": "Staff Software Engineer, Orders PlatformRemote - United States, Remote - CanadaApply",
+          "url": "https://www.owner.com/careers/role?=8e9cb0dc-12e3-4554-b5f9-5238f4ef4280",
+          "location": null
+        },
+        {
+          "title": "Customer Success Manager - ArgentinaRemote - Buenos AiresApply",
+          "url": "https://www.owner.com/careers/role?=a9c0789c-2369-4079-a608-7f574cf7bc3f",
+          "location": null
+        },
+        {
+          "title": "Customer Success Manager - ColombiaRemote - ColombiaApply",
+          "url": "https://www.owner.com/careers/role?=b5aad9f9-2ad0-49df-acce-b9a74f977741",
+          "location": null
+        },
+        {
+          "title": "Customer Success Manager - Costa RicaRemote - Costa RicaApply",
+          "url": "https://www.owner.com/careers/role?=f1fa9fcd-86b7-4908-86c0-239a814bda58",
+          "location": null
+        },
+        {
+          "title": "Customer Success Manager - MexicoRemote - MexicoApply",
+          "url": "https://www.owner.com/careers/role?=526c09ea-9325-4d18-9595-1b084fd8b1b0",
+          "location": null
+        },
+        {
+          "title": "Customer Success Manager, Retention (US/Canada)Remote - United States, Remote - CanadaApply",
+          "url": "https://www.owner.com/careers/role?=47473982-d27f-4009-8185-39cceb97bb59",
+          "location": null
+        },
+        {
+          "title": "Customer Support Representative (Colombia)Remote - ColombiaApply",
+          "url": "https://www.owner.com/careers/role?=e1cc058e-a08f-445b-89f1-afdb65dd6573",
+          "location": null
+        },
+        {
+          "title": "Customer Support Representative (Costa Rica)Remote - Costa RicaApply",
+          "url": "https://www.owner.com/careers/role?=1a123313-8b93-43ab-8d7c-7315a70a7f10",
+          "location": null
+        },
+        {
+          "title": "Customer Support Representative (Costa Rica) Remote - Costa RicaApply",
+          "url": "https://www.owner.com/careers/role?=155984a8-2879-4f8b-b919-09de4c01e29d",
+          "location": null
+        },
+        {
+          "title": "Manager, Tier 2 Support OperationsRemote - United States, Remote - CanadaApply",
+          "url": "https://www.owner.com/careers/role?=5d74b307-35d1-4ea2-8338-ad5a4619d3ec",
+          "location": null
+        },
+        {
+          "title": "POS Customer Success Manager, LATAMRemote - Colombia, Remote - Buenos Aires, Remote - MexicoApply",
+          "url": "https://www.owner.com/careers/role?=a631a8ac-1dae-4551-acd1-4de48681a27d",
+          "location": null
+        },
+        {
+          "title": "QA, Customer Success Manager, LATAMRemote - Colombia, Remote - Buenos Aires, Remote - Mexico, Remote - Costa RicaApply",
+          "url": "https://www.owner.com/careers/role?=d3b1d57e-7e96-4ba3-b174-74429c67a7c9",
+          "location": null
+        },
+        {
+          "title": "Workforce Manager, SupportRemote - United StatesApply",
+          "url": "https://www.owner.com/careers/role?=922653c5-f590-44ed-99c8-7a7b9eb98c44",
+          "location": null
+        },
+        {
+          "title": "[Contract]GTM RecruiterRemote - United States, Remote - CanadaApply",
+          "url": "https://www.owner.com/careers/role?=8319a971-7eef-4a50-84d0-1c5f8ede8878",
+          "location": null
+        },
+        {
+          "title": "GTM - Strategy, Operations and Analytics, Lead Remote - United States or CanadaApply",
+          "url": "https://www.owner.com/careers/role?=6b3a22e1-3477-420d-8515-9ed17eafdfe0",
+          "location": null
+        },
+        {
+          "title": "People Operations & Development LeadRemote - United States, Remote - United States or CanadaApply",
+          "url": "https://www.owner.com/careers/role?=d629b715-a491-48a4-93f6-56ac64db13c3",
+          "location": null
+        },
+        {
+          "title": "Product & GTM - Strategy & Analytics, Senior AssociateRemote - United States, Remote - CanadaApply",
+          "url": "https://www.owner.com/careers/role?=afeed50a-1b63-4b6f-a050-24160ce5dfed",
+          "location": null
+        },
+        {
+          "title": "Senior Financial Planning & Strategy AnalystSan Francisco, RemoteApply",
+          "url": "https://www.owner.com/careers/role?=4c107bd8-6fee-42e3-bb96-da267a7719b8",
+          "location": null
+        },
+        {
+          "title": "Creative Director, Performance MarketingSan FranciscoApply",
+          "url": "https://www.owner.com/careers/role?=f90e954d-ae4f-4c1a-bff7-dc2293c4d081",
+          "location": null
+        },
+        {
+          "title": "Growth Marketing ManagerRemoteApply",
+          "url": "https://www.owner.com/careers/role?=d3353cb0-8fed-41db-919f-477a1747695d",
+          "location": null
+        },
+        {
+          "title": "Manager, Creator Partnerships & Influencer GrowthRemote - United States, Remote - CanadaApply",
+          "url": "https://www.owner.com/careers/role?=4c4db5f8-328a-4c59-a232-1db526ca78ea",
+          "location": null
+        },
+        {
+          "title": "Senior Manager, Account Based MarketingRemote - United States, Remote - CanadaApply",
+          "url": "https://www.owner.com/careers/role?=f7c57ba7-393a-4a44-9fd7-9db1e48f7fff",
+          "location": null
+        },
+        {
+          "title": "Short Form Content ManagerSan FranciscoApply",
+          "url": "https://www.owner.com/careers/role?=198497d4-167b-4213-b48f-8ef2aba3a682",
+          "location": null
+        },
+        {
+          "title": "Youtube Channel ManagerSan FranciscoApply",
+          "url": "https://www.owner.com/careers/role?=420e8c89-713e-4ea3-840d-e4f14fba1970",
+          "location": null
+        },
+        {
+          "title": "Account ExecutiveRemote - United StatesApply",
+          "url": "https://www.owner.com/careers/role?=2fb33570-f8ec-4b10-9637-e52a64ae4557",
+          "location": null
+        },
+        {
+          "title": "App Onboarding Associate, ColombiaRemote - ColombiaApply",
+          "url": "https://www.owner.com/careers/role?=3c918d3d-6817-4331-970a-fb530e406420",
+          "location": null
+        },
+        {
+          "title": "App Onboarding Associate, Costa RicaRemote - Costa RicaApply",
+          "url": "https://www.owner.com/careers/role?=5302a69d-a764-4f99-b2b5-7037f866f63f",
+          "location": null
+        },
+        {
+          "title": "App Onboarding Associate, MexicoRemote - MexicoApply",
+          "url": "https://www.owner.com/careers/role?=b858d083-e8ba-4ff2-9f87-c2f50158aceb",
+          "location": null
+        },
+        {
+          "title": "Customer Onboarding Specialist, ColombiaRemote - ColombiaApply",
+          "url": "https://www.owner.com/careers/role?=3bc6c965-224c-4d74-aabb-6dd4ba7ecd15",
+          "location": null
+        },
+        {
+          "title": "Director, Business DevelopmentTorontoApply",
+          "url": "https://www.owner.com/careers/role?=0291593c-d068-434c-bacb-720a39c74ede",
+          "location": null
+        },
+        {
+          "title": "Manager, Business Development (Expansion)Toronto, Remote - United States, Remote - TorontoApply",
+          "url": "https://www.owner.com/careers/role?=a433dcaf-f49d-43e0-ac6e-a0d6a51d2bbc",
+          "location": null
+        },
+        {
+          "title": "Manager, Business Development RepresentativesTorontoApply",
+          "url": "https://www.owner.com/careers/role?=58629883-c075-4169-bfc4-5188d5c3b8e3",
+          "location": null
+        },
+        {
+          "title": "Manager, Sales Enablement (Account Executives)RemoteApply",
+          "url": "https://www.owner.com/careers/role?=db92feaa-67e1-4bcc-9bfa-fb7d1ef6d711",
+          "location": null
+        },
+        {
+          "title": "Program Manager, Support EnablementRemote - United States or CanadaApply",
+          "url": "https://www.owner.com/careers/role?=b680f3e9-c794-4217-87f2-e13c7d11fe09",
+          "location": null
+        },
+        {
+          "title": "Revenue Enablement, Learning Experience ManagerRemote - United States or CanadaApply",
+          "url": "https://www.owner.com/careers/role?=b51a4069-2352-47a6-9d18-be9e678e5588",
+          "location": null
+        },
+        {
+          "title": "Sales Development Representative TorontoApply",
+          "url": "https://www.owner.com/careers/role?=70ffa91f-8bee-4dd6-9797-02127030c4a7",
+          "location": null
+        },
+        {
+          "title": "Sales Enablement Specialist, Sales Development Program TorontoApply",
+          "url": "https://www.owner.com/careers/role?=68f1a777-5130-4ad8-a04c-e4779153947e",
+          "location": null
+        },
+        {
+          "title": "Strategic Partnership ManagerRemote - United StatesApply",
+          "url": "https://www.owner.com/careers/role?=943bee5c-77c2-4c59-a462-a65c48e0bc04",
+          "location": null
+        },
+        {
+          "title": "General Future OpportunitiesRemoteApply",
+          "url": "https://www.owner.com/careers/role?=2d9e3ee1-c552-43c7-b199-501b84f71aba",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T00:49:12.896Z",
+      "note": "53 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Fieldguide",
+      "careers_url": "https://www.fieldguide.io/careers",
+      "ats_hint": "ashby",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 32,
+      "jobs": [
+        {
+          "title": "Customer Success Engineer, AdvisorySan Francisco, CA or Remote (USA)RemoteApplychevron_right",
+          "url": "https://www.fieldguide.com/careers/c534e61a-b52b-4fed-b27d-8e4c2d985176",
+          "location": null
+        },
+        {
+          "title": "Customer Success Engineer, AuditSan Francisco, CA or Remote (USA)RemoteApplychevron_right",
+          "url": "https://www.fieldguide.com/careers/1634ef4d-f073-4e41-a1cf-329df16abe0f",
+          "location": null
+        },
+        {
+          "title": "Implementation Consultant, AuditSan Francisco, CA or Remote (USA)RemoteApplychevron_right",
+          "url": "https://www.fieldguide.com/careers/4c43f78d-3dd0-4779-b872-dff4498345ce",
+          "location": null
+        },
+        {
+          "title": "Senior Implementation Consultant, EMEARemote (UK)RemoteApplychevron_right",
+          "url": "https://www.fieldguide.com/careers/3ea458fb-9ddc-4890-b049-00b45d0be8e4",
+          "location": null
+        },
+        {
+          "title": "Strategic Account Partner- Audit TransformationSan Francisco, CA or Remote (USA)RemoteApplychevron_right",
+          "url": "https://www.fieldguide.com/careers/0696c9b9-1a1a-48d4-807c-d19e76e20950",
+          "location": null
+        },
+        {
+          "title": "Product Support RepresentativeRemote (USA)RemoteApplychevron_right",
+          "url": "https://www.fieldguide.com/careers/3f09ee48-d366-475d-9c23-968f7c6b4700",
+          "location": null
+        },
+        {
+          "title": "AI Engineer (Korea)Seoul, South KoreaHybridApplychevron_right",
+          "url": "https://www.fieldguide.com/careers/e4449697-06e3-4864-b077-c1ed4130e3cf",
+          "location": null
+        },
+        {
+          "title": "Business process, SOX Manager/Senior Manager and AI Specialist - ContractorRemote (USA)RemoteApplychevron_right",
+          "url": "https://www.fieldguide.com/careers/0b8a4c96-1123-43b6-813f-ef7b4b2e3cc0",
+          "location": null
+        },
+        {
+          "title": "Senior AI Engineer (Korea)Seoul, South KoreaHybridApplychevron_right",
+          "url": "https://www.fieldguide.com/careers/b2f091ee-6319-42d3-b4fe-6a416f742639",
+          "location": null
+        },
+        {
+          "title": "Senior Engineering Manager, PlatformSan Francisco, CA or Remote (USA)RemoteApplychevron_right",
+          "url": "https://www.fieldguide.com/careers/172e66cc-5b2e-48b8-bace-9b9cfeb722ed",
+          "location": null
+        },
+        {
+          "title": "Senior or Staff Software Engineer, Agents (Financial Audit)San Francisco, CAHybridApplychevron_right",
+          "url": "https://www.fieldguide.com/careers/6daae127-98b8-47fe-be58-baddbd373c49",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, Agents (Foundation Agents)San Francisco, CAHybridApplychevron_right",
+          "url": "https://www.fieldguide.com/careers/2554d3e4-a835-4739-b022-6058d97e2517",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer, Production SupportRemote (USA)RemoteApplychevron_right",
+          "url": "https://www.fieldguide.com/careers/eb8b637c-d9cd-4b98-99e4-ea5113701473",
+          "location": null
+        },
+        {
+          "title": "Senior Software Security EngineerSan Francisco, CAHybridApplychevron_right",
+          "url": "https://www.fieldguide.com/careers/e35c9fec-e35f-4147-ba9e-7fef8a75cea4",
+          "location": null
+        },
+        {
+          "title": "IT EngineerHQHybridApplychevron_right",
+          "url": "https://www.fieldguide.com/careers/b314e505-5e51-45ba-ba81-ef526b606c83",
+          "location": null
+        },
+        {
+          "title": "Commercial CounselRemoteFullTimeApplychevron_right",
+          "url": "https://www.fieldguide.com/careers/f1c3d0cb-9862-4b09-b166-77504eeeee54",
+          "location": null
+        },
+        {
+          "title": "Integrated Campaign ManagerSan Francisco, CA or Remote (USA)RemoteApplychevron_right",
+          "url": "https://www.fieldguide.com/careers/fd7c1376-ddcc-4733-b894-e745813662e2",
+          "location": null
+        },
+        {
+          "title": "Senior Account-Based Marketing (ABM) ManagerRemoteFullTimeApplychevron_right",
+          "url": "https://www.fieldguide.com/careers/36d74389-c0db-42a1-ac9e-44d183617abb",
+          "location": null
+        },
+        {
+          "title": "Senior Communications ManagerSan Francisco, CA or Remote (USA)RemoteApplychevron_right",
+          "url": "https://www.fieldguide.com/careers/49a9bd41-a124-447f-8e88-05f64bbb3153",
+          "location": null
+        },
+        {
+          "title": "Director/Senior Director, New ProductsSan Francisco, CA or Remote (USA)RemoteApplychevron_right",
+          "url": "https://www.fieldguide.com/careers/b709dfc1-076c-4fec-9d83-cad77bdaa1b0",
+          "location": null
+        },
+        {
+          "title": "Lead/Principal Product Manager, Tax AgentsSan Francisco, CA or Remote (USA)RemoteApplychevron_right",
+          "url": "https://www.fieldguide.com/careers/8f4af483-f70a-4065-8d55-8395e512bc95",
+          "location": null
+        },
+        {
+          "title": "Principal/Staff Product Manager, PlatformSan Francisco, CA or Remote (USA)RemoteApplychevron_right",
+          "url": "https://www.fieldguide.com/careers/1af06692-6e49-4e7c-bb5c-6a060d2d8eea",
+          "location": null
+        },
+        {
+          "title": "Principal/Staff Product Manager, Risk AdvisorySan Francisco, CA or Remote (USA)RemoteApplychevron_right",
+          "url": "https://www.fieldguide.com/careers/25902b53-e03c-40cc-8be3-72513a4eb97f",
+          "location": null
+        },
+        {
+          "title": "Technical Program Manager, Strategic AccountsSan Francisco, CA or Remote (USA)RemoteApplychevron_right",
+          "url": "https://www.fieldguide.com/careers/a822dace-145d-4af6-906f-1a338cbaf3fa",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account ExecutiveSan Francisco, CA or Remote (USA)RemoteApplychevron_right",
+          "url": "https://www.fieldguide.com/careers/c7703b1a-e7c2-4c24-bd8a-ebf4357dbc0d",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive, CorporateSan Francisco, CA or Remote (USA)RemoteApplychevron_right",
+          "url": "https://www.fieldguide.com/careers/16bb2652-94d9-4b06-9fe6-6c5f32284bd4",
+          "location": null
+        },
+        {
+          "title": "Mid-Market Account ExecutiveRemote (USA)RemoteApplychevron_right",
+          "url": "https://www.fieldguide.com/careers/72f0d7f3-bd05-4e95-8a01-e6ed42ecbe31",
+          "location": null
+        },
+        {
+          "title": "SMB Account ExecutiveSalt Lake City, UtahHybridApplychevron_right",
+          "url": "https://www.fieldguide.com/careers/3c1ea33b-a901-44c1-8176-a7a48b90d2de",
+          "location": null
+        },
+        {
+          "title": "Solutions Consultant, APACRemote (Australia)FullTimeApplychevron_right",
+          "url": "https://www.fieldguide.com/careers/56f1e166-bc0c-4ace-9b16-2038e552e104",
+          "location": null
+        },
+        {
+          "title": "Strategic Account Executive, ANZRemote (Australia)FullTimeApplychevron_right",
+          "url": "https://www.fieldguide.com/careers/d07274d7-aa9a-4205-bae7-b812cc040e6e",
+          "location": null
+        },
+        {
+          "title": "Strategic Account Executive, SingaporeSingaporeFullTimeApplychevron_right",
+          "url": "https://www.fieldguide.com/careers/773c0388-9cb6-4bcf-9e24-04aea9d64756",
+          "location": null
+        },
+        {
+          "title": "Strategic Deals Project ManagerRemote (USA)RemoteApplychevron_right",
+          "url": "https://www.fieldguide.com/careers/d4129ec0-e24c-4296-8a7d-3240f0fbc3c3",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T00:49:20.590Z",
+      "note": "32 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Jiga",
+      "careers_url": "https://www.jiga.io/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T00:50:46.796Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Sparxity",
+      "careers_url": "https://spinncloud.career.softgarden.de/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Dresden(Senior)Product Manager - AI InfrastructureExperienced ProfessionalIT",
+          "url": "https://spinncloud.career.softgarden.de/jobs/62335284/-Senior-Product-Manager---AI-Infrastructure-/",
+          "location": null
+        },
+        {
+          "title": "DresdenChief of Staff to the CEO (m/f/d)Experienced ProfessionalSenior Management",
+          "url": "https://spinncloud.career.softgarden.de/jobs/64051123/Chief-of-Staff-to-the-CEO-m-f-d-/",
+          "location": null
+        },
+        {
+          "title": "Germany + 1Senior NoC Research Engineer (Network-on-Chip)Experienced ProfessionalEngineering and technical Jobs",
+          "url": "https://spinncloud.career.softgarden.de/jobs/68073701/Senior-NoC-Research-Engineer-Network-on-Chip-/",
+          "location": null
+        },
+        {
+          "title": "DresdenExecutive Assistant to the CEO & Office Manager (m/f/d)Experienced ProfessionalAdministration and Secretariat",
+          "url": "https://spinncloud.career.softgarden.de/jobs/64050883/Executive-Assistant-to-the-CEO-Office-Manager-m-f-d-/",
+          "location": null
+        },
+        {
+          "title": "DresdenEmbedded Machine Learning EngineerExperienced ProfessionalEngineering and technical Jobs",
+          "url": "https://spinncloud.career.softgarden.de/jobs/29892564/Embedded-Machine-Learning-Engineer/",
+          "location": null
+        },
+        {
+          "title": "Dresden(Senior)Technical Program ManagerYoung ProfessionalEngineering and technical Jobs",
+          "url": "https://spinncloud.career.softgarden.de/jobs/62059234/-Senior-Technical-Program-Manager/",
+          "location": null
+        },
+        {
+          "title": "Machine-readable job feed (JSON)",
+          "url": "https://spinncloud.career.softgarden.de/jobs.feed.json",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T00:50:58.982Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Daytona",
+      "careers_url": "https://www.daytona.io/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Agent mode (markdown)",
+          "url": "https://www.daytona.com/careers.md",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T00:51:07.780Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Optics11",
+      "careers_url": "https://optics11.recruitee.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T00:51:16.470Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Blackwall",
+      "careers_url": "https://careers.blackwall.com/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 15,
+      "jobs": [
+        {
+          "title": "Cookie Policy",
+          "url": "https://careers.blackwall.com/cookie-policy",
+          "location": null
+        },
+        {
+          "title": "Start",
+          "url": "https://careers.blackwall.com/",
+          "location": null
+        },
+        {
+          "title": "Pre-Sales Solutions Architect Operations · Remote - Europe · Fully Remote",
+          "url": "https://careers.blackwall.com/jobs/8885347-pre-sales-solutions-architect",
+          "location": null
+        },
+        {
+          "title": "Senior Security Operations Engineer Operations · Remote - LATAM, Remote - Europe · Fully Remote",
+          "url": "https://careers.blackwall.com/jobs/8914283-senior-security-operations-engineer",
+          "location": null
+        },
+        {
+          "title": "Linux Operations Team Lead Operations · Remote - LATAM, Remote - Europe · Fully Remote",
+          "url": "https://careers.blackwall.com/jobs/8913906-linux-operations-team-lead",
+          "location": null
+        },
+        {
+          "title": "Senior Linux Operations Engineer Operations · Remote - LATAM, Remote - Europe · Fully Remote",
+          "url": "https://careers.blackwall.com/jobs/8913905-senior-linux-operations-engineer",
+          "location": null
+        },
+        {
+          "title": "Senior Linux Systems Engineer Operations · Remote - LATAM, Remote - Europe · Fully Remote",
+          "url": "https://careers.blackwall.com/jobs/8913903-senior-linux-systems-engineer",
+          "location": null
+        },
+        {
+          "title": "Data Scientist Sales · Remote - UK · Fully Remote",
+          "url": "https://careers.blackwall.com/jobs/8688067-data-scientist",
+          "location": null
+        },
+        {
+          "title": "Software Engineer R&D · Remote - Europe",
+          "url": "https://careers.blackwall.com/jobs/8592824-software-engineer",
+          "location": null
+        },
+        {
+          "title": "Pre-Sales Solutions Architect - LATAM Operations · Remote - LATAM · Fully Remote",
+          "url": "https://careers.blackwall.com/jobs/8503596-pre-sales-solutions-architect-latam",
+          "location": null
+        },
+        {
+          "title": "Sales Executive - Distribution Sales · Remote - LATAM",
+          "url": "https://careers.blackwall.com/jobs/8266176-sales-executive-distribution",
+          "location": null
+        },
+        {
+          "title": "Regional Sales Manager Sales · Remote - Malaysia, Remote - Singapore · Fully Remote",
+          "url": "https://careers.blackwall.com/jobs/7389457-regional-sales-manager",
+          "location": null
+        },
+        {
+          "title": "VP Sales, South Korea Sales · Remote - Japan · Fully Remote",
+          "url": "https://careers.blackwall.com/jobs/7216979-vp-sales-south-korea",
+          "location": null
+        },
+        {
+          "title": "Senior DevOps Engineer R&D · Remote - Europe · Fully Remote",
+          "url": "https://careers.blackwall.com/jobs/6635527-senior-devops-engineer",
+          "location": null
+        },
+        {
+          "title": "Applicant tracking system by Teamtailor",
+          "url": "https://www.teamtailor.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T00:51:23.411Z",
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "AheadComputing",
+      "careers_url": "https://www.aheadcomputing.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T00:51:30.596Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Spiko",
+      "careers_url": "https://spiko.teamtailor.com/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 19,
+      "jobs": [
+        {
+          "title": "Compliance Manager - Intermediated Distribution Legal & Compliance · Paris",
+          "url": "https://spiko.teamtailor.com/jobs/8905437-compliance-manager-intermediated-distribution",
+          "location": null
+        },
+        {
+          "title": "Events Manager (France) Marketing · Paris",
+          "url": "https://spiko.teamtailor.com/jobs/8832476-events-manager-france",
+          "location": null
+        },
+        {
+          "title": "Head of VC Sector UK Sales · London",
+          "url": "https://spiko.teamtailor.com/jobs/8660802-head-of-vc-sector-uk",
+          "location": null
+        },
+        {
+          "title": "Head of Property and Corporates UK Sales · London",
+          "url": "https://spiko.teamtailor.com/jobs/8660760-head-of-property-and-corporates-uk",
+          "location": null
+        },
+        {
+          "title": "Founding Sales Team UK Sales · London",
+          "url": "https://spiko.teamtailor.com/jobs/8660735-founding-sales-team-uk",
+          "location": null
+        },
+        {
+          "title": "CRM & Lifecycle Marketing Marketing · Paris, London",
+          "url": "https://spiko.teamtailor.com/jobs/8545521-crm-lifecycle-marketing",
+          "location": null
+        },
+        {
+          "title": "Lead Legal Counsel - Embedded Legal & Compliance · Paris, London",
+          "url": "https://spiko.teamtailor.com/jobs/8393627-lead-legal-counsel-embedded",
+          "location": null
+        },
+        {
+          "title": "Head of Security Engineering & Product · Paris, London",
+          "url": "https://spiko.teamtailor.com/jobs/8372561-head-of-security",
+          "location": null
+        },
+        {
+          "title": "Head of Engineering Engineering & Product · Paris, London",
+          "url": "https://spiko.teamtailor.com/jobs/8212340-head-of-engineering",
+          "location": null
+        },
+        {
+          "title": "Country Manager - Netherlands Sales · Amsterdam",
+          "url": "https://spiko.teamtailor.com/jobs/8105059-country-manager-netherlands",
+          "location": null
+        },
+        {
+          "title": "Account Executive - French market Sales · Paris",
+          "url": "https://spiko.teamtailor.com/jobs/8055469-account-executive-french-market",
+          "location": null
+        },
+        {
+          "title": "Account Executive – CGP & Family Office Sales · Paris",
+          "url": "https://spiko.teamtailor.com/jobs/7652252-account-executive-cgp-family-office",
+          "location": null
+        },
+        {
+          "title": "Onboarding and KYC Specialist Customer Operations · Paris, London",
+          "url": "https://spiko.teamtailor.com/jobs/7564271-onboarding-and-kyc-specialist",
+          "location": null
+        },
+        {
+          "title": "Customer Care Specialist Customer Operations · Paris, London",
+          "url": "https://spiko.teamtailor.com/jobs/7564183-customer-care-specialist",
+          "location": null
+        },
+        {
+          "title": "Account Executive - Italian Market Sales · Milan",
+          "url": "https://spiko.teamtailor.com/jobs/7207865-account-executive-italian-market",
+          "location": null
+        },
+        {
+          "title": "Account Executive - Dutch Market Sales · Paris, London",
+          "url": "https://spiko.teamtailor.com/jobs/7140034-account-executive-dutch-market",
+          "location": null
+        },
+        {
+          "title": "Licensing & Regulatory Manager Legal & Compliance · Paris",
+          "url": "https://spiko.teamtailor.com/jobs/7139993-licensing-regulatory-manager",
+          "location": null
+        },
+        {
+          "title": "Product Engineer Engineering & Product · Paris, London",
+          "url": "https://spiko.teamtailor.com/jobs/7139919-product-engineer",
+          "location": null
+        },
+        {
+          "title": "Applicant tracking system by Teamtailor",
+          "url": "https://www.teamtailor.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T00:51:37.764Z",
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "North",
+      "careers_url": "https://ats.rippling.com/north-cloud/jobs",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T00:51:45.184Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Cloud Big Data Technologies",
+      "careers_url": "https://www.cloudbigd.com/jobs-portal",
+      "ats_hint": "custom",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 200,
+      "jobs": [
+        {
+          "title": "Job Portal",
+          "url": "https://portal.cloudbigd.com/c-jobs",
+          "location": null
+        },
+        {
+          "title": "VMware NSX Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41377",
+          "location": null
+        },
+        {
+          "title": "QA Automation Tester",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41376",
+          "location": null
+        },
+        {
+          "title": "Sr. AI Security Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41375",
+          "location": null
+        },
+        {
+          "title": "AI / ML Architect - Azure",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41374",
+          "location": null
+        },
+        {
+          "title": "AI Application Architect",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41373",
+          "location": null
+        },
+        {
+          "title": "Senior Azure AI Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41372",
+          "location": null
+        },
+        {
+          "title": "Senior Azure Cloud Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41371",
+          "location": null
+        },
+        {
+          "title": "Product Owner",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41370",
+          "location": null
+        },
+        {
+          "title": "Java Architect",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41369",
+          "location": null
+        },
+        {
+          "title": "Network Architect",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41368",
+          "location": null
+        },
+        {
+          "title": "Mainframe QA Tester",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41367",
+          "location": null
+        },
+        {
+          "title": "QA Tester",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41366",
+          "location": null
+        },
+        {
+          "title": "Azure Full Stack Tech Lead (.NET + Cloud)",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41365",
+          "location": null
+        },
+        {
+          "title": "Salesforce Developer w/ Service cloud and API",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41364",
+          "location": null
+        },
+        {
+          "title": "Salesforce Data Cloud (Data 360) Architect",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41363",
+          "location": null
+        },
+        {
+          "title": "Data Engineer with Microsoft Fabric",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41362",
+          "location": null
+        },
+        {
+          "title": "Mainframe Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41361",
+          "location": null
+        },
+        {
+          "title": "Sr. Palantir Admin",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41360",
+          "location": null
+        },
+        {
+          "title": "DATA ENGINEER",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41359",
+          "location": null
+        },
+        {
+          "title": "Senior SAP Cost Management",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41358",
+          "location": null
+        },
+        {
+          "title": "Quality Systems",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41357",
+          "location": null
+        },
+        {
+          "title": "Lead Azure Cloud Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41356",
+          "location": null
+        },
+        {
+          "title": "SAP BTP",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41355",
+          "location": null
+        },
+        {
+          "title": "Solution Architect",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41354",
+          "location": null
+        },
+        {
+          "title": "React Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41353",
+          "location": null
+        },
+        {
+          "title": "Python Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41352",
+          "location": null
+        },
+        {
+          "title": "Java Backend Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41351",
+          "location": null
+        },
+        {
+          "title": "Microsoft Dynamics 365 Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41350",
+          "location": null
+        },
+        {
+          "title": "Python Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41349",
+          "location": null
+        },
+        {
+          "title": "SAP Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41348",
+          "location": null
+        },
+        {
+          "title": "AEM Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41347",
+          "location": null
+        },
+        {
+          "title": "Software Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41346",
+          "location": null
+        },
+        {
+          "title": "QA Automation Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41345",
+          "location": null
+        },
+        {
+          "title": "Product Owner",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41344",
+          "location": null
+        },
+        {
+          "title": "Cybersecurity engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41343",
+          "location": null
+        },
+        {
+          "title": "Business Analyst with Banking",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41342",
+          "location": null
+        },
+        {
+          "title": "Senior AWS Data Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41341",
+          "location": null
+        },
+        {
+          "title": "ServiceNow Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41340",
+          "location": null
+        },
+        {
+          "title": "AI Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41339",
+          "location": null
+        },
+        {
+          "title": "Python Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41338",
+          "location": null
+        },
+        {
+          "title": "DevOps Engineer – Kubernetes & AWS",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41337",
+          "location": null
+        },
+        {
+          "title": "Senior AI Observability & Evaluation Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41336",
+          "location": null
+        },
+        {
+          "title": "Senior Microsoft Fabric Data Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41335",
+          "location": null
+        },
+        {
+          "title": "Senior SailPoint IAM Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41334",
+          "location": null
+        },
+        {
+          "title": "Senior .NET Azure Technical Lead",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41333",
+          "location": null
+        },
+        {
+          "title": "Senior Oracle Database Administrator",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41332",
+          "location": null
+        },
+        {
+          "title": "Senior Cloud Security Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41331",
+          "location": null
+        },
+        {
+          "title": "Senior Data Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41330",
+          "location": null
+        },
+        {
+          "title": "Senior Generative AI Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41329",
+          "location": null
+        },
+        {
+          "title": "Senior AWS DevOps Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41328",
+          "location": null
+        },
+        {
+          "title": "Senior Java Full Stack Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41327",
+          "location": null
+        },
+        {
+          "title": "IT Security Analyst",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41326",
+          "location": null
+        },
+        {
+          "title": "Salesforce Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41325",
+          "location": null
+        },
+        {
+          "title": "Systems Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41324",
+          "location": null
+        },
+        {
+          "title": "Microsoft 365",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41323",
+          "location": null
+        },
+        {
+          "title": "SAP CPI Integration Consultant",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41322",
+          "location": null
+        },
+        {
+          "title": "AEM + React Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41321",
+          "location": null
+        },
+        {
+          "title": "Salesforce (SFMC) Integrations Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41320",
+          "location": null
+        },
+        {
+          "title": "Data Scientist",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41319",
+          "location": null
+        },
+        {
+          "title": "ETL Developer with Tableau",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41318",
+          "location": null
+        },
+        {
+          "title": "Mulesoft Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41317",
+          "location": null
+        },
+        {
+          "title": "Software Development Engineer in Test",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41316",
+          "location": null
+        },
+        {
+          "title": "Site Reliability Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41315",
+          "location": null
+        },
+        {
+          "title": "Python Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41314",
+          "location": null
+        },
+        {
+          "title": "Product Owner",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41313",
+          "location": null
+        },
+        {
+          "title": "Cyber Security Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41312",
+          "location": null
+        },
+        {
+          "title": "Python Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41311",
+          "location": null
+        },
+        {
+          "title": "Python AI Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41310",
+          "location": null
+        },
+        {
+          "title": "Sr JAVA Software Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41309",
+          "location": null
+        },
+        {
+          "title": "Cloud Security Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41308",
+          "location": null
+        },
+        {
+          "title": "Business Analyst",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41307",
+          "location": null
+        },
+        {
+          "title": "Solution Architect",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41306",
+          "location": null
+        },
+        {
+          "title": "RPA development and Automation",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41305",
+          "location": null
+        },
+        {
+          "title": "Salesforce Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41304",
+          "location": null
+        },
+        {
+          "title": "AI Assurance & LLM Engineering",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41303",
+          "location": null
+        },
+        {
+          "title": "Senior Java Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41302",
+          "location": null
+        },
+        {
+          "title": "Servicenow Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41301",
+          "location": null
+        },
+        {
+          "title": "Oracle EBS-Order Management",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41300",
+          "location": null
+        },
+        {
+          "title": "Azure Public Cloud Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41299",
+          "location": null
+        },
+        {
+          "title": "AI/ML Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41298",
+          "location": null
+        },
+        {
+          "title": "SAP MDG Materials Domain Technical Lead",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41297",
+          "location": null
+        },
+        {
+          "title": "Cybersecurity engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41296",
+          "location": null
+        },
+        {
+          "title": "SAP Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41295",
+          "location": null
+        },
+        {
+          "title": "Program Manager",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41294",
+          "location": null
+        },
+        {
+          "title": "Product Owner",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41293",
+          "location": null
+        },
+        {
+          "title": "React Full Stack Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41292",
+          "location": null
+        },
+        {
+          "title": "Full stack Java",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41291",
+          "location": null
+        },
+        {
+          "title": "Devops Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41290",
+          "location": null
+        },
+        {
+          "title": "SR Gen AI Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41289",
+          "location": null
+        },
+        {
+          "title": "UI/UX Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41288",
+          "location": null
+        },
+        {
+          "title": "Network Security Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41287",
+          "location": null
+        },
+        {
+          "title": "SQL Server Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41286",
+          "location": null
+        },
+        {
+          "title": "Linux Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41285",
+          "location": null
+        },
+        {
+          "title": "Senior Data Platform Engineer – Terraform & AWS",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41284",
+          "location": null
+        },
+        {
+          "title": "React Full Stack Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41283",
+          "location": null
+        },
+        {
+          "title": "AI Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41282",
+          "location": null
+        },
+        {
+          "title": "UI/UX Designer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41281",
+          "location": null
+        },
+        {
+          "title": "Cybersecurity Analyst",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41280",
+          "location": null
+        },
+        {
+          "title": "Business Analyst",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41279",
+          "location": null
+        },
+        {
+          "title": "Data Architect",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41278",
+          "location": null
+        },
+        {
+          "title": "QA Automation Engineer – Selenium",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41277",
+          "location": null
+        },
+        {
+          "title": "DevOps Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41276",
+          "location": null
+        },
+        {
+          "title": "Salesforce Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41275",
+          "location": null
+        },
+        {
+          "title": "Data Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41274",
+          "location": null
+        },
+        {
+          "title": "Senior React.js Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41273",
+          "location": null
+        },
+        {
+          "title": "Python Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41272",
+          "location": null
+        },
+        {
+          "title": "Senior Java Full Stack Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41271",
+          "location": null
+        },
+        {
+          "title": "Java Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41270",
+          "location": null
+        },
+        {
+          "title": "Adobe AEM Lead",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41269",
+          "location": null
+        },
+        {
+          "title": "Mainframe Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41268",
+          "location": null
+        },
+        {
+          "title": "Senior/Lead Agentic AI Solutions Architect",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41267",
+          "location": null
+        },
+        {
+          "title": "Business Analyst",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41266",
+          "location": null
+        },
+        {
+          "title": "Site Reliability Engineer (SRE)",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41265",
+          "location": null
+        },
+        {
+          "title": "Azure DevOps Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41264",
+          "location": null
+        },
+        {
+          "title": "Senior Data scientist",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41263",
+          "location": null
+        },
+        {
+          "title": "Technical Project Manager",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41262",
+          "location": null
+        },
+        {
+          "title": "IBM Maximo Functional Consultant",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41261",
+          "location": null
+        },
+        {
+          "title": "DATA ARCHITECT",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41260",
+          "location": null
+        },
+        {
+          "title": "Senior Network Fortinet Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41259",
+          "location": null
+        },
+        {
+          "title": "AI/ML Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41258",
+          "location": null
+        },
+        {
+          "title": "Salesforce QA tester",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41257",
+          "location": null
+        },
+        {
+          "title": "Azure Databricks Platform Administrator",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41256",
+          "location": null
+        },
+        {
+          "title": "AI Data Analyst",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41255",
+          "location": null
+        },
+        {
+          "title": "Boomi B2B/EDI Architect",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41254",
+          "location": null
+        },
+        {
+          "title": "Business Analyst",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41253",
+          "location": null
+        },
+        {
+          "title": "PLM Business Analyst",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41252",
+          "location": null
+        },
+        {
+          "title": "Senior Oracle Apps DBA",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41251",
+          "location": null
+        },
+        {
+          "title": "Java Full Stack Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41250",
+          "location": null
+        },
+        {
+          "title": "AI/ML Architect",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41249",
+          "location": null
+        },
+        {
+          "title": "GCP DevOps & Data Engineer / Data Scientist",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41248",
+          "location": null
+        },
+        {
+          "title": "Mainframe QA Analyst",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41247",
+          "location": null
+        },
+        {
+          "title": "AMI Architect",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41246",
+          "location": null
+        },
+        {
+          "title": "Product Owner",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41245",
+          "location": null
+        },
+        {
+          "title": "UI Lead (React)",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41244",
+          "location": null
+        },
+        {
+          "title": "Sr. Lead AI Engineer With Healthcare",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41243",
+          "location": null
+        },
+        {
+          "title": "Python Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41242",
+          "location": null
+        },
+        {
+          "title": "AI/ML Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41241",
+          "location": null
+        },
+        {
+          "title": "Senior Data Scientist",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41240",
+          "location": null
+        },
+        {
+          "title": "Data Analyst",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41239",
+          "location": null
+        },
+        {
+          "title": "Java Fullstack Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41238",
+          "location": null
+        },
+        {
+          "title": "AI Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41237",
+          "location": null
+        },
+        {
+          "title": "UX Designer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41236",
+          "location": null
+        },
+        {
+          "title": "QA Automation",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41235",
+          "location": null
+        },
+        {
+          "title": "Senior Full Stack Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41234",
+          "location": null
+        },
+        {
+          "title": "Oracle PPM",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41233",
+          "location": null
+        },
+        {
+          "title": "Project Manager",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41232",
+          "location": null
+        },
+        {
+          "title": "Cloud Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41231",
+          "location": null
+        },
+        {
+          "title": "Senior AWS Generative AI Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41230",
+          "location": null
+        },
+        {
+          "title": "ServiceNow Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41229",
+          "location": null
+        },
+        {
+          "title": "SAP PaPM + BW with ABAP Consultant",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41228",
+          "location": null
+        },
+        {
+          "title": "Senior Machine Learning Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41227",
+          "location": null
+        },
+        {
+          "title": "Senior Salesforce Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41226",
+          "location": null
+        },
+        {
+          "title": "Azure Cloud Infrastructure Architect",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41225",
+          "location": null
+        },
+        {
+          "title": "Senior DevOps Engineer – Kubernetes",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41224",
+          "location": null
+        },
+        {
+          "title": "Senior Azure Cloud Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41223",
+          "location": null
+        },
+        {
+          "title": "Oracle EBS SCM Functional Consultant",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41222",
+          "location": null
+        },
+        {
+          "title": "Senior Java Backend Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41221",
+          "location": null
+        },
+        {
+          "title": "Senior Cybersecurity / Cloud Security Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41220",
+          "location": null
+        },
+        {
+          "title": "Senior Snowflake Data Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41219",
+          "location": null
+        },
+        {
+          "title": "Principal Cybersecurity Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41218",
+          "location": null
+        },
+        {
+          "title": "Senior Generative AI Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41217",
+          "location": null
+        },
+        {
+          "title": "Senior AWS Data Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41216",
+          "location": null
+        },
+        {
+          "title": "Business Analyst with Banking",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41215",
+          "location": null
+        },
+        {
+          "title": "Sr Java Software Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41214",
+          "location": null
+        },
+        {
+          "title": "ETL Datastage Developer with PL/SQL & Unix",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41213",
+          "location": null
+        },
+        {
+          "title": "Backend Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41212",
+          "location": null
+        },
+        {
+          "title": "Java Full Stack Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41211",
+          "location": null
+        },
+        {
+          "title": "Backend/APl Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41210",
+          "location": null
+        },
+        {
+          "title": "SENIOR CLOUD INFRASTRUCTURE ARCHITECT",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41209",
+          "location": null
+        },
+        {
+          "title": "AI Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41208",
+          "location": null
+        },
+        {
+          "title": "SAP S/4HANA Treasury and Risk Management",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41207",
+          "location": null
+        },
+        {
+          "title": "Senior Network Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41206",
+          "location": null
+        },
+        {
+          "title": "Adobe AEM Lead",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41205",
+          "location": null
+        },
+        {
+          "title": "Technical Program Manager",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41204",
+          "location": null
+        },
+        {
+          "title": "Product Manager",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41203",
+          "location": null
+        },
+        {
+          "title": "Network and Automation engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41202",
+          "location": null
+        },
+        {
+          "title": "ServiceNow Technical Product Manager",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41201",
+          "location": null
+        },
+        {
+          "title": "Data Engineer – Databricks",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41200",
+          "location": null
+        },
+        {
+          "title": "Mainframe Automation (z/OS System Automation)",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41199",
+          "location": null
+        },
+        {
+          "title": "Azure Cloud Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41198",
+          "location": null
+        },
+        {
+          "title": "AWS PostgreSQL DBA",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41197",
+          "location": null
+        },
+        {
+          "title": "Functional Tester (Lending Domain)",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41196",
+          "location": null
+        },
+        {
+          "title": "MuleSoft Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41195",
+          "location": null
+        },
+        {
+          "title": "Java Full Stack Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41194",
+          "location": null
+        },
+        {
+          "title": "Senior Oracle Apps DBA",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41193",
+          "location": null
+        },
+        {
+          "title": "Facets Full Stack Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41192",
+          "location": null
+        },
+        {
+          "title": "AWS Tech Lead - Support & Service Delivery",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41191",
+          "location": null
+        },
+        {
+          "title": "Business Analyst",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41190",
+          "location": null
+        },
+        {
+          "title": "Cloud DevOps Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41189",
+          "location": null
+        },
+        {
+          "title": "UX Researcher",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41188",
+          "location": null
+        },
+        {
+          "title": "SQL Server DBA",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41187",
+          "location": null
+        },
+        {
+          "title": "Senior Business Analyst",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41186",
+          "location": null
+        },
+        {
+          "title": "Data Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41185",
+          "location": null
+        },
+        {
+          "title": ".NET MAUI Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41184",
+          "location": null
+        },
+        {
+          "title": "Oracle Cloud EPM Consultant",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41183",
+          "location": null
+        },
+        {
+          "title": "Lead Software Engineer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41182",
+          "location": null
+        },
+        {
+          "title": "SAP INTEGRATION ARCHITECT",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41181",
+          "location": null
+        },
+        {
+          "title": "Python Developer",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41180",
+          "location": null
+        },
+        {
+          "title": "IT Project Manager / Salesforce Administrator",
+          "url": "https://cloudbigd.com/view_job?mode=apply&id=41179",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T00:51:50.335Z",
+      "note": "200 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Encore AI",
+      "careers_url": "https://www.comeet.com/jobs/gainencore_ai/0B.00C",
+      "ats_hint": "comeet",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Forward Deployed Engineer (FDE) Encore AI - TLV Intermediate Full-time",
+          "url": "https://www.comeet.com/jobs/gainencore_ai/0B.00C/forward-deployed-engineer-fde/B6.072",
+          "location": null
+        },
+        {
+          "title": "Account Executive Insait Inc- NYC Senior Full-time",
+          "url": "https://www.comeet.com/jobs/gainencore_ai/0B.00C/account-executive/22.375",
+          "location": null
+        },
+        {
+          "title": "Account Executive Insait Inc. West Coast Senior Full-time",
+          "url": "https://www.comeet.com/jobs/gainencore_ai/0B.00C/account-executive/22.378",
+          "location": null
+        },
+        {
+          "title": "Founding Sales Engineer Insait Inc- NYC Senior Full-time",
+          "url": "https://www.comeet.com/jobs/gainencore_ai/0B.00C/founding-sales-engineer/B6.07E",
+          "location": null
+        },
+        {
+          "title": "VP Sales Insait Inc- NYC Management Full-time",
+          "url": "https://www.comeet.com/jobs/gainencore_ai/0B.00C/vp-sales/69.377",
+          "location": null
+        },
+        {
+          "title": "Link to cookie policy for careers website",
+          "url": "https://help.comeet.com/en/articles/5342603-cookie-policy-for-careers-website",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T00:52:07.441Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Kita",
+      "careers_url": "https://www.kita.ai/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Chief of StaffFounders’ Office · San Francisco / Manila→",
+          "url": "https://www.kita.ai/careers/chief-of-staff",
+          "location": null
+        },
+        {
+          "title": "Founding EngineerEngineering · San Francisco→",
+          "url": "https://www.kita.ai/careers/founding-engineer",
+          "location": null
+        },
+        {
+          "title": "Founding GTMGo-To-Market · San Francisco→",
+          "url": "https://www.kita.ai/careers/founding-gtm",
+          "location": null
+        },
+        {
+          "title": "Senior Underwriting ConsultantProduct Advisory · Remote, United States→",
+          "url": "https://www.kita.ai/careers/fractional-senior-underwriter",
+          "location": null
+        },
+        {
+          "title": "AI Engineer InternEngineering · San Francisco→",
+          "url": "https://www.kita.ai/careers/ai-engineer-intern",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T00:52:14.892Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "M",
+      "careers_url": "https://tellm.co/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T00:52:21.816Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Throxy",
+      "careers_url": "https://careers.throxy.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T00:52:28.995Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Neo",
+      "careers_url": "https://www.neo.ai/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T00:52:35.950Z",
+      "note": "bot-guard: block wording found on page"
+    }
+  ]
+}
