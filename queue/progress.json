@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1978,
-    "needs_review": 258,
+    "done": 1998,
+    "needs_review": 263,
     "failed": 8
   },
-  "last_run_id": "52698785988",
-  "run_count": 86,
+  "last_run_id": "52752932769",
+  "run_count": 87,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -15714,8 +15714,183 @@
       "fetched_at": "2026-12-30T07:01:36.925Z",
       "jobs_found": 0,
       "note": "bot-guard: HTTP 403"
+    },
+    "The University of Kansas Health System": {
+      "status": "needs-review",
+      "run_id": "52752932769",
+      "fetched_at": "2026-12-30T12:47:13.470Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 429"
+    },
+    "City of Kansas City, MO": {
+      "status": "needs-review",
+      "run_id": "52752932769",
+      "fetched_at": "2026-12-30T12:47:18.652Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "City of Overland Park": {
+      "status": "done",
+      "run_id": "52752932769",
+      "fetched_at": "2026-12-30T12:47:23.754Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Cornerstones of Care": {
+      "status": "done",
+      "run_id": "52752932769",
+      "fetched_at": "2026-12-30T12:47:33.276Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Home Instead": {
+      "status": "needs-review",
+      "run_id": "52752932769",
+      "fetched_at": "2026-12-30T12:47:40.623Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 429"
+    },
+    "Kansas Department For Children and Families": {
+      "status": "done",
+      "run_id": "52752932769",
+      "fetched_at": "2026-12-30T12:47:45.908Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Mazuma Credit Union": {
+      "status": "done",
+      "run_id": "52752932769",
+      "fetched_at": "2026-12-30T12:48:11.608Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Metropolitan Community College": {
+      "status": "done",
+      "run_id": "52752932769",
+      "fetched_at": "2026-12-30T12:48:18.495Z",
+      "jobs_found": 28,
+      "note": "28 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Security Bank Of Kansas City": {
+      "status": "done",
+      "run_id": "52752932769",
+      "fetched_at": "2026-12-30T12:48:33.688Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Kansas City University": {
+      "status": "needs-review",
+      "run_id": "52752932769",
+      "fetched_at": "2026-12-30T12:48:40.817Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 429"
+    },
+    "Turner & Townsend": {
+      "status": "done",
+      "run_id": "52752932769",
+      "fetched_at": "2026-12-30T12:48:45.969Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "SAP IT Business Systeme": {
+      "status": "done",
+      "run_id": "52752932769",
+      "fetched_at": "2026-12-30T12:48:53.652Z",
+      "jobs_found": 15,
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "EWOR": {
+      "status": "done",
+      "run_id": "52752932769",
+      "fetched_at": "2026-12-30T12:49:00.819Z",
+      "jobs_found": 22,
+      "note": "22 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Ramboll": {
+      "status": "done",
+      "run_id": "52752932769",
+      "fetched_at": "2026-12-30T12:49:08.207Z",
+      "jobs_found": 10,
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Intuitive": {
+      "status": "done",
+      "run_id": "52752932769",
+      "fetched_at": "2026-12-30T12:49:16.705Z",
+      "jobs_found": 29,
+      "note": "29 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Expeditors": {
+      "status": "done",
+      "run_id": "52752932769",
+      "fetched_at": "2026-12-30T12:49:24.220Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "airwallex": {
+      "status": "done",
+      "run_id": "52752932769",
+      "fetched_at": "2026-12-30T12:49:31.204Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Rexel": {
+      "status": "done",
+      "run_id": "52752932769",
+      "fetched_at": "2026-12-30T12:49:38.171Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Rocket Lab": {
+      "status": "done",
+      "run_id": "52752932769",
+      "fetched_at": "2026-12-30T12:49:45.730Z",
+      "jobs_found": 15,
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Speechify": {
+      "status": "needs-review",
+      "run_id": "52752932769",
+      "fetched_at": "2026-12-30T12:49:52.568Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Fever": {
+      "status": "done",
+      "run_id": "52752932769",
+      "fetched_at": "2026-12-30T12:49:57.712Z",
+      "jobs_found": 58,
+      "note": "58 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Sika": {
+      "status": "done",
+      "run_id": "52752932769",
+      "fetched_at": "2026-12-30T12:50:23.533Z",
+      "jobs_found": 12,
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "TransPerfect": {
+      "status": "done",
+      "run_id": "52752932769",
+      "fetched_at": "2026-12-30T12:50:32.196Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Bask Health": {
+      "status": "done",
+      "run_id": "52752932769",
+      "fetched_at": "2026-12-30T12:50:42.687Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Morgan & Morgan": {
+      "status": "done",
+      "run_id": "52752932769",
+      "fetched_at": "2026-12-30T12:50:49.497Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-30T07:01:42.127Z",
+  "updated_at": "2026-12-30T12:51:24.160Z",
   "version": 1
 }

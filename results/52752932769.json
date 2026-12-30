@@ -1,0 +1,1362 @@
+{
+  "summary": {
+    "run_id": "52752932769",
+    "run_at": "2026-12-30T12:51:24.160Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 20,
+    "needs_review": 5,
+    "failed": 0,
+    "raw_found": 211,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 406
+  },
+  "results": [
+    {
+      "company": "The University of Kansas Health System",
+      "careers_url": "https://kansashealthsystem.wd1.myworkdayjobs.com/en-US/careers",
+      "ats_hint": "workday",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T12:47:13.470Z",
+      "note": "bot-guard: HTTP 429"
+    },
+    {
+      "company": "City of Kansas City, MO",
+      "careers_url": "https://www.kcmo.gov/jobs",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T12:47:18.652Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "City of Overland Park",
+      "careers_url": "https://recruit.opkansas.gov",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T12:47:23.754Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Cornerstones of Care",
+      "careers_url": "https://www.paycomonline.net/v4/ats/web.php/portal/63C88B9658E343FED0C8AEB964A59FE2/jobs/309874",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Clinical Manager Day Treatment",
+          "url": "https://www.paycomonline.net/v4/ats/web.php/portal/63C88B9658E343FED0C8AEB964A59FE2/jobs/309874",
+          "location": "Kansas City, MO, USA"
+        },
+        {
+          "title": "https://www.facebook.com/cornerstonescareers",
+          "url": "https://www.facebook.com/cornerstonescareers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T12:47:33.276Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Home Instead",
+      "careers_url": "https://www.homeinstead.com/home-care/usa/mo/kansas-city/528/home-care-jobs",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T12:47:40.623Z",
+      "note": "bot-guard: HTTP 429"
+    },
+    {
+      "company": "Kansas Department For Children and Families",
+      "careers_url": "https://www.dcf.ks.gov/Agency/Pages/Career-Information.aspx",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Contact Recruiter",
+          "url": "mailto:DCF.Careers@ks.gov",
+          "location": null
+        },
+        {
+          "title": "Explore More Benefits",
+          "url": "https://www.dcf.ks.gov/Documents/Careers/WBTBenefitsFlyerFINALprint.pdf",
+          "location": null
+        },
+        {
+          "title": "View More",
+          "url": "https://www.dcf.ks.gov/Agency/Pages/OpenPositions.aspx",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T12:47:45.908Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Mazuma Credit Union",
+      "careers_url": "https://www.mazuma.org/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T12:48:11.608Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Metropolitan Community College",
+      "careers_url": "https://www.schooljobs.com/careers/mcckc",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 28,
+      "jobs": [
+        {
+          "title": "Privacy Policy",
+          "url": "https://www.schooljobs.com/home/privacypolicy",
+          "location": null
+        },
+        {
+          "title": "Applications",
+          "url": "https://www.schooljobs.com/careers/mcckc/applications/submitted",
+          "location": null
+        },
+        {
+          "title": "Inbox",
+          "url": "https://www.schooljobs.com/careers/mcckc/inbox",
+          "location": null
+        },
+        {
+          "title": "Profile",
+          "url": "https://www.schooljobs.com/careers/mcckc/profilesettings",
+          "location": null
+        },
+        {
+          "title": "Account",
+          "url": "https://www.schooljobs.com/careers/mcckc/applications/accountsettings",
+          "location": null
+        },
+        {
+          "title": "support@schooljobs.com",
+          "url": "mailto:support@schooljobs.com",
+          "location": null
+        },
+        {
+          "title": "Part-Time Staff: Automotive Assistant Link will be opened in a flyout.",
+          "url": "https://www.schooljobs.com/careers/mcckc/jobs/5467877/part-time-staff-automotive-assistant",
+          "location": null
+        },
+        {
+          "title": "Part-Time Staff: Biology Laboratory Assistant Link will be opened in a flyout.",
+          "url": "https://www.schooljobs.com/careers/mcckc/jobs/5556465/part-time-staff-biology-laboratory-assistant",
+          "location": null
+        },
+        {
+          "title": "Part-Time Staff: Fitness Center Assistant Link will be opened in a flyout.",
+          "url": "https://www.schooljobs.com/careers/mcckc/jobs/5435596/part-time-staff-fitness-center-assistant",
+          "location": null
+        },
+        {
+          "title": "Part-Time Staff: Project Coordinator (CRM) Link will be opened in a flyout.",
+          "url": "https://www.schooljobs.com/careers/mcckc/jobs/5569483/part-time-staff-project-coordinator-crm",
+          "location": null
+        },
+        {
+          "title": "Part-Time Staff: Project Coordinator (Financial Aid) Link will be opened in a flyout.",
+          "url": "https://www.schooljobs.com/careers/mcckc/jobs/5575262/part-time-staff-project-coordinator-financial-aid",
+          "location": null
+        },
+        {
+          "title": "Part-Time Staff: Simulation Lab Operator Link will be opened in a flyout.",
+          "url": "https://www.schooljobs.com/careers/mcckc/jobs/5580659/part-time-staff-simulation-lab-operator",
+          "location": null
+        },
+        {
+          "title": "Part-Time Staff: Sports Training Center Assistant Link will be opened in a flyout.",
+          "url": "https://www.schooljobs.com/careers/mcckc/jobs/5578043/part-time-staff-sports-training-center-assistant",
+          "location": null
+        },
+        {
+          "title": "Part-Time Staff: Testing Specialist Link will be opened in a flyout.",
+          "url": "https://www.schooljobs.com/careers/mcckc/jobs/5571357/part-time-staff-testing-specialist",
+          "location": null
+        },
+        {
+          "title": "Plumbing Technician Link will be opened in a flyout.",
+          "url": "https://www.schooljobs.com/careers/mcckc/jobs/5516597/plumbing-technician",
+          "location": null
+        },
+        {
+          "title": "Project Analyst- Student Financials Link will be opened in a flyout.",
+          "url": "https://www.schooljobs.com/careers/mcckc/jobs/5560743/project-analyst-student-financials",
+          "location": null
+        },
+        {
+          "title": "Go to Page 3",
+          "url": "https://www.schooljobs.com/careers/home/index?agency=mcckc&page=3&sort=PositionTitle&isDescendingSort=false&_=1798634899750",
+          "location": null
+        },
+        {
+          "title": "Job Opportunities",
+          "url": "https://www.schooljobs.com/careers/mcckc",
+          "location": null
+        },
+        {
+          "title": "Privacy Policy",
+          "url": "https://www.schooljobs.com/careers/mcckc/privacypolicy",
+          "location": null
+        },
+        {
+          "title": "Terms Of Use",
+          "url": "https://www.schooljobs.com/careers/mcckc/termsofuse",
+          "location": null
+        },
+        {
+          "title": "Accessibility Statement (opens in new tab)",
+          "url": "https://www.schooljobs.com/careers/mcckc/accessibilitystatement",
+          "location": null
+        },
+        {
+          "title": "Job Description",
+          "url": "https://www.schooljobs.com/careers/mcckc/classspecs",
+          "location": null
+        },
+        {
+          "title": "Job Alerts",
+          "url": "https://www.schooljobs.com/careers/mcckc/jobInterestCards/categories",
+          "location": null
+        },
+        {
+          "title": "Help & Support",
+          "url": "https://www.schooljobs.com/careers/mcckc/helpandsupport/applicationguide",
+          "location": null
+        },
+        {
+          "title": "www.governmentjobs.com",
+          "url": "https://www.governmentjobs.com/",
+          "location": null
+        },
+        {
+          "title": "www.schooljobs.com",
+          "url": "https://www.schooljobs.com/",
+          "location": null
+        },
+        {
+          "title": "support@GovernmentJobs.com",
+          "url": "mailto:support@GovernmentJobs.com",
+          "location": null
+        },
+        {
+          "title": "customersupport@GovernmentJobs.com",
+          "url": "mailto:customersupport@GovernmentJobs.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T12:48:18.495Z",
+      "note": "28 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Security Bank Of Kansas City",
+      "careers_url": "https://recruiting.paylocity.com/recruiting/jobs/All/4c1d6cad-565c-4712-be98-6974fa8cc6d6/Security-Bank-ofKansas-City",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Assistant Banking Center Manager",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756114",
+          "location": null
+        },
+        {
+          "title": "Loan Operations Manager",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752598",
+          "location": null
+        },
+        {
+          "title": "Assistant Banking Center Manager",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4680525",
+          "location": null
+        },
+        {
+          "title": "Teller",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4739902",
+          "location": null
+        },
+        {
+          "title": "Teller",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741901",
+          "location": null
+        },
+        {
+          "title": "Commercial Loan Officer III-KC Northland",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4208298",
+          "location": null
+        },
+        {
+          "title": "Commercial Loan Officer III-Johnson County",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4566209",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T12:48:33.688Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Kansas City University",
+      "careers_url": "https://kansascity.wd1.myworkdayjobs.com/en-US/Jobs",
+      "ats_hint": "workday",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T12:48:40.817Z",
+      "note": "bot-guard: HTTP 429"
+    },
+    {
+      "company": "Turner & Townsend",
+      "careers_url": "https://www.turnerandtownsend.com/join-us/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Career stories",
+          "url": "https://www.turnerandtownsend.com/join-us/career-stories/",
+          "location": null
+        },
+        {
+          "title": "Early careers",
+          "url": "https://www.turnerandtownsend.com/join-us/early-careers/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T12:48:45.969Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "SAP IT Business Systeme",
+      "careers_url": "https://jobs.sap.com/",
+      "ats_hint": "successfactors",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 15,
+      "jobs": [
+        {
+          "title": "Saved Jobs",
+          "url": "https://jobs.sap.com/en/jobs/saved-jobs/",
+          "location": null
+        },
+        {
+          "title": "Professionals",
+          "url": "https://jobs.sap.com/en/job-areas/",
+          "location": null
+        },
+        {
+          "title": "Senior Solution Sales Executive (m/w/d) - Cloud ERP",
+          "url": "https://jobs.sap.com/en/jobs/744000169388968/senior-solution-sales-executive-mwd-cloud-erp/",
+          "location": null
+        },
+        {
+          "title": "AI Engineer – HANA Technology & Innovation Network (m/f/d)",
+          "url": "https://jobs.sap.com/en/jobs/744000169387698/ai-engineer-hana-technology-innovation-network-mfd/",
+          "location": null
+        },
+        {
+          "title": "Senior Solution Sales Executive (m/f/d) - Cloud ERP",
+          "url": "https://jobs.sap.com/en/jobs/744000169386529/senior-solution-sales-executive-mfd-cloud-erp/",
+          "location": null
+        },
+        {
+          "title": "Development Expert",
+          "url": "https://jobs.sap.com/en/jobs/744000169377949/development-expert/",
+          "location": null
+        },
+        {
+          "title": "Application Engineering Associate | AI for SAP Digital Payments",
+          "url": "https://jobs.sap.com/en/jobs/744000169376429/application-engineering-associate-ai-for-sap-digital-payments/",
+          "location": null
+        },
+        {
+          "title": "5 Myths About Working at SAP",
+          "url": "https://jobs.sap.com/en/blog/career-tips/5-myths-about-working-at-sap/",
+          "location": null
+        },
+        {
+          "title": "Continue your search",
+          "url": "https://careers.sap.com/",
+          "location": null
+        },
+        {
+          "title": "Join our Talent Community",
+          "url": "https://careers.sap.com/en/lp/Talent_Community_HD/80497c2721276fd6/?locale=en_US?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Dremio careers",
+          "url": "https://www.dremio.com/careers/job-postings/",
+          "location": null
+        },
+        {
+          "title": "SmartRecruiters careers",
+          "url": "https://www.smartrecruiterscareers.com/",
+          "location": null
+        },
+        {
+          "title": "Privacy",
+          "url": "https://jobs.sap.com/en/sap-privacy-statement-careers/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Contact us",
+          "url": "https://www.sap.com/registration/contact.html?pageTitle=Jobs+at+SAP&countryOfOrigin=en_us&refererPagePath=https%3A%2F%2Fcareers.sap.com",
+          "location": null
+        },
+        {
+          "title": "SAP Privacy Statement - Careers",
+          "url": "https://jobs.sap.com/en/sap-privacy-statement-careers/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T12:48:53.652Z",
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "EWOR",
+      "careers_url": "https://eworgmbh.teamtailor.com/jobs",
+      "ats_hint": "teamtailor",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 22,
+      "jobs": [
+        {
+          "title": "Aerospace Technical Sales (100 % remote) (m/f/d)",
+          "url": "https://eworgmbh.teamtailor.com/jobs/8946010-aerospace-technical-sales-100-remote-m-f-d",
+          "location": null
+        },
+        {
+          "title": "Cybersecurity Co-Founder / CPTO (100 % remote) (m/f/d)",
+          "url": "https://eworgmbh.teamtailor.com/jobs/8946009-cybersecurity-co-founder-cpto-100-remote-m-f-d",
+          "location": null
+        },
+        {
+          "title": "SaaS Co-Founder / CTO (100 % remote) (m/f/d)",
+          "url": "https://eworgmbh.teamtailor.com/jobs/8946008-saas-co-founder-cto-100-remote-m-f-d",
+          "location": null
+        },
+        {
+          "title": "Clean Energy Co-Founder / Head of Engineering (100 % remote) (m/f/d)",
+          "url": "https://eworgmbh.teamtailor.com/jobs/8946007-clean-energy-co-founder-head-of-engineering-100-remote-m-f-d",
+          "location": null
+        },
+        {
+          "title": "DevTools Co-Founder / Head of Engineering (100 % remote) (m/f/d)",
+          "url": "https://eworgmbh.teamtailor.com/jobs/8946006-devtools-co-founder-head-of-engineering-100-remote-m-f-d",
+          "location": null
+        },
+        {
+          "title": "SaaS Co-Founder / CTO (100 % remote) (m/f/d)",
+          "url": "https://eworgmbh.teamtailor.com/jobs/8946005-saas-co-founder-cto-100-remote-m-f-d",
+          "location": null
+        },
+        {
+          "title": "Cybersecurity Co-Founder / CPTO (100 % remote) (m/f/d)",
+          "url": "https://eworgmbh.teamtailor.com/jobs/8946004-cybersecurity-co-founder-cpto-100-remote-m-f-d",
+          "location": null
+        },
+        {
+          "title": "AI Co-Founder / COO (100 % remote) (m/f/d)",
+          "url": "https://eworgmbh.teamtailor.com/jobs/8946003-ai-co-founder-coo-100-remote-m-f-d",
+          "location": null
+        },
+        {
+          "title": "Semiconductor Co-Founder / CSO (100 % remote) (m/f/d)",
+          "url": "https://eworgmbh.teamtailor.com/jobs/8946002-semiconductor-co-founder-cso-100-remote-m-f-d",
+          "location": null
+        },
+        {
+          "title": "DevTools Technical Sales (100 % remote) (m/f/d)",
+          "url": "https://eworgmbh.teamtailor.com/jobs/8946001-devtools-technical-sales-100-remote-m-f-d",
+          "location": null
+        },
+        {
+          "title": "Semiconductor Co-Founder / CSO (100 % remote) (m/f/d)",
+          "url": "https://eworgmbh.teamtailor.com/jobs/8946000-semiconductor-co-founder-cso-100-remote-m-f-d",
+          "location": null
+        },
+        {
+          "title": "SaaS Co-Founder / COO (100 % remote) (m/f/d)",
+          "url": "https://eworgmbh.teamtailor.com/jobs/8945999-saas-co-founder-coo-100-remote-m-f-d",
+          "location": null
+        },
+        {
+          "title": "Renewable Energy Co-Founder / CFO (100 % remote) (m/f/d)",
+          "url": "https://eworgmbh.teamtailor.com/jobs/8945998-renewable-energy-co-founder-cfo-100-remote-m-f-d",
+          "location": null
+        },
+        {
+          "title": "AI Co-Founder / CEO (100 % remote) (m/f/d)",
+          "url": "https://eworgmbh.teamtailor.com/jobs/8945997-ai-co-founder-ceo-100-remote-m-f-d",
+          "location": null
+        },
+        {
+          "title": "Semiconductor Co-Founder / CSO (100 % remote) (m/f/d)",
+          "url": "https://eworgmbh.teamtailor.com/jobs/8945996-semiconductor-co-founder-cso-100-remote-m-f-d",
+          "location": null
+        },
+        {
+          "title": "MedTech Co-Founder / Head of Engineering (100 % remote) (m/f/d)",
+          "url": "https://eworgmbh.teamtailor.com/jobs/8945995-medtech-co-founder-head-of-engineering-100-remote-m-f-d",
+          "location": null
+        },
+        {
+          "title": "Cybersecurity Co-Founder / CPTO (100 % remote) (m/f/d)",
+          "url": "https://eworgmbh.teamtailor.com/jobs/8945994-cybersecurity-co-founder-cpto-100-remote-m-f-d",
+          "location": null
+        },
+        {
+          "title": "HealthTech Co-Founder / CMO (100 % remote) (m/f/d)",
+          "url": "https://eworgmbh.teamtailor.com/jobs/8945993-healthtech-co-founder-cmo-100-remote-m-f-d",
+          "location": null
+        },
+        {
+          "title": "Applied AI Co-Founder / CTO (100 % remote) (m/f/d)",
+          "url": "https://eworgmbh.teamtailor.com/jobs/8945992-applied-ai-co-founder-cto-100-remote-m-f-d",
+          "location": null
+        },
+        {
+          "title": "GreenTech Co-Founder / CRO (100 % remote) (m/f/d)",
+          "url": "https://eworgmbh.teamtailor.com/jobs/8945991-greentech-co-founder-cro-100-remote-m-f-d",
+          "location": null
+        },
+        {
+          "title": "Show 20 more",
+          "url": "https://eworgmbh.teamtailor.com/jobs/show_more?page=2",
+          "location": null
+        },
+        {
+          "title": "Applicant tracking system by Teamtailor",
+          "url": "https://www.teamtailor.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T12:49:00.819Z",
+      "note": "22 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Ramboll",
+      "careers_url": "https://www.ramboll.com/careers",
+      "ats_hint": "smartrecruiters",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "Go to job",
+          "url": "https://www.ramboll.com/careers/ad49104a-d8b6-48bd-de03-08df17a5b9ac",
+          "location": null
+        },
+        {
+          "title": "Go to job",
+          "url": "https://www.ramboll.com/careers/42651892-cd84-4cd7-aea4-08df298e6008",
+          "location": null
+        },
+        {
+          "title": "Go to job",
+          "url": "https://www.ramboll.com/careers/70992e7b-46c5-478e-46d7-08df2eb1eacc",
+          "location": null
+        },
+        {
+          "title": "Go to job",
+          "url": "https://www.ramboll.com/careers/cb90e579-c48d-4c5e-d29d-08df33dec2b6",
+          "location": null
+        },
+        {
+          "title": "Go to job",
+          "url": "https://www.ramboll.com/careers/5eee61f2-ce06-4582-d2c1-08df33dec2b6",
+          "location": null
+        },
+        {
+          "title": "Go to job",
+          "url": "https://www.ramboll.com/careers/0e47427b-33b3-4b18-17ad-08df35ff9e56",
+          "location": null
+        },
+        {
+          "title": "Go to job",
+          "url": "https://www.ramboll.com/careers/6b40b43e-8542-4b79-5938-08df5676cb4b",
+          "location": null
+        },
+        {
+          "title": "Go to job",
+          "url": "https://www.ramboll.com/careers/8f36f5a5-e071-47f3-5f70-08df6171cbd3",
+          "location": null
+        },
+        {
+          "title": "Go to job",
+          "url": "https://www.ramboll.com/careers/1547667d-082b-4213-3b6c-08df66251580",
+          "location": null
+        },
+        {
+          "title": "Go to job",
+          "url": "https://www.ramboll.com/careers/5ef1e894-805d-4ea2-3b6d-08df66251580",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T12:49:08.207Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Intuitive",
+      "careers_url": "https://www.intuitive.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 29,
+      "jobs": [
+        {
+          "title": "Career Opportunities",
+          "url": "https://careers.intuitive.com/en/career-opportunities/",
+          "location": null
+        },
+        {
+          "title": "Administration",
+          "url": "https://careers.intuitive.com/en/career-opportunities/administration/",
+          "location": null
+        },
+        {
+          "title": "Clinical Affairs",
+          "url": "https://careers.intuitive.com/en/career-opportunities/clinical-affairs/",
+          "location": null
+        },
+        {
+          "title": "Clinical Development Engineering",
+          "url": "https://careers.intuitive.com/en/career-opportunities/clinical-development-engineering/",
+          "location": null
+        },
+        {
+          "title": "Customer Experience and Services",
+          "url": "https://careers.intuitive.com/en/career-opportunities/customer-experience-and-services/",
+          "location": null
+        },
+        {
+          "title": "Engineering",
+          "url": "https://careers.intuitive.com/en/career-opportunities/engineering/",
+          "location": null
+        },
+        {
+          "title": "Ion Software Engineering",
+          "url": "https://careers.intuitive.com/en/career-opportunities/engineering/ion-software-engineering/",
+          "location": null
+        },
+        {
+          "title": "Multiport Engineering",
+          "url": "https://careers.intuitive.com/en/career-opportunities/engineering/multiport-engineering/",
+          "location": null
+        },
+        {
+          "title": "Executive",
+          "url": "https://careers.intuitive.com/en/career-opportunities/executive/",
+          "location": null
+        },
+        {
+          "title": "Finance and Accounting",
+          "url": "https://careers.intuitive.com/en/career-opportunities/finance-and-accounting/",
+          "location": null
+        },
+        {
+          "title": "Global Business Services",
+          "url": "https://careers.intuitive.com/en/career-opportunities/global-business-services/",
+          "location": null
+        },
+        {
+          "title": "Human Factors",
+          "url": "https://careers.intuitive.com/en/career-opportunities/human-factors/",
+          "location": null
+        },
+        {
+          "title": "Human Resources",
+          "url": "https://careers.intuitive.com/en/career-opportunities/human-resources/",
+          "location": null
+        },
+        {
+          "title": "Information Technology and Systems",
+          "url": "https://careers.intuitive.com/en/career-opportunities/information-technology-and-systems/",
+          "location": null
+        },
+        {
+          "title": "Legal",
+          "url": "https://careers.intuitive.com/en/career-opportunities/legal/",
+          "location": null
+        },
+        {
+          "title": "Manufacturing and Operations",
+          "url": "https://careers.intuitive.com/en/career-opportunities/manufacturing-and-operations/",
+          "location": null
+        },
+        {
+          "title": "Marketing",
+          "url": "https://careers.intuitive.com/en/career-opportunities/marketing/",
+          "location": null
+        },
+        {
+          "title": "Quality and Regulatory Affairs",
+          "url": "https://careers.intuitive.com/en/career-opportunities/quality-and-regulatory-affairs/",
+          "location": null
+        },
+        {
+          "title": "Sales",
+          "url": "https://careers.intuitive.com/en/career-opportunities/sales/",
+          "location": null
+        },
+        {
+          "title": "Strategy and Growth (Future Forward)",
+          "url": "https://careers.intuitive.com/en/career-opportunities/strategy-and-growth-future-forward/",
+          "location": null
+        },
+        {
+          "title": "Fluorescence Imaging",
+          "url": "https://careers.intuitive.com/en/career-opportunities/strategy-and-growth-future-forward/fluorescence-imaging/",
+          "location": null
+        },
+        {
+          "title": "Students and University",
+          "url": "https://careers.intuitive.com/en/career-opportunities/students-and-university/",
+          "location": null
+        },
+        {
+          "title": "0 Saved Jobs",
+          "url": "https://careers.intuitive.com/en/jobs/saved-jobs/",
+          "location": null
+        },
+        {
+          "title": "Clinical Sales Manager",
+          "url": "https://careers.intuitive.com/en/jobs/744000169372654/JOB223986/clinical-sales-manager/",
+          "location": null
+        },
+        {
+          "title": "APAC Total Rewards Analyst",
+          "url": "https://careers.intuitive.com/en/jobs/744000169351669/JOB223269/apac-total-rewards-analyst/",
+          "location": null
+        },
+        {
+          "title": "Full Stack Engineer",
+          "url": "https://careers.intuitive.com/en/jobs/744000169289294/JOB219098/full-stack-engineer/",
+          "location": null
+        },
+        {
+          "title": "Clinical Sales Manager- Louisville, KY",
+          "url": "https://careers.intuitive.com/en/jobs/744000169278309/REF25272Z/clinical-sales-manager-louisville-ky/",
+          "location": null
+        },
+        {
+          "title": "Director IT Manufacturing Applications",
+          "url": "https://careers.intuitive.com/en/jobs/744000169274175/JOB223230/director-it-manufacturing-applications/",
+          "location": null
+        },
+        {
+          "title": "Sr. Equipment Engineering Supervisor",
+          "url": "https://careers.intuitive.com/en/jobs/744000169263886/JOB222333/sr-equipment-engineering-supervisor/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T12:49:16.705Z",
+      "note": "29 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Expeditors",
+      "careers_url": "https://www.expeditors.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T12:49:24.220Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "airwallex",
+      "careers_url": "https://careers.airwallex.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "verify an Airwallex job or recruiter",
+          "url": "https://careers.airwallex.com/blog/verify-airwallex-job/",
+          "location": null
+        },
+        {
+          "title": "Sales",
+          "url": "https://careers.airwallex.com/sales-careers-at-airwallex/",
+          "location": null
+        },
+        {
+          "title": "Life at Airwallex",
+          "url": "https://careers.airwallex.com/blog/",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://careers.airwallex.com/what-we-offer/",
+          "location": null
+        },
+        {
+          "title": "In the news",
+          "url": "https://careers.airwallex.com/in-the-news/",
+          "location": null
+        },
+        {
+          "title": "View all stories",
+          "url": "https://careers.airwallex.com/blog",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T12:49:31.204Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Rexel",
+      "careers_url": "https://www.rexel.com/fr/carrieres",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Nous rejoindre",
+          "url": "https://careers.rexel.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T12:49:38.171Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Rocket Lab",
+      "careers_url": "https://rocketlabcorp.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 15,
+      "jobs": [
+        {
+          "title": "Scholarships",
+          "url": "https://rocketlabcorp.com/careers/scholarships/",
+          "location": null
+        },
+        {
+          "title": "Internships",
+          "url": "https://rocketlabcorp.com/careers/internships/",
+          "location": null
+        },
+        {
+          "title": "View Jobs",
+          "url": "https://rocketlabcorp.com/careers/positions//filter?location=Long+Beach%2C+CA",
+          "location": null
+        },
+        {
+          "title": "View Jobs",
+          "url": "https://rocketlabcorp.com/careers/positions//filter?location=Albuquerque%2C+NM",
+          "location": null
+        },
+        {
+          "title": "View Jobs",
+          "url": "https://rocketlabcorp.com/careers/positions//filter?location=Middle+River%2C+MD",
+          "location": null
+        },
+        {
+          "title": "View Jobs",
+          "url": "https://rocketlabcorp.com/careers/positions//filter?location=Littleton%2C+CO",
+          "location": null
+        },
+        {
+          "title": "View Jobs",
+          "url": "https://rocketlabcorp.com/careers/positions//filter?location=Silver+Spring%2C+MD",
+          "location": null
+        },
+        {
+          "title": "View Jobs",
+          "url": "https://rocketlabcorp.com/careers/positions//filter?location=Stennis+Space+Center%2C+MS",
+          "location": null
+        },
+        {
+          "title": "View Jobs",
+          "url": "https://rocketlabcorp.com/careers/positions//filter?location=Wallops+Island%2C+VA",
+          "location": null
+        },
+        {
+          "title": "View Jobs",
+          "url": "https://rocketlabcorp.com/careers/positions//filter?location=Washington%2C+DC",
+          "location": null
+        },
+        {
+          "title": "View Jobs",
+          "url": "https://rocketlabcorp.com/careers/positions//filter?location=Toronto%2C+CAN",
+          "location": null
+        },
+        {
+          "title": "View Jobs",
+          "url": "https://rocketlabcorp.com/careers/positions//filter?location=Auckland%2C+NZ",
+          "location": null
+        },
+        {
+          "title": "View Jobs",
+          "url": "https://rocketlabcorp.com/careers/positions//filter?location=Mahia%2C+NZ",
+          "location": null
+        },
+        {
+          "title": "View Jobs",
+          "url": "https://rocketlabcorp.com/careers/positions//filter?location=Waikato%2C+NZ",
+          "location": null
+        },
+        {
+          "title": "View Jobs",
+          "url": "https://rocketlabcorp.com/careers/positions//filter?location=Warkworth%2C+NZ",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T12:49:45.730Z",
+      "note": "15 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Speechify",
+      "careers_url": "https://speechify.com/careers/",
+      "ats_hint": "greenhouse",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T12:49:52.568Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Fever",
+      "careers_url": "https://careers.feverup.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 58,
+      "jobs": [
+        {
+          "title": "Mumbai SEO Copywriter (English speaker) Marketing Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5090184101/seo-copywriter-english-speaker/",
+          "location": null
+        },
+        {
+          "title": "China Senior Software Engineer Engineering Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5089961101/senior-software-engineer/",
+          "location": null
+        },
+        {
+          "title": "Stockholm Senior Strategic Partner Manager Partner Management Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5089999101/senior-strategic-partner-manager/",
+          "location": null
+        },
+        {
+          "title": "Copenhagen Senior Strategic Partner Manager Partner Management Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5089992101/senior-strategic-partner-manager/",
+          "location": null
+        },
+        {
+          "title": "Madrid B2B Growth Marketing Associate (Inbound & Automation) Marketing Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5088239101/b2b-growth-marketing-associate-inbound-automation/",
+          "location": null
+        },
+        {
+          "title": "Madrid B2B Growth Marketing Manager (Inbound & Automation) Marketing Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5088234101/b2b-growth-marketing-manager-inbound-automation/",
+          "location": null
+        },
+        {
+          "title": "Shanghai Senior Graphic Designer- Mandarin speaker Marketing Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5087763101/senior-graphic-designer-mandarin-speaker/",
+          "location": null
+        },
+        {
+          "title": "Madrid Senior Graphic Designer- Mandarin speaker Marketing Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5087264101/senior-graphic-designer-mandarin-speaker/",
+          "location": null
+        },
+        {
+          "title": "Warsaw Digital Marketing Associate (Madrid Based) Marketing Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5088617101/digital-marketing-associate-madrid-based/",
+          "location": null
+        },
+        {
+          "title": "Madrid Digital Marketing Associate (Polish Native) Marketing Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5086216101/digital-marketing-associate-polish-native/",
+          "location": null
+        },
+        {
+          "title": "Krakow Marketing Strategy Associate (Madrid Based) Marketing Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5088618101/marketing-strategy-associate-madrid-based/",
+          "location": null
+        },
+        {
+          "title": "Gdansk Marketing Strategy Associate (Madrid Based) Marketing Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5088658101/marketing-strategy-associate-madrid-based/",
+          "location": null
+        },
+        {
+          "title": "Istanbul Project Manager Fever Originals Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5085534101/project-manager/",
+          "location": null
+        },
+        {
+          "title": "Madrid Project Manager (Turkish speaker) Fever Originals Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5085579101/project-manager-turkish-speaker/",
+          "location": null
+        },
+        {
+          "title": "Vancouver Candlelight Intern - Vancouver Fever Originals Intern (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5083258101/candlelight-intern-vancouver/",
+          "location": null
+        },
+        {
+          "title": "Vancouver Candlelight Production Intern - Vancouver Fever Originals Intern (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5083295101/candlelight-production-intern-vancouver/",
+          "location": null
+        },
+        {
+          "title": "New York Event Producer Fever Originals Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5082658101/event-producer/",
+          "location": null
+        },
+        {
+          "title": "Brussels Junior Project Manager Fever Originals Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5082859101/junior-project-manager/",
+          "location": null
+        },
+        {
+          "title": "Chicago Project Manager Fever Originals Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5083277101/project-manager/",
+          "location": null
+        },
+        {
+          "title": "London Sales Representative Fever Originals Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5081427101/sales-representative/",
+          "location": null
+        },
+        {
+          "title": "Madrid Sales Representative (English Speaker) Fever Originals Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5081201101/sales-representative-english-speaker/",
+          "location": null
+        },
+        {
+          "title": "Milan Lead Partner Project Manager Partner Management Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5079109101/lead-partner-project-manager/",
+          "location": null
+        },
+        {
+          "title": "Milan Junior Event Producer (Fixed Term Contract) Fever Originals Temporary (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5077935101/junior-event-producer-fixed-term-contract/",
+          "location": null
+        },
+        {
+          "title": "Madrid Business Growth Analyst (French Speaker) Growth Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5074873101/business-growth-analyst-french-speaker/",
+          "location": null
+        },
+        {
+          "title": "Madrid Business Growth Analyst (German Speaker) Growth Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5074952101/business-growth-analyst-german-speaker/",
+          "location": null
+        },
+        {
+          "title": "Melbourne Business Growth Analyst Growth Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5074488101/business-growth-analyst/",
+          "location": null
+        },
+        {
+          "title": "Melbourne Business Growth Analyst Growth Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5059368101/business-growth-analyst/",
+          "location": null
+        },
+        {
+          "title": "Madrid Business Growth Analyst (Arabic Speaker) Growth Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5074736101/business-growth-analyst-arabic-speaker/",
+          "location": null
+        },
+        {
+          "title": "Melbourne Business Growth Analyst (Arabic Speaker) Growth Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5074569101/business-growth-analyst-arabic-speaker/",
+          "location": null
+        },
+        {
+          "title": "Buenos Aires Business Growth Analyst (Brazilian Portuguese Speaker) Growth Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5074789101/business-growth-analyst-brazilian-portuguese-speaker/",
+          "location": null
+        },
+        {
+          "title": "Madrid Business Growth Analyst (Brazilian Portuguese Speaker) Growth Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5074828101/business-growth-analyst-brazilian-portuguese-speaker/",
+          "location": null
+        },
+        {
+          "title": "Madrid Business Growth Analyst (Japanese Speaker) Growth Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5074697101/business-growth-analyst-japanese-speaker/",
+          "location": null
+        },
+        {
+          "title": "Madrid Business Growth Analyst (Korean Speaker) Growth Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5074615101/business-growth-analyst-korean-speaker/",
+          "location": null
+        },
+        {
+          "title": "Marrakesh Growth Strategy Associate (Arabic Speaker - based in Madrid) Growth Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5077707101/growth-strategy-associate-arabic-speaker-based-in-madrid/",
+          "location": null
+        },
+        {
+          "title": "Melbourne Growth Strategy Associate (Arabic Speaker) Growth Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5059410101/growth-strategy-associate-arabic-speaker/",
+          "location": null
+        },
+        {
+          "title": "Madrid Growth Strategy Associate (Arabic Speaker) Growth Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5059469101/growth-strategy-associate-arabic-speaker/",
+          "location": null
+        },
+        {
+          "title": "Sao Paulo Growth Strategy Associate (Brasilian Portuguese Speaker - based in Buenos Aires) Growth Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5077712101/growth-strategy-associate-brasilian-portuguese-speaker-based-in-buenos-aires/",
+          "location": null
+        },
+        {
+          "title": "Buenos Aires Growth Strategy Associate (Brasilian Portuguese Speaker) Growth Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5076317101/growth-strategy-associate-brasilian-portuguese-speaker/",
+          "location": null
+        },
+        {
+          "title": "Madrid Growth Strategy Associate (Brasilian Portuguese Speaker) Growth Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5076345101/growth-strategy-associate-brasilian-portuguese-speaker/",
+          "location": null
+        },
+        {
+          "title": "Hamburg Growth Strategy Associate (German Speaker - based in Madrid) Growth Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5077709101/growth-strategy-associate-german-speaker-based-in-madrid/",
+          "location": null
+        },
+        {
+          "title": "Munich Growth Strategy Associate (German Speaker - based in Madrid) Growth Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5076369101/growth-strategy-associate-german-speaker-based-in-madrid/",
+          "location": null
+        },
+        {
+          "title": "Berlin Growth Strategy Associate (German Speaker - based in Madrid) Growth Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5077708101/growth-strategy-associate-german-speaker-based-in-madrid/",
+          "location": null
+        },
+        {
+          "title": "Madrid Growth Strategy Associate (German Speaker) Growth Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5076361101/growth-strategy-associate-german-speaker/",
+          "location": null
+        },
+        {
+          "title": "Tokyo Growth Strategy Associate (Japanese Speaker - based in Madrid) Growth Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5077706101/growth-strategy-associate-japanese-speaker-based-in-madrid/",
+          "location": null
+        },
+        {
+          "title": "Japan Growth Strategy Associate (Japanese Speaker - based in Melbourne) Growth Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5077704101/growth-strategy-associate-japanese-speaker-based-in-melbourne/",
+          "location": null
+        },
+        {
+          "title": "Melbourne Growth Strategy Associate (Japanese Speaker) Growth Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5059339101/growth-strategy-associate-japanese-speaker/",
+          "location": null
+        },
+        {
+          "title": "Madrid Growth Strategy Associate (Japanese Speaker) Growth Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5059456101/growth-strategy-associate-japanese-speaker/",
+          "location": null
+        },
+        {
+          "title": "Seoul Growth Strategy Associate (Korean Speaker - based in Madrid) Growth Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5077705101/growth-strategy-associate-korean-speaker-based-in-madrid/",
+          "location": null
+        },
+        {
+          "title": "Seoul Growth Strategy Associate (Korean Speaker - based in Melbourne) Growth Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5077703101/growth-strategy-associate-korean-speaker-based-in-melbourne/",
+          "location": null
+        },
+        {
+          "title": "Madrid Growth Strategy Associate (Korean Speaker) Growth Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5059442101/growth-strategy-associate-korean-speaker/",
+          "location": null
+        },
+        {
+          "title": "Melbourne Growth Strategy Associate (Korean Speaker) Growth Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5059318101/growth-strategy-associate-korean-speaker/",
+          "location": null
+        },
+        {
+          "title": "Madrid International Payroll & Benefits Lead People Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5059262101/international-payroll-benefits-lead/",
+          "location": null
+        },
+        {
+          "title": "New York Senior Influencer and Social Media Specialist Marketing Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5059023101/senior-influencer-and-social-media-specialist/",
+          "location": null
+        },
+        {
+          "title": "Los Angeles Senior Influencer and Social Media Specialist Marketing Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5059032101/senior-influencer-and-social-media-specialist/",
+          "location": null
+        },
+        {
+          "title": "Madrid Growth Strategy Manager - Middle East Growth Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5058550101/growth-strategy-manager-middle-east/",
+          "location": null
+        },
+        {
+          "title": "Tokyo Project Manager Fever Originals Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5058303101/project-manager/",
+          "location": null
+        },
+        {
+          "title": "Shanghai Project Manager Fever Originals Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5057807101/project-manager/",
+          "location": null
+        },
+        {
+          "title": "Chicago Senior Project Manager for Live Shows Fever Originals Indefinite (Full-Time)",
+          "url": "https://careers.feverup.com/jobs/5057923101/senior-project-manager-for-live-shows/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T12:49:57.712Z",
+      "note": "58 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Sika",
+      "careers_url": "https://usa.sika.com/en/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 12,
+      "jobs": [
+        {
+          "title": "Life At Sika",
+          "url": "https://usa.sika.com/en/careers/life-at-sika.html",
+          "location": null
+        },
+        {
+          "title": "Student & Graduate Programs",
+          "url": "https://usa.sika.com/en/careers/student-graduate-programs.html",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://usa.sika.com/en/careers/locations.html",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://usa.sika.com/en/careers/current-vacancies.html",
+          "location": null
+        },
+        {
+          "title": "Accounting & Finance",
+          "url": "https://usa.sika.com/en/careers/current-vacancies/accounting-finance.html",
+          "location": null
+        },
+        {
+          "title": "Engineering",
+          "url": "https://usa.sika.com/en/careers/current-vacancies/engineering.html",
+          "location": null
+        },
+        {
+          "title": "Human Resources",
+          "url": "https://usa.sika.com/en/careers/current-vacancies/human-resources.html",
+          "location": null
+        },
+        {
+          "title": "Marketing",
+          "url": "https://usa.sika.com/en/careers/current-vacancies/marketing.html",
+          "location": null
+        },
+        {
+          "title": "Operations",
+          "url": "https://usa.sika.com/en/careers/current-vacancies/operations.html",
+          "location": null
+        },
+        {
+          "title": "Production",
+          "url": "https://usa.sika.com/en/careers/current-vacancies/production.html",
+          "location": null
+        },
+        {
+          "title": "Research & Development",
+          "url": "https://usa.sika.com/en/careers/current-vacancies/research-and-development.html",
+          "location": null
+        },
+        {
+          "title": "Sales",
+          "url": "https://usa.sika.com/en/careers/current-vacancies/sales.html",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T12:50:23.533Z",
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "TransPerfect",
+      "careers_url": "https://www.transperfect.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T12:50:32.196Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Bask Health",
+      "careers_url": "https://jobs.bask.health/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T12:50:42.687Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Morgan & Morgan",
+      "careers_url": "https://www.forthepeople.com/employment/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Student Opportunities",
+          "url": "https://www.forthepeople.com/student-careers/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T12:50:49.497Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}
