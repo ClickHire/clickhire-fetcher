@@ -1,0 +1,803 @@
+{
+  "summary": {
+    "run_id": "52698785988",
+    "run_at": "2026-12-30T07:01:42.127Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 19,
+    "needs_review": 5,
+    "failed": 1,
+    "raw_found": 100,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 431
+  },
+  "results": [
+    {
+      "company": "Spott",
+      "careers_url": "https://spott.io/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Spott vs JobAdder",
+          "url": "https://spott.io/resources/jobadder-review",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T06:57:57.449Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Aegis AI Security",
+      "careers_url": "https://www.aegisai.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T06:58:04.711Z",
+      "note": "bot-guard: block wording found on page"
+    },
+    {
+      "company": "ASI",
+      "careers_url": "https://www.airspace-intelligence.com/careers/open-roles",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T06:58:10.603Z",
+      "note": "bot-guard: HTTP 429"
+    },
+    {
+      "company": "Behavioral Health Allies",
+      "careers_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697953",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T06:58:15.823Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "EarlystART",
+      "careers_url": "https://earlystartkc.org/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T06:58:22.901Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Easterseals Midwest",
+      "careers_url": "https://www.joineasterseals.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Browse Job Opportunities",
+          "url": "https://myjobs.adp.com/eastersealsmidwest/cx",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T06:58:29.927Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Educator Academy",
+      "careers_url": "https://educator-academy.org/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T06:58:36.890Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Enterprise Bank & Trust",
+      "careers_url": "https://osv-enterprise.wd1.myworkdayjobs.com/EnterpriseBankTrust_Jobs",
+      "ats_hint": "workday",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T06:58:52.277Z",
+      "note": "bot-guard: HTTP 429"
+    },
+    {
+      "company": "Forrest T. Jones & Company",
+      "careers_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=aa063fda-a967-4c86-a62e-6894817113f7&ccId=19000101_000001&type=MP&lang=en_US",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T06:58:57.480Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Guadalupe Centers Inc",
+      "careers_url": "https://www.gck12.org/o/gc/page/work-for-gccs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T06:59:05.125Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Heartland Coca-Cola",
+      "careers_url": "https://heartlandcocacola.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 13,
+      "jobs": [
+        {
+          "title": "Heartland Employee Careers",
+          "url": "https://performancemanager4.successfactors.com/sf/careers/jobsearch?bplte_company=conaservic",
+          "location": null
+        },
+        {
+          "title": "English (United Kingdom)",
+          "url": "https://conaservices.jobs2web.com/heartland?locale=en_GB",
+          "location": null
+        },
+        {
+          "title": "English (United States)",
+          "url": "https://conaservices.jobs2web.com/heartland?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Français (Canada)",
+          "url": "https://conaservices.jobs2web.com/heartland?locale=fr_CA",
+          "location": null
+        },
+        {
+          "title": "Join Our Talent Community",
+          "url": "https://conaservices.jobs2web.com/heartland/content/Talent-Community/?locale=en_US",
+          "location": null
+        },
+        {
+          "title": "Sales",
+          "url": "https://conaservices.jobs2web.com/heartland/go/Sale/8406400/",
+          "location": null
+        },
+        {
+          "title": "Merchandising",
+          "url": "https://conaservices.jobs2web.com/heartland/go/Merchandising/8406300/",
+          "location": null
+        },
+        {
+          "title": "Manufacturing & Production",
+          "url": "https://conaservices.jobs2web.com/heartland/go/Manufacturing-&-Production/8406200/",
+          "location": null
+        },
+        {
+          "title": "Warehouse & Logistics",
+          "url": "https://conaservices.jobs2web.com/heartland/go/Warehouse&Logistics/8406800",
+          "location": null
+        },
+        {
+          "title": "Equipment Services",
+          "url": "https://conaservices.jobs2web.com/heartland/go/Equipment-Services-H/8405900/",
+          "location": null
+        },
+        {
+          "title": "Delivery / Fleet Maintenance",
+          "url": "https://conaservices.jobs2web.com/heartland/go/Delivery-Fleet-Maintenance/8405600/",
+          "location": null
+        },
+        {
+          "title": "Business & Support Functions",
+          "url": "https://conaservices.jobs2web.com/heartland/go/Business-&-Support-Functions/8827600/",
+          "location": null
+        },
+        {
+          "title": "Career Roadmap",
+          "url": "https://conaservices.jobs2web.com/heartland/content/Career-Roadmap/?locale=en_US",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T06:59:12.973Z",
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "i.c. stars",
+      "careers_url": "https://app.trinethire.com/companies/575325-i-c-stars/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T06:59:24.758Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Jackson County Missouri",
+      "careers_url": "https://jacksongov.wd5.myworkdayjobs.com/en-US/COJ",
+      "ats_hint": "workday",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 9,
+      "jobs": [
+        {
+          "title": "Deputy Sheriff Recruit",
+          "url": "https://jacksongov.wd5.myworkdayjobs.com/en-US/COJ/job/Lees-Summit-MO/Deputy-Sheriff-Recruit_JR101547",
+          "location": null
+        },
+        {
+          "title": "Courthouse Security Officer",
+          "url": "https://jacksongov.wd5.myworkdayjobs.com/en-US/COJ/job/Kansas-City-MO/Courthouse-Security-Officer_JR101559-1",
+          "location": null
+        },
+        {
+          "title": "Park Ranger Recruit",
+          "url": "https://jacksongov.wd5.myworkdayjobs.com/en-US/COJ/job/Lees-Summit-MO/Park-Ranger-Recruit_JR102164",
+          "location": null
+        },
+        {
+          "title": "Foreman - Parks + Rec - Longview Park Operations",
+          "url": "https://jacksongov.wd5.myworkdayjobs.com/en-US/COJ/job/Lees-Summit-MO/Foreman---Parks---Rec---Longview-Park-Operations_JR101861",
+          "location": null
+        },
+        {
+          "title": "Records Representative",
+          "url": "https://jacksongov.wd5.myworkdayjobs.com/en-US/COJ/job/Independence-MO/Records-Representative_JR102303",
+          "location": null
+        },
+        {
+          "title": "Deputy Sheriff I",
+          "url": "https://jacksongov.wd5.myworkdayjobs.com/en-US/COJ/job/Lees-Summit-MO/Deputy-Sheriff-I_JR101893-1",
+          "location": null
+        },
+        {
+          "title": "Park Ranger I",
+          "url": "https://jacksongov.wd5.myworkdayjobs.com/en-US/COJ/job/Lees-Summit-MO/Park-Ranger-I_JR102025",
+          "location": null
+        },
+        {
+          "title": "Equipment Operator II - Road & Bridge Mnt",
+          "url": "https://jacksongov.wd5.myworkdayjobs.com/en-US/COJ/job/Grain-Valley-MO/Equipment-Operator-II---Road---Bridge-Mnt_JR100737",
+          "location": null
+        },
+        {
+          "title": "PT COMMUNITY ENGAGEMENT PROGRAM COORD",
+          "url": "https://jacksongov.wd5.myworkdayjobs.com/en-US/COJ/job/Kansas-City-MO/PT-COMMUNITY-ENGAGEMENT-PROGRAM-COORD_JR100966",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T06:59:31.819Z",
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "John Knox Village",
+      "careers_url": "https://www.jkv.org/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "View Current Openings - opens in a new tab",
+          "url": "https://recruiting2.ultipro.com/JOH1002JNOX/JobBoard/b0448117-8792-422c-909a-d8cad08a1a2e/?q=&o=postedDateDesc",
+          "location": null
+        },
+        {
+          "title": "careers@jkv.org",
+          "url": "mailto:careers@jkv.org",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T06:59:46.112Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Kansas Department of Commerce",
+      "careers_url": "https://jobs.sok.ks.gov/psp/sokhrprdcg/APPLICANT/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Action=U&Page=HRS_APP_SCHJOB_FL",
+      "ats_hint": "other",
+      "status": "failed",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T06:59:54.917Z",
+      "note": "hard error: page.evaluate: Execution context was destroyed, most likely because of a navigation"
+    },
+    {
+      "company": "Life Unlimited Inc",
+      "careers_url": "https://luinc.hrmdirect.com/employment/job-openings.php?sort=ca&search=true&dept=-1&city=-1&state=-1&city=-1&dept=-1&cust_sort1=198532&jbsrc=1024",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T07:00:10.926Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Melaleuca",
+      "careers_url": "https://careers-melaleuca.icims.com/jobs",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T07:00:17.702Z",
+      "note": "page load timed out (page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers-melaleuca.icims.com/jobs)"
+    },
+    {
+      "company": "NBKC Bank",
+      "careers_url": "https://www.nbkc.com/about/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Apply Now",
+          "url": "https://apply.nbkc.com/?promocode=direct_not-set_not-set_not-set&nbkcPage=/about/careers",
+          "location": null
+        },
+        {
+          "title": "View Current Openings",
+          "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7fda5c87-512f-4538-a009-52effd9fc43c&ccId=19000101_000001&type=MP&lang=en_US&promocode=direct_not-set_not-set_not-set&nbkcPage=/about/careers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T07:00:19.039Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "OMB Bank",
+      "careers_url": "https://www.ombbank.com/about/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Online Account Opening Guide & FAQ",
+          "url": "https://www.ombbank.com/online-account-opening-resource-guide",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T07:00:26.262Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "One Hour Heating and Air Conditioning",
+      "careers_url": "https://one-hour-careers.careerplug.com",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 32,
+      "jobs": [
+        {
+          "title": "Home Comfort Sales Advisor in San Antonio, TX",
+          "url": "https://one-hour-careers.careerplug.com/jobs/3262674",
+          "location": null
+        },
+        {
+          "title": "HVAC Service Technician in Corpus Christi, TX",
+          "url": "https://one-hour-careers.careerplug.com/jobs/3641326",
+          "location": null
+        },
+        {
+          "title": "HVAC Lead Installer in Durham, NC",
+          "url": "https://one-hour-careers.careerplug.com/jobs/2776355",
+          "location": null
+        },
+        {
+          "title": "Lead Insulation Installer in Durham, NC",
+          "url": "https://one-hour-careers.careerplug.com/jobs/3502334",
+          "location": null
+        },
+        {
+          "title": "HVAC Senior Service Technician in Durham, NC",
+          "url": "https://one-hour-careers.careerplug.com/jobs/2364945",
+          "location": null
+        },
+        {
+          "title": "Inside Sales Representative - HVAC & Plumbing in San Diego, CA",
+          "url": "https://one-hour-careers.careerplug.com/jobs/3035671",
+          "location": null
+        },
+        {
+          "title": "HVAC Service Technician in Augusta, GA",
+          "url": "https://one-hour-careers.careerplug.com/jobs/3693909",
+          "location": null
+        },
+        {
+          "title": "HVAC Technician in District Heights, MD",
+          "url": "https://one-hour-careers.careerplug.com/jobs/2516743",
+          "location": null
+        },
+        {
+          "title": "HVAC Technician in Clarksville, TN",
+          "url": "https://one-hour-careers.careerplug.com/jobs/2588373",
+          "location": null
+        },
+        {
+          "title": "Lead Installer in Clarksville, TN",
+          "url": "https://one-hour-careers.careerplug.com/jobs/2554415",
+          "location": null
+        },
+        {
+          "title": "Senior HVAC Service Technician in Akron, OH",
+          "url": "https://one-hour-careers.careerplug.com/jobs/3666832",
+          "location": null
+        },
+        {
+          "title": "Residential Service Plumber in San Diego, CA",
+          "url": "https://one-hour-careers.careerplug.com/jobs/3388806",
+          "location": null
+        },
+        {
+          "title": "HVAC Sales Consultant and Comfort Advisor in San Diego, CA",
+          "url": "https://one-hour-careers.careerplug.com/jobs/3032927",
+          "location": null
+        },
+        {
+          "title": "HVAC Senior Sales & Service Technician in San Diego, CA",
+          "url": "https://one-hour-careers.careerplug.com/jobs/3388810",
+          "location": null
+        },
+        {
+          "title": "Licensed Plumber in Saint Louis, MO",
+          "url": "https://one-hour-careers.careerplug.com/jobs/3688789",
+          "location": null
+        },
+        {
+          "title": "HVAC Comfort Advisor in Alpharetta, GA",
+          "url": "https://one-hour-careers.careerplug.com/jobs/3687305",
+          "location": null
+        },
+        {
+          "title": "Assistant Installation Technician in Alpharetta, GA",
+          "url": "https://one-hour-careers.careerplug.com/jobs/3299153",
+          "location": null
+        },
+        {
+          "title": "HVAC Service Manager in Akron, OH",
+          "url": "https://one-hour-careers.careerplug.com/jobs/3666844",
+          "location": null
+        },
+        {
+          "title": "HVAC Service Technician in Denver, CO",
+          "url": "https://one-hour-careers.careerplug.com/jobs/3686114",
+          "location": null
+        },
+        {
+          "title": "HVAC Lead Installation Technician in Denver, CO",
+          "url": "https://one-hour-careers.careerplug.com/jobs/3686105",
+          "location": null
+        },
+        {
+          "title": "HVAC Service Technician in Loveland, CO",
+          "url": "https://one-hour-careers.careerplug.com/jobs/3686096",
+          "location": null
+        },
+        {
+          "title": "HVAC Sales Associate in Northfield, MN",
+          "url": "https://one-hour-careers.careerplug.com/jobs/3454104",
+          "location": null
+        },
+        {
+          "title": "HVAC Technician in ,",
+          "url": "https://one-hour-careers.careerplug.com/jobs/3394416",
+          "location": null
+        },
+        {
+          "title": "HVAC Service Technician in Northfield, MN",
+          "url": "https://one-hour-careers.careerplug.com/jobs/3373182",
+          "location": null
+        },
+        {
+          "title": "Assistant Installation Technician in Northfield, MN",
+          "url": "https://one-hour-careers.careerplug.com/jobs/3153528",
+          "location": null
+        },
+        {
+          "title": "HVAC Service Technician Level III in Naperville, IL",
+          "url": "https://one-hour-careers.careerplug.com/jobs/1872657",
+          "location": null
+        },
+        {
+          "title": "Home Comfort Advisor in Naperville, IL",
+          "url": "https://one-hour-careers.careerplug.com/jobs/1872656",
+          "location": null
+        },
+        {
+          "title": "HVAC Sales Associate Comfort Advisor in Naperville, IL",
+          "url": "https://one-hour-careers.careerplug.com/jobs/3394417",
+          "location": null
+        },
+        {
+          "title": "Operations Manager in Naperville, IL",
+          "url": "https://one-hour-careers.careerplug.com/jobs/3018916",
+          "location": null
+        },
+        {
+          "title": "HVAC Lead Installation Technician in Corpus Christi, TX",
+          "url": "https://one-hour-careers.careerplug.com/jobs/3648713",
+          "location": null
+        },
+        {
+          "title": "Powered by",
+          "url": "https://www.careerplug.com/",
+          "location": null
+        },
+        {
+          "title": "Privacy Policy",
+          "url": "https://www.careerplug.com/privacy/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T07:00:52.752Z",
+      "note": "32 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "P1 Service",
+      "careers_url": "https://recruiting.paylocity.com/recruiting/jobs/All/89652915-a6f4-4c11-8e72-d258217ea994/P1-Service-LLC",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 24,
+      "jobs": [
+        {
+          "title": "Maintenance Technician",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3901688",
+          "location": null
+        },
+        {
+          "title": "Accounts Payable Clerk",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752035",
+          "location": null
+        },
+        {
+          "title": "Receptionist",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4729864",
+          "location": null
+        },
+        {
+          "title": "Call Center Supervisor",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4728249",
+          "location": null
+        },
+        {
+          "title": "Controls Engineer",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4722052",
+          "location": null
+        },
+        {
+          "title": "Human Resources Coordinator",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4717817",
+          "location": null
+        },
+        {
+          "title": "Facilities Maintenance Engineer",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3855605",
+          "location": null
+        },
+        {
+          "title": "Facilities Maintenance Engineer",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3816786",
+          "location": null
+        },
+        {
+          "title": "Facilities Operating Engineer",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3821972",
+          "location": null
+        },
+        {
+          "title": "HVAC Tradesman",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4678523",
+          "location": null
+        },
+        {
+          "title": "Facilities Maintenance Technician",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3823479",
+          "location": null
+        },
+        {
+          "title": "Facilities Maintenance Technician",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4033981",
+          "location": null
+        },
+        {
+          "title": "Project Coordinator",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4623587",
+          "location": null
+        },
+        {
+          "title": "Project Accountant",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4610071",
+          "location": null
+        },
+        {
+          "title": "Ammonia Technician",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4569103",
+          "location": null
+        },
+        {
+          "title": "Service Project Intern",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4528870",
+          "location": null
+        },
+        {
+          "title": "Service Project Intern",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4521220",
+          "location": null
+        },
+        {
+          "title": "Electrical Project Engineer",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4509202",
+          "location": null
+        },
+        {
+          "title": "HVAC Service Technician",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4491291",
+          "location": null
+        },
+        {
+          "title": "Project Account Manager",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4489201",
+          "location": null
+        },
+        {
+          "title": "Proactive Solutions Sales Consultant",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4389711",
+          "location": null
+        },
+        {
+          "title": "Proactive Solutions Sales Consultant",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4386894",
+          "location": null
+        },
+        {
+          "title": "Service Technician",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4216559",
+          "location": null
+        },
+        {
+          "title": "Service Technician",
+          "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3885819",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T07:01:07.591Z",
+      "note": "24 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "ReDiscover",
+      "careers_url": "https://rediscovermh.org/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T07:01:14.907Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Sheraton Kansas City Hotel at Crown Center",
+      "careers_url": "https://careers.marriott.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "Career Journeys",
+          "url": "https://careers.marriott.com/career-journeys/",
+          "location": null
+        },
+        {
+          "title": "Hotel Jobs",
+          "url": "https://careers.marriott.com/career-journeys/hotel/",
+          "location": null
+        },
+        {
+          "title": "Corporate Jobs",
+          "url": "https://careers.marriott.com/career-journeys/corporate/",
+          "location": null
+        },
+        {
+          "title": "Flex Talent Solutions",
+          "url": "https://careers.marriott.com/career-journeys/flex-talent-solutions/",
+          "location": null
+        },
+        {
+          "title": "Early Careers",
+          "url": "https://careers.marriott.com/career-journeys/early-careers/",
+          "location": null
+        },
+        {
+          "title": "(opens in new window)",
+          "url": "https://careers.lefayresorts.com/en/",
+          "location": null
+        },
+        {
+          "title": "Visa Programs information",
+          "url": "https://careers.marriott.com/career-journeys/visa/",
+          "location": null
+        },
+        {
+          "title": "Marriott Jobs and Careers on Facebook",
+          "url": "https://www.facebook.com/marriottjobsandcareers",
+          "location": null
+        },
+        {
+          "title": "Marriott Careers on Instagram",
+          "url": "https://www.instagram.com/marriottcareers/",
+          "location": null
+        },
+        {
+          "title": "Marriott Jobs on YouTube",
+          "url": "https://www.youtube.com/user/MarriottJobs",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T07:01:21.797Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "State of Missouri Dept of Corrections",
+      "careers_url": "https://doc.mo.gov/divisions/human-services/doc-careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Probation and Parole Careers",
+          "url": "https://doc.mo.gov/divisions/human-services/probation-parole-careers",
+          "location": null
+        },
+        {
+          "title": "Vocational Training and Apprenticeships",
+          "url": "https://doc.mo.gov/programs/education/career-technical",
+          "location": null
+        },
+        {
+          "title": "mocareers.mo.gov",
+          "url": "https://mocareers.mo.gov/",
+          "location": null
+        },
+        {
+          "title": "Jobs: Aramark contract Food Service Worker(link is external)",
+          "url": "https://careers.aramark.com/search/?location=Missouri,+USA&distance=25&category=&type=&sub_category=&industry=correctional+facilities",
+          "location": null
+        },
+        {
+          "title": "Contract Nursing & Therapist Jobs(link is external)",
+          "url": "https://teamcenturion.com/healthcare-jobs/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-30T07:01:30.011Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "The Kansas City Fire Department",
+      "careers_url": "https://www.kcmo.gov/city-hall/departments/fire/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-30T07:01:36.925Z",
+      "note": "bot-guard: HTTP 403"
+    }
+  ]
+}
