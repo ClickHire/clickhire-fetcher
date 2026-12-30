@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 1998,
-    "needs_review": 263,
+    "done": 2019,
+    "needs_review": 267,
     "failed": 8
   },
-  "last_run_id": "52752932769",
-  "run_count": 87,
+  "last_run_id": "52815698328",
+  "run_count": 88,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -15889,8 +15889,183 @@
       "fetched_at": "2026-12-30T12:50:49.497Z",
       "jobs_found": 1,
       "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Legora": {
+      "status": "done",
+      "run_id": "52815698328",
+      "fetched_at": "2026-12-30T18:43:35.100Z",
+      "jobs_found": 200,
+      "note": "200 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Langan Engineering & Environmental Services": {
+      "status": "done",
+      "run_id": "52815698328",
+      "fetched_at": "2026-12-30T18:43:42.264Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Mistral AI": {
+      "status": "done",
+      "run_id": "52815698328",
+      "fetched_at": "2026-12-30T18:43:53.224Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Check Point Software Technologies": {
+      "status": "done",
+      "run_id": "52815698328",
+      "fetched_at": "2026-12-30T18:44:00.340Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "affirm": {
+      "status": "done",
+      "run_id": "52815698328",
+      "fetched_at": "2026-12-30T18:44:15.678Z",
+      "jobs_found": 199,
+      "note": "199 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Castelion": {
+      "status": "done",
+      "run_id": "52815698328",
+      "fetched_at": "2026-12-30T18:44:22.680Z",
+      "jobs_found": 200,
+      "note": "200 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Qiddiya Investment Company": {
+      "status": "needs-review",
+      "run_id": "52815698328",
+      "fetched_at": "2026-12-30T18:44:38.575Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Horizon3.ai": {
+      "status": "needs-review",
+      "run_id": "52815698328",
+      "fetched_at": "2026-12-30T18:44:43.821Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Avery Dennison": {
+      "status": "done",
+      "run_id": "52815698328",
+      "fetched_at": "2026-12-30T18:44:49.201Z",
+      "jobs_found": 51,
+      "note": "51 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Louis Dreyfus Company": {
+      "status": "needs-review",
+      "run_id": "52815698328",
+      "fetched_at": "2026-12-30T18:45:15.830Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Karman Space & Defense": {
+      "status": "done",
+      "run_id": "52815698328",
+      "fetched_at": "2026-12-30T18:45:21.714Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "PhonePe": {
+      "status": "done",
+      "run_id": "52815698328",
+      "fetched_at": "2026-12-30T18:45:32.579Z",
+      "jobs_found": 13,
+      "note": "13 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Voyager Technologies": {
+      "status": "done",
+      "run_id": "52815698328",
+      "fetched_at": "2026-12-30T18:45:40.311Z",
+      "jobs_found": 200,
+      "note": "200 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "WPP": {
+      "status": "done",
+      "run_id": "52815698328",
+      "fetched_at": "2026-12-30T18:45:47.635Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Sony Interactive Entertainment": {
+      "status": "done",
+      "run_id": "52815698328",
+      "fetched_at": "2026-12-30T18:45:54.617Z",
+      "jobs_found": 54,
+      "note": "54 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Block": {
+      "status": "done",
+      "run_id": "52815698328",
+      "fetched_at": "2026-12-30T18:46:02.563Z",
+      "jobs_found": 171,
+      "note": "171 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Hadrian": {
+      "status": "done",
+      "run_id": "52815698328",
+      "fetched_at": "2026-12-30T18:46:20.356Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Wayve": {
+      "status": "done",
+      "run_id": "52815698328",
+      "fetched_at": "2026-12-30T18:46:27.602Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "GovTech": {
+      "status": "done",
+      "run_id": "52815698328",
+      "fetched_at": "2026-12-30T18:46:34.949Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Coface": {
+      "status": "done",
+      "run_id": "52815698328",
+      "fetched_at": "2026-12-30T18:46:42.274Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Halter": {
+      "status": "done",
+      "run_id": "52815698328",
+      "fetched_at": "2026-12-30T18:46:49.491Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "aloyoga": {
+      "status": "done",
+      "run_id": "52815698328",
+      "fetched_at": "2026-12-30T18:46:58.286Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Harmattan AI": {
+      "status": "needs-review",
+      "run_id": "52815698328",
+      "fetched_at": "2026-12-30T18:47:05.779Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: net::ERR_NAME_NOT_RESOLVED at https://us.harmattan.ai/careers/index.html)"
+    },
+    "Tether": {
+      "status": "done",
+      "run_id": "52815698328",
+      "fetched_at": "2026-12-30T18:47:07.013Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Natera": {
+      "status": "done",
+      "run_id": "52815698328",
+      "fetched_at": "2026-12-30T18:47:32.617Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-30T12:51:24.160Z",
+  "updated_at": "2026-12-30T18:47:39.857Z",
   "version": 1
 }
