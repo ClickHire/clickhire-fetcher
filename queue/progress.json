@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 2042,
-    "needs_review": 269,
+    "done": 2063,
+    "needs_review": 273,
     "failed": 8
   },
-  "last_run_id": "52873043142",
-  "run_count": 89,
+  "last_run_id": "52919746905",
+  "run_count": 90,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -16239,8 +16239,183 @@
       "fetched_at": "2026-12-31T00:50:44.354Z",
       "jobs_found": 25,
       "note": "25 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Smiths Group": {
+      "status": "done",
+      "run_id": "52919746905",
+      "fetched_at": "2026-12-31T06:59:17.897Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Syngenta": {
+      "status": "done",
+      "run_id": "52919746905",
+      "fetched_at": "2026-12-31T06:59:33.970Z",
+      "jobs_found": 8,
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Relativity Space": {
+      "status": "done",
+      "run_id": "52919746905",
+      "fetched_at": "2026-12-31T06:59:41.352Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Radisson Hotel Group": {
+      "status": "needs-review",
+      "run_id": "52919746905",
+      "fetched_at": "2026-12-31T06:59:56.189Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Formlabs": {
+      "status": "done",
+      "run_id": "52919746905",
+      "fetched_at": "2026-12-31T07:00:01.538Z",
+      "jobs_found": 200,
+      "note": "200 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Xometry": {
+      "status": "needs-review",
+      "run_id": "52919746905",
+      "fetched_at": "2026-12-31T07:00:10.112Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Crusoe": {
+      "status": "done",
+      "run_id": "52919746905",
+      "fetched_at": "2026-12-31T07:00:15.312Z",
+      "jobs_found": 200,
+      "note": "200 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Saronic": {
+      "status": "done",
+      "run_id": "52919746905",
+      "fetched_at": "2026-12-31T07:00:23.395Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Astera Labs": {
+      "status": "done",
+      "run_id": "52919746905",
+      "fetched_at": "2026-12-31T07:00:30.313Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "MaintainX": {
+      "status": "done",
+      "run_id": "52919746905",
+      "fetched_at": "2026-12-31T07:00:41.805Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "HelloFresh": {
+      "status": "done",
+      "run_id": "52919746905",
+      "fetched_at": "2026-12-31T07:00:50.242Z",
+      "jobs_found": 20,
+      "note": "20 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Carvana": {
+      "status": "done",
+      "run_id": "52919746905",
+      "fetched_at": "2026-12-31T07:01:01.437Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Zoox": {
+      "status": "done",
+      "run_id": "52919746905",
+      "fetched_at": "2026-12-31T07:01:15.717Z",
+      "jobs_found": 10,
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "IFS": {
+      "status": "needs-review",
+      "run_id": "52919746905",
+      "fetched_at": "2026-12-31T07:01:22.977Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 429"
+    },
+    "NinjaOne": {
+      "status": "done",
+      "run_id": "52919746905",
+      "fetched_at": "2026-12-31T07:01:28.183Z",
+      "jobs_found": 12,
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "iCapital": {
+      "status": "done",
+      "run_id": "52919746905",
+      "fetched_at": "2026-12-31T07:01:37.381Z",
+      "jobs_found": 200,
+      "note": "200 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Applied Intuition": {
+      "status": "done",
+      "run_id": "52919746905",
+      "fetched_at": "2026-12-31T07:01:56.562Z",
+      "jobs_found": 200,
+      "note": "200 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Lawrence Livermore National Laboratory": {
+      "status": "done",
+      "run_id": "52919746905",
+      "fetched_at": "2026-12-31T07:02:03.599Z",
+      "jobs_found": 24,
+      "note": "24 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Olsson": {
+      "status": "done",
+      "run_id": "52919746905",
+      "fetched_at": "2026-12-31T07:02:10.983Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "AlphaSense": {
+      "status": "done",
+      "run_id": "52919746905",
+      "fetched_at": "2026-12-31T07:02:18.354Z",
+      "jobs_found": 155,
+      "note": "155 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Praxis Precision Medicines": {
+      "status": "done",
+      "run_id": "52919746905",
+      "fetched_at": "2026-12-31T07:02:29.139Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Informa": {
+      "status": "done",
+      "run_id": "52919746905",
+      "fetched_at": "2026-12-31T07:02:36.746Z",
+      "jobs_found": 155,
+      "note": "155 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "SharkNinja": {
+      "status": "needs-review",
+      "run_id": "52919746905",
+      "fetched_at": "2026-12-31T07:03:07.281Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block wording found on page"
+    },
+    "Notion": {
+      "status": "done",
+      "run_id": "52919746905",
+      "fetched_at": "2026-12-31T07:03:13.453Z",
+      "jobs_found": 174,
+      "note": "174 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Accenture Federal Services": {
+      "status": "done",
+      "run_id": "52919746905",
+      "fetched_at": "2026-12-31T07:03:21.440Z",
+      "jobs_found": 22,
+      "note": "22 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-31T00:50:54.164Z",
+  "updated_at": "2026-12-31T07:03:30.489Z",
   "version": 1
 }
