@@ -1,0 +1,550 @@
+{
+  "summary": {
+    "run_id": "52967206413",
+    "run_at": "2026-12-31T12:52:27.006Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 24,
+    "needs_review": 1,
+    "failed": 0,
+    "raw_found": 49,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 306
+  },
+  "results": [
+    {
+      "company": "Nasdaq",
+      "careers_url": "https://www.nasdaq.com/about/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-31T12:49:25.694Z",
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.nasdaq.com/about/careers)"
+    },
+    {
+      "company": "Pinterest",
+      "careers_url": "https://www.pinterestcareers.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 11,
+      "jobs": [
+        {
+          "title": "Early Career",
+          "url": "https://www.pinterestcareers.com/early-career/",
+          "location": null
+        },
+        {
+          "title": "Apprenticeships",
+          "url": "https://www.pinterestcareers.com/early-career/apprenticeships/",
+          "location": null
+        },
+        {
+          "title": "University Recruiting",
+          "url": "https://www.pinterestcareers.com/early-career/university-recruiting/",
+          "location": null
+        },
+        {
+          "title": "Saved Jobs",
+          "url": "https://www.pinterestcareers.com/jobs/saved-jobs/",
+          "location": null
+        },
+        {
+          "title": "Client Account Manager, Mid-Market France",
+          "url": "https://www.pinterestcareers.com/jobs/8510439/client-account-manager-mid-market-france/?gh_jid=8510439",
+          "location": null
+        },
+        {
+          "title": "Client Partner, Mid-Market France",
+          "url": "https://www.pinterestcareers.com/jobs/8510417/client-partner-mid-market-france/?gh_jid=8510417",
+          "location": null
+        },
+        {
+          "title": "Industry Manager, Mid-Market, Germany (Leadership)",
+          "url": "https://www.pinterestcareers.com/jobs/8510433/industry-manager-mid-market-germany-leadership/?gh_jid=8510433",
+          "location": null
+        },
+        {
+          "title": "Client Partner, Mid-Market Germany",
+          "url": "https://www.pinterestcareers.com/jobs/8510435/client-partner-mid-market-germany/?gh_jid=8510435",
+          "location": null
+        },
+        {
+          "title": "Client Account Manager, Mid-Market, Germany",
+          "url": "https://www.pinterestcareers.com/jobs/8510441/client-account-manager-mid-market-germany/?gh_jid=8510441",
+          "location": null
+        },
+        {
+          "title": "Protecting our job seekers",
+          "url": "https://www.pinterestcareers.com/a-note-to-protect-our-job-seekers/",
+          "location": null
+        },
+        {
+          "title": "Happydance",
+          "url": "https://www.happydance.love/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-31T12:49:26.907Z",
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Zip",
+      "careers_url": "https://zip.co/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Explore career opportunities",
+          "url": "https://zip.co/careers/roles",
+          "location": null
+        },
+        {
+          "title": "Explore Zipster blog",
+          "url": "https://zip.co/careers/blog",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-31T12:49:34.129Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Motive",
+      "careers_url": "https://gomotive.com/company/careers/",
+      "ats_hint": "greenhouse",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Login",
+          "url": "https://account.gomotive.com/log-in?referer_url=https%3A%2F%2Fgomotive.com%2Fcompany%2Fcareers%2F",
+          "location": null
+        },
+        {
+          "title": "Unlocking Potential at Motive: H2 Promotions and Career Development",
+          "url": "https://medium.com/life-at-motive/unlocking-potential-at-motive-h2-promotions-and-career-development-c449dcad433f",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-31T12:49:41.103Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "42 Technologies",
+      "careers_url": "https://wellfound.com/company/42",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 20,
+      "jobs": [
+        {
+          "title": "NA Customer Success Manager",
+          "url": "https://wellfound.com/jobs/5300127-na-customer-success-manager",
+          "location": null
+        },
+        {
+          "title": "Sr. Enterprise Account Executive",
+          "url": "https://wellfound.com/jobs/5325365-sr-enterprise-account-executive",
+          "location": null
+        },
+        {
+          "title": "B2B Mid-Market Account Executive..",
+          "url": "https://wellfound.com/jobs/5248658-b2b-mid-market-account-executive",
+          "location": null
+        },
+        {
+          "title": "Partnership & Strategy Manager, AI Job Institute",
+          "url": "https://wellfound.com/jobs/5238489-partnership-strategy-manager-ai-job-institute",
+          "location": null
+        },
+        {
+          "title": "Legal Counsel",
+          "url": "https://wellfound.com/jobs/5206229-legal-counsel",
+          "location": null
+        },
+        {
+          "title": "Remote First Future Jobs",
+          "url": "https://wellfound.com/job-collections/20-companies-building-our-remote-first-future",
+          "location": null
+        },
+        {
+          "title": "Jobs for Bootcamp Grads",
+          "url": "https://wellfound.com/job-collections/companies-that-hire-coding-bootcamp-graduates",
+          "location": null
+        },
+        {
+          "title": "Junior Software Engineer Jobs",
+          "url": "https://wellfound.com/job-collections/junior-software-engineer-jobs",
+          "location": null
+        },
+        {
+          "title": "Crypto Startups To Watch Out For",
+          "url": "https://wellfound.com/job-collections/x-crypto-startups-to-watch-out-for-in-2022",
+          "location": null
+        },
+        {
+          "title": "Blockchain Startups That Are Hiring",
+          "url": "https://wellfound.com/job-collections/hot-blockchain-startups-that-are-hiring",
+          "location": null
+        },
+        {
+          "title": "Companies Hiring Amidst Layoffs",
+          "url": "https://wellfound.com/job-collections/6-companies-hiring-top-tech-talent-amidst-2022-layoffs",
+          "location": null
+        },
+        {
+          "title": "Hot Consumer Fintech Startups",
+          "url": "https://wellfound.com/job-collections/50-hot-consumer-fintech-startups",
+          "location": null
+        },
+        {
+          "title": "Y Combinator Startup Jobs",
+          "url": "https://wellfound.com/job-collections/yc-startups-that-are-aggressively-hiring",
+          "location": null
+        },
+        {
+          "title": "Startup Jobs in Bay Area",
+          "url": "https://wellfound.com/job-collections/fastest-growing-startups-in-san-francisco-hiring-now",
+          "location": null
+        },
+        {
+          "title": "Top Women-Led Startups",
+          "url": "https://wellfound.com/job-collections/12-women-led-startups-expanding-their-remote-teams-in-2022",
+          "location": null
+        },
+        {
+          "title": "More Featured Lists",
+          "url": "https://wellfound.com/job-collections",
+          "location": null
+        },
+        {
+          "title": "Post a Job",
+          "url": "https://wellfound.com/recruit/all-features/post-a-job",
+          "location": null
+        },
+        {
+          "title": "Jobs",
+          "url": "https://wellfound.com/browse/tech-jobs",
+          "location": null
+        },
+        {
+          "title": "Remote Jobs",
+          "url": "https://wellfound.com/browse/remote-tech-jobs",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://wellfound.com/browse/tech-job-locations",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-31T12:49:48.540Z",
+      "note": "20 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Ably",
+      "careers_url": "https://ably.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "one of the most flexible companies to work for.",
+          "url": "https://flexa.careers/companies/ably",
+          "location": null
+        },
+        {
+          "title": "Software Engineer, Pub/SubLondon, UK (Remote)",
+          "url": "https://job-boards.eu.greenhouse.io/ably30/jobs/4880791101",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-31T12:49:55.781Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Adzuna",
+      "careers_url": "https://careers.smartrecruiters.com/adzuna",
+      "ats_hint": "smartrecruiters",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Get in touch!",
+          "url": "https://jobs.smartrecruiters.com/oneclick-ui/company/Adzuna/job/2160335386?lang=en&sid=&dcr_ci=Adzuna",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-31T12:50:03.365Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Aerolab",
+      "careers_url": "https://aerolab.co/careers",
+      "ats_hint": "recruitee",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Learn more about our career plans",
+          "url": "https://aerolab.notion.site/Career-Plan-at-Aerolab-152fe353c43247fab6cb6584ea110edc",
+          "location": null
+        },
+        {
+          "title": "careers@aerolab.co",
+          "url": "mailto:careers@aerolab.co",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-31T12:50:10.951Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Aerostrat",
+      "careers_url": "https://aerostratsoftware.com/careers/",
+      "ats_hint": "lever",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Explore Open Roles",
+          "url": "https://jobs.lever.co/aerostrat",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-31T12:50:17.986Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Aim India",
+      "careers_url": "https://www.aimincorp.com/carrers.php",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-31T12:50:25.481Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Airbank",
+      "careers_url": "https://joinairbank.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-31T12:50:34.236Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Airbyte",
+      "careers_url": "https://airbyte.com/company/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-31T12:50:41.943Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "AirGarage",
+      "careers_url": "https://www.airgarage.com/careers",
+      "ats_hint": "ashby",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-31T12:50:49.110Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Alley",
+      "careers_url": "https://alley.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "this form",
+          "url": "https://alley.com/career-inquiry/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-31T12:50:57.106Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Ambaum",
+      "careers_url": "https://ambaum.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "jobs@ambaum.com",
+          "url": "mailto:jobs@ambaum.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-31T12:51:04.657Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Anomali",
+      "careers_url": "https://www.anomali.com/company/careers",
+      "ats_hint": "lever",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-31T12:51:11.716Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Appwrite",
+      "careers_url": "https://appwrite.io/company#careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-31T12:51:19.331Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Arkency",
+      "careers_url": "https://arkency.com/join-our-team",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-31T12:51:27.267Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Artefactual Systems",
+      "careers_url": "https://www.artefactual.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "current job postings",
+          "url": "https://www.artefactual.com/job-postings",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-31T12:51:34.604Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Audiense",
+      "careers_url": "https://www.audiense.com/about/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-31T12:51:41.561Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Aula Education",
+      "careers_url": "https://www.aula.education/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-31T12:51:48.777Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Axelerant",
+      "careers_url": "https://www.axelerant.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-31T12:51:55.932Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Balena",
+      "careers_url": "https://jobs.balena.io/",
+      "ats_hint": "teamtailor",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Cookie Policy",
+          "url": "https://jobs.balena.io/cookie-policy",
+          "location": null
+        },
+        {
+          "title": "How We Work",
+          "url": "https://jobs.balena.io/pages/how-we-work",
+          "location": null
+        },
+        {
+          "title": "Platform Engineer (SRE) - (Fully Remote) Remote · Fully Remote",
+          "url": "https://jobs.balena.io/jobs/8767062-platform-engineer-sre-fully-remote",
+          "location": null
+        },
+        {
+          "title": "Career site by Teamtailor",
+          "url": "https://www.teamtailor.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-31T12:52:04.615Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Bandzoogle",
+      "careers_url": "https://bandzoogle.com/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-31T12:52:12.550Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Basecamp",
+      "careers_url": "https://37signals.com/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "grab the RSS feed",
+          "url": "https://37signals.com/feed/jobs.xml",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-31T12:52:20.078Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}

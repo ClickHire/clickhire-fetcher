@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 2063,
-    "needs_review": 273,
+    "done": 2087,
+    "needs_review": 274,
     "failed": 8
   },
-  "last_run_id": "52919746905",
-  "run_count": 90,
+  "last_run_id": "52967206413",
+  "run_count": 91,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -16414,8 +16414,183 @@
       "fetched_at": "2026-12-31T07:03:21.440Z",
       "jobs_found": 22,
       "note": "22 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Nasdaq": {
+      "status": "needs-review",
+      "run_id": "52967206413",
+      "fetched_at": "2026-12-31T12:49:25.694Z",
+      "jobs_found": 0,
+      "note": "page load timed out (page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.nasdaq.com/about/careers)"
+    },
+    "Pinterest": {
+      "status": "done",
+      "run_id": "52967206413",
+      "fetched_at": "2026-12-31T12:49:26.907Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Zip": {
+      "status": "done",
+      "run_id": "52967206413",
+      "fetched_at": "2026-12-31T12:49:34.129Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Motive": {
+      "status": "done",
+      "run_id": "52967206413",
+      "fetched_at": "2026-12-31T12:49:41.103Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "42 Technologies": {
+      "status": "done",
+      "run_id": "52967206413",
+      "fetched_at": "2026-12-31T12:49:48.540Z",
+      "jobs_found": 20,
+      "note": "20 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Ably": {
+      "status": "done",
+      "run_id": "52967206413",
+      "fetched_at": "2026-12-31T12:49:55.781Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Adzuna": {
+      "status": "done",
+      "run_id": "52967206413",
+      "fetched_at": "2026-12-31T12:50:03.365Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Aerolab": {
+      "status": "done",
+      "run_id": "52967206413",
+      "fetched_at": "2026-12-31T12:50:10.951Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Aerostrat": {
+      "status": "done",
+      "run_id": "52967206413",
+      "fetched_at": "2026-12-31T12:50:17.986Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Aim India": {
+      "status": "done",
+      "run_id": "52967206413",
+      "fetched_at": "2026-12-31T12:50:25.481Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Airbank": {
+      "status": "done",
+      "run_id": "52967206413",
+      "fetched_at": "2026-12-31T12:50:34.236Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Airbyte": {
+      "status": "done",
+      "run_id": "52967206413",
+      "fetched_at": "2026-12-31T12:50:41.943Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "AirGarage": {
+      "status": "done",
+      "run_id": "52967206413",
+      "fetched_at": "2026-12-31T12:50:49.110Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Alley": {
+      "status": "done",
+      "run_id": "52967206413",
+      "fetched_at": "2026-12-31T12:50:57.106Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Ambaum": {
+      "status": "done",
+      "run_id": "52967206413",
+      "fetched_at": "2026-12-31T12:51:04.657Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Anomali": {
+      "status": "done",
+      "run_id": "52967206413",
+      "fetched_at": "2026-12-31T12:51:11.716Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Appwrite": {
+      "status": "done",
+      "run_id": "52967206413",
+      "fetched_at": "2026-12-31T12:51:19.331Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Arkency": {
+      "status": "done",
+      "run_id": "52967206413",
+      "fetched_at": "2026-12-31T12:51:27.267Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Artefactual Systems": {
+      "status": "done",
+      "run_id": "52967206413",
+      "fetched_at": "2026-12-31T12:51:34.604Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Audiense": {
+      "status": "done",
+      "run_id": "52967206413",
+      "fetched_at": "2026-12-31T12:51:41.561Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Aula Education": {
+      "status": "done",
+      "run_id": "52967206413",
+      "fetched_at": "2026-12-31T12:51:48.777Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Axelerant": {
+      "status": "done",
+      "run_id": "52967206413",
+      "fetched_at": "2026-12-31T12:51:55.932Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Balena": {
+      "status": "done",
+      "run_id": "52967206413",
+      "fetched_at": "2026-12-31T12:52:04.615Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Bandzoogle": {
+      "status": "done",
+      "run_id": "52967206413",
+      "fetched_at": "2026-12-31T12:52:12.550Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Basecamp": {
+      "status": "done",
+      "run_id": "52967206413",
+      "fetched_at": "2026-12-31T12:52:20.078Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2026-12-31T07:03:30.489Z",
+  "updated_at": "2026-12-31T12:52:27.006Z",
   "version": 1
 }
