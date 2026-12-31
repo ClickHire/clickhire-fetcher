@@ -1,0 +1,468 @@
+{
+  "summary": {
+    "run_id": "53018736379",
+    "run_at": "2026-12-31T18:44:08.175Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 24,
+    "needs_review": 1,
+    "failed": 0,
+    "raw_found": 33,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 281
+  },
+  "results": [
+    {
+      "company": "Best Practical Solutions",
+      "careers_url": "https://requesttracker.com/careers-no-openings/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-31T18:40:57.756Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Betable",
+      "careers_url": "https://careers.smartrecruiters.com/betable",
+      "ats_hint": "smartrecruiters",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Get in touch!",
+          "url": "https://jobs.smartrecruiters.com/oneclick-ui/company/Betable/job/741646362?lang=en&sid=&dcr_ci=Betable",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-31T18:41:02.931Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "BeyondPricing",
+      "careers_url": "https://beyondpricing.com/about/careers",
+      "ats_hint": "greenhouse",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-31T18:41:10.456Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Big Cartel",
+      "careers_url": "https://www.bigcartel.com/company/jobs",
+      "ats_hint": "recruitee",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-31T18:41:24.867Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Bill",
+      "careers_url": "https://www.bill.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-31T18:41:31.778Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Bit Zesty",
+      "careers_url": "https://bitzesty.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-31T18:41:39.106Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Bizink",
+      "careers_url": "https://bizinkonline.com/about/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-31T18:41:47.748Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Bluespark",
+      "careers_url": "https://www.bluespark.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Front End Developer",
+          "url": "https://www.bluespark.com/careers/front-end-developer/",
+          "location": null
+        },
+        {
+          "title": "Project Manager",
+          "url": "https://www.bluespark.com/careers/project-manager/",
+          "location": null
+        },
+        {
+          "title": "Technical Lead",
+          "url": "https://www.bluespark.com/careers/technical-lead/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-31T18:41:55.500Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Boldare",
+      "careers_url": "https://www.boldare.com/career/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Join us",
+          "url": "https://www.boldare.com/career/offers/",
+          "location": null
+        },
+        {
+          "title": "Business Analyst (Project Manager track)Business Medior up to 13400 PLNGliwice, Kraków, Warszawa, Wrocław or remote",
+          "url": "https://www.boldare.com/career/business-analyst-product-studio-YXXiy/",
+          "location": null
+        },
+        {
+          "title": "Engagement LeadBusiness Medior up to 17900 PLNGliwice, Kraków, Warszawa, Wrocław or remote",
+          "url": "https://www.boldare.com/career/engagement-lead-ymSA7/",
+          "location": null
+        },
+        {
+          "title": "Java DeveloperDevelopment Medior up to 16000 PLNSenior up to 24000 PLNGliwice, Kraków, Warszawa, Wrocław or remote",
+          "url": "https://www.boldare.com/career/java-developer-new/",
+          "location": null
+        },
+        {
+          "title": "Junior IT RecruiterHR Junior up to 6800 PLN",
+          "url": "https://www.boldare.com/career/junior-it-recruiter-dXfH_/",
+          "location": null
+        },
+        {
+          "title": "Unified Test AnalystQA Medior up to 17900 PLNGliwice, Kraków, Warszawa, Wrocław or remote",
+          "url": "https://www.boldare.com/career/unified-test-analyst-Yqqza/",
+          "location": null
+        },
+        {
+          "title": "career@boldare.com",
+          "url": "mailto:career@boldare.com?subject=Interesuje%20mnie%20rekrutacja%20do%20Boldare%20-%20mam%20pytanie",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-31T18:42:02.327Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Brainstorm Force",
+      "careers_url": "https://brainstormforce.com/join/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Apply Now",
+          "url": "https://brainstormforce.com/join/make-your-own-job-profile/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-31T18:42:10.054Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Brikl",
+      "careers_url": "https://www.brikl.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-31T18:42:17.239Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "BriteCore",
+      "careers_url": "https://www.britecore.com/company/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "Senior Customer Success Engineer",
+          "url": "https://jobs.lever.co/britecore/e92c9959-ee2c-450f-b3b3-267a826c12f9",
+          "location": null
+        },
+        {
+          "title": "Program Delivery Manager",
+          "url": "https://jobs.lever.co/britecore/471a8f5d-6ee1-4785-aedc-f06bce3399a4",
+          "location": null
+        },
+        {
+          "title": "Senior Director of Forward Deployed Engineering",
+          "url": "https://jobs.lever.co/britecore/e0d8bcde-7831-4231-b745-275c96431616",
+          "location": null
+        },
+        {
+          "title": "Senior Forward Deployed Engineer",
+          "url": "https://jobs.lever.co/britecore/1e3bfcad-ee2b-4da1-98e1-686ae9effd95",
+          "location": null
+        },
+        {
+          "title": "Senior Forward Deployed Engineer",
+          "url": "https://jobs.lever.co/britecore/591aa8c6-9171-4be3-9c0e-c69bc178a3a7",
+          "location": null
+        },
+        {
+          "title": "Senior Implementation Analyst",
+          "url": "https://jobs.lever.co/britecore/331d2d08-2b01-486c-b5f6-ba15c1263482",
+          "location": null
+        },
+        {
+          "title": "Senior Technical Support Engineer",
+          "url": "https://jobs.lever.co/britecore/8827861e-f5ce-49e7-949e-8be17e1622b0",
+          "location": null
+        },
+        {
+          "title": "Senior Python Backend Engineer",
+          "url": "https://jobs.lever.co/britecore/d7586cfb-710b-4e4f-9b15-c4765bec8439",
+          "location": null
+        },
+        {
+          "title": "Senior Python Backend Engineer, Financial Systems",
+          "url": "https://jobs.lever.co/britecore/c797c3b9-58e9-4f8f-92bb-bae0f4c43de9",
+          "location": null
+        },
+        {
+          "title": "Enterprise Account Executive",
+          "url": "https://jobs.lever.co/britecore/92826599-37d4-4967-a282-5b6009e1c9f7",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-31T18:42:24.203Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Buffer",
+      "careers_url": "https://buffer.com/journey",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-31T18:42:31.949Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Cabify",
+      "careers_url": "https://cabify.careers/es/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-31T18:42:38.954Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Calamari",
+      "careers_url": "https://www.calamari.io/career",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Java / Kotlin DeveloperWarsaw / BiałystokHybridSee this role",
+          "url": "https://www.calamari.io/career/java-kotlin-developer",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-31T18:42:45.971Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "CANCOM",
+      "careers_url": "https://careers.smartrecruiters.com/cancom",
+      "ats_hint": "smartrecruiters",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Get in touch!",
+          "url": "https://jobs.smartrecruiters.com/oneclick-ui/company/Cancom/job/1355126042?lang=en&sid=&dcr_ci=Cancom",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-31T18:42:53.001Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Capchase",
+      "careers_url": "https://www.capchase.com/careers",
+      "ats_hint": "ashby",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "See open positions",
+          "url": "https://jobs.ashbyhq.com/capchase",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-31T18:43:00.271Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Cards Against Humanity",
+      "careers_url": "https://www.cardsagainsthumanity.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-31T18:43:08.224Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "CareMessage",
+      "careers_url": "https://www.caremessage.org/about-us/careers/",
+      "ats_hint": "ashby",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-31T18:43:15.348Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "CARTO",
+      "careers_url": "https://carto.com/careers/index.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-31T18:43:24.530Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "CartStack",
+      "careers_url": "https://www.cartstack.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-31T18:43:31.566Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Casumo",
+      "careers_url": "https://www.casumocareers.com",
+      "ats_hint": "teamtailor",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Cookie Policy",
+          "url": "https://www.casumocareers.com/cookie-policy",
+          "location": null
+        },
+        {
+          "title": "Who are we?",
+          "url": "https://www.casumocareers.com/pages/who-are-we-5b4b6e54-694b-4456-b5f5-178deea7267f",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://www.casumocareers.com/locations",
+          "location": null
+        },
+        {
+          "title": "Departments",
+          "url": "https://www.casumocareers.com/departments",
+          "location": null
+        },
+        {
+          "title": "Casumo Blog",
+          "url": "https://www.casumocareers.com/pages/casumo-blog",
+          "location": null
+        },
+        {
+          "title": "Career site by Teamtailor",
+          "url": "https://www.teamtailor.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-31T18:43:38.976Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "CircleCI",
+      "careers_url": "https://circleci.com/careers/",
+      "ats_hint": "greenhouse",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Blog post Why we re-designed our engineering career paths at CircleCI Learn more",
+          "url": "https://circleci.com/blog/why-we-re-designed-our-engineering-career-paths-at-circleci/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-31T18:43:45.935Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Clootrack",
+      "careers_url": "https://www.clootrack.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2026-12-31T18:43:53.451Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Convert",
+      "careers_url": "https://careers.smartrecruiters.com/convert",
+      "ats_hint": "smartrecruiters",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Get in touch!",
+          "url": "https://jobs.smartrecruiters.com/oneclick-ui/company/Convert/job/766727450?lang=en&sid=&dcr_ci=Convert",
+          "location": null
+        }
+      ],
+      "fetched_at": "2026-12-31T18:44:00.737Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}
