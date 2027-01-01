@@ -1,0 +1,591 @@
+{
+  "summary": {
+    "run_id": "53181987697",
+    "run_at": "2027-01-01T18:43:17.976Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 23,
+    "needs_review": 2,
+    "failed": 0,
+    "raw_found": 57,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 181
+  },
+  "results": [
+    {
+      "company": "Modern Tribe",
+      "careers_url": "https://moderntribeagency.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Learn how to protect yourself",
+          "url": "https://moderntribeagency.com/protect-yourself-from-job-scams/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T18:40:05.871Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Mux",
+      "careers_url": "https://www.mux.com/jobs",
+      "ats_hint": "ashby",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Senior Full Stack EngineerRemote, United States",
+          "url": "https://jobs.ashbyhq.com/mux/bd297d04-e5c5-4ee9-9a3f-db0951825e2d",
+          "location": null
+        },
+        {
+          "title": "Get in touchGet in touch",
+          "url": "mailto:careers@mux.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T18:40:13.885Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Netguru",
+      "careers_url": "https://www.netguru.com/join-netguru",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T18:40:24.452Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Netris",
+      "careers_url": "https://netris.io/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T18:40:31.491Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "NEXT",
+      "careers_url": "https://next.teamtailor.com/jobs",
+      "ats_hint": "teamtailor",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T18:40:38.495Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "NoRedInk",
+      "careers_url": "https://www.noredink.com/about/jobs/",
+      "ats_hint": "greenhouse",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T18:40:44.037Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Nuna",
+      "careers_url": "https://www.nuna.com/careers/",
+      "ats_hint": "ashby",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Open positions",
+          "url": "https://jobs.ashbyhq.com/nuna",
+          "location": null
+        },
+        {
+          "title": "careers@nuna.com",
+          "url": "mailto:careers@nuna.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T18:40:51.795Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Olark",
+      "careers_url": "https://www.olark.com/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T18:40:58.835Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Ollie",
+      "careers_url": "https://careers.smartrecruiters.com/ollie",
+      "ats_hint": "smartrecruiters",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Get in touch!",
+          "url": "https://jobs.smartrecruiters.com/oneclick-ui/company/ollie/job/795740442?lang=en&sid=&dcr_ci=ollie",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T18:41:06.402Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "OmbuLabs",
+      "careers_url": "https://www.ombulabs.ai/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Ruby on Rails Engineer - Contractor 20-30 hours/week Learn More",
+          "url": "https://www.ombulabs.ai/jobs/software-engineer-contractor",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T18:41:13.619Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "OnTheGoSystems",
+      "careers_url": "https://onthegosystems.com/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T18:41:20.650Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "OpenCraft",
+      "careers_url": "https://opencraft.com/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T18:41:27.721Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "OpenZeppelin",
+      "careers_url": "https://www.openzeppelin.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "Senior Institutional Sales - US",
+          "url": "https://www.openzeppelin.com/careers/opening?gh_jid=8225359003",
+          "location": null
+        },
+        {
+          "title": "Senior Institutional Sales, Regulatory & Banking - US",
+          "url": "https://www.openzeppelin.com/careers/opening?gh_jid=8232826003",
+          "location": null
+        },
+        {
+          "title": "Senior Institutional Sales - Southeast Asia",
+          "url": "https://www.openzeppelin.com/careers/opening?gh_jid=8233226003",
+          "location": null
+        },
+        {
+          "title": "Technical Sales Lead, Ecosystems",
+          "url": "https://www.openzeppelin.com/careers/opening?gh_jid=7826440003",
+          "location": null
+        },
+        {
+          "title": "IT & Security Support Analyst",
+          "url": "https://www.openzeppelin.com/careers/opening?gh_jid=8199598003",
+          "location": null
+        },
+        {
+          "title": "Solutions Architect Lead, Open Source",
+          "url": "https://www.openzeppelin.com/careers/opening?gh_jid=8237267003",
+          "location": null
+        },
+        {
+          "title": "Blockchain Security Researcher",
+          "url": "https://www.openzeppelin.com/careers/opening?gh_jid=4254142003",
+          "location": null
+        },
+        {
+          "title": "Solutions Architect Lead, Tokenization",
+          "url": "https://www.openzeppelin.com/careers/opening?gh_jid=8228529003",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T18:41:42.023Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Ordermentum",
+      "careers_url": "https://www.ordermentum.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Log In",
+          "url": "https://www.ordermentum.com/cs/c/?cta_guid=2d53f777-957a-4f95-9892-7be8a6fff616&signature=AAH58kHIwRJLB1G5Jbd68BK9QEfHykJXIQ&portal_id=3432867&pageId=5245492894&placement_guid=fee0a9eb-b12f-4d7b-a7b7-a115de299657&click=c96406c9-9946-4aa8-92bd-3eaeea0ce33c&redirect_url=APefjpGDKrA1yWPhlguhfVIBH7zUl89mol7oEgWsFY7pFrvqeaLaiiBP-NSUass0i5sGMRnCz1UFTcf_bSBpVBRZn0DtPLmXgP1Zq5H0h-FXXmGzfAcQWGc&hsutk=2a180c2d7a9fc5d0ab872c68ddaf6c8a&canon=https%3A%2F%2Fwww.ordermentum.com%2Fcareers&ts=1798828910095&__hstc=268041809.2a180c2d7a9fc5d0ab872c68ddaf6c8a.1798828910827.1798828910827.1798828910827.1&__hssc=268041809.1.1798828910827&__hsfp=6baf45bd6a62d348e9855cddd35e2b28&contentType=standard-page",
+          "location": null
+        },
+        {
+          "title": "Request a Demo",
+          "url": "https://www.ordermentum.com/cs/c/?cta_guid=400b4f41-40cd-49a9-a5d5-0875ffad089f&signature=AAH58kF3BpPd8P_ers6URVjtGqaH8BUZTw&portal_id=3432867&pageId=5245492894&placement_guid=a6ab1e0a-741e-4e7d-aec5-7a9852cc5196&click=c220b0d4-3b09-4eee-aa74-79c24886ea90&redirect_url=APefjpGTPHPHqloKXbQ9Sxf27WhePcDRTTmuRL5lmt5YpYoeN3RRqUXdb14Tg95EXjjFppOxXohdQmzv37EkP6LZkDRDfN0tcapowO-hVHJN-bkP1amwU1Zh2tPvSsHYQ-ApkFm2iVG0&hsutk=2a180c2d7a9fc5d0ab872c68ddaf6c8a&canon=https%3A%2F%2Fwww.ordermentum.com%2Fcareers&ts=1798828910144&__hstc=268041809.2a180c2d7a9fc5d0ab872c68ddaf6c8a.1798828910827.1798828910827.1798828910827.1&__hssc=268041809.1.1798828910827&__hsfp=6baf45bd6a62d348e9855cddd35e2b28&contentType=standard-page",
+          "location": null
+        },
+        {
+          "title": "Find out more",
+          "url": "https://www.ordermentum.com/cs/c/?cta_guid=0682e997-1e1b-4e0b-a6ee-512103c01cd2&signature=AAH58kGuJgiYo2TXS5O6PnCEC89nXTKv8A&portal_id=3432867&pageId=5245492894&placement_guid=a2fc55ea-7f55-4517-a5e9-f531459b581e&click=8c27b8b4-47d5-4cc0-8e1d-c122e89b21ee&redirect_url=APefjpHLzKaRj6-_W5nX_5zxRebIB26k3m9YTY8z5YMz_5-SyvQuCXBHlB-PdRencCzj7RYW_vzniRSAqQzZHaroWRFHZDD03wnsVWegbUJ60iR-0HW1fLk&hsutk=2a180c2d7a9fc5d0ab872c68ddaf6c8a&canon=https%3A%2F%2Fwww.ordermentum.com%2Fcareers&ts=1798828910043&__hstc=268041809.2a180c2d7a9fc5d0ab872c68ddaf6c8a.1798828910827.1798828910827.1798828910827.1&__hssc=268041809.1.1798828910827&__hsfp=6baf45bd6a62d348e9855cddd35e2b28&contentType=standard-page",
+          "location": null
+        },
+        {
+          "title": "View our openings",
+          "url": "https://www.ordermentum.com/cs/c/?cta_guid=9186e5af-b888-4e28-97af-e7accf384141&signature=AAH58kGoYvWT37D_g8zK2UD9o0jUlZNvUg&portal_id=3432867&pageId=5245492894&placement_guid=2d70fcdb-df55-4a28-a78d-451c7bc5bf1f&click=d62fc192-0108-4714-9c85-6dc0eeba0d11&redirect_url=APefjpH5IQpFgVGwXsJbF-4l7G-PTu245H7BQq7KZ9NhwST6ZnyM6nhtiiJIHrdZj14TurJdNwQAxJbW0m6SsuwAMF1Vm7rYLXznS0SWWsrfvZ2bazVWp2JKnmh49kK1C7k9WXFGEGf4rtjYsDVg7sCscLUMy9KC4Q&hsutk=2a180c2d7a9fc5d0ab872c68ddaf6c8a&canon=https%3A%2F%2Fwww.ordermentum.com%2Fcareers&ts=1798828909938&__hstc=268041809.2a180c2d7a9fc5d0ab872c68ddaf6c8a.1798828910827.1798828910827.1798828910827.1&__hssc=268041809.1.1798828910827&__hsfp=6baf45bd6a62d348e9855cddd35e2b28&contentType=standard-page",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T18:41:48.994Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "OutsourcingDev",
+      "careers_url": "https://www.outsourcingdev.com/careers.html",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T18:41:56.500Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Pagepro",
+      "careers_url": "https://pagepro.co/career",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Freelance NextJS DeveloperQuality",
+          "url": "https://pagepro.co/career/jobs/freelance-nextjs-developer",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T18:42:04.104Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Palantir.net",
+      "careers_url": "https://palantir.bamboohr.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T18:42:11.813Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Particular Software",
+      "careers_url": "https://particular.net/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "Company background",
+          "url": "https://particular.net/careers/company-background",
+          "location": null
+        },
+        {
+          "title": "Mission and Values",
+          "url": "https://particular.net/careers/mission-and-values",
+          "location": null
+        },
+        {
+          "title": "Work culture",
+          "url": "https://particular.net/careers/work-culture",
+          "location": null
+        },
+        {
+          "title": "Engineers at Particular",
+          "url": "https://particular.net/careers/engineers-at-particular",
+          "location": null
+        },
+        {
+          "title": "Operations at Particular",
+          "url": "https://particular.net/careers/operations-at-particular",
+          "location": null
+        },
+        {
+          "title": "Our Breadth-Integrated Approach",
+          "url": "https://particular.net/careers/breadth-integrated-approach",
+          "location": null
+        },
+        {
+          "title": "Recruiting, onboarding & training",
+          "url": "https://particular.net/careers/recruiting-onboarding-and-training",
+          "location": null
+        },
+        {
+          "title": "Career development",
+          "url": "https://particular.net/careers/career-development",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T18:42:19.572Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "PayU",
+      "careers_url": "https://corporate.payu.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T18:42:26.851Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Pleo",
+      "careers_url": "https://www.pleo.io/en/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 24,
+      "jobs": [
+        {
+          "title": "Senior Campaign Manager (Temp Contract)",
+          "url": "https://www.pleo.io/en/careers/positions/c894dbed-0c90-44d1-81db-0de99f1197a0",
+          "location": null
+        },
+        {
+          "title": "Sales Development Representative - German Speaking",
+          "url": "https://www.pleo.io/en/careers/positions/79d5b549-0f5a-4c90-abec-e17130c0d961",
+          "location": null
+        },
+        {
+          "title": "Sales Development Representative - Dutch Speaking",
+          "url": "https://www.pleo.io/en/careers/positions/9434403c-8559-4240-8b39-f5dbcb965092",
+          "location": null
+        },
+        {
+          "title": "Sales Development Representative - UK & I",
+          "url": "https://www.pleo.io/en/careers/positions/53e879fd-10b0-42cf-9647-d623427c9b7a",
+          "location": null
+        },
+        {
+          "title": "Customer Success Manager (Nordics)",
+          "url": "https://www.pleo.io/en/careers/positions/b01854dc-24c7-401b-8b04-97a9789265e1",
+          "location": null
+        },
+        {
+          "title": "Customer Support Senior Associate (Danish Speaking)",
+          "url": "https://www.pleo.io/en/careers/positions/6c2dd742-f6e3-43dc-96f4-ea95a65cdb03",
+          "location": null
+        },
+        {
+          "title": "Customer Support Senior Associate",
+          "url": "https://www.pleo.io/en/careers/positions/1469f1e9-4aa2-4f48-af8b-490e074faf8e",
+          "location": null
+        },
+        {
+          "title": "Digital Onboarding Associate - Lisbon / Madrid",
+          "url": "https://www.pleo.io/en/careers/positions/88379220-a1d2-4805-8523-e34ae1b825cb",
+          "location": null
+        },
+        {
+          "title": "Technical Program Manager, Customer Experience",
+          "url": "https://www.pleo.io/en/careers/positions/a14cd528-70ed-4b1e-9b50-04705c9af78a",
+          "location": null
+        },
+        {
+          "title": "Senior Fullstack Data Analyst (Commercial Analytics)",
+          "url": "https://www.pleo.io/en/careers/positions/721a8d09-088b-4db7-b0eb-f8352ec70d58",
+          "location": null
+        },
+        {
+          "title": "Senior Fullstack Data Analyst (Commercial Analytics)",
+          "url": "https://www.pleo.io/en/careers/positions/a69af0ee-ca77-49e9-950e-a50f186ddc13",
+          "location": null
+        },
+        {
+          "title": "Staff Analytics Engineer",
+          "url": "https://www.pleo.io/en/careers/positions/f7088170-f17d-4eb1-b6e8-cb947d2bb769",
+          "location": null
+        },
+        {
+          "title": "Pricing Specialist",
+          "url": "https://www.pleo.io/en/careers/positions/73d983a0-432a-4029-9a52-8abb6584f249",
+          "location": null
+        },
+        {
+          "title": "GTM Enablement Specialist",
+          "url": "https://www.pleo.io/en/careers/positions/ee4e6ac1-4492-462c-be32-2bf00e5907ac",
+          "location": null
+        },
+        {
+          "title": "Revenue Analyst (CX)",
+          "url": "https://www.pleo.io/en/careers/positions/2e9e0af8-6bc9-4f8d-999b-acba739ef609",
+          "location": null
+        },
+        {
+          "title": "RevOps Performance Analyst",
+          "url": "https://www.pleo.io/en/careers/positions/b4e92b9e-3c46-44f8-ad28-8e430e254a44",
+          "location": null
+        },
+        {
+          "title": "Sales Operations Analyst",
+          "url": "https://www.pleo.io/en/careers/positions/2e97058b-71ce-4ba9-8eb3-2462ce369521",
+          "location": null
+        },
+        {
+          "title": "Business Application Specialist (Customer Success & Support)",
+          "url": "https://www.pleo.io/en/careers/positions/cb00186d-e9cd-478c-b316-8f2e130209f1",
+          "location": null
+        },
+        {
+          "title": "Business Application Specialist (Customer Success & Support)",
+          "url": "https://www.pleo.io/en/careers/positions/2ae24646-244d-47af-84be-975c184a1db5",
+          "location": null
+        },
+        {
+          "title": "Business Applications Specialist (Order to Cash)",
+          "url": "https://www.pleo.io/en/careers/positions/8623378e-ec0e-4d0a-8532-67933bcdca36",
+          "location": null
+        },
+        {
+          "title": "Business Application Specialist (Marketing Technology)",
+          "url": "https://www.pleo.io/en/careers/positions/e5a1b60b-e755-4a2f-8a43-0170da4ee204",
+          "location": null
+        },
+        {
+          "title": "Senior Transaction Monitoring Framework Specialist",
+          "url": "https://www.pleo.io/en/careers/positions/d7516e92-0f65-4c11-9644-1ee2f34dc80f",
+          "location": null
+        },
+        {
+          "title": "You bring",
+          "url": "https://www.pleo.io/en/careers/you-bring",
+          "location": null
+        },
+        {
+          "title": "We offer",
+          "url": "https://www.pleo.io/en/careers/we-offer",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T18:42:32.083Z",
+      "note": "24 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Precision Nutrition",
+      "careers_url": "https://www.precisionnutrition.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T18:42:39.249Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Prelude",
+      "careers_url": "https://careers.smartrecruiters.com/prelude",
+      "ats_hint": "smartrecruiters",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Get in touch!",
+          "url": "https://jobs.smartrecruiters.com/oneclick-ui/company/Prelude/job/794227482?lang=en&sid=&dcr_ci=Prelude",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T18:42:47.175Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "PreviousNext",
+      "careers_url": "https://www.previousnext.com.au/about/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "See details for Front-end Developer",
+          "url": "https://www.previousnext.com.au/about/careers/front-end-developer",
+          "location": null
+        },
+        {
+          "title": "See details for DevOps Engineer - Skpr hosting platform",
+          "url": "https://www.previousnext.com.au/about/careers/devops-engineer-skpr-hosting-platform",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T18:42:54.317Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Primer",
+      "careers_url": "https://primer.io/careers",
+      "ats_hint": "ashby",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "View all open roles",
+          "url": "https://jobs.ashbyhq.com/primer.io",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T18:43:02.628Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "PrivacyCloud",
+      "careers_url": "https://careers.smartrecruiters.com/privacycloud",
+      "ats_hint": "smartrecruiters",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Get in touch!",
+          "url": "https://jobs.smartrecruiters.com/oneclick-ui/company/PrivacyCloud/job/1572482074?lang=en&sid=&dcr_ci=PrivacyCloud",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T18:43:10.571Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}

@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 2183,
-    "needs_review": 278,
+    "done": 2206,
+    "needs_review": 280,
     "failed": 8
   },
-  "last_run_id": "53140444215",
-  "run_count": 95,
+  "last_run_id": "53181987697",
+  "run_count": 96,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -17289,8 +17289,183 @@
       "fetched_at": "2027-01-01T12:50:34.649Z",
       "jobs_found": 9,
       "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Modern Tribe": {
+      "status": "done",
+      "run_id": "53181987697",
+      "fetched_at": "2027-01-01T18:40:05.871Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Mux": {
+      "status": "done",
+      "run_id": "53181987697",
+      "fetched_at": "2027-01-01T18:40:13.885Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Netguru": {
+      "status": "done",
+      "run_id": "53181987697",
+      "fetched_at": "2027-01-01T18:40:24.452Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Netris": {
+      "status": "done",
+      "run_id": "53181987697",
+      "fetched_at": "2027-01-01T18:40:31.491Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "NEXT": {
+      "status": "needs-review",
+      "run_id": "53181987697",
+      "fetched_at": "2027-01-01T18:40:38.495Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "NoRedInk": {
+      "status": "done",
+      "run_id": "53181987697",
+      "fetched_at": "2027-01-01T18:40:44.037Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Nuna": {
+      "status": "done",
+      "run_id": "53181987697",
+      "fetched_at": "2027-01-01T18:40:51.795Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Olark": {
+      "status": "done",
+      "run_id": "53181987697",
+      "fetched_at": "2027-01-01T18:40:58.835Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Ollie": {
+      "status": "done",
+      "run_id": "53181987697",
+      "fetched_at": "2027-01-01T18:41:06.402Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "OmbuLabs": {
+      "status": "done",
+      "run_id": "53181987697",
+      "fetched_at": "2027-01-01T18:41:13.619Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "OnTheGoSystems": {
+      "status": "done",
+      "run_id": "53181987697",
+      "fetched_at": "2027-01-01T18:41:20.650Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "OpenCraft": {
+      "status": "done",
+      "run_id": "53181987697",
+      "fetched_at": "2027-01-01T18:41:27.721Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "OpenZeppelin": {
+      "status": "done",
+      "run_id": "53181987697",
+      "fetched_at": "2027-01-01T18:41:42.023Z",
+      "jobs_found": 8,
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Ordermentum": {
+      "status": "done",
+      "run_id": "53181987697",
+      "fetched_at": "2027-01-01T18:41:48.994Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "OutsourcingDev": {
+      "status": "done",
+      "run_id": "53181987697",
+      "fetched_at": "2027-01-01T18:41:56.500Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Pagepro": {
+      "status": "done",
+      "run_id": "53181987697",
+      "fetched_at": "2027-01-01T18:42:04.104Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Palantir.net": {
+      "status": "done",
+      "run_id": "53181987697",
+      "fetched_at": "2027-01-01T18:42:11.813Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Particular Software": {
+      "status": "done",
+      "run_id": "53181987697",
+      "fetched_at": "2027-01-01T18:42:19.572Z",
+      "jobs_found": 8,
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "PayU": {
+      "status": "needs-review",
+      "run_id": "53181987697",
+      "fetched_at": "2027-01-01T18:42:26.851Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Pleo": {
+      "status": "done",
+      "run_id": "53181987697",
+      "fetched_at": "2027-01-01T18:42:32.083Z",
+      "jobs_found": 24,
+      "note": "24 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Precision Nutrition": {
+      "status": "done",
+      "run_id": "53181987697",
+      "fetched_at": "2027-01-01T18:42:39.249Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Prelude": {
+      "status": "done",
+      "run_id": "53181987697",
+      "fetched_at": "2027-01-01T18:42:47.175Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "PreviousNext": {
+      "status": "done",
+      "run_id": "53181987697",
+      "fetched_at": "2027-01-01T18:42:54.317Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Primer": {
+      "status": "done",
+      "run_id": "53181987697",
+      "fetched_at": "2027-01-01T18:43:02.628Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "PrivacyCloud": {
+      "status": "done",
+      "run_id": "53181987697",
+      "fetched_at": "2027-01-01T18:43:10.571Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2027-01-01T12:50:41.799Z",
+  "updated_at": "2027-01-01T18:43:17.976Z",
   "version": 1
 }
