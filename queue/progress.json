@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 2134,
+    "done": 2159,
     "needs_review": 277,
     "failed": 8
   },
-  "last_run_id": "53064833403",
-  "run_count": 93,
+  "last_run_id": "53103941260",
+  "run_count": 94,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -16939,8 +16939,183 @@
       "fetched_at": "2027-01-01T00:54:19.610Z",
       "jobs_found": 0,
       "note": "board read, no job links found"
+    },
+    "Giant Swarm": {
+      "status": "done",
+      "run_id": "53103941260",
+      "fetched_at": "2027-01-01T07:00:50.572Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Gluware": {
+      "status": "done",
+      "run_id": "53103941260",
+      "fetched_at": "2027-01-01T07:00:57.938Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "GoHiring": {
+      "status": "done",
+      "run_id": "53103941260",
+      "fetched_at": "2027-01-01T07:01:04.969Z",
+      "jobs_found": 14,
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Gremlin": {
+      "status": "done",
+      "run_id": "53103941260",
+      "fetched_at": "2027-01-01T07:01:13.264Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Groove": {
+      "status": "done",
+      "run_id": "53103941260",
+      "fetched_at": "2027-01-01T07:01:21.203Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Grou.ps": {
+      "status": "done",
+      "run_id": "53103941260",
+      "fetched_at": "2027-01-01T07:01:27.977Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Gruntwork": {
+      "status": "done",
+      "run_id": "53103941260",
+      "fetched_at": "2027-01-01T07:01:35.134Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Hanzo": {
+      "status": "done",
+      "run_id": "53103941260",
+      "fetched_at": "2027-01-01T07:01:41.984Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Happy Cog": {
+      "status": "done",
+      "run_id": "53103941260",
+      "fetched_at": "2027-01-01T07:01:49.262Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Hashex": {
+      "status": "done",
+      "run_id": "53103941260",
+      "fetched_at": "2027-01-01T07:01:58.127Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Heap": {
+      "status": "done",
+      "run_id": "53103941260",
+      "fetched_at": "2027-01-01T07:02:06.905Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "HomeValet": {
+      "status": "done",
+      "run_id": "53103941260",
+      "fetched_at": "2027-01-01T07:02:13.895Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Hudl": {
+      "status": "done",
+      "run_id": "53103941260",
+      "fetched_at": "2027-01-01T07:02:21.255Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Hugo": {
+      "status": "done",
+      "run_id": "53103941260",
+      "fetched_at": "2027-01-01T07:02:28.455Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Human Made": {
+      "status": "done",
+      "run_id": "53103941260",
+      "fetched_at": "2027-01-01T07:02:36.461Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "HUSL Digital": {
+      "status": "done",
+      "run_id": "53103941260",
+      "fetched_at": "2027-01-01T07:02:43.559Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Hypothesis": {
+      "status": "done",
+      "run_id": "53103941260",
+      "fetched_at": "2027-01-01T07:02:51.477Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Igalia": {
+      "status": "done",
+      "run_id": "53103941260",
+      "fetched_at": "2027-01-01T07:03:02.005Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Incsub": {
+      "status": "done",
+      "run_id": "53103941260",
+      "fetched_at": "2027-01-01T07:03:09.828Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Inpsyde": {
+      "status": "done",
+      "run_id": "53103941260",
+      "fetched_at": "2027-01-01T07:03:17.164Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Inshorts": {
+      "status": "done",
+      "run_id": "53103941260",
+      "fetched_at": "2027-01-01T07:03:24.224Z",
+      "jobs_found": 33,
+      "note": "33 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "IOHK": {
+      "status": "done",
+      "run_id": "53103941260",
+      "fetched_at": "2027-01-01T07:03:31.689Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "IOpipe": {
+      "status": "done",
+      "run_id": "53103941260",
+      "fetched_at": "2027-01-01T07:03:45.849Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "IPInfo": {
+      "status": "done",
+      "run_id": "53103941260",
+      "fetched_at": "2027-01-01T07:03:53.776Z",
+      "jobs_found": 9,
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "iRonin": {
+      "status": "done",
+      "run_id": "53103941260",
+      "fetched_at": "2027-01-01T07:04:00.626Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2027-01-01T00:54:26.424Z",
+  "updated_at": "2027-01-01T07:04:07.673Z",
   "version": 1
 }

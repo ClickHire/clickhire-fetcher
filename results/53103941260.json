@@ -1,0 +1,720 @@
+{
+  "summary": {
+    "run_id": "53103941260",
+    "run_at": "2027-01-01T07:04:07.673Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 25,
+    "needs_review": 0,
+    "failed": 0,
+    "raw_found": 82,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 231
+  },
+  "results": [
+    {
+      "company": "Giant Swarm",
+      "careers_url": "https://www.giantswarm.io/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T07:00:50.572Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Gluware",
+      "careers_url": "https://gluware.com/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T07:00:57.938Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "GoHiring",
+      "careers_url": "https://gohiring.com/jobs/",
+      "ats_hint": "greenhouse",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 14,
+      "jobs": [
+        {
+          "title": "Multiposting",
+          "url": "https://gohiring.com/multiposting/",
+          "location": null
+        },
+        {
+          "title": "Career Site Booster",
+          "url": "https://gohiring.com/career-site-booster/",
+          "location": null
+        },
+        {
+          "title": "Jobbörsenliste",
+          "url": "https://gohiring.com/jobboersenliste/",
+          "location": null
+        },
+        {
+          "title": "Development",
+          "url": "https://gohiring.com/jobs/development-product/",
+          "location": null
+        },
+        {
+          "title": "Talent Acquisition",
+          "url": "https://gohiring.com/jobs/recruiting/",
+          "location": null
+        },
+        {
+          "title": "Marketing",
+          "url": "https://gohiring.com/jobs/growth/",
+          "location": null
+        },
+        {
+          "title": "Partner Management",
+          "url": "https://gohiring.com/jobs/partner/",
+          "location": null
+        },
+        {
+          "title": "Customer Success",
+          "url": "http://gohiring.com/jobs/cs%20",
+          "location": null
+        },
+        {
+          "title": "Data",
+          "url": "https://gohiring.com/jobs/data/",
+          "location": null
+        },
+        {
+          "title": "Customer Service",
+          "url": "https://gohiring.com/jobs/customer-support/",
+          "location": null
+        },
+        {
+          "title": "Finance",
+          "url": "https://gohiring.com/jobs/finance/",
+          "location": null
+        },
+        {
+          "title": "Product Management",
+          "url": "https://gohiring.com/jobs/product/",
+          "location": null
+        },
+        {
+          "title": "People",
+          "url": "https://gohiring.com/jobs/people/",
+          "location": null
+        },
+        {
+          "title": "Jobbörsen",
+          "url": "https://gohiring.com/jobboersen/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T07:01:04.969Z",
+      "note": "14 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Gremlin",
+      "careers_url": "https://www.gremlin.com/team",
+      "ats_hint": "greenhouse",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Data Scientist, AI/ML Remote, based in the US",
+          "url": "https://boards.greenhouse.io/gremlin/jobs/8633459002",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T07:01:13.264Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Groove",
+      "careers_url": "https://helply.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Account ExecutiveSales · RemoteOwn the full sales cycle for a new category of support software.",
+          "url": "https://helply.com/careers/account-executive",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T07:01:21.203Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Grou.ps",
+      "careers_url": "https://careers.smartrecruiters.com/groups",
+      "ats_hint": "smartrecruiters",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Get in touch!",
+          "url": "https://jobs.smartrecruiters.com/oneclick-ui/company/GROUPS/job/764027162?lang=en&sid=&dcr_ci=GROUPS",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T07:01:27.977Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Gruntwork",
+      "careers_url": "https://www.gruntwork.io/careers",
+      "ats_hint": "ashby",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "View open roles",
+          "url": "https://jobs.ashbyhq.com/Gruntwork",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T07:01:35.134Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Hanzo",
+      "careers_url": "https://hanzo.co/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T07:01:41.984Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Happy Cog",
+      "careers_url": "https://www.happycog.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Creative Director",
+          "url": "https://happycog.hire.trakstar.com/jobs/fk0zlrj/",
+          "location": null
+        },
+        {
+          "title": "Senior Full Stack Web/Mobile Application Engineer",
+          "url": "https://happycog.hire.trakstar.com/jobs/fk0zibj/",
+          "location": null
+        },
+        {
+          "title": "Senior CMS Engineer",
+          "url": "https://happycog.hire.trakstar.com/jobs/fk0zh1t/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T07:01:49.262Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Hashex",
+      "careers_url": "https://hashex.org/company/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Jr. Smart Contract and Blockchain Backend Developer",
+          "url": "https://www.notion.so/hash-ex/HashEx-Job-Board-34f9adc036044b82983c7f09c3193cdf?p=f5a2ab28780d4a32b5260a794414eb2e",
+          "location": null
+        },
+        {
+          "title": "Internship 2022 - Full-Stack Software, Certified Systems",
+          "url": "https://www.notion.so/hash-ex/HashEx-Job-Board-34f9adc036044b82983c7f09c3193cdf",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T07:01:58.127Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Heap",
+      "careers_url": "https://www.heap.io/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Meet our Engineering Team",
+          "url": "https://www.heap.io/careers/departments/engineering-product-and-design",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T07:02:06.905Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "HomeValet",
+      "careers_url": "https://www.homevalet.co/careers/",
+      "ats_hint": "smartrecruiters",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Submit an Application(opens in new tab)",
+          "url": "https://careers.smartrecruiters.com/HomeValet?oga=true",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T07:02:13.895Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Hudl",
+      "careers_url": "https://www.hudl.com/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Search Openings",
+          "url": "https://www.hudl.com/jobs/search",
+          "location": null
+        },
+        {
+          "title": "Internships",
+          "url": "https://www.hudl.com/jobs/interns",
+          "location": null
+        },
+        {
+          "title": "Benefits",
+          "url": "https://www.hudl.com/jobs/benefits",
+          "location": null
+        },
+        {
+          "title": "Explore our AI guidance for applicants.",
+          "url": "https://www.hudl.com/jobs-ai-guidance",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T07:02:21.255Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Hugo",
+      "careers_url": "https://hugo.events/en/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Create your own quriobot",
+          "url": "https://quriobot.com/?referer=https%3A%2F%2Fhugo.events%2Fen%2Fcareers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T07:02:28.455Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Human Made",
+      "careers_url": "https://humanmade.com/careers/",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Check available openings",
+          "url": "https://apply.workable.com/humanmade/#jobs",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T07:02:36.461Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "HUSL Digital",
+      "careers_url": "https://husldigital.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T07:02:43.559Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Hypothesis",
+      "careers_url": "https://web.hypothes.is/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Engineering Values",
+          "url": "https://web.hypothes.is/jobs/engineering-values/",
+          "location": null
+        },
+        {
+          "title": "Hiring Process",
+          "url": "https://web.hypothes.is/jobs/engineering-interview-process/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T07:02:51.477Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Igalia",
+      "careers_url": "https://www.igalia.com/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Open Positions",
+          "url": "https://www.igalia.com/jobs/open",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T07:03:02.005Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Incsub",
+      "careers_url": "https://incsub.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "View details for QA – WordPress Plugin Tester at WPMU DEV",
+          "url": "https://incsub.com/careers/qa-wordpress-plugin-tester-at-wpmu-dev/",
+          "location": null
+        },
+        {
+          "title": "View details for WordPress Support Specialist at WPMU DEV",
+          "url": "https://incsub.com/careers/wordpress-support-specialist-at-wpmu-dev/",
+          "location": null
+        },
+        {
+          "title": "View details for WordPress Sales Support Specialist at WPMU DEV",
+          "url": "https://incsub.com/careers/wordpress-sales-support-specialist-at-wpmu-dev/",
+          "location": null
+        },
+        {
+          "title": "View details for CampusPress Sales & Account Specialist",
+          "url": "https://incsub.com/careers/campuspress-sales-support-specialist/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T07:03:09.828Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Inpsyde",
+      "careers_url": "https://syde.com/career/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T07:03:17.164Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Inshorts",
+      "careers_url": "https://inshorts.zohorecruit.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 33,
+      "jobs": [
+        {
+          "title": "Telugu Content Specialist",
+          "url": "https://inshorts.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=2d2mTNllq.79F7@0e3VajqxeyN24jTju5BP7ha4o8tw-&jobid=348389000004040067&widgetid=348389000000127129&embedsource=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Telugu Content Manager",
+          "url": "https://inshorts.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=2d2mTNllq.79F7@0e3VajqxeyN24jTju5BP7ha4o8tw-&jobid=348389000004040044&widgetid=348389000000127129&embedsource=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Telugu Community Support Specialist",
+          "url": "https://inshorts.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=2d2mTNllq.79F7@0e3VajqxeyN24jTju5BP7ha4o8tw-&jobid=348389000004145055&widgetid=348389000000127129&embedsource=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Telugu Community Operations Manager",
+          "url": "https://inshorts.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=2d2mTNllq.79F7@0e3VajqxeyN24jTju5BP7ha4o8tw-&jobid=348389000004041084&widgetid=348389000000127129&embedsource=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Tamil Content Specialist",
+          "url": "https://inshorts.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=2d2mTNllq.79F7@0e3VajqxeyN24jTju5BP7ha4o8tw-&jobid=348389000004041069&widgetid=348389000000127129&embedsource=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Tamil Content Manager",
+          "url": "https://inshorts.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=2d2mTNllq.79F7@0e3VajqxeyN24jTju5BP7ha4o8tw-&jobid=348389000004040127&widgetid=348389000000127129&embedsource=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Tamil Community Support Specialist",
+          "url": "https://inshorts.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=2d2mTNllq.79F7@0e3VajqxeyN24jTju5BP7ha4o8tw-&jobid=348389000004123046&widgetid=348389000000127129&embedsource=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Tamil Community Operations Manager",
+          "url": "https://inshorts.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=2d2mTNllq.79F7@0e3VajqxeyN24jTju5BP7ha4o8tw-&jobid=348389000004054117&widgetid=348389000000127129&embedsource=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Marketing Associate",
+          "url": "https://inshorts.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=2d2mTNllq.79F7@0e3VajqxeyN24jTju5BP7ha4o8tw-&jobid=348389000004029030&widgetid=348389000000127129&embedsource=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Marathi Content Specialist",
+          "url": "https://inshorts.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=2d2mTNllq.79F7@0e3VajqxeyN24jTju5BP7ha4o8tw-&jobid=348389000004041054&widgetid=348389000000127129&embedsource=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Marathi Content Manager",
+          "url": "https://inshorts.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=2d2mTNllq.79F7@0e3VajqxeyN24jTju5BP7ha4o8tw-&jobid=348389000004040112&widgetid=348389000000127129&embedsource=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Marathi Community Support Specialist",
+          "url": "https://inshorts.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=2d2mTNllq.79F7@0e3VajqxeyN24jTju5BP7ha4o8tw-&jobid=348389000004123001&widgetid=348389000000127129&embedsource=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Marathi Community Operations Manager",
+          "url": "https://inshorts.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=2d2mTNllq.79F7@0e3VajqxeyN24jTju5BP7ha4o8tw-&jobid=348389000004047001&widgetid=348389000000127129&embedsource=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Malayalam Content Specialist",
+          "url": "https://inshorts.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=2d2mTNllq.79F7@0e3VajqxeyN24jTju5BP7ha4o8tw-&jobid=348389000004068031&widgetid=348389000000127129&embedsource=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Malayalam Content Manager",
+          "url": "https://inshorts.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=2d2mTNllq.79F7@0e3VajqxeyN24jTju5BP7ha4o8tw-&jobid=348389000004068061&widgetid=348389000000127129&embedsource=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Malayalam Community Support Specialist",
+          "url": "https://inshorts.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=2d2mTNllq.79F7@0e3VajqxeyN24jTju5BP7ha4o8tw-&jobid=348389000004145085&widgetid=348389000000127129&embedsource=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Malayalam Community Operations Manager",
+          "url": "https://inshorts.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=2d2mTNllq.79F7@0e3VajqxeyN24jTju5BP7ha4o8tw-&jobid=348389000004068001&widgetid=348389000000127129&embedsource=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Kannada Content Specialist",
+          "url": "https://inshorts.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=2d2mTNllq.79F7@0e3VajqxeyN24jTju5BP7ha4o8tw-&jobid=348389000004068046&widgetid=348389000000127129&embedsource=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Kannada Content Manager",
+          "url": "https://inshorts.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=2d2mTNllq.79F7@0e3VajqxeyN24jTju5BP7ha4o8tw-&jobid=348389000004068076&widgetid=348389000000127129&embedsource=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Kannada Community Support Specialist",
+          "url": "https://inshorts.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=2d2mTNllq.79F7@0e3VajqxeyN24jTju5BP7ha4o8tw-&jobid=348389000004145070&widgetid=348389000000127129&embedsource=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Kannada Community Operations Manager",
+          "url": "https://inshorts.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=2d2mTNllq.79F7@0e3VajqxeyN24jTju5BP7ha4o8tw-&jobid=348389000004068016&widgetid=348389000000127129&embedsource=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Hindi Proofreader/Sub Editor",
+          "url": "https://inshorts.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=2d2mTNllq.79F7@0e3VajqxeyN24jTju5BP7ha4o8tw-&jobid=348389000004041001&widgetid=348389000000127129&embedsource=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Gujarati Content Specialist",
+          "url": "https://inshorts.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=2d2mTNllq.79F7@0e3VajqxeyN24jTju5BP7ha4o8tw-&jobid=348389000004041012&widgetid=348389000000127129&embedsource=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Gujarati Content Manager",
+          "url": "https://inshorts.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=2d2mTNllq.79F7@0e3VajqxeyN24jTju5BP7ha4o8tw-&jobid=348389000004040082&widgetid=348389000000127129&embedsource=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Gujarati Community Support Specialist",
+          "url": "https://inshorts.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=2d2mTNllq.79F7@0e3VajqxeyN24jTju5BP7ha4o8tw-&jobid=348389000004123031&widgetid=348389000000127129&embedsource=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Gujarati Community Operations Manager",
+          "url": "https://inshorts.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=2d2mTNllq.79F7@0e3VajqxeyN24jTju5BP7ha4o8tw-&jobid=348389000004040142&widgetid=348389000000127129&embedsource=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Community Support Specialist",
+          "url": "https://inshorts.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=2d2mTNllq.79F7@0e3VajqxeyN24jTju5BP7ha4o8tw-&jobid=348389000004029152&widgetid=348389000000127129&embedsource=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Community Operations Manager",
+          "url": "https://inshorts.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=2d2mTNllq.79F7@0e3VajqxeyN24jTju5BP7ha4o8tw-&jobid=348389000004029067&widgetid=348389000000127129&embedsource=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Bengali Content Specialist",
+          "url": "https://inshorts.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=2d2mTNllq.79F7@0e3VajqxeyN24jTju5BP7ha4o8tw-&jobid=348389000004041037&widgetid=348389000000127129&embedsource=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Bengali Content Manager",
+          "url": "https://inshorts.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=2d2mTNllq.79F7@0e3VajqxeyN24jTju5BP7ha4o8tw-&jobid=348389000004040097&widgetid=348389000000127129&embedsource=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Bengali Community Support Specialist",
+          "url": "https://inshorts.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=2d2mTNllq.79F7@0e3VajqxeyN24jTju5BP7ha4o8tw-&jobid=348389000004123016&widgetid=348389000000127129&embedsource=CareerSite",
+          "location": null
+        },
+        {
+          "title": "Bengali Community Operations Manager",
+          "url": "https://inshorts.zohorecruit.com/recruit/PortalDetail.na?iframe=true&digest=2d2mTNllq.79F7@0e3VajqxeyN24jTju5BP7ha4o8tw-&jobid=348389000004046001&widgetid=348389000000127129&embedsource=CareerSite",
+          "location": null
+        },
+        {
+          "title": "careers@inshorts.com",
+          "url": "mailto:careers@inshorts.com?subject=Inshorts%20Careers%20Contact%20Form",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T07:03:24.224Z",
+      "note": "33 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "IOHK",
+      "careers_url": "https://www.iog.io/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T07:03:31.689Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "IOpipe",
+      "careers_url": "https://www.iopipe.com/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T07:03:45.849Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "IPInfo",
+      "careers_url": "https://ipinfo.io/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 9,
+      "jobs": [
+        {
+          "title": "[US] Experienced Sales Executive, Fraud Intelligence",
+          "url": "https://ipinfo.applytojob.com/apply/pUPZSjBXL6/US-Experienced-Sales-Executive-Fraud-Intelligence",
+          "location": null
+        },
+        {
+          "title": "EMEA Jnr. Account Manager",
+          "url": "https://ipinfo.applytojob.com/apply/DenIGiFjmz/EMEA-Jnr-Account-Manager",
+          "location": null
+        },
+        {
+          "title": "US Sales Executive, Fraud Intelligence",
+          "url": "https://ipinfo.applytojob.com/apply/hZMR1jvS6q/US-Sales-Executive-Fraud-Intelligence",
+          "location": null
+        },
+        {
+          "title": "Retool Developer",
+          "url": "https://ipinfo.applytojob.com/apply/76y0IV5x3X/Retool-Developer",
+          "location": null
+        },
+        {
+          "title": "Data Engineer",
+          "url": "https://ipinfo.applytojob.com/apply/rfX3FIWx5Y/Data-Engineer",
+          "location": null
+        },
+        {
+          "title": "Enterprise Product Marketing Manager",
+          "url": "https://ipinfo.applytojob.com/apply/eANCzK3uUP/Enterprise-Product-Marketing-Manager",
+          "location": null
+        },
+        {
+          "title": "Head of Demand Generation & Customer Growth",
+          "url": "https://ipinfo.applytojob.com/apply/ZiHuZcN08n/Head-Of-Demand-Generation-Customer-Growth",
+          "location": null
+        },
+        {
+          "title": "New Business Sales Representative",
+          "url": "https://ipinfo.applytojob.com/apply/VbS7RUmQaz/New-Business-Sales-Representative",
+          "location": null
+        },
+        {
+          "title": "Senior Product Manager",
+          "url": "https://ipinfo.applytojob.com/apply/7SZnLx5aWO/Senior-Product-Manager",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T07:03:53.776Z",
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "iRonin",
+      "careers_url": "https://www.ironin.it/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Senior Software Engineer, Agentic Systems",
+          "url": "https://www.ironin.it/careers/senior-software-engineer-agentic-systems",
+          "location": null
+        },
+        {
+          "title": "Senior AI Engineer, Financial Data",
+          "url": "https://www.ironin.it/careers/senior-ai-engineer-financial-data",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T07:04:00.626Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}
