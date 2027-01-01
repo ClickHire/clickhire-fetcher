@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 2159,
-    "needs_review": 277,
+    "done": 2183,
+    "needs_review": 278,
     "failed": 8
   },
-  "last_run_id": "53103941260",
-  "run_count": 94,
+  "last_run_id": "53140444215",
+  "run_count": 95,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -17114,8 +17114,183 @@
       "fetched_at": "2027-01-01T07:04:00.626Z",
       "jobs_found": 2,
       "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "JBS Custom Software Solutions": {
+      "status": "done",
+      "run_id": "53140444215",
+      "fetched_at": "2027-01-01T12:47:19.023Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "journy.io": {
+      "status": "done",
+      "run_id": "53140444215",
+      "fetched_at": "2027-01-01T12:47:26.182Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Joyent": {
+      "status": "done",
+      "run_id": "53140444215",
+      "fetched_at": "2027-01-01T12:47:33.596Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "JupiterOne": {
+      "status": "done",
+      "run_id": "53140444215",
+      "fetched_at": "2027-01-01T12:47:41.289Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Kiprosh": {
+      "status": "done",
+      "run_id": "53140444215",
+      "fetched_at": "2027-01-01T12:47:48.334Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Kissmetrics": {
+      "status": "done",
+      "run_id": "53140444215",
+      "fetched_at": "2027-01-01T12:47:55.591Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Kodify": {
+      "status": "done",
+      "run_id": "53140444215",
+      "fetched_at": "2027-01-01T12:48:02.632Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Koding": {
+      "status": "done",
+      "run_id": "53140444215",
+      "fetched_at": "2027-01-01T12:48:09.527Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Konkurenta": {
+      "status": "done",
+      "run_id": "53140444215",
+      "fetched_at": "2027-01-01T12:48:16.871Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Lambert Labs": {
+      "status": "needs-review",
+      "run_id": "53140444215",
+      "fetched_at": "2027-01-01T12:48:24.970Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block wording found on page"
+    },
+    "Leadfeeder": {
+      "status": "done",
+      "run_id": "53140444215",
+      "fetched_at": "2027-01-01T12:48:30.713Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Let's Encrypt": {
+      "status": "done",
+      "run_id": "53140444215",
+      "fetched_at": "2027-01-01T12:48:37.515Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Lifetime Value Company": {
+      "status": "done",
+      "run_id": "53140444215",
+      "fetched_at": "2027-01-01T12:48:44.612Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Linaro": {
+      "status": "done",
+      "run_id": "53140444215",
+      "fetched_at": "2027-01-01T12:48:53.426Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Lincoln Loop": {
+      "status": "done",
+      "run_id": "53140444215",
+      "fetched_at": "2027-01-01T12:49:00.454Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "LINE Plus Corporation": {
+      "status": "done",
+      "run_id": "53140444215",
+      "fetched_at": "2027-01-01T12:49:07.308Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Link11": {
+      "status": "done",
+      "run_id": "53140444215",
+      "fetched_at": "2027-01-01T12:49:16.246Z",
+      "jobs_found": 6,
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "LionSher": {
+      "status": "done",
+      "run_id": "53140444215",
+      "fetched_at": "2027-01-01T12:49:26.454Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "madewithlove": {
+      "status": "done",
+      "run_id": "53140444215",
+      "fetched_at": "2027-01-01T12:49:33.528Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Marco Polo": {
+      "status": "done",
+      "run_id": "53140444215",
+      "fetched_at": "2027-01-01T12:49:59.633Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "MarsBased": {
+      "status": "done",
+      "run_id": "53140444215",
+      "fetched_at": "2027-01-01T12:50:06.711Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Massive Pixel Creation": {
+      "status": "done",
+      "run_id": "53140444215",
+      "fetched_at": "2027-01-01T12:50:13.703Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Memberful": {
+      "status": "done",
+      "run_id": "53140444215",
+      "fetched_at": "2027-01-01T12:50:20.813Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "MetaLab": {
+      "status": "done",
+      "run_id": "53140444215",
+      "fetched_at": "2027-01-01T12:50:27.546Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "MetaMask": {
+      "status": "done",
+      "run_id": "53140444215",
+      "fetched_at": "2027-01-01T12:50:34.649Z",
+      "jobs_found": 9,
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2027-01-01T07:04:07.673Z",
+  "updated_at": "2027-01-01T12:50:41.799Z",
   "version": 1
 }

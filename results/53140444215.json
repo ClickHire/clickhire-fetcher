@@ -1,0 +1,476 @@
+{
+  "summary": {
+    "run_id": "53140444215",
+    "run_at": "2027-01-01T12:50:41.799Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 24,
+    "needs_review": 1,
+    "failed": 0,
+    "raw_found": 34,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 206
+  },
+  "results": [
+    {
+      "company": "JBS Custom Software Solutions",
+      "careers_url": "https://www.jbs.dev/our-team/careers/",
+      "ats_hint": "ashby",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Senior Python Developer (US)",
+          "url": "https://jobs.ashbyhq.com/jbs-dev/eb37f89e-9db5-476e-8055-1235a76995aa",
+          "location": null
+        },
+        {
+          "title": "Senior AI/ML Developer (Costa Rica)",
+          "url": "https://jobs.ashbyhq.com/jbs-dev/e5356c44-e8d9-4c96-a9dc-1e72e9d23202",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T12:47:19.023Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "journy.io",
+      "careers_url": "https://careers.smartrecruiters.com/journyio",
+      "ats_hint": "smartrecruiters",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Get in touch!",
+          "url": "https://jobs.smartrecruiters.com/oneclick-ui/company/Journyio/job/1680738842?lang=en&sid=&dcr_ci=Journyio",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T12:47:26.182Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Joyent",
+      "careers_url": "https://www.joyent.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "general employment opportunities",
+          "url": "https://www.joyent.com/careers/general-employment-interest",
+          "location": null
+        },
+        {
+          "title": "Infrastructure Software Engineer - Topology and Observability",
+          "url": "https://www.joyent.com/careers/infrastructure-software-engineer-topology-and-observability",
+          "location": null
+        },
+        {
+          "title": "Careers Privacy Policy »",
+          "url": "https://www.joyent.com/about/policies/careers-privacy-notice",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T12:47:33.596Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "JupiterOne",
+      "careers_url": "https://www.jupiterone.com/careers",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T12:47:41.289Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Kiprosh",
+      "careers_url": "https://kiprosh.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T12:47:48.334Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Kissmetrics",
+      "careers_url": "https://careers.smartrecruiters.com/kissmetrics",
+      "ats_hint": "smartrecruiters",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Get in touch!",
+          "url": "https://jobs.smartrecruiters.com/oneclick-ui/company/KISSmetrics/job/885233946?lang=en&sid=&dcr_ci=KISSmetrics",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T12:47:55.591Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Kodify",
+      "careers_url": "https://kodify.io/#open-jobs",
+      "ats_hint": "recruitee",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T12:48:02.632Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Koding",
+      "careers_url": "https://careers.smartrecruiters.com/koding",
+      "ats_hint": "smartrecruiters",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Get in touch!",
+          "url": "https://jobs.smartrecruiters.com/oneclick-ui/company/Koding/job/831416090?lang=en&sid=&dcr_ci=Koding",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T12:48:09.527Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Konkurenta",
+      "careers_url": "https://konkurenta.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T12:48:16.871Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Lambert Labs",
+      "careers_url": "https://lambertlabs.com/about-us/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T12:48:24.970Z",
+      "note": "bot-guard: block wording found on page"
+    },
+    {
+      "company": "Leadfeeder",
+      "careers_url": "https://www.leadfeeder.com/careers/",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T12:48:30.713Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Let's Encrypt",
+      "careers_url": "https://www.abetterinternet.org/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T12:48:37.515Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Lifetime Value Company",
+      "careers_url": "https://www.ltvco.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Submit your resume",
+          "url": "https://ltv.applytojob.com/apply/UFoNUl/CareersBeenVerified",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T12:48:44.612Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Linaro",
+      "careers_url": "https://www.linaro.org/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Program Manager",
+          "url": "https://careers.linaro.org/jobs/8660495-program-manager",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T12:48:53.426Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Lincoln Loop",
+      "careers_url": "https://lincolnloop.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T12:49:00.454Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "LINE Plus Corporation",
+      "careers_url": "https://careers.linecorp.com/ko/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "[KR]Careers",
+          "url": "https://www.instagram.com/line_careers/",
+          "location": null
+        },
+        {
+          "title": "[KR]Careers",
+          "url": "https://www.facebook.com/LINECareers/",
+          "location": null
+        },
+        {
+          "title": "[KR]Careers",
+          "url": "https://www.youtube.com/LINECareers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T12:49:07.308Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Link11",
+      "careers_url": "https://www.link11.com/en/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 6,
+      "jobs": [
+        {
+          "title": "Information Security Officer GRC (f/m/x)Governance, risk and complianceGermany (remote)Security",
+          "url": "https://www.link11.com/en/careers/information-security-officer-grc/",
+          "location": null
+        },
+        {
+          "title": "Customer Support Engineer T2 – German speaker (f/m/x)Customer support and client careLisbon EU Support CenterSupport",
+          "url": "https://www.link11.com/en/careers/support-engineer-t2-german-speaker/",
+          "location": null
+        },
+        {
+          "title": "Customer Support Engineer T2 (f/m/x)Customer support and client careLisbon EU Support CenterSupport",
+          "url": "https://www.link11.com/en/careers/support-engineer-t2/",
+          "location": null
+        },
+        {
+          "title": "Technical Expert, German speaker | Portugal (f/m/x)Customer SuccessPortugal (remote)Customer Success",
+          "url": "https://www.link11.com/en/careers/technical-expert-german-speaker-portugal/",
+          "location": null
+        },
+        {
+          "title": "Inside Sales, German speaker | Portugal (f/m/x)OtherPortugal (remote)Other",
+          "url": "https://www.link11.com/en/careers/inside-sales-german-speaker-portugal/",
+          "location": null
+        },
+        {
+          "title": "Join our team!Nothing fits exactly? Tell us what you would like to move at Link11.Frankfurt am MainOpen application",
+          "url": "https://www.link11.com/en/careers/join-our-team/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T12:49:16.246Z",
+      "note": "6 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "LionSher",
+      "careers_url": "https://lionsher.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T12:49:26.454Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "madewithlove",
+      "careers_url": "https://madewithlove.com/about/careers/",
+      "ats_hint": "recruitee",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Engineering is no longer a distraction-free job, deal with it",
+          "url": "https://madewithlove.com/blog/engineering-is-no-longer-a-distraction-free-job-deal-with-it/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T12:49:33.528Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Marco Polo",
+      "careers_url": "https://www.marcopolo.me/jobs/",
+      "ats_hint": "lever",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Explore open roles",
+          "url": "https://jobs.lever.co/marcopolo",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T12:49:59.633Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "MarsBased",
+      "careers_url": "https://marsbased.com/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Read more: AI-Native TypeScript Engineer",
+          "url": "https://marsbased.com/jobs/full-stack-software-engineer",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T12:50:06.711Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Massive Pixel Creation",
+      "careers_url": "https://massivepixel.io/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T12:50:13.703Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Memberful",
+      "careers_url": "https://memberful.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T12:50:20.813Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "MetaLab",
+      "careers_url": "https://www.metalab.com/careers",
+      "ats_hint": "greenhouse",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "Design LeadRemote - DesignRemoteDesignView post",
+          "url": "https://job-boards.greenhouse.io/metalab/jobs/7496357",
+          "location": null
+        },
+        {
+          "title": "Design DirectorRemote - DesignRemoteDesignView post",
+          "url": "https://job-boards.greenhouse.io/metalab/jobs/7864151",
+          "location": null
+        },
+        {
+          "title": "onejobplz@metalab.com",
+          "url": "mailto:onejobplz@metalab.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T12:50:27.546Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "MetaMask",
+      "careers_url": "https://metamask.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 9,
+      "jobs": [
+        {
+          "title": "CorporateSenior Manager, Application SecurityEMEA – RemoteFull-time",
+          "url": "https://metamask.com/careers/8288570",
+          "location": null
+        },
+        {
+          "title": "CorporateSenior Systems AdministratorUNITED STATES – Remote, EMEA – Remote, LATAM – Remote, CANADA – RemoteFull-time",
+          "url": "https://metamask.com/careers/8334532",
+          "location": null
+        },
+        {
+          "title": "MarketingVIP Relationship ManagerUNITED STATES – RemoteFull-time",
+          "url": "https://metamask.com/careers/8300320",
+          "location": null
+        },
+        {
+          "title": "MarketingVIP Relationship ManagerAPAC – RemoteFull-time",
+          "url": "https://metamask.com/careers/8300399",
+          "location": null
+        },
+        {
+          "title": "MarketingVisual and Motion DesignerUNITED STATES – Remote, EMEA – Remote, CANADA – Remote, LATAM – RemoteFull-time",
+          "url": "https://metamask.com/careers/8500138",
+          "location": null
+        },
+        {
+          "title": "ProductSenior Product Manager – Universal KYC (MetaMask Passport)EMEA – Remote, UNITED STATES – RemoteFull-time",
+          "url": "https://metamask.com/careers/7903661",
+          "location": null
+        },
+        {
+          "title": "ProductProduct Designer, MoneyUNITED STATES – Remote, EMEA – Remote, CANADA – Remote, LATAM – RemoteFull-time",
+          "url": "https://metamask.com/careers/8397772",
+          "location": null
+        },
+        {
+          "title": "ProductStaff Product Manager, Core UXUNITED STATES – Remote, EMEA – RemoteFull-time",
+          "url": "https://metamask.com/careers/8399928",
+          "location": null
+        },
+        {
+          "title": "ProductEngineering Manager, RewardsEMEA – Remote, UNITED STATES – RemoteFull-time",
+          "url": "https://metamask.com/careers/8440271",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T12:50:34.649Z",
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}
