@@ -1,0 +1,487 @@
+{
+  "summary": {
+    "run_id": "53064833403",
+    "run_at": "2027-01-01T00:54:26.424Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 23,
+    "needs_review": 2,
+    "failed": 0,
+    "raw_found": 37,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 256
+  },
+  "results": [
+    {
+      "company": "Corgibytes",
+      "careers_url": "https://corgibytes.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T00:50:54.041Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Cueup",
+      "careers_url": "https://cueup.io/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T00:51:01.011Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Data Science Dojo",
+      "careers_url": "https://datasciencedojo.com/about/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Job board",
+          "url": "https://datasciencedojo.com/community/job-board/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T00:51:08.153Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "DNSimple",
+      "careers_url": "https://dnsimple.com/jobs",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T00:51:33.247Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Doist",
+      "careers_url": "https://www.todoist.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T00:51:40.682Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "DuckDuckGo",
+      "careers_url": "https://duckduckgo.com/hiring",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 19,
+      "jobs": [
+        {
+          "title": "Recruiting Information Policy",
+          "url": "https://duckduckgo.com/static-assets/files/pages/careers/DuckDuckGo-Recruiting-Privacy-Policy-effective-September-30-2025.pdf",
+          "location": null
+        },
+        {
+          "title": "careers@duckduckgo.com",
+          "url": "mailto:careers@duckduckgo.com",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.ashbyhq.com/duck-duck-go/9c381171-f346-4d7a-876a-509fe046760f/application",
+          "location": null
+        },
+        {
+          "title": "Share Job",
+          "url": "https://jobs.ashbyhq.com/duck-duck-go/9c381171-f346-4d7a-876a-509fe046760f",
+          "location": null
+        },
+        {
+          "title": "Recruiting Privacy Policy",
+          "url": "https://duckduckgo.com/static-assets/files/pages/careers/DuckDuckGo-Recruiting-Privacy-Policy-effective-February-5-2025.pdf",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.ashbyhq.com/duck-duck-go/f8338e20-3c0e-4cb7-bf34-4bc528ed4d5a/application",
+          "location": null
+        },
+        {
+          "title": "Share Job",
+          "url": "https://jobs.ashbyhq.com/duck-duck-go/f8338e20-3c0e-4cb7-bf34-4bc528ed4d5a",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.ashbyhq.com/duck-duck-go/75e9682a-a4e8-496d-a1a8-e91c36be4a89/application",
+          "location": null
+        },
+        {
+          "title": "Share Job",
+          "url": "https://jobs.ashbyhq.com/duck-duck-go/75e9682a-a4e8-496d-a1a8-e91c36be4a89",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.ashbyhq.com/duck-duck-go/290c31dd-5397-45dc-a67d-6fc96f0f2ed7/application",
+          "location": null
+        },
+        {
+          "title": "Share Job",
+          "url": "https://jobs.ashbyhq.com/duck-duck-go/290c31dd-5397-45dc-a67d-6fc96f0f2ed7",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.ashbyhq.com/duck-duck-go/e55784bf-25e8-46fc-9d71-22bf9608d5ad/application",
+          "location": null
+        },
+        {
+          "title": "Share Job",
+          "url": "https://jobs.ashbyhq.com/duck-duck-go/e55784bf-25e8-46fc-9d71-22bf9608d5ad",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.ashbyhq.com/duck-duck-go/f8570953-8ea3-4955-bfbf-dd67a56df5f5/application",
+          "location": null
+        },
+        {
+          "title": "Share Job",
+          "url": "https://jobs.ashbyhq.com/duck-duck-go/f8570953-8ea3-4955-bfbf-dd67a56df5f5",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.ashbyhq.com/duck-duck-go/dc1027ae-8f6a-44eb-b116-f945d2f95fad/application",
+          "location": null
+        },
+        {
+          "title": "Share Job",
+          "url": "https://jobs.ashbyhq.com/duck-duck-go/dc1027ae-8f6a-44eb-b116-f945d2f95fad",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://jobs.ashbyhq.com/duck-duck-go/bee59aed-f5d9-4539-8a01-2204a170246a/application",
+          "location": null
+        },
+        {
+          "title": "Share Job",
+          "url": "https://jobs.ashbyhq.com/duck-duck-go/bee59aed-f5d9-4539-8a01-2204a170246a",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T00:51:48.010Z",
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Edgar",
+      "careers_url": "https://meetedgar.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T00:51:55.159Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "eFishery",
+      "careers_url": "https://careers.smartrecruiters.com/efishery",
+      "ats_hint": "smartrecruiters",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Get in touch!",
+          "url": "https://jobs.smartrecruiters.com/oneclick-ui/company/EFishery/job/1498573594?lang=en&sid=&dcr_ci=EFishery",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T00:52:05.733Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Emsisoft",
+      "careers_url": "https://www.emsisoft.com/en/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T00:52:13.180Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Ergeon",
+      "careers_url": "https://www.ergeon.com/careers/",
+      "ats_hint": "greenhouse",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "See all openings",
+          "url": "https://job-boards.greenhouse.io/ergeon",
+          "location": null
+        },
+        {
+          "title": "Account Manager",
+          "url": "https://job-boards.greenhouse.io/ergeon/jobs/8937724002",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T00:52:28.502Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Etch",
+      "careers_url": "https://etch.co/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "UX Developer Full-time, Remote – United Kingdom",
+          "url": "https://etch.co/jobs/ux-developer",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T00:52:35.542Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "EVELO",
+      "careers_url": "https://evelo.com/pages/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T00:52:42.507Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Evil Martians",
+      "careers_url": "https://evilmartians.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T00:52:50.518Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Eyeo (Adblock Plus)",
+      "careers_url": "https://eyeo.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T00:52:57.451Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Fairwinds",
+      "careers_url": "https://www.fairwinds.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "View Open Positions",
+          "url": "https://www.fairwinds.com/cs/c/?cta_guid=900412a1-188c-4c46-9d34-9ebf1da1a24c&signature=AAH58kHZUiu_enM5ySHLiVGJnHpIcgYm7w&portal_id=2184645&pageId=10409557882&placement_guid=81d596b4-4b76-4519-93af-83508d6522ae&click=604775f9-9158-46ed-864f-0e5cec173622&redirect_url=APefjpEXOvQ0qbyMDeAt2xbIpPd0AUp990naY15QasithbF42y7tNiTaf0icv8yM24-x5ETZxoFEnpkkTMGbWYg-IAEJlkOGEFEqGAdr_gQ8CW4U5DMyeuXLmlQAZK-trB55vjwh-meR&hsutk=059308bdfac61ceeee427e5ca0c0e072&canon=https%3A%2F%2Fwww.fairwinds.com%2Fcareers&ts=1798764788610&__hstc=91154437.059308bdfac61ceeee427e5ca0c0e072.1798764789154.1798764789154.1798764789154.1&__hssc=91154437.1.1798764789154&__hsfp=6baf45bd6a62d348e9855cddd35e2b28&contentType=standard-page",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T00:53:08.070Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Faithlife",
+      "careers_url": "https://www.logos.com/careers?ssi=0",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T00:53:15.161Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "FingerprintJS",
+      "careers_url": "https://fingerprint.com/careers/",
+      "ats_hint": "greenhouse",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T00:53:23.304Z",
+      "note": "bot-guard: block wording found on page"
+    },
+    {
+      "company": "Fiverr",
+      "careers_url": "https://careers.smartrecruiters.com/fiverr",
+      "ats_hint": "smartrecruiters",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Get in touch!",
+          "url": "https://jobs.smartrecruiters.com/oneclick-ui/company/Fiverr/job/1309812506?lang=en&sid=&dcr_ci=Fiverr",
+          "location": null
+        },
+        {
+          "title": "Mechanic Recruiting ManageHatta, United Arab Emiratesr - REF2W",
+          "url": "https://jobs.smartrecruiters.com/fiverr/743999656198021-mechanic-recruiting-managehatta-united-arab-emiratesr",
+          "location": null
+        },
+        {
+          "title": "Contact Agent - REF4L",
+          "url": "https://jobs.smartrecruiters.com/fiverr/743999656769142-contact-agent",
+          "location": null
+        },
+        {
+          "title": "HVAC Subcontractor, Plumber Subcontractor, Electrician Subcontractor, All-around Handyman - REF3H",
+          "url": "https://jobs.smartrecruiters.com/fiverr/743999656239532-hvac-subcontractor-plumber-subcontractor-electrician-subcontractor-all-around-handyman",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T00:53:28.764Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "FivexL",
+      "careers_url": "https://fivexl.io/career/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T00:53:35.892Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "FlightAware",
+      "careers_url": "https://www.flightaware.com/about/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "See open positions",
+          "url": "https://careers.rtx.com/global/en/search-results?keywords=FlightAware",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T00:53:42.857Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Four Kitchens",
+      "careers_url": "https://www.fourkitchens.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T00:53:49.892Z",
+      "note": "bot-guard: block wording found on page"
+    },
+    {
+      "company": "Freeagent",
+      "careers_url": "https://careers.freeagent.com/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "View Jobs",
+          "url": "https://careers.freeagent.com/?scroll_to=js-careers-jobs-block",
+          "location": null
+        },
+        {
+          "title": "how the Talent team work",
+          "url": "https://careers.freeagent.com/candidate-experience",
+          "location": null
+        },
+        {
+          "title": "Customer Service Specialist - Billings & Bank Feeds",
+          "url": "https://careers.freeagent.com/en/postings/71432e86-59ad-42cf-8f9e-c60221e6b1d1",
+          "location": null
+        },
+        {
+          "title": "Customer Support Accountant",
+          "url": "https://careers.freeagent.com/en/postings/16fbc7cd-eb22-47be-99ff-b3914ef6f768",
+          "location": null
+        },
+        {
+          "title": "Junior/Graduate Customer Support Accountant",
+          "url": "https://careers.freeagent.com/en/postings/9731950b-adfc-40b5-97df-21717f662060",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T00:53:55.299Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "FullFabric",
+      "careers_url": "https://www.fullfabric.com/company/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Platform Specialist (French Speaker is a Plus)",
+          "url": "https://fullfabricspoonsixlimited.teamtailor.com/jobs/8825725-platform-specialist-french-speaker-is-a-plus",
+          "location": null
+        },
+        {
+          "title": "Email Us About Careers",
+          "url": "mailto:careers@fullfabric.com?subject=Join%20Full%20Fabric",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-01T00:54:03.387Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Functionize",
+      "careers_url": "https://www.functionize.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T00:54:11.767Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Geckoboard",
+      "careers_url": "https://www.geckoboard.com/about/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-01T00:54:19.610Z",
+      "note": "board read, no job links found"
+    }
+  ]
+}

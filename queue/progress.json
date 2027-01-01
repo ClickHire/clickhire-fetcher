@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 2111,
-    "needs_review": 275,
+    "done": 2134,
+    "needs_review": 277,
     "failed": 8
   },
-  "last_run_id": "53018736379",
-  "run_count": 92,
+  "last_run_id": "53064833403",
+  "run_count": 93,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -16764,8 +16764,183 @@
       "fetched_at": "2026-12-31T18:44:00.737Z",
       "jobs_found": 1,
       "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Corgibytes": {
+      "status": "done",
+      "run_id": "53064833403",
+      "fetched_at": "2027-01-01T00:50:54.041Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Cueup": {
+      "status": "done",
+      "run_id": "53064833403",
+      "fetched_at": "2027-01-01T00:51:01.011Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Data Science Dojo": {
+      "status": "done",
+      "run_id": "53064833403",
+      "fetched_at": "2027-01-01T00:51:08.153Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "DNSimple": {
+      "status": "done",
+      "run_id": "53064833403",
+      "fetched_at": "2027-01-01T00:51:33.247Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Doist": {
+      "status": "done",
+      "run_id": "53064833403",
+      "fetched_at": "2027-01-01T00:51:40.682Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "DuckDuckGo": {
+      "status": "done",
+      "run_id": "53064833403",
+      "fetched_at": "2027-01-01T00:51:48.010Z",
+      "jobs_found": 19,
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Edgar": {
+      "status": "done",
+      "run_id": "53064833403",
+      "fetched_at": "2027-01-01T00:51:55.159Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "eFishery": {
+      "status": "done",
+      "run_id": "53064833403",
+      "fetched_at": "2027-01-01T00:52:05.733Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Emsisoft": {
+      "status": "done",
+      "run_id": "53064833403",
+      "fetched_at": "2027-01-01T00:52:13.180Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Ergeon": {
+      "status": "done",
+      "run_id": "53064833403",
+      "fetched_at": "2027-01-01T00:52:28.502Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Etch": {
+      "status": "done",
+      "run_id": "53064833403",
+      "fetched_at": "2027-01-01T00:52:35.542Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "EVELO": {
+      "status": "done",
+      "run_id": "53064833403",
+      "fetched_at": "2027-01-01T00:52:42.507Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Evil Martians": {
+      "status": "done",
+      "run_id": "53064833403",
+      "fetched_at": "2027-01-01T00:52:50.518Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Eyeo (Adblock Plus)": {
+      "status": "done",
+      "run_id": "53064833403",
+      "fetched_at": "2027-01-01T00:52:57.451Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Fairwinds": {
+      "status": "done",
+      "run_id": "53064833403",
+      "fetched_at": "2027-01-01T00:53:08.070Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Faithlife": {
+      "status": "done",
+      "run_id": "53064833403",
+      "fetched_at": "2027-01-01T00:53:15.161Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "FingerprintJS": {
+      "status": "needs-review",
+      "run_id": "53064833403",
+      "fetched_at": "2027-01-01T00:53:23.304Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block wording found on page"
+    },
+    "Fiverr": {
+      "status": "done",
+      "run_id": "53064833403",
+      "fetched_at": "2027-01-01T00:53:28.764Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "FivexL": {
+      "status": "done",
+      "run_id": "53064833403",
+      "fetched_at": "2027-01-01T00:53:35.892Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "FlightAware": {
+      "status": "done",
+      "run_id": "53064833403",
+      "fetched_at": "2027-01-01T00:53:42.857Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Four Kitchens": {
+      "status": "needs-review",
+      "run_id": "53064833403",
+      "fetched_at": "2027-01-01T00:53:49.892Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block wording found on page"
+    },
+    "Freeagent": {
+      "status": "done",
+      "run_id": "53064833403",
+      "fetched_at": "2027-01-01T00:53:55.299Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "FullFabric": {
+      "status": "done",
+      "run_id": "53064833403",
+      "fetched_at": "2027-01-01T00:54:03.387Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Functionize": {
+      "status": "done",
+      "run_id": "53064833403",
+      "fetched_at": "2027-01-01T00:54:11.767Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Geckoboard": {
+      "status": "done",
+      "run_id": "53064833403",
+      "fetched_at": "2027-01-01T00:54:19.610Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
     }
   },
-  "updated_at": "2026-12-31T18:44:08.175Z",
+  "updated_at": "2027-01-01T00:54:26.424Z",
   "version": 1
 }
