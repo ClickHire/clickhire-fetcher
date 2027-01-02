@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 2229,
-    "needs_review": 282,
+    "done": 2252,
+    "needs_review": 284,
     "failed": 8
   },
-  "last_run_id": "53224963126",
-  "run_count": 97,
+  "last_run_id": "53262021173",
+  "run_count": 98,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -17639,8 +17639,183 @@
       "fetched_at": "2027-01-02T00:50:24.885Z",
       "jobs_found": 0,
       "note": "board read, no job links found"
+    },
+    "Spoqa": {
+      "status": "done",
+      "run_id": "53262021173",
+      "fetched_at": "2027-01-02T06:47:01.511Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Strapi": {
+      "status": "done",
+      "run_id": "53262021173",
+      "fetched_at": "2027-01-02T06:47:13.665Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "StreamNative": {
+      "status": "done",
+      "run_id": "53262021173",
+      "fetched_at": "2027-01-02T06:47:20.385Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "StudySoup": {
+      "status": "needs-review",
+      "run_id": "53262021173",
+      "fetched_at": "2027-01-02T06:47:27.570Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Surevine": {
+      "status": "done",
+      "run_id": "53262021173",
+      "fetched_at": "2027-01-02T06:47:32.893Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "SweetRush": {
+      "status": "done",
+      "run_id": "53262021173",
+      "fetched_at": "2027-01-02T06:47:40.243Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Taskade": {
+      "status": "done",
+      "run_id": "53262021173",
+      "fetched_at": "2027-01-02T06:47:49.311Z",
+      "jobs_found": 10,
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "TeamSnap": {
+      "status": "done",
+      "run_id": "53262021173",
+      "fetched_at": "2027-01-02T06:47:56.371Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Test Double": {
+      "status": "done",
+      "run_id": "53262021173",
+      "fetched_at": "2027-01-02T06:48:04.079Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "The Scale Factory": {
+      "status": "done",
+      "run_id": "53262021173",
+      "fetched_at": "2027-01-02T06:48:11.939Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "TheoremOne": {
+      "status": "done",
+      "run_id": "53262021173",
+      "fetched_at": "2027-01-02T06:48:23.573Z",
+      "jobs_found": 7,
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Thorn": {
+      "status": "done",
+      "run_id": "53262021173",
+      "fetched_at": "2027-01-02T06:48:31.223Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Tipe": {
+      "status": "done",
+      "run_id": "53262021173",
+      "fetched_at": "2027-01-02T06:48:38.272Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Tower": {
+      "status": "done",
+      "run_id": "53262021173",
+      "fetched_at": "2027-01-02T06:48:45.253Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Transloadit": {
+      "status": "done",
+      "run_id": "53262021173",
+      "fetched_at": "2027-01-02T06:48:52.034Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Travis CI": {
+      "status": "done",
+      "run_id": "53262021173",
+      "fetched_at": "2027-01-02T06:48:58.973Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Truelogic": {
+      "status": "done",
+      "run_id": "53262021173",
+      "fetched_at": "2027-01-02T06:49:06.003Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Two": {
+      "status": "done",
+      "run_id": "53262021173",
+      "fetched_at": "2027-01-02T06:49:20.399Z",
+      "jobs_found": 10,
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Uhuru": {
+      "status": "needs-review",
+      "run_id": "53262021173",
+      "fetched_at": "2027-01-02T06:49:31.115Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Varnish Software": {
+      "status": "done",
+      "run_id": "53262021173",
+      "fetched_at": "2027-01-02T06:49:36.246Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Veryfi": {
+      "status": "done",
+      "run_id": "53262021173",
+      "fetched_at": "2027-01-02T06:49:43.500Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Virta Health": {
+      "status": "done",
+      "run_id": "53262021173",
+      "fetched_at": "2027-01-02T06:49:52.797Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "VSHN": {
+      "status": "done",
+      "run_id": "53262021173",
+      "fetched_at": "2027-01-02T06:50:07.135Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "WebDevStudios": {
+      "status": "done",
+      "run_id": "53262021173",
+      "fetched_at": "2027-01-02T06:50:15.071Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "WebFX": {
+      "status": "done",
+      "run_id": "53262021173",
+      "fetched_at": "2027-01-02T06:50:30.291Z",
+      "jobs_found": 17,
+      "note": "17 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2027-01-02T00:50:31.828Z",
+  "updated_at": "2027-01-02T06:50:45.439Z",
   "version": 1
 }

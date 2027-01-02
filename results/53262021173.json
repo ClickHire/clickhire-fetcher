@@ -1,0 +1,703 @@
+{
+  "summary": {
+    "run_id": "53262021173",
+    "run_at": "2027-01-02T06:50:45.439Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 23,
+    "needs_review": 2,
+    "failed": 0,
+    "raw_found": 79,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 131
+  },
+  "results": [
+    {
+      "company": "Spoqa",
+      "careers_url": "https://spoqa.co.kr/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "인터뷰 보기",
+          "url": "https://spoqa.co.kr/careers/interview2/",
+          "location": null
+        },
+        {
+          "title": "인터뷰 보기",
+          "url": "https://spoqa.co.kr/careers/interview1/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T06:47:01.511Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Strapi",
+      "careers_url": "https://strapi.io/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-02T06:47:13.665Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "StreamNative",
+      "careers_url": "https://streamnative.io/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "SalesAccount Executive, Digital NativeUS- REMOTE",
+          "url": "https://job-boards.eu.greenhouse.io/streamnative/jobs/5014146101",
+          "location": null
+        },
+        {
+          "title": "SalesAccount Executive, EnterpriseUS- REMOTE",
+          "url": "https://job-boards.eu.greenhouse.io/streamnative/jobs/5026768101",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T06:47:20.385Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "StudySoup",
+      "careers_url": "https://studysoup.com/jobs",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-02T06:47:27.570Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Surevine",
+      "careers_url": "https://surevine.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Careers/softwareengineer",
+          "url": "https://surevine.com/careers/softwareengineer",
+          "location": null
+        },
+        {
+          "title": "Mailto:jobs@surevine.com",
+          "url": "mailto:jobs@surevine.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T06:47:32.893Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "SweetRush",
+      "careers_url": "https://www.sweetrush.com/join-us",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Job Applicant Privacy Notice",
+          "url": "https://www.sweetrush.com/job-applicant-privacy-notice",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://sweetrush.applytojob.com/apply/X52XqQbA2k/Dont-See-The-Right-Position-Dont-Go-Away-Apply-Here?source=Our%20Career%20Page%20Widget",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://sweetrush.applytojob.com/apply/qUZahc3nRT/ELearning-Development-Project-Manager-Midtown-ManhattanNYC?source=Our%20Career%20Page%20Widget",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://sweetrush.applytojob.com/apply/4E2xGfLFiE/Freelance-Comedy-Writer-Learning-Experience-Designer-LXD?source=Our%20Career%20Page%20Widget",
+          "location": null
+        },
+        {
+          "title": "Apply Now",
+          "url": "https://20210212011927_km2wepjdtq3fzqjf.applytojob.com/apply/X52XqQbA2k/Dont-See-The-Right-Position-Dont-Go-Away-Apply-Here",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T06:47:40.243Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Taskade",
+      "careers_url": "https://www.taskade.com/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "AI app builder",
+          "url": "https://www.taskade.com/create?entry_kind=content&source=page&entry=%2Fjobs",
+          "location": null
+        },
+        {
+          "title": "email our team",
+          "url": "mailto:jobs@taskade.com",
+          "location": null
+        },
+        {
+          "title": "Open the role page",
+          "url": "https://www.taskade.com/jobs/ai-forward-deployed-engineer",
+          "location": null
+        },
+        {
+          "title": "Open the role page",
+          "url": "https://www.taskade.com/jobs/community-social-media",
+          "location": null
+        },
+        {
+          "title": "Open the role page",
+          "url": "https://www.taskade.com/jobs/content-manager-editorial",
+          "location": null
+        },
+        {
+          "title": "Open the role page",
+          "url": "https://www.taskade.com/jobs/copywriter-editor",
+          "location": null
+        },
+        {
+          "title": "Open the role page",
+          "url": "https://www.taskade.com/jobs/front-end-engineer",
+          "location": null
+        },
+        {
+          "title": "Open the role page",
+          "url": "https://www.taskade.com/jobs/full-stack-engineer",
+          "location": null
+        },
+        {
+          "title": "Open the role page",
+          "url": "https://www.taskade.com/jobs/product-designer",
+          "location": null
+        },
+        {
+          "title": "Open the role page",
+          "url": "https://www.taskade.com/jobs/product-marketing-growth",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T06:47:49.311Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "TeamSnap",
+      "careers_url": "https://www.teamsnap.com/careers",
+      "ats_hint": "lever",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "See Open Positions",
+          "url": "https://jobs.lever.co/teamsnap",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T06:47:56.371Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Test Double",
+      "careers_url": "https://testdouble.com/culture-careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-02T06:48:04.079Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "The Scale Factory",
+      "careers_url": "https://scalefactory.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Join Us",
+          "url": "http://careers.scalefactory.com/",
+          "location": null
+        },
+        {
+          "title": "Join Us",
+          "url": "https://careers.scalefactory.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T06:48:11.939Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "TheoremOne",
+      "careers_url": "https://www.theoremone.co/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 7,
+      "jobs": [
+        {
+          "title": "Culture",
+          "url": "https://www.theoremone.co/careers/culture",
+          "location": null
+        },
+        {
+          "title": "Diversity",
+          "url": "https://www.theoremone.co/careers/diversity",
+          "location": null
+        },
+        {
+          "title": "Reflections",
+          "url": "https://www.theoremone.co/careers/reflections",
+          "location": null
+        },
+        {
+          "title": "Download our Program Manager hiring info packet",
+          "url": "https://theoremone.co/careers/program-manager-hiring-info",
+          "location": null
+        },
+        {
+          "title": "Download our Product Designer hiring info packet",
+          "url": "https://theoremone.co/careers/product-designer-hiring-info",
+          "location": null
+        },
+        {
+          "title": "Download our Product Manager hiring info packet",
+          "url": "https://theoremone.co/careers/product-manager-hiring-info",
+          "location": null
+        },
+        {
+          "title": "Download our Software Engineer hiring info packet",
+          "url": "https://theoremone.co/careers/software-engineer-hiring-info",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T06:48:23.573Z",
+      "note": "7 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Thorn",
+      "careers_url": "https://www.thorn.org/careers/",
+      "ats_hint": "greenhouse",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-02T06:48:31.223Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Tipe",
+      "careers_url": "https://tipe.io/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "jobs@tipe.io",
+          "url": "mailto:jobs@tipe.io",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T06:48:38.272Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Tower",
+      "careers_url": "https://www.git-tower.com/company/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-02T06:48:45.253Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Transloadit",
+      "careers_url": "https://transloadit.com/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-02T06:48:52.034Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Travis CI",
+      "careers_url": "https://www.travis-ci.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-02T06:48:58.973Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Truelogic",
+      "careers_url": "https://www.truelogic.io/careers",
+      "ats_hint": "ashby",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Open Positions",
+          "url": "https://jobs.ashbyhq.com/truelogic",
+          "location": null
+        },
+        {
+          "title": "Apply here",
+          "url": "https://jobs.ashbyhq.com/truelogic/a2de9aff-4275-4bc6-a012-bdf67091a709/application",
+          "location": null
+        },
+        {
+          "title": "Apply here",
+          "url": "https://jobs.ashbyhq.com/truelogic/799b7de6-b2df-4f2b-8451-db6d20e1d171",
+          "location": null
+        },
+        {
+          "title": "Apply here",
+          "url": "https://jobs.ashbyhq.com/truelogic/32329a3d-145e-48e4-921e-f259a781ae32",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T06:49:06.003Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Two",
+      "careers_url": "https://careers.two.inc/jobs",
+      "ats_hint": "teamtailor",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 10,
+      "jobs": [
+        {
+          "title": "Cookie Policy",
+          "url": "https://careers.two.inc/cookie-policy",
+          "location": null
+        },
+        {
+          "title": "Start",
+          "url": "https://careers.two.inc/",
+          "location": null
+        },
+        {
+          "title": "People",
+          "url": "https://careers.two.inc/people",
+          "location": null
+        },
+        {
+          "title": "Commercial Operations Intern",
+          "url": "https://careers.two.inc/jobs/8579484-commercial-operations-intern",
+          "location": null
+        },
+        {
+          "title": "Sales Development Representative",
+          "url": "https://careers.two.inc/jobs/8362393-sales-development-representative",
+          "location": null
+        },
+        {
+          "title": "Senior Customer Support Specialist",
+          "url": "https://careers.two.inc/jobs/8230638-senior-customer-support-specialist",
+          "location": null
+        },
+        {
+          "title": "Senior Account Executive",
+          "url": "https://careers.two.inc/jobs/7796513-senior-account-executive",
+          "location": null
+        },
+        {
+          "title": "Senior Account Executive",
+          "url": "https://careers.two.inc/jobs/7775890-senior-account-executive",
+          "location": null
+        },
+        {
+          "title": "Senior Account Executive",
+          "url": "https://careers.two.inc/jobs/7773695-senior-account-executive",
+          "location": null
+        },
+        {
+          "title": "Applicant tracking system by Teamtailor",
+          "url": "https://www.teamtailor.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T06:49:20.399Z",
+      "note": "10 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Uhuru",
+      "careers_url": "https://uhurunetwork.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-02T06:49:31.115Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Varnish Software",
+      "careers_url": "https://varnish-software.teamtailor.com/",
+      "ats_hint": "teamtailor",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Career site by Teamtailor",
+          "url": "https://www.teamtailor.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T06:49:36.246Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Veryfi",
+      "careers_url": "https://www.veryfi.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Free Demo",
+          "url": "https://www.veryfi.com/demo/?ref=careers-hero",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T06:49:43.500Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Virta Health",
+      "careers_url": "https://www.virtahealth.com/careers",
+      "ats_hint": "ashby",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "See our open positions",
+          "url": "https://jobs.ashbyhq.com/virtahealth",
+          "location": null
+        },
+        {
+          "title": "See our interview resources",
+          "url": "https://www.virtahealth.com/careers/ai-interview-resources",
+          "location": null
+        },
+        {
+          "title": "Join our talent community",
+          "url": "https://jobs.ashbyhq.com/virtahealth/form/talent-community-form",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T06:49:52.797Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "VSHN",
+      "careers_url": "https://www.vshn.ch/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 11,
+      "jobs": [
+        {
+          "title": "Status",
+          "url": "https://status.vshn.net/?ref=vshn.ch",
+          "location": null
+        },
+        {
+          "title": "Docs",
+          "url": "https://kb.vshn.ch/?ref=vshn.ch",
+          "location": null
+        },
+        {
+          "title": "Support",
+          "url": "https://kb.vshn.ch/kb/contact.html?ref=vshn.ch",
+          "location": null
+        },
+        {
+          "title": "Schau dir die neue Codey Website ancodey.ch",
+          "url": "https://www.codey.ch/?ref=vshn.ch",
+          "location": null
+        },
+        {
+          "title": "GitLab by VSHN",
+          "url": "https://www.gitlab.ch/de/?ref=vshn.ch",
+          "location": null
+        },
+        {
+          "title": "Espejote",
+          "url": "https://espejote.io/?ref=vshn.ch",
+          "location": null
+        },
+        {
+          "title": "Handbook",
+          "url": "https://handbook.vshn.ch/?ref=vshn.ch",
+          "location": null
+        },
+        {
+          "title": "Brand Guide & Logos",
+          "url": "https://handbook.vshn.ch/brand_guide.html?ref=vshn.ch",
+          "location": null
+        },
+        {
+          "title": "Swissdevjobs.ch",
+          "url": "https://swissdevjobs.ch/de/companies/vshn",
+          "location": null
+        },
+        {
+          "title": "AGB",
+          "url": "https://legal.docs.vshn.ch/legal/agb_de.html?ref=vshn.ch",
+          "location": null
+        },
+        {
+          "title": "Datenschutzrichtlinie",
+          "url": "https://legal.docs.vshn.ch/legal/datenschutzrichtlinie_de.html?ref=vshn.ch",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T06:50:07.135Z",
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "WebDevStudios",
+      "careers_url": "https://webdevstudios.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-02T06:50:15.071Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "WebFX",
+      "careers_url": "https://www.webfx.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 17,
+      "jobs": [
+        {
+          "title": "Jr. Social Media Ads and Analytics Specialist",
+          "url": "https://www.webfx.com/careers/jobs/e7baa785-477e-4f8d-a5b4-f1faebb3fad1/",
+          "location": null
+        },
+        {
+          "title": "Jr. Digital Project Specialist",
+          "url": "https://www.webfx.com/careers/jobs/fb6dc1dc-5b6a-4432-866c-53a532815ee1/",
+          "location": null
+        },
+        {
+          "title": "Jr. Inside Sales Strategist",
+          "url": "https://www.webfx.com/careers/jobs/1d2b5565-8943-42fc-88a9-d0bdf2a4bb87/",
+          "location": null
+        },
+        {
+          "title": "Jr. Internet Marketing Specialist",
+          "url": "https://www.webfx.com/careers/jobs/959058bb-5180-4fd3-8b92-34442a75c25f/",
+          "location": null
+        },
+        {
+          "title": "Jr. IT Support Specialist",
+          "url": "https://www.webfx.com/careers/jobs/ae1f47c0-b324-4f4b-bf60-4a9b6fd43748/",
+          "location": null
+        },
+        {
+          "title": "Jr. IT Support Technician",
+          "url": "https://www.webfx.com/careers/jobs/90c3fe3c-e554-46a7-9281-2125c89b547c/",
+          "location": null
+        },
+        {
+          "title": "Jr. Managing Editor of Client Content",
+          "url": "https://www.webfx.com/careers/jobs/6136476b-e6da-48d2-a8e6-4a4d72b50997/",
+          "location": null
+        },
+        {
+          "title": "Jr. Marketing Analytics Consultant",
+          "url": "https://www.webfx.com/careers/jobs/826faa7a-658b-4d70-b434-d73f14ad7b78/",
+          "location": null
+        },
+        {
+          "title": "Jr. Marketing Sales Strategist",
+          "url": "https://www.webfx.com/careers/jobs/ec8f6e37-8bb4-43b0-853e-675c5e911fe7/",
+          "location": null
+        },
+        {
+          "title": "Jr. Paid Social Media Marketing Specialist",
+          "url": "https://www.webfx.com/careers/jobs/48bd6af5-569a-44d2-bd6e-3b30ef234191/",
+          "location": null
+        },
+        {
+          "title": "Submit Your Resume to Our Talent Community",
+          "url": "https://jobs.ashbyhq.com/webfx/form/webfx-talent-community",
+          "location": null
+        },
+        {
+          "title": "Explore More WebFX Employee Reviews",
+          "url": "https://www.webfx.com/careers/reviews/",
+          "location": null
+        },
+        {
+          "title": "hiring process",
+          "url": "https://www.webfx.com/careers/hiring-process/",
+          "location": null
+        },
+        {
+          "title": "AI policy for applications and interviews",
+          "url": "https://www.webfx.com/careers/stance-on-ai/",
+          "location": null
+        },
+        {
+          "title": "Job Interview Phishing Scam Notice",
+          "url": "https://www.webfx.com/careers/notice/",
+          "location": null
+        },
+        {
+          "title": "The WebFX Copy Team Hiring Process",
+          "url": "https://www.webfx.com/careers/copy-team-hiring-process/",
+          "location": null
+        },
+        {
+          "title": "The WebFX International Hiring Process",
+          "url": "https://www.webfx.com/careers/international-hiring-process/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T06:50:30.291Z",
+      "note": "17 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}
