@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 2252,
-    "needs_review": 284,
+    "done": 2276,
+    "needs_review": 285,
     "failed": 8
   },
-  "last_run_id": "53262021173",
-  "run_count": 98,
+  "last_run_id": "53298483377",
+  "run_count": 99,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -17814,8 +17814,183 @@
       "fetched_at": "2027-01-02T06:50:30.291Z",
       "jobs_found": 17,
       "note": "17 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Webrunners": {
+      "status": "done",
+      "run_id": "53298483377",
+      "fetched_at": "2027-01-02T12:39:13.582Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Whitespectre": {
+      "status": "done",
+      "run_id": "53298483377",
+      "fetched_at": "2027-01-02T12:39:22.270Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "WikiHow": {
+      "status": "done",
+      "run_id": "53298483377",
+      "fetched_at": "2027-01-02T12:39:29.576Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Wizeline": {
+      "status": "done",
+      "run_id": "53298483377",
+      "fetched_at": "2027-01-02T12:39:36.416Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Wolfram": {
+      "status": "done",
+      "run_id": "53298483377",
+      "fetched_at": "2027-01-02T12:39:43.675Z",
+      "jobs_found": 9,
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Yandex": {
+      "status": "done",
+      "run_id": "53298483377",
+      "fetched_at": "2027-01-02T12:39:50.772Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "YAZIO": {
+      "status": "done",
+      "run_id": "53298483377",
+      "fetched_at": "2027-01-02T12:39:58.166Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Yodo1": {
+      "status": "done",
+      "run_id": "53298483377",
+      "fetched_at": "2027-01-02T12:40:12.994Z",
+      "jobs_found": 12,
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Yonder": {
+      "status": "done",
+      "run_id": "53298483377",
+      "fetched_at": "2027-01-02T12:40:22.579Z",
+      "jobs_found": 11,
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "You are launched": {
+      "status": "done",
+      "run_id": "53298483377",
+      "fetched_at": "2027-01-02T12:40:30.373Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "You Need A Budget": {
+      "status": "done",
+      "run_id": "53298483377",
+      "fetched_at": "2027-01-02T12:40:38.303Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "YouCanBook.me Ltd": {
+      "status": "done",
+      "run_id": "53298483377",
+      "fetched_at": "2027-01-02T12:40:45.405Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "ZenRows": {
+      "status": "needs-review",
+      "run_id": "53298483377",
+      "fetched_at": "2027-01-02T12:41:17.932Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block wording found on page"
+    },
+    "AE Studio": {
+      "status": "done",
+      "run_id": "53298483377",
+      "fetched_at": "2027-01-02T12:41:23.237Z",
+      "jobs_found": 9,
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Bear Group": {
+      "status": "done",
+      "run_id": "53298483377",
+      "fetched_at": "2027-01-02T12:41:30.302Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Chromatic": {
+      "status": "done",
+      "run_id": "53298483377",
+      "fetched_at": "2027-01-02T12:41:37.860Z",
+      "jobs_found": 4,
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Hyperion": {
+      "status": "done",
+      "run_id": "53298483377",
+      "fetched_at": "2027-01-02T12:41:45.863Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Keen IO": {
+      "status": "done",
+      "run_id": "53298483377",
+      "fetched_at": "2027-01-02T12:41:55.016Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Memory": {
+      "status": "done",
+      "run_id": "53298483377",
+      "fetched_at": "2027-01-02T12:42:02.381Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Nuage": {
+      "status": "done",
+      "run_id": "53298483377",
+      "fetched_at": "2027-01-02T12:42:09.316Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Status": {
+      "status": "done",
+      "run_id": "53298483377",
+      "fetched_at": "2027-01-02T12:42:16.622Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Vox Media (Product Team)": {
+      "status": "done",
+      "run_id": "53298483377",
+      "fetched_at": "2027-01-02T12:42:23.782Z",
+      "jobs_found": 24,
+      "note": "24 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "15Five": {
+      "status": "done",
+      "run_id": "53298483377",
+      "fetched_at": "2027-01-02T12:42:30.671Z",
+      "jobs_found": 5,
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Aha!": {
+      "status": "done",
+      "run_id": "53298483377",
+      "fetched_at": "2027-01-02T12:42:37.768Z",
+      "jobs_found": 3,
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Alight Solutions": {
+      "status": "done",
+      "run_id": "53298483377",
+      "fetched_at": "2027-01-02T12:42:52.144Z",
+      "jobs_found": 19,
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
     }
   },
-  "updated_at": "2027-01-02T06:50:45.439Z",
+  "updated_at": "2027-01-02T12:42:59.714Z",
   "version": 1
 }

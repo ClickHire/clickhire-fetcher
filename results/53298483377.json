@@ -1,0 +1,852 @@
+{
+  "summary": {
+    "run_id": "53298483377",
+    "run_at": "2027-01-02T12:42:59.714Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 24,
+    "needs_review": 1,
+    "failed": 0,
+    "raw_found": 108,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 106
+  },
+  "results": [
+    {
+      "company": "Webrunners",
+      "careers_url": "https://www.webrunners.de/en/jobs-offers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "jobs@webrunners.de",
+          "url": "mailto:jobs@webrunners.de",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T12:39:13.582Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Whitespectre",
+      "careers_url": "https://www.whitespectre.com/careers/",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-02T12:39:22.270Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "WikiHow",
+      "careers_url": "https://www.wikihow.com/wikiHow:Jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "jobs@wikiHow.com",
+          "url": "mailto:jobs@wikiHow.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T12:39:29.576Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Wizeline",
+      "careers_url": "https://www.wizeline.ai/careers/",
+      "ats_hint": "greenhouse",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-02T12:39:36.416Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Wolfram",
+      "careers_url": "https://www.wolfram.com/company/careers/?source=nav",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 9,
+      "jobs": [
+        {
+          "title": "Student Ambassador Initiative",
+          "url": "https://www.wolfram.com/company/careers/ambassador/?source=nav",
+          "location": null
+        },
+        {
+          "title": "Student Opportunities",
+          "url": "https://www.wolfram.com/company/careers/students/?source=nav",
+          "location": null
+        },
+        {
+          "title": "Jobs Using Wolfram Language",
+          "url": "https://community.wolfram.com/content?curTag=jobs&source=nav",
+          "location": null
+        },
+        {
+          "title": "Wolfram Principles",
+          "url": "https://www.wolfram.com/company/careers/wolfram-principles/",
+          "location": null
+        },
+        {
+          "title": "Locations",
+          "url": "https://www.wolfram.com/company/careers/locations/",
+          "location": null
+        },
+        {
+          "title": "Resources",
+          "url": "https://www.wolfram.com/company/careers/resources/",
+          "location": null
+        },
+        {
+          "title": "Students",
+          "url": "https://www.wolfram.com/company/careers/students/",
+          "location": null
+        },
+        {
+          "title": "Job Openings",
+          "url": "https://www.wolfram.com/company/careers/opportunities/",
+          "location": null
+        },
+        {
+          "title": "English",
+          "url": "https://www.wolfram.com/company/careers/index.php.en?source=footer",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T12:39:43.675Z",
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Yandex",
+      "careers_url": "https://careers.smartrecruiters.com/yandex",
+      "ats_hint": "smartrecruiters",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Get in touch!",
+          "url": "https://jobs.smartrecruiters.com/oneclick-ui/company/Yandex/job/752327194?lang=en&sid=&dcr_ci=Yandex",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T12:39:50.772Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "YAZIO",
+      "careers_url": "https://www.yazio.com/en/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Our Open Positions",
+          "url": "https://www.yazio.com/en/open-positions",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T12:39:58.166Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Yodo1",
+      "careers_url": "https://www.yodo1.com/en/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 12,
+      "jobs": [
+        {
+          "title": "Business Development Manager - AdTech",
+          "url": "https://careers.yodo1.com/jobs/8920027-business-development-manager-adtech",
+          "location": "Remote"
+        },
+        {
+          "title": "Office Administrator & Team Engagement Coordinator",
+          "url": "https://careers.yodo1.com/jobs/8800755-office-administrator-team-engagement-coordinator",
+          "location": "Beijing, China"
+        },
+        {
+          "title": "Product Manager - AdTech",
+          "url": "https://careers.yodo1.com/jobs/8776709-product-manager-adtech",
+          "location": "Remote"
+        },
+        {
+          "title": "Head of Product - AdTech",
+          "url": "https://careers.yodo1.com/jobs/8741823-head-of-product-adtech",
+          "location": "Remote"
+        },
+        {
+          "title": "Games Recruiter - China Market (中国招聘专员)",
+          "url": "https://careers.yodo1.com/jobs/8657755-games-recruiter-china-market",
+          "location": "Remote"
+        },
+        {
+          "title": "China Publishing Lead",
+          "url": "https://careers.yodo1.com/jobs/8086877-china-publishing-lead",
+          "location": "Remote"
+        },
+        {
+          "title": "Marketing Manager/Lead (BiG) - China",
+          "url": "https://careers.yodo1.com/jobs/8061845-marketing-manager-lead-big-china",
+          "location": "Remote"
+        },
+        {
+          "title": "Game Lead / General Manager",
+          "url": "https://careers.yodo1.com/jobs/8061732-game-lead-general-manager",
+          "location": "Remote"
+        },
+        {
+          "title": "Project Operations Manager - China",
+          "url": "https://careers.yodo1.com/jobs/8059946-project-operations-manager-china",
+          "location": "Remote"
+        },
+        {
+          "title": "Live Operations Manager",
+          "url": "https://careers.yodo1.com/jobs/7665720-live-operations-manager",
+          "location": "Remote"
+        },
+        {
+          "title": "Business Development & Sales Manager: IP Licensing, China Market",
+          "url": "https://careers.yodo1.com/jobs/7665031-business-development-sales-manager-ip-licensing-china-market",
+          "location": "Remote"
+        },
+        {
+          "title": "Submit General Application ↗",
+          "url": "https://careers.yodo1.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T12:40:12.994Z",
+      "note": "12 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Yonder",
+      "careers_url": "https://yonder.teamtailor.com/jobs",
+      "ats_hint": "teamtailor",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 11,
+      "jobs": [
+        {
+          "title": "Partnerships & Community Associate - Manchester",
+          "url": "https://yonder.teamtailor.com/jobs/8942118-partnerships-community-associate-manchester",
+          "location": null
+        },
+        {
+          "title": "Partnerships & Community Associate - Bristol",
+          "url": "https://yonder.teamtailor.com/jobs/8941651-partnerships-community-associate-bristol",
+          "location": null
+        },
+        {
+          "title": "Senior CRM Manager",
+          "url": "https://yonder.teamtailor.com/jobs/8892698-senior-crm-manager",
+          "location": null
+        },
+        {
+          "title": "Payments Support Associate",
+          "url": "https://yonder.teamtailor.com/jobs/8784437-payments-support-associate",
+          "location": null
+        },
+        {
+          "title": "Legal & Compliance Counsel",
+          "url": "https://yonder.teamtailor.com/jobs/8674478-legal-compliance-counsel",
+          "location": null
+        },
+        {
+          "title": "Senior Partnerships Manager, Travel",
+          "url": "https://yonder.teamtailor.com/jobs/8608465-senior-partnerships-manager-travel",
+          "location": null
+        },
+        {
+          "title": "Product Designer",
+          "url": "https://yonder.teamtailor.com/jobs/8571147-product-designer",
+          "location": null
+        },
+        {
+          "title": "Backend Product Engineer",
+          "url": "https://yonder.teamtailor.com/jobs/8481022-backend-product-engineer",
+          "location": null
+        },
+        {
+          "title": "Member Support Associate",
+          "url": "https://yonder.teamtailor.com/jobs/8448210-member-support-associate",
+          "location": null
+        },
+        {
+          "title": "Customer Support Associate (Condensed Hours)",
+          "url": "https://yonder.teamtailor.com/jobs/8331763-customer-support-associate-condensed-hours",
+          "location": null
+        },
+        {
+          "title": "Applicant tracking system by Teamtailor",
+          "url": "https://www.teamtailor.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T12:40:22.579Z",
+      "note": "11 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "You are launched",
+      "careers_url": "https://www.urlaunched.com/join-us",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Submit CV",
+          "url": "https://urlaunched.peopleforce.io/careers/v/96683-didnt-find-the-right-role-for-you/a/new",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T12:40:30.373Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "You Need A Budget",
+      "careers_url": "https://www.ynab.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-02T12:40:38.303Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "YouCanBook.me Ltd",
+      "careers_url": "https://youcanbook.me/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Sign up freeSign up free",
+          "url": "https://youcanbook.me/cs/c/?cta_guid=10bf3ede-6920-49d7-924a-cd6167b0a87e&signature=AHFS_asifBhIPfjV_U7sAiZGZ7uudQnq4Q&portal_id=25078520&pageId=43736775127&placement_guid=e608c245-c128-4843-99a0-0714a89d1033&click=cc1fb679-b2f1-40a3-b3ff-50e66e09c3f4&redirect_url=AD7p6W9neCqFh3hhx4Vr7deeC_faWUZQbxAa_5nbBG6obtYptyzP_2nmXQI9cfJidcx8capv3-MKQA1yS_LFlnniqsvXZdqSWi8jSYAmeZfh2LntzrctCo0&hsutk=b1e1c61ef0e7419aee51c8d3e4488769&canon=https%3A%2F%2Fyoucanbook.me%2Fjobs&ts=1798893646463&__hstc=209594573.b1e1c61ef0e7419aee51c8d3e4488769.1798893647191.1798893647191.1798893647191.1&__hssc=209594573.1.1798893647191&__hsfp=6baf45bd6a62d348e9855cddd35e2b28&contentType=standard-page",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T12:40:45.405Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "ZenRows",
+      "careers_url": "https://www.zenrows.com/careers",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-02T12:41:17.932Z",
+      "note": "bot-guard: block wording found on page"
+    },
+    {
+      "company": "AE Studio",
+      "careers_url": "https://ae.studio/join-us",
+      "ats_hint": "greenhouse",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 9,
+      "jobs": [
+        {
+          "title": "jobs@ae.studio",
+          "url": "mailto:jobs@ae.studio",
+          "location": null
+        },
+        {
+          "title": "Alignment Research Manager Fully Remote; LA office / US remote Full-Time →",
+          "url": "https://job-boards.greenhouse.io/aestudio/jobs/5616440004",
+          "location": null
+        },
+        {
+          "title": "Alignment Scientist/Engineer Fully Remote; LA office / US remote Full-Time →",
+          "url": "https://job-boards.greenhouse.io/aestudio/jobs/6009528004",
+          "location": null
+        },
+        {
+          "title": "Applied AI Data Scientist LA office / US remote Full-Time →",
+          "url": "https://job-boards.greenhouse.io/aestudio/jobs/4011756004",
+          "location": null
+        },
+        {
+          "title": "Applied AI Data Scientist (Brazil) Florianopolis office / Brazil remote Full-Time →",
+          "url": "https://job-boards.greenhouse.io/aestudio/jobs/4011417004",
+          "location": null
+        },
+        {
+          "title": "General Counsel Los Angeles preferred / remote considered Part-Time →",
+          "url": "https://job-boards.greenhouse.io/aestudio/jobs/6127006004",
+          "location": null
+        },
+        {
+          "title": "Office Manager Los Angeles, CA (in-person) Full-Time →",
+          "url": "https://job-boards.greenhouse.io/aestudio/jobs/6241886004",
+          "location": null
+        },
+        {
+          "title": "Product Engineer (AI Driven) Florianopolis office / Brazil remote Full-Time →",
+          "url": "https://job-boards.greenhouse.io/aestudio/jobs/5627438004",
+          "location": null
+        },
+        {
+          "title": "Pirate Remote (extremely) Skunkworks →",
+          "url": "https://ae.studio/jobs/pirate",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T12:41:23.237Z",
+      "note": "9 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Bear Group",
+      "careers_url": "https://careers.smartrecruiters.com/beargroup",
+      "ats_hint": "smartrecruiters",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Get in touch!",
+          "url": "https://jobs.smartrecruiters.com/oneclick-ui/company/BearGroup/job/891262490?lang=en&sid=&dcr_ci=BearGroup",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T12:41:30.302Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Chromatic",
+      "careers_url": "https://www.chromatic.com/company/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 4,
+      "jobs": [
+        {
+          "title": "Developer Relations - Go to Market",
+          "url": "https://www.chromatic.com/company/careers/devrel-engineer-2026",
+          "location": null
+        },
+        {
+          "title": "Senior DevOps Engineer",
+          "url": "https://www.chromatic.com/company/careers/senior-devops-engineer",
+          "location": null
+        },
+        {
+          "title": "Senior Software Engineer (Storybook)",
+          "url": "https://www.chromatic.com/company/careers/senior-oss-engineer-storybook",
+          "location": null
+        },
+        {
+          "title": "General Interest - Future Roles",
+          "url": "https://www.chromatic.com/company/careers/general-interest-future-roles",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T12:41:37.860Z",
+      "note": "4 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Hyperion",
+      "careers_url": "https://www.hyperiondev.com/jobs/",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "bootcamp.careercatalyst.asu.edu - opens in a new window",
+          "url": "https://bootcamp.careercatalyst.asu.edu/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T12:41:45.863Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Keen IO",
+      "careers_url": "https://careers.smartrecruiters.com/keenio",
+      "ats_hint": "smartrecruiters",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Get in touch!",
+          "url": "https://jobs.smartrecruiters.com/oneclick-ui/company/KeenIO/job/932708122?lang=en&sid=&dcr_ci=KeenIO",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T12:41:55.016Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Memory",
+      "careers_url": "https://www.timely.com/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-02T12:42:02.381Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Nuage",
+      "careers_url": "https://nuagebiz.tech/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Submit Your Resume",
+          "url": "mailto:careers@nuagebiz.tech",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T12:42:09.316Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Status",
+      "careers_url": "https://status.app/jobs",
+      "ats_hint": "greenhouse",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Volunteer position: Logos Circles Activist Builder",
+          "url": "https://job-boards.greenhouse.io/logos/jobs/7584907",
+          "location": null
+        },
+        {
+          "title": "Volunteer position: Logos Circles Organiser",
+          "url": "https://job-boards.greenhouse.io/logos/jobs/7384954",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T12:42:16.622Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Vox Media (Product Team)",
+      "careers_url": "https://www.voxmedia.com/jobs/",
+      "ats_hint": "greenhouse",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 24,
+      "jobs": [
+        {
+          "title": "Motion Design Lead",
+          "url": "http://boards.greenhouse.io/voxmedia/jobs/8232343?gh_jid=8232343",
+          "location": null
+        },
+        {
+          "title": "Assistant Video Editor",
+          "url": "http://boards.greenhouse.io/voxmedia/jobs/8282000?gh_jid=8282000",
+          "location": null
+        },
+        {
+          "title": "Account Manager",
+          "url": "http://boards.greenhouse.io/voxmedia/jobs/8509334?gh_jid=8509334",
+          "location": null
+        },
+        {
+          "title": "Senior Director, Partnerships - Tech, Finance, Auto",
+          "url": "http://boards.greenhouse.io/voxmedia/jobs/8353121?gh_jid=8353121",
+          "location": null
+        },
+        {
+          "title": "Director, Podcast Partnerships",
+          "url": "http://boards.greenhouse.io/voxmedia/jobs/8383504?gh_jid=8383504",
+          "location": null
+        },
+        {
+          "title": "Director, Client Partnerships",
+          "url": "http://boards.greenhouse.io/voxmedia/jobs/8439100?gh_jid=8439100",
+          "location": null
+        },
+        {
+          "title": "Staff Editor, Intelligencer",
+          "url": "http://boards.greenhouse.io/voxmedia/jobs/8501903?gh_jid=8501903",
+          "location": null
+        },
+        {
+          "title": "Head of Shows, New York Magazine",
+          "url": "http://boards.greenhouse.io/voxmedia/jobs/8167586?gh_jid=8167586",
+          "location": null
+        },
+        {
+          "title": "Head of Social, Vulture",
+          "url": "http://boards.greenhouse.io/voxmedia/jobs/8174076?gh_jid=8174076",
+          "location": null
+        },
+        {
+          "title": "Associate Editor, Vulture",
+          "url": "http://boards.greenhouse.io/voxmedia/jobs/8383597?gh_jid=8383597",
+          "location": null
+        },
+        {
+          "title": "Don’t see your dream job here? Apply to Vox Media for future openings!",
+          "url": "http://boards.greenhouse.io/voxmedia/jobs/1301262?gh_jid=1301262",
+          "location": null
+        },
+        {
+          "title": "Equipment & Studio Technician, Production Technology",
+          "url": "http://boards.greenhouse.io/voxmedia/jobs/8511693?gh_jid=8511693",
+          "location": null
+        },
+        {
+          "title": "Recruiting Lead",
+          "url": "http://boards.greenhouse.io/voxmedia/jobs/8213496?gh_jid=8213496",
+          "location": null
+        },
+        {
+          "title": "Manager, Workplace (Facilities)",
+          "url": "http://boards.greenhouse.io/voxmedia/jobs/8226387?gh_jid=8226387",
+          "location": null
+        },
+        {
+          "title": "Director of Production, Brand Studio",
+          "url": "http://boards.greenhouse.io/voxmedia/jobs/8446754?gh_jid=8446754",
+          "location": null
+        },
+        {
+          "title": "Podcast Operations and Social Media Manager, On with Kara Swisher",
+          "url": "http://boards.greenhouse.io/voxmedia/jobs/8463652?gh_jid=8463652",
+          "location": null
+        },
+        {
+          "title": "VP, Head of Podcast Go-To-Market",
+          "url": "http://boards.greenhouse.io/voxmedia/jobs/8243909?gh_jid=8243909",
+          "location": null
+        },
+        {
+          "title": "Part-Time Producer, Create or Destroy",
+          "url": "http://boards.greenhouse.io/voxmedia/jobs/8328885?gh_jid=8328885",
+          "location": null
+        },
+        {
+          "title": "Head of Podcast Growth & Operations",
+          "url": "http://boards.greenhouse.io/voxmedia/jobs/8368719?gh_jid=8368719",
+          "location": null
+        },
+        {
+          "title": "Senior Video Producer, Pivot",
+          "url": "http://boards.greenhouse.io/voxmedia/jobs/8379382?gh_jid=8379382",
+          "location": null
+        },
+        {
+          "title": "Executive Producer, America Actually",
+          "url": "http://boards.greenhouse.io/voxmedia/jobs/8379022?gh_jid=8379022",
+          "location": null
+        },
+        {
+          "title": "Video Producer, America Actually",
+          "url": "http://boards.greenhouse.io/voxmedia/jobs/8387010?gh_jid=8387010",
+          "location": null
+        },
+        {
+          "title": "Producer, Vox Video",
+          "url": "http://boards.greenhouse.io/voxmedia/jobs/8396605?gh_jid=8396605",
+          "location": null
+        },
+        {
+          "title": "Join Vox Media's Talent Network",
+          "url": "https://boards.greenhouse.io/voxmedia/jobs/1301262?gh_jid=1301262",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T12:42:23.782Z",
+      "note": "24 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "15Five",
+      "careers_url": "https://www.15five.com/about/careers",
+      "ats_hint": "lever",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 5,
+      "jobs": [
+        {
+          "title": "Professional Services Manager",
+          "url": "https://jobs.lever.co/15five/37e4a1b7-c3d5-41c6-92b8-cfa07e75a118",
+          "location": null
+        },
+        {
+          "title": "AI Support Operations Manager",
+          "url": "https://jobs.lever.co/15five/ea036e92-ddfa-437a-834e-b4b82286dbac",
+          "location": null
+        },
+        {
+          "title": "Senior AI Platform Engineer",
+          "url": "https://jobs.lever.co/15five/518f81ae-167b-4239-ba64-6bc9e91e6666",
+          "location": null
+        },
+        {
+          "title": "Senior Data Scientist",
+          "url": "https://jobs.lever.co/15five/efe2feb2-4d8d-4ad5-bc01-5a0c3ab526be",
+          "location": null
+        },
+        {
+          "title": "Staff Product Marketing Manager",
+          "url": "https://jobs.lever.co/15five/337e1d89-ddc2-4ddd-98fe-6b1149243f48",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T12:42:30.671Z",
+      "note": "5 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Aha!",
+      "careers_url": "https://www.aha.io/company/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 3,
+      "jobs": [
+        {
+          "title": "BenefitsWe put people and profit first",
+          "url": "https://www.aha.io/company/careers/benefits",
+          "location": null
+        },
+        {
+          "title": "Join our Customer Success team",
+          "url": "https://www.aha.io/company/careers/current-openings",
+          "location": null
+        },
+        {
+          "title": "Join a demoDemo",
+          "url": "https://www.aha.io/demo?referrer=%2Fcompany%2Fcareers",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T12:42:37.768Z",
+      "note": "3 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Alight Solutions",
+      "careers_url": "https://careers.alight.com/us/en",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 19,
+      "jobs": [
+        {
+          "title": "Military & Veterans",
+          "url": "https://careers.alight.com/us/en/veterans-military-community",
+          "location": null
+        },
+        {
+          "title": "Our Values",
+          "url": "https://careers.alight.com/us/en/alight-values",
+          "location": null
+        },
+        {
+          "title": "Join our Talent Community",
+          "url": "https://careers.alight.com/us/en/jointalentcommunity",
+          "location": null
+        },
+        {
+          "title": "Company Logo",
+          "url": "https://careers.alight.com/us/en/",
+          "location": null
+        },
+        {
+          "title": "saved jobs (0)",
+          "url": "https://careers.alight.com/us/en/jobcart",
+          "location": null
+        },
+        {
+          "title": "Delivery 29 Jobs",
+          "url": "https://careers.alight.com/us/en/c/delivery-jobs",
+          "location": null
+        },
+        {
+          "title": "Technology 6 Jobs",
+          "url": "https://careers.alight.com/us/en/c/technology-jobs",
+          "location": null
+        },
+        {
+          "title": "Application Services 3 Jobs",
+          "url": "https://careers.alight.com/us/en/c/application-services-jobs",
+          "location": null
+        },
+        {
+          "title": "Consulting 3 Jobs",
+          "url": "https://careers.alight.com/us/en/c/consulting-jobs",
+          "location": null
+        },
+        {
+          "title": "Customer Care 2 Jobs",
+          "url": "https://careers.alight.com/us/en/c/customer-care-jobs",
+          "location": null
+        },
+        {
+          "title": "Business Support Services 1 Job",
+          "url": "https://careers.alight.com/us/en/c/business-support-services-jobs",
+          "location": null
+        },
+        {
+          "title": "Sales Support 1 Job",
+          "url": "https://careers.alight.com/us/en/search-results?category=Sales%20Support",
+          "location": null
+        },
+        {
+          "title": "Learn more Work from home roles",
+          "url": "https://careers.alight.com/us/en/work-from-home",
+          "location": null
+        },
+        {
+          "title": "Learn more Product & Technology roles",
+          "url": "https://careers.alight.com/us/en/product-and-technology",
+          "location": null
+        },
+        {
+          "title": "Federal Trade Commission Consumer Information",
+          "url": "https://www.consumer.ftc.gov/articles/0243-job-scams",
+          "location": null
+        },
+        {
+          "title": "Department of Labor/Equal Opportunity Commission Notices",
+          "url": "https://pp-cdn.phenompeople.com/CareerConnectResources/prod/ALIGUS/documents/US_PR_KnowYourRightsWorkplaceDiscriminationisIllegal_1-6-25-1736526143601.pdf",
+          "location": null
+        },
+        {
+          "title": "Join our talent community",
+          "url": "https://careers.alight.com/us/en/jointalentcommunity?applyType=JTC",
+          "location": null
+        },
+        {
+          "title": "Career Site Cookie Settings",
+          "url": "https://careers.alight.com/us/en/cookiesettings",
+          "location": null
+        },
+        {
+          "title": "Personal Information",
+          "url": "https://careers.alight.com/us/en/emailpersonalinfo",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T12:42:52.144Z",
+      "note": "19 candidate job(s) found (IT/US filtering happens in the app)"
+    }
+  ]
+}
