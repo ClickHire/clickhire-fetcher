@@ -1,11 +1,11 @@
 {
   "counts": {
-    "done": 2206,
-    "needs_review": 280,
+    "done": 2229,
+    "needs_review": 282,
     "failed": 8
   },
-  "last_run_id": "53181987697",
-  "run_count": 96,
+  "last_run_id": "53224963126",
+  "run_count": 97,
   "targets": {
     "Abercrombie & Fitch": {
       "status": "done",
@@ -17464,8 +17464,183 @@
       "fetched_at": "2027-01-01T18:43:10.571Z",
       "jobs_found": 1,
       "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Procurify": {
+      "status": "done",
+      "run_id": "53224963126",
+      "fetched_at": "2027-01-02T00:46:54.653Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Prominent Edge": {
+      "status": "done",
+      "run_id": "53224963126",
+      "fetched_at": "2027-01-02T00:47:19.875Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Quaderno": {
+      "status": "done",
+      "run_id": "53224963126",
+      "fetched_at": "2027-01-02T00:47:27.010Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "QuestDB": {
+      "status": "needs-review",
+      "run_id": "53224963126",
+      "fetched_at": "2027-01-02T00:47:34.013Z",
+      "jobs_found": 0,
+      "note": "bot-guard: block wording found on page"
+    },
+    "Raft": {
+      "status": "done",
+      "run_id": "53224963126",
+      "fetched_at": "2027-01-02T00:47:39.318Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Rainforest QA": {
+      "status": "done",
+      "run_id": "53224963126",
+      "fetched_at": "2027-01-02T00:47:50.929Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "ReCharge": {
+      "status": "done",
+      "run_id": "53224963126",
+      "fetched_at": "2027-01-02T00:47:58.059Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Recurly": {
+      "status": "done",
+      "run_id": "53224963126",
+      "fetched_at": "2027-01-02T00:48:06.778Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Reducer": {
+      "status": "done",
+      "run_id": "53224963126",
+      "fetched_at": "2027-01-02T00:48:13.792Z",
+      "jobs_found": 8,
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "reinteractive": {
+      "status": "done",
+      "run_id": "53224963126",
+      "fetched_at": "2027-01-02T00:48:21.406Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "RenoFi": {
+      "status": "done",
+      "run_id": "53224963126",
+      "fetched_at": "2027-01-02T00:48:29.602Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Rocket.Chat": {
+      "status": "done",
+      "run_id": "53224963126",
+      "fetched_at": "2027-01-02T00:48:51.761Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "rtCamp": {
+      "status": "done",
+      "run_id": "53224963126",
+      "fetched_at": "2027-01-02T00:48:59.143Z",
+      "jobs_found": 24,
+      "note": "24 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Scalac": {
+      "status": "done",
+      "run_id": "53224963126",
+      "fetched_at": "2027-01-02T00:49:07.579Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "ScyllaDB": {
+      "status": "needs-review",
+      "run_id": "53224963126",
+      "fetched_at": "2027-01-02T00:49:14.772Z",
+      "jobs_found": 0,
+      "note": "bot-guard: HTTP 403"
+    },
+    "Seeq": {
+      "status": "done",
+      "run_id": "53224963126",
+      "fetched_at": "2027-01-02T00:49:19.884Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Semaphore": {
+      "status": "done",
+      "run_id": "53224963126",
+      "fetched_at": "2027-01-02T00:49:27.645Z",
+      "jobs_found": 2,
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Session": {
+      "status": "done",
+      "run_id": "53224963126",
+      "fetched_at": "2027-01-02T00:49:34.639Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Shareup": {
+      "status": "done",
+      "run_id": "53224963126",
+      "fetched_at": "2027-01-02T00:49:41.680Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Shippabo": {
+      "status": "done",
+      "run_id": "53224963126",
+      "fetched_at": "2027-01-02T00:49:48.652Z",
+      "jobs_found": 1,
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Shogun": {
+      "status": "done",
+      "run_id": "53224963126",
+      "fetched_at": "2027-01-02T00:49:55.729Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "SignEasy": {
+      "status": "done",
+      "run_id": "53224963126",
+      "fetched_at": "2027-01-02T00:50:02.687Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Silverfin": {
+      "status": "done",
+      "run_id": "53224963126",
+      "fetched_at": "2027-01-02T00:50:09.835Z",
+      "jobs_found": 8,
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    "Smile.io": {
+      "status": "done",
+      "run_id": "53224963126",
+      "fetched_at": "2027-01-02T00:50:17.900Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
+    },
+    "Soshace": {
+      "status": "done",
+      "run_id": "53224963126",
+      "fetched_at": "2027-01-02T00:50:24.885Z",
+      "jobs_found": 0,
+      "note": "board read, no job links found"
     }
   },
-  "updated_at": "2027-01-01T18:43:17.976Z",
+  "updated_at": "2027-01-02T00:50:31.828Z",
   "version": 1
 }

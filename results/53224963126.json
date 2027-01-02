@@ -1,0 +1,559 @@
+{
+  "summary": {
+    "run_id": "53224963126",
+    "run_at": "2027-01-02T00:50:31.828Z",
+    "batch_size": 25,
+    "attempted": 25,
+    "done": 23,
+    "needs_review": 2,
+    "failed": 0,
+    "raw_found": 51,
+    "it_kept": null,
+    "non_it_excluded": null,
+    "targets_remaining_queued": 156
+  },
+  "results": [
+    {
+      "company": "Procurify",
+      "careers_url": "https://www.procurify.com/careers/",
+      "ats_hint": "ashby",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-02T00:46:54.653Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Prominent Edge",
+      "careers_url": "https://prominentedge.com/careers",
+      "ats_hint": "lever",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "VIEW CURRENT OPENINGS",
+          "url": "https://jobs.lever.co/prominentedge",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T00:47:19.875Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Quaderno",
+      "careers_url": "https://quaderno.io/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-02T00:47:27.010Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "QuestDB",
+      "careers_url": "https://questdb.com/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-02T00:47:34.013Z",
+      "note": "bot-guard: block wording found on page"
+    },
+    {
+      "company": "Raft",
+      "careers_url": "https://teamraft.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Open Roles",
+          "url": "https://teamraft.com/careers/current-opportunities/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T00:47:39.318Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Rainforest QA",
+      "careers_url": "https://www.rainforestqa.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-02T00:47:50.929Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "ReCharge",
+      "careers_url": "https://getrecharge.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-02T00:47:58.059Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Recurly",
+      "careers_url": "https://recurly.com/careers/",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Email us",
+          "url": "mailto:talent@recurly.com?subject=Careers%20at%20Recurly",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T00:48:06.778Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Reducer",
+      "careers_url": "https://reducer.teamtailor.com/jobs",
+      "ats_hint": "teamtailor",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "Demo AE",
+          "url": "https://reducer.teamtailor.com/jobs/2210040-demo-ae",
+          "location": null
+        },
+        {
+          "title": "CFO",
+          "url": "https://reducer.teamtailor.com/jobs/2189838-cfo",
+          "location": null
+        },
+        {
+          "title": "DEMO – Global IT Agent",
+          "url": "https://reducer.teamtailor.com/jobs/2182272-demo-global-it-agent",
+          "location": null
+        },
+        {
+          "title": "DEMO – Legacy Planner",
+          "url": "https://reducer.teamtailor.com/jobs/2182271-demo-legacy-planner",
+          "location": null
+        },
+        {
+          "title": "DEMO – Chief Architect",
+          "url": "https://reducer.teamtailor.com/jobs/2182270-demo-chief-architect",
+          "location": null
+        },
+        {
+          "title": "DEMO – Corporate Supervisor",
+          "url": "https://reducer.teamtailor.com/jobs/2182269-demo-corporate-supervisor",
+          "location": null
+        },
+        {
+          "title": "DEMO – Principal Sales Planner",
+          "url": "https://reducer.teamtailor.com/jobs/2182268-demo-principal-sales-planner",
+          "location": null
+        },
+        {
+          "title": "Applicant tracking system by Teamtailor",
+          "url": "https://www.teamtailor.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T00:48:13.792Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "reinteractive",
+      "careers_url": "https://reinteractive.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-02T00:48:21.406Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "RenoFi",
+      "careers_url": "https://www.renofi.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Contact Us",
+          "url": "mailto:careers@renofi.com",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T00:48:29.602Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Rocket.Chat",
+      "careers_url": "https://rocket.chat/company/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-02T00:48:51.761Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "rtCamp",
+      "careers_url": "https://erp.rtcamp.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 24,
+      "jobs": [
+        {
+          "title": "Handbook",
+          "url": "https://handbook.rtcamp.com/",
+          "location": null
+        },
+        {
+          "title": "Campus Hiring",
+          "url": "https://erp.rtcamp.com/careers/campus",
+          "location": null
+        },
+        {
+          "title": "Courses",
+          "url": "https://learn.rtcamp.com/courses/",
+          "location": null
+        },
+        {
+          "title": "About Us",
+          "url": "https://rtcamp.com/about/",
+          "location": null
+        },
+        {
+          "title": "My Account",
+          "url": "https://erp.rtcamp.com/careers/my-account",
+          "location": null
+        },
+        {
+          "title": "Account ExecutiveIndia · RemoteSales",
+          "url": "https://erp.rtcamp.com/careers/job/account-executive",
+          "location": null
+        },
+        {
+          "title": "Content Marketing Lead (Enterprise WordPress)RemoteMarketing",
+          "url": "https://erp.rtcamp.com/careers/job/content-marketing-lead-enterprise-wordpress",
+          "location": null
+        },
+        {
+          "title": "Human Resources InternRemoteHuman Resources",
+          "url": "https://erp.rtcamp.com/careers/job/human-resources-intern",
+          "location": null
+        },
+        {
+          "title": "Partner Marketing SpecialistRemoteMarketing",
+          "url": "https://erp.rtcamp.com/careers/job/partner-marketing-specialist",
+          "location": null
+        },
+        {
+          "title": "Project CoordinatorAPAC · RemoteProject Management",
+          "url": "https://erp.rtcamp.com/careers/job/project-coordinator",
+          "location": null
+        },
+        {
+          "title": "Senior Customer Success Manager (US & EU)United States · RemoteSales",
+          "url": "https://erp.rtcamp.com/careers/job/senior-customer-success-manager-us--eu",
+          "location": null
+        },
+        {
+          "title": "Senior ERPNext Functional ConsultantRemoteFrappe",
+          "url": "https://erp.rtcamp.com/careers/job/senior-erpnext-functional-consultant",
+          "location": null
+        },
+        {
+          "title": "Senior Project ManagerRemoteProject Management",
+          "url": "https://erp.rtcamp.com/careers/job/senior-project-manager",
+          "location": null
+        },
+        {
+          "title": "Senior SEO SpecialistRemoteMarketing",
+          "url": "https://erp.rtcamp.com/careers/job/senior-seo-specialist",
+          "location": null
+        },
+        {
+          "title": "Senior Solutions Partner (US & EU)United States · RemoteSales",
+          "url": "https://erp.rtcamp.com/careers/job/senior-solutions-partner-us--eu",
+          "location": null
+        },
+        {
+          "title": "Senior UX/UI DesignerUnited States · RemoteDesign",
+          "url": "https://erp.rtcamp.com/careers/job/senior-uxui-designer",
+          "location": null
+        },
+        {
+          "title": "Solutions Partner (US & EU)United States · RemoteSales",
+          "url": "https://erp.rtcamp.com/careers/job/solutions-partner-us--eu",
+          "location": null
+        },
+        {
+          "title": "streak of 34 contributions to WordPress Core.",
+          "url": "https://rtcamp.com/blog/tag/wordpress-core-contribution/",
+          "location": null
+        },
+        {
+          "title": "APPLY NOW",
+          "url": "https://erp.rtcamp.com/careers/job/diy-job",
+          "location": null
+        },
+        {
+          "title": "Terms of Service",
+          "url": "https://rtcamp.com/tos/",
+          "location": null
+        },
+        {
+          "title": "Privacy Policy",
+          "url": "https://rtcamp.com/privacy-policy/",
+          "location": null
+        },
+        {
+          "title": "Equal Employment Opportunity",
+          "url": "https://handbook.rtcamp.com/employment-policies/equal-employment-opportunity/",
+          "location": null
+        },
+        {
+          "title": "POSH",
+          "url": "https://handbook.rtcamp.com/employment-policies/posh/",
+          "location": null
+        },
+        {
+          "title": "rtLearn",
+          "url": "https://learn.rtcamp.com/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T00:48:59.143Z",
+      "note": "24 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Scalac",
+      "careers_url": "https://scalac.io/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Forward Deployed EngineerB2B, 100% Remote",
+          "url": "https://scalac.io/careers/forward-deployed-engineer-ai-agents/",
+          "location": null
+        },
+        {
+          "title": "AI Sales EngineerB2B, Hybrid in Gdańsk",
+          "url": "https://scalac.io/careers/ai-sales-engineer/",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T00:49:07.579Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "ScyllaDB",
+      "careers_url": "https://www.scylladb.com/company/careers/",
+      "ats_hint": "other",
+      "status": "needs-review",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-02T00:49:14.772Z",
+      "note": "bot-guard: HTTP 403"
+    },
+    {
+      "company": "Seeq",
+      "careers_url": "https://www.seeq.com/company/careers/",
+      "ats_hint": "workable",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-02T00:49:19.884Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Semaphore",
+      "careers_url": "https://semaphore.io/hiring",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 2,
+      "jobs": [
+        {
+          "title": "Senior Product EngineerRemoteApply",
+          "url": "https://semaphore.bamboohr.com/careers/45",
+          "location": null
+        },
+        {
+          "title": "Security EngineerRemoteApply",
+          "url": "https://semaphore.bamboohr.com/careers/44",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T00:49:27.645Z",
+      "note": "2 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Session",
+      "careers_url": "https://getsession.com/jobs",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Career coachingGrowing from strengths",
+          "url": "https://getsession.com/career-coaching",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T00:49:34.639Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Shareup",
+      "careers_url": "https://shareup.app/jobs/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "careers@shareup.app",
+          "url": "https://shareup.app/jobs/careers@shareup.app",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T00:49:41.680Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Shippabo",
+      "careers_url": "https://careers.smartrecruiters.com/shippabo",
+      "ats_hint": "smartrecruiters",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 1,
+      "jobs": [
+        {
+          "title": "Get in touch!",
+          "url": "https://jobs.smartrecruiters.com/oneclick-ui/company/Shippabo/job/1011140634?lang=en&sid=&dcr_ci=Shippabo",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T00:49:48.652Z",
+      "note": "1 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Shogun",
+      "careers_url": "https://getshogun.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-02T00:49:55.729Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "SignEasy",
+      "careers_url": "https://signeasy.com/careers",
+      "ats_hint": "teamtailor",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-02T00:50:02.687Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Silverfin",
+      "careers_url": "https://silverfin.com/careers/",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 8,
+      "jobs": [
+        {
+          "title": "submit your cv",
+          "url": "https://jobs.eu.lever.co/silverfin/fb9f9631-66fb-49b3-8150-8ff0a1c5aa21",
+          "location": null
+        },
+        {
+          "title": "Customer Success Manager NL – Accountancy SaaS LOCATIONGouda",
+          "url": "https://jobs.eu.lever.co/silverfin/39a0a3fc-fb22-47c0-8f70-df59dc3f574d",
+          "location": null
+        },
+        {
+          "title": "Senior Field Marketing Executive – Wallonia & Luxembourg LOCATIONMont-Saint-Guibert",
+          "url": "https://jobs.eu.lever.co/silverfin/c4787c0b-60b7-4860-8666-951389d1f8e9",
+          "location": null
+        },
+        {
+          "title": "GTM Engineer LOCATIONGhent",
+          "url": "https://jobs.eu.lever.co/silverfin/a24cf306-f42a-41fa-9128-041606a751a4",
+          "location": null
+        },
+        {
+          "title": "Senior Field Marketing Executive – UKI LOCATIONLondon",
+          "url": "https://jobs.eu.lever.co/silverfin/c006711a-b9d5-4f9f-967d-e9dbde64fea4",
+          "location": null
+        },
+        {
+          "title": "Associate Legal Counsel LOCATIONGhent",
+          "url": "https://jobs.eu.lever.co/silverfin/5b1fdbc3-2323-431a-b9cc-44044963c89e",
+          "location": null
+        },
+        {
+          "title": "Finance Intern – AP/AR/GL LOCATIONGhent",
+          "url": "https://jobs.eu.lever.co/silverfin/81fa66b5-511a-4b0a-85dd-6ff2eb43f41d",
+          "location": null
+        },
+        {
+          "title": "Accountancy Solutions Specialist – NL LOCATIONGouda",
+          "url": "https://jobs.eu.lever.co/silverfin/d69d6cb8-9f22-48f9-bdb0-e0949d865e0c",
+          "location": null
+        }
+      ],
+      "fetched_at": "2027-01-02T00:50:09.835Z",
+      "note": "8 candidate job(s) found (IT/US filtering happens in the app)"
+    },
+    {
+      "company": "Smile.io",
+      "careers_url": "https://smile.io/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-02T00:50:17.900Z",
+      "note": "board read, no job links found"
+    },
+    {
+      "company": "Soshace",
+      "careers_url": "https://soshace.com/careers",
+      "ats_hint": "other",
+      "status": "done",
+      "method": "browser",
+      "raw_found": 0,
+      "jobs": [],
+      "fetched_at": "2027-01-02T00:50:24.885Z",
+      "note": "board read, no job links found"
+    }
+  ]
+}
